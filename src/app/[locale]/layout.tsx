@@ -42,7 +42,7 @@ export default async function LocaleLayout({
     <html lang={locale} dir={isRtlLocale(locale) ? "rtl" : "ltr"} suppressHydrationWarning className="h-full">
       <head>
       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5610861089372226"
-     crossorigin="anonymous"></script>
+     crossOrigin="anonymous"></script>
         <OrganizationJsonLd />
       </head>
       <body className="min-h-full antialiased font-body">
