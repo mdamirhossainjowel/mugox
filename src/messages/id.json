@@ -1,0 +1,1953 @@
+{
+  "nav": {
+    "product": "Produk",
+    "pricing": "Harga",
+    "docs": "Dokumentasi",
+    "about": "Tentang",
+    "contact": "Kontak",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "login": "Masuk",
+    "signup": "Mulai",
+    "tools": "Alat",
+    "learn": "Belajar",
+    "marketplace": "Pasar",
+    "blog": "Blog",
+    "dashboard": "Dasbor",
+    "signOut": "Keluar",
+    "disclaimer": "Sangkalan"
+  },
+  "theme": {
+    "light": "Terang",
+    "dark": "Gelap",
+    "premium": "Premium",
+    "glass": "Kaca",
+    "ocean": "Laut",
+    "cyber": "Cyber",
+    "system": "Sistem",
+    "toggleLabel": "Ubah tema"
+  },
+  "dashboard": {
+    "overview": "Ringkasan",
+    "profile": "Profil",
+    "settings": "Pengaturan",
+    "search": "Cari di MugoX",
+    "emptyTitle": "Belum ada apa-apa di sini",
+    "emptyBody": "Penggunaan alat pertama Anda akan muncul di ruang ini."
+  },
+  "admin": {
+    "users": "Pengguna",
+    "activity": "Aktivitas",
+    "languages": "Bahasa",
+    "backToDashboard": "Kembali ke dasbor"
+  },
+  "home": {
+    "eyebrow": "Platform MugoX",
+    "heroTitleLine1": "Semua yang Anda butuhkan.",
+    "heroTitleLine2": "Satu platform.",
+    "heroBody": "MugoX menghadirkan alat online yang cepat, utilitas AI, pembelajaran bahasa, marketplace yang terus berkembang, dan layanan digital masa depan dalam satu tempat.",
+    "ctaPrimary": "Jelajahi Alat",
+    "ctaSecondary": "Mulai Belajar",
+    "statToolsLabel": "Alat gratis",
+    "statToolsValue": "5.000+",
+    "statSpeedLabel": "Berjalan di browser Anda",
+    "statSpeedValue": "0ms bolak-balik server",
+    "statUptimeLabel": "Dibangun untuk",
+    "statUptimeValue": "Berkembang sejak hari pertama",
+    "featuresEyebrow": "Fondasi",
+    "featuresTitle": "Dibangun seperti infrastruktur, bukan halaman arahan",
+    "footerCta": "Jelajahi MugoX dan temukan alat, pembelajaran, dan lainnya — semua dalam satu tempat.",
+    "statCategoriesLabel": "Kategori alat",
+    "statLanguagesLabel": "Bahasa yang didukung",
+    "finalCtaTitle": "Perangkat digital harian Anda terus bertambah.",
+    "finalCtaButton": "Jelajahi MugoX",
+    "platform": {
+      "eyebrow": "Ekosistem",
+      "title": "Satu akun. Platform yang terus berkembang.",
+      "tools": {
+        "title": "Alat",
+        "description": "Alat berbasis browser yang cepat untuk kebutuhan sehari-hari."
+      },
+      "ai": {
+        "title": "AI",
+        "description": "Utilitas berguna bertenaga AI."
+      },
+      "learning": {
+        "title": "Pembelajaran",
+        "description": "Pembelajaran bahasa dan pendidikan terstruktur."
+      },
+      "marketplace": {
+        "title": "Marketplace",
+        "description": "Produk digital dan fisik yang berguna."
+      },
+      "premium": {
+        "title": "Premium",
+        "description": "Fitur lanjutan dan batas penggunaan yang lebih tinggi."
+      },
+      "services": {
+        "title": "Layanan",
+        "description": "Layanan dan solusi MugoX di masa depan."
+      },
+      "comingSoon": "Segera hadir"
+    },
+    "categoriesPreview": {
+      "eyebrow": "Alat",
+      "title": "Temukan alat yang tepat dengan cepat",
+      "viewAll": "Lihat semua alat"
+    },
+    "featured": {
+      "eyebrow": "Populer",
+      "title": "Alat unggulan"
+    },
+    "learning": {
+      "eyebrow": "Pembelajaran",
+      "title": "Belajar bahasa secara terstruktur dan terpantau",
+      "body": "Pelajaran terstruktur, pelacakan progres, dan latihan yang dirancang untuk benar-benar membantu Anda berkembang.",
+      "cta": "Mulai Belajar"
+    },
+    "marketplace": {
+      "eyebrow": "Marketplace",
+      "title": "Temukan produk yang berguna",
+      "body": "MugoX sedang membangun marketplace tempat Anda dapat menemukan produk digital dan fisik yang berguna, berdampingan dengan alat yang sudah Anda gunakan.",
+      "cta": "Lihat pratinjau marketplace",
+      "comingSoonNote": "Daftar produk marketplace akan segera hadir."
+    },
+    "premium": {
+      "eyebrow": "Premium",
+      "title": "MugoX Premium",
+      "body": "Dapatkan lebih banyak dari setiap bagian platform seiring pertumbuhannya.",
+      "bullet1": "Batas penggunaan harian lebih tinggi di setiap alat",
+      "bullet2": "Akses awal ke alat khusus premium",
+      "bullet3": "Fitur lanjutan di seluruh platform",
+      "bullet4": "Akses prioritas ke konten pembelajaran premium di masa depan",
+      "cta": "Lihat paket premium"
+    },
+    "why": {
+      "eyebrow": "Mengapa MugoX",
+      "title": "Dibangun untuk berkembang, dibuat untuk bertahan",
+      "point1Title": "Satu platform",
+      "point1Body": "Alat, AI, pembelajaran, dan lainnya — satu akun, satu tempat untuk semuanya.",
+      "point2Title": "Banyak alat",
+      "point2Body": "Katalog alat berbasis browser yang cepat dan fokus, terus berkembang.",
+      "point3Title": "Berbagai bahasa",
+      "point3Body": "Dibangun untuk audiens global sejak awal, bukan ditambahkan belakangan.",
+      "point4Title": "Pengalaman cepat",
+      "point4Body": "Sebagian besar alat berjalan langsung di browser Anda — tanpa perlu ke server.",
+      "point5Title": "Ekosistem yang berkembang",
+      "point5Body": "Alat, kategori, dan layanan baru terus diluncurkan."
+    }
+  },
+  "footer": {
+    "product": "Produk",
+    "company": "Perusahaan",
+    "legal": "Legal",
+    "rights": "Hak cipta dilindungi."
+  },
+  "auth": {
+    "loginTitle": "Selamat datang kembali",
+    "loginBody": "Masuk ke akun MugoX Anda.",
+    "registerTitle": "Buat akun Anda",
+    "registerBody": "Mulai gratis — tingkatkan kapan saja.",
+    "emailLabel": "Email",
+    "passwordLabel": "Kata sandi",
+    "rememberMe": "Ingat saya",
+    "forgotPassword": "Lupa kata sandi?",
+    "continueWithGoogle": "Lanjutkan dengan Google",
+    "orDivider": "atau"
+  },
+  "pages": {
+    "aboutTitle": "Tentang MugoX",
+    "aboutBody": "MugoX sedang dibangun sebagai fondasi platform alat berskala besar — halaman ini akan segera memuat cerita lengkapnya.",
+    "contactTitle": "Hubungi kami",
+    "contactBody": "Hubungi tim MugoX — halaman ini adalah placeholder pada fase fondasi.",
+    "pricingTitle": "Harga sederhana dan transparan",
+    "pricingBody": "Paket sedang difinalisasi. Tingkat gratis dan infrastruktur premium sudah terintegrasi ke platform.",
+    "docsTitle": "Dokumentasi",
+    "docsBody": "Dokumentasi pengembang dan produk akan berada di sini seiring pertumbuhan platform.",
+    "privacyTitle": "Kebijakan Privasi",
+    "privacyBody": "Placeholder — kebijakan privasi lengkap akan dipublikasikan sebelum peluncuran.",
+    "termsTitle": "Ketentuan Layanan",
+    "termsBody": "Placeholder — ketentuan lengkap akan dipublikasikan sebelum peluncuran.",
+    "learnTitle": "Pelajari bahasa baru",
+    "learnBody": "Layanan pembelajaran bahasa MugoX sedang dibangun — pelajaran singkat, pelacakan kemajuan nyata, dan tingkat premium dengan kursus yang lebih mendalam. Alat dan akses akun sudah aktif; layanan ini berikutnya.",
+    "marketplaceTitle": "Pasar",
+    "marketplaceBody": "Pasar untuk produk digital dan pilihan afiliasi sedang dalam perjalanan — alat pilihan, template, dan produk mitra, terintegrasi dengan sistem akun dan premium yang sama dengan MugoX lainnya."
+  },
+  "errors": {
+    "notFoundTitle": "Halaman tidak ditemukan",
+    "notFoundBody": "Halaman yang Anda cari tidak ada atau telah dipindahkan.",
+    "notFoundCta": "Kembali ke beranda",
+    "serverErrorTitle": "Ada yang salah",
+    "serverErrorBody": "Terjadi kesalahan tak terduga di pihak kami. Coba lagi sebentar lagi.",
+    "serverErrorCta": "Coba lagi"
+  },
+  "tools": {
+    "common": {
+      "premium": "Premium",
+      "download": "Unduh",
+      "share": "Bagikan",
+      "startOver": "Mulai lagi",
+      "removeFile": "Hapus berkas",
+      "compressionFailed": "Kompresi gagal. Coba berkas atau format lain.",
+      "howToUse": "Cara menggunakan",
+      "features": "Fitur",
+      "faqTitle": "Pertanyaan yang sering diajukan",
+      "relatedTools": "Alat terkait",
+      "breadcrumbTools": "Alat",
+      "limitReached": "Anda telah menggunakan {limit} penggunaan gratis hari ini. Tingkatkan untuk akses tanpa batas.",
+      "limitRemaining": "{remaining} dari {limit} penggunaan gratis tersisa hari ini.",
+      "upgradeCta": "Tingkatkan",
+      "categories": {
+        "image": "Gambar",
+        "pdf": "PDF",
+        "text": "Teks",
+        "developer": "Pengembang",
+        "converter": "Konverter",
+        "ai": "AI",
+        "other": "Lainnya",
+        "calculator": "Kalkulator",
+        "business": "Bisnis"
+      },
+      "copyText": "Salin teks",
+      "copied": "Tersalin!",
+      "clear": "Hapus",
+      "downloadTxt": "Unduh .txt",
+      "downloadResult": "Unduh hasil",
+      "copyResult": "Salin hasil",
+      "reset": "Atur ulang",
+      "toolCount": "{count, plural, other {# alat}}",
+      "fromTheBlog": "Dari blog"
+    },
+    "index": {
+      "title": "Alat online gratis",
+      "description": "Alat cepat dan terfokus yang berjalan langsung di browser Anda — tidak perlu pendaftaran untuk memulai.",
+      "categoriesTitle": "Jelajahi berdasarkan kategori",
+      "allToolsTitle": "Semua alat"
+    },
+    "image_compressor": {
+      "title": "Kompresor Gambar",
+      "description": "Kompres gambar JPG, PNG, dan WebP langsung di browser Anda — tanpa unggah, tanpa menunggu, tidak ada yang meninggalkan perangkat Anda.",
+      "dropzoneTitle": "Jatuhkan gambar di sini, atau klik untuk memilih satu",
+      "dropzoneHint": "JPG, PNG, atau WebP — hingga 25MB",
+      "formatLabel": "Format keluaran",
+      "qualityLabel": "Kualitas",
+      "compressButton": "Kompres gambar",
+      "resultTitle": "Selesai",
+      "savedPercent": "{percent}% lebih kecil",
+      "originalSize": "Ukuran asli",
+      "compressedSize": "Ukuran terkompresi",
+      "howTo": [
+        "Jatuhkan atau pilih gambar JPG, PNG, atau WebP.",
+        "Pilih format keluaran dan, untuk JPG/WebP, tingkat kualitas.",
+        "Klik Kompres gambar — pemrosesan terjadi sepenuhnya di browser Anda.",
+        "Unduh hasilnya atau bagikan langsung dari perangkat Anda."
+      ],
+      "features": [
+        "Berjalan sepenuhnya di browser Anda — gambar Anda tidak pernah diunggah ke mana pun",
+        "Mendukung JPG, PNG, dan WebP, baik masuk maupun keluar",
+        "Kualitas yang dapat disesuaikan untuk keluaran JPG dan WebP",
+        "Lihat pengurangan ukuran yang tepat sebelum mengunduh"
+      ],
+      "faq": [
+        {
+          "question": "Apakah kompresi mengurangi kualitas?",
+          "answer": "JPG dan WebP menggunakan kompresi lossy berkualitas tinggi — secara visual lossless pada pengaturan default, dengan penggeser jika Anda ingin menukar kualitas dengan berkas yang lebih kecil. Keluaran PNG selalu lossless."
+        },
+        {
+          "question": "Apakah gambar saya diunggah ke server?",
+          "answer": "Tidak. Kompresi terjadi sepenuhnya di browser Anda menggunakan Canvas API — berkas tidak pernah meninggalkan perangkat Anda."
+        },
+        {
+          "question": "Format apa yang terbaik untuk dipilih?",
+          "answer": "WebP memberikan berkas terkecil untuk sebagian besar foto sambil mempertahankan kualitas yang baik. Gunakan JPG untuk kompatibilitas terluas, atau PNG saat Anda memerlukan transparansi atau keluaran lossless."
+        },
+        {
+          "question": "Apakah ada batas jumlah gambar yang bisa saya kompres?",
+          "answer": "Akun gratis memiliki batas harian; MugoX Pro menghapus batas sepenuhnya."
+        }
+      ]
+    },
+    "word_counter": {
+      "title": "Penghitung Kata",
+      "description": "Hitung kata, karakter, kalimat, dan paragraf dalam teks Anda, plus perkiraan waktu baca — secara instan, langsung di browser Anda.",
+      "placeholder": "Tempel atau ketik teks Anda di sini…",
+      "words": "Kata",
+      "characters": "Karakter",
+      "noSpaces": "Tanpa spasi",
+      "sentences": "Kalimat",
+      "paragraphs": "Paragraf",
+      "readTime": "Waktu baca",
+      "min": "menit",
+      "howTo": [
+        "Tempel atau ketik teks Anda ke dalam kotak.",
+        "Lihat jumlah kata, karakter, kalimat, dan paragraf diperbarui secara langsung.",
+        "Periksa perkiraan waktu baca berdasarkan kecepatan membaca rata-rata.",
+        "Salin teks Anda atau kosongkan kotak untuk memulai lagi."
+      ],
+      "features": [
+        "Jumlah langsung saat Anda mengetik — tanpa tombol untuk diklik",
+        "Menghitung kata, karakter, kalimat, dan paragraf",
+        "Perkiraan waktu baca pada 200 kata per menit",
+        "Tidak ada yang diunggah — teks Anda tetap di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bagaimana waktu baca dihitung?",
+          "answer": "Kami menggunakan kecepatan membaca orang dewasa rata-rata 200 kata per menit dan membulatkan ke atas ke menit terdekat."
+        },
+        {
+          "question": "Apakah ini menghitung spasi sebagai karakter?",
+          "answer": "Statistik \"Karakter\" mencakup spasi; gunakan \"Tanpa spasi\" untuk jumlah tanpa spasi."
+        },
+        {
+          "question": "Apakah ada batas jumlah teks yang bisa saya tempel?",
+          "answer": "Tidak ada batas ketat — dokumen yang sangat besar mungkin hanya membutuhkan waktu sedikit lebih lama untuk diperbarui."
+        },
+        {
+          "question": "Apakah teks saya dikirim ke server?",
+          "answer": "Tidak. Penghitungan terjadi sepenuhnya di browser Anda; tidak ada yang Anda ketik yang diunggah."
+        }
+      ]
+    },
+    "character_counter": {
+      "title": "Penghitung Karakter",
+      "description": "Hitung karakter, kata, dan baris dalam teks Anda saat Anda mengetik — gratis, instan, dan sepenuhnya di browser Anda.",
+      "placeholder": "Ketik atau tempel teks Anda di sini…",
+      "characters": "Karakter",
+      "noSpaces": "Tanpa spasi",
+      "words": "Kata",
+      "lines": "Baris",
+      "howTo": [
+        "Ketik atau tempel teks Anda ke dalam kotak.",
+        "Jumlah karakter, kata, dan baris diperbarui saat Anda mengetik.",
+        "Gunakan jumlah \"Tanpa spasi\" untuk memeriksa batas karakter yang mengabaikan spasi.",
+        "Kosongkan kotak dan mulai lagi kapan pun Anda mau."
+      ],
+      "features": [
+        "Jumlah karakter, kata, dan baris secara langsung",
+        "Hitungan terpisah untuk karakter tanpa spasi",
+        "Tanpa pendaftaran atau unggah file diperlukan",
+        "Bekerja sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apakah ini menyertakan tanda baca dalam jumlah karakter?",
+          "answer": "Ya — setiap karakter, termasuk tanda baca dan spasi, dihitung kecuali Anda melihat angka \"Tanpa spasi\"."
+        },
+        {
+          "question": "Apakah ada batas karakter untuk platform seperti Twitter/X?",
+          "answer": "Alat ini menampilkan total sederhana; periksa batas platform tertentu secara terpisah, karena batas berubah seiring waktu."
+        },
+        {
+          "question": "Apakah teks saya disimpan di suatu tempat?",
+          "answer": "Tidak — tidak ada yang diunggah atau disimpan. Jumlah dihitung secara lokal di browser Anda."
+        },
+        {
+          "question": "Bisakah saya menghitung karakter dalam bahasa atau skrip lain?",
+          "answer": "Ya, penghitung bekerja dengan teks Unicode apa pun, termasuk skrip non-Latin."
+        }
+      ]
+    },
+    "case_converter": {
+      "title": "Konverter Huruf Besar/Kecil",
+      "description": "Konversi teks antara HURUF BESAR, huruf kecil, Title Case, camelCase, snake_case, kebab-case, dan lainnya.",
+      "inputLabel": "Teks input",
+      "placeholder": "Ketik atau tempel teks Anda di sini…",
+      "resultLabel": "Hasil",
+      "kinds": {
+        "upper": "HURUF BESAR",
+        "lower": "huruf kecil",
+        "title": "Title Case",
+        "sentence": "Sentence case",
+        "camel": "camelCase",
+        "snake": "snake_case",
+        "kebab": "kebab-case"
+      },
+      "howTo": [
+        "Ketik atau tempel teks yang ingin Anda konversi.",
+        "Klik gaya huruf apa pun — HURUF BESAR, Title Case, camelCase, dan lainnya.",
+        "Tinjau hasil konversi di bawah.",
+        "Salin hasilnya ke clipboard Anda dengan satu klik."
+      ],
+      "features": [
+        "Tujuh gaya huruf dalam satu alat",
+        "Konversi instan, tanpa reload halaman",
+        "Berguna untuk konvensi coding seperti camelCase dan snake_case",
+        "Berjalan sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apa bedanya camelCase dan snake_case?",
+          "answer": "camelCase menggabungkan kata tanpa pemisah dan mengkapitalisasi setiap kata setelah kata pertama (myVariableName); snake_case menggabungkan kata dengan garis bawah dalam huruf kecil (my_variable_name)."
+        },
+        {
+          "question": "Apakah Title Case menangani kata kecil seperti \"a\" atau \"the\" dengan benar?",
+          "answer": "Alat ini mengkapitalisasi huruf pertama setiap kata untuk kesederhanaan; untuk aturan title-case editorial yang ketat, Anda mungkin perlu menyesuaikan kata kecil secara manual."
+        },
+        {
+          "question": "Bisakah saya mengonversi identifier kode?",
+          "answer": "Ya — camelCase, snake_case, dan kebab-case umum digunakan untuk konvensi penamaan variabel, fungsi, dan file."
+        },
+        {
+          "question": "Apakah teks saya diunggah ke suatu tempat?",
+          "answer": "Tidak, semua konversi terjadi secara lokal di browser Anda."
+        }
+      ]
+    },
+    "remove_duplicate_lines": {
+      "title": "Hapus Baris Duplikat",
+      "description": "Tempel daftar atau blok teks dan langsung hapus baris duplikat, dengan opsi untuk sensitivitas huruf besar/kecil dan baris kosong.",
+      "placeholder": "apel\npisang\napel\nceri\nPisang",
+      "caseSensitive": "Sensitif huruf besar/kecil",
+      "trimWhitespace": "Pangkas spasi",
+      "removeEmpty": "Hapus baris kosong",
+      "totalLines": "Total baris",
+      "uniqueLines": "Baris unik",
+      "removedLines": "Dihapus",
+      "resultLabel": "Hasil",
+      "howTo": [
+        "Tempel daftar atau blok teks Anda ke dalam kotak.",
+        "Alihkan sensitivitas huruf besar/kecil, pemangkasan spasi, atau penghapusan baris kosong sesuai kebutuhan.",
+        "Tinjau hasil yang telah dihapus duplikatnya dan jumlah baris yang dihapus.",
+        "Salin hasilnya atau unduh sebagai file .txt."
+      ],
+      "features": [
+        "Menghapus baris duplikat persis secara instan",
+        "Pencocokan opsional tidak peka huruf besar/kecil",
+        "Pemangkasan opsional spasi di awal/akhir",
+        "Unduh daftar yang telah dibersihkan sebagai file teks"
+      ],
+      "faq": [
+        {
+          "question": "Apakah urutan penting?",
+          "answer": "Kemunculan pertama setiap baris dipertahankan dan duplikat berikutnya dihapus, sehingga urutan asli tetap terjaga."
+        },
+        {
+          "question": "Apa arti \"sensitif huruf besar/kecil\" di sini?",
+          "answer": "Saat diaktifkan, \"Apel\" dan \"apel\" diperlakukan sebagai baris berbeda; nonaktifkan untuk memperlakukannya sebagai duplikat."
+        },
+        {
+          "question": "Bisakah saya menggunakan ini untuk membersihkan daftar email?",
+          "answer": "Ya — tempel satu entri per baris dan ini bekerja dengan baik untuk menghapus duplikat daftar seperti email, URL, atau kata kunci."
+        },
+        {
+          "question": "Apakah data saya diunggah ke server?",
+          "answer": "Tidak, semuanya berjalan secara lokal di browser Anda."
+        }
+      ]
+    },
+    "base64_encoder": {
+      "title": "Encoder / Decoder Base64",
+      "description": "Encode teks ke Base64 atau decode string Base64 kembali ke teks biasa, secara instan dan sepenuhnya di browser Anda.",
+      "encodeMode": "Encode ke Base64",
+      "decodeMode": "Decode dari Base64",
+      "textToEncode": "Teks untuk di-encode",
+      "base64ToDecode": "Base64 untuk di-decode",
+      "encodePlaceholder": "Masukkan teks biasa…",
+      "decodePlaceholder": "Masukkan string Base64…",
+      "swap": "Tukar",
+      "resultLabel": "Hasil",
+      "invalidBase64": "String Base64 tidak valid.",
+      "encodingFailed": "Encoding gagal.",
+      "howTo": [
+        "Pilih mode Encode atau Decode.",
+        "Tempel teks atau string Base64 Anda ke dalam kotak.",
+        "Klik tombol aksi untuk menjalankan konversi.",
+        "Salin hasilnya, atau gunakan Tukar untuk mengonversinya kembali."
+      ],
+      "features": [
+        "Encode dan decode dalam alat yang sama",
+        "Mendukung teks Unicode penuh, bukan hanya ASCII",
+        "Tukar mode encode dan decode dengan satu klik",
+        "Tidak ada yang meninggalkan browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Untuk apa Base64 digunakan?",
+          "answer": "Base64 meng-encode data biner atau teks menjadi karakter ASCII, umum digunakan untuk menyematkan data dalam URL, JSON, atau lampiran email."
+        },
+        {
+          "question": "Mengapa decoding gagal?",
+          "answer": "Input bukan string Base64 yang valid — periksa karakter yang hilang atau spasi tambahan dan coba lagi."
+        },
+        {
+          "question": "Apakah ini bekerja dengan emoji atau teks non-Inggris?",
+          "answer": "Ya, encoder menangani teks Unicode penuh dengan benar."
+        },
+        {
+          "question": "Apakah Base64 adalah enkripsi?",
+          "answer": "Tidak — Base64 hanyalah format encoding, bukan enkripsi. Siapa pun dapat men-decode-nya kembali ke teks asli."
+        }
+      ]
+    },
+    "json_formatter": {
+      "title": "Pemformat JSON",
+      "description": "Percantik atau perkecil JSON dengan validasi instan dan pesan error yang jelas — langsung di browser Anda.",
+      "inputLabel": "Input JSON",
+      "inputPlaceholder": "{\"contoh\": \"tempel JSON Anda di sini\"}",
+      "outputLabel": "Output",
+      "outputPlaceholder": "JSON terformat akan muncul di sini…",
+      "prettify": "Percantik",
+      "minify": "Perkecil",
+      "howTo": [
+        "Tempel JSON Anda ke dalam kotak input.",
+        "Klik Percantik untuk output yang mudah dibaca dengan indentasi, atau Perkecil untuk mengompresnya.",
+        "Periksa pesan error jika JSON Anda tidak valid.",
+        "Salin hasil terformat ke clipboard Anda."
+      ],
+      "features": [
+        "Percantik dengan indentasi 2 spasi atau perkecil menjadi satu baris",
+        "Pesan error yang jelas dan spesifik untuk JSON tidak valid",
+        "Menangani objek dan array yang bersarang dalam",
+        "Berjalan sepenuhnya di sisi klien — data Anda tidak diunggah"
+      ],
+      "faq": [
+        {
+          "question": "Mengapa dikatakan JSON saya tidak valid?",
+          "answer": "Penyebab umum adalah koma tertinggal, tanda kutip tunggal alih-alih tanda kutip ganda, atau kurung yang hilang — pesan error menunjukkan apa yang ditemukan parser."
+        },
+        {
+          "question": "Apa bedanya percantik dan perkecil?",
+          "answer": "Percantik menambahkan indentasi dan jeda baris untuk keterbacaan; perkecil menghapus semua spasi yang tidak perlu untuk menghasilkan output sekecil mungkin."
+        },
+        {
+          "question": "Apakah ada batas ukuran?",
+          "answer": "Tidak ada batas ketat, meskipun file JSON yang sangat besar mungkin membutuhkan waktu sedikit lebih lama untuk diproses."
+        },
+        {
+          "question": "Apakah data JSON saya dikirim ke server?",
+          "answer": "Tidak — pemformatan terjadi sepenuhnya di browser Anda."
+        }
+      ]
+    },
+    "bmi_calculator": {
+      "title": "Kalkulator BMI",
+      "description": "Hitung Indeks Massa Tubuh (BMI) Anda dari tinggi dan berat badan, dalam satuan metrik atau imperial.",
+      "metric": "Metrik",
+      "imperial": "Imperial",
+      "weightKg": "Berat (kg)",
+      "weightLbs": "Berat (lbs)",
+      "heightCm": "Tinggi (cm)",
+      "heightIn": "Tinggi (in)",
+      "calculate": "Hitung BMI",
+      "categories": {
+        "underweight": "Kekurangan berat badan",
+        "normal": "Berat badan normal",
+        "overweight": "Kelebihan berat badan",
+        "obese": "Obesitas"
+      },
+      "howTo": [
+        "Pilih satuan metrik atau imperial.",
+        "Masukkan berat dan tinggi badan Anda.",
+        "Klik Hitung BMI.",
+        "Lihat nilai BMI dan kategori berat badan Anda."
+      ],
+      "features": [
+        "Mendukung satuan metrik dan imperial",
+        "Hasil instan dengan kategori berat badan",
+        "Skala visual yang menunjukkan posisi BMI Anda",
+        "Tidak ada data yang meninggalkan browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Berapa rentang BMI yang sehat?",
+          "answer": "BMI antara 18,5 dan 24,9 umumnya dianggap sebagai rentang berat badan normal dan sehat untuk kebanyakan orang dewasa."
+        },
+        {
+          "question": "Apakah BMI akurat untuk semua orang?",
+          "answer": "BMI tidak memperhitungkan massa otot, kepadatan tulang, atau komposisi tubuh, sehingga bisa kurang akurat untuk atlet, lansia, dan beberapa kelompok lainnya."
+        },
+        {
+          "question": "Bagaimana BMI dihitung?",
+          "answer": "BMI adalah berat dalam kilogram dibagi dengan tinggi dalam meter kuadrat (atau berat dalam pon dikali 703, dibagi dengan tinggi dalam inci kuadrat)."
+        },
+        {
+          "question": "Haruskah saya menggunakan ini untuk keputusan medis?",
+          "answer": "Alat ini hanya untuk tujuan informasi umum — konsultasikan dengan penyedia layanan kesehatan untuk saran medis yang dipersonalisasi."
+        }
+      ]
+    },
+    "age_calculator": {
+      "title": "Kalkulator Usia",
+      "description": "Hitung usia yang tepat dalam tahun, bulan, dan hari antara dua tanggal, ditambah total hari, minggu, dan bulan.",
+      "dobLabel": "Tanggal lahir",
+      "atLabel": "Usia pada tanggal",
+      "invalidDate": "Silakan masukkan tanggal lahir yang valid dan tidak setelah tanggal target.",
+      "calculate": "Hitung usia",
+      "years": "tahun",
+      "months": "bulan",
+      "days": "hari",
+      "totalDays": "Total hari",
+      "totalWeeks": "Total minggu",
+      "totalMonths": "Total bulan",
+      "howTo": [
+        "Masukkan tanggal lahir Anda.",
+        "Opsional ubah tanggal \"usia pada\" — defaultnya adalah hari ini.",
+        "Klik Hitung usia.",
+        "Lihat usia tepat Anda beserta total hari, minggu, dan bulan yang telah dijalani."
+      ],
+      "features": [
+        "Usia tepat dalam tahun, bulan, dan hari",
+        "Hitung usia pada tanggal mana pun, bukan hanya hari ini",
+        "Juga menampilkan total hari, minggu, dan bulan",
+        "Berjalan sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bisakah saya menghitung usia pada tanggal masa depan atau masa lalu?",
+          "answer": "Ya — ubah tanggal \"usia pada\" ke tanggal mana pun; defaultnya adalah tanggal hari ini."
+        },
+        {
+          "question": "Bagaimana tahun kabisat ditangani?",
+          "answer": "Perhitungan memperhitungkan hari kalender aktual, sehingga tahun kabisat ditangani dengan benar."
+        },
+        {
+          "question": "Mengapa total hari dan total bulan terlihat berbeda dari angka tahun/bulan/hari?",
+          "answer": "Total hari/minggu/bulan adalah jumlah sederhana sejak lahir, sedangkan angka tahun/bulan/hari memecah rentang yang sama menjadi satuan kalender."
+        },
+        {
+          "question": "Apakah tanggal lahir saya disimpan di suatu tempat?",
+          "answer": "Tidak — perhitungan terjadi secara lokal di browser Anda dan tidak ada yang disimpan atau diunggah."
+        }
+      ]
+    },
+    "percentage_calculator": {
+      "title": "Kalkulator Persentase",
+      "description": "Tiga perhitungan persentase umum dalam satu alat: persentase dari suatu angka, berapa persen suatu angka dari angka lain, dan perubahan persentase.",
+      "section1Title": "Berapa X% dari Y?",
+      "percentX": "X (%)",
+      "of": "dari",
+      "numberY": "Y",
+      "section2Title": "X adalah berapa % dari Y?",
+      "partX": "X (bagian)",
+      "isWhatPercentOf": "adalah berapa % dari",
+      "totalY": "Y (total)",
+      "section3Title": "Perubahan persentase dari A ke B",
+      "fromA": "Dari (A)",
+      "to": "ke",
+      "toB": "Ke (B)",
+      "increase": "Kenaikan",
+      "decrease": "Penurunan",
+      "howTo": [
+        "Pilih perhitungan yang Anda butuhkan — persentase dari suatu angka, persentase bagian-ke-total, atau perubahan persentase.",
+        "Masukkan dua angka untuk perhitungan tersebut.",
+        "Lihat hasilnya diperbarui secara instan.",
+        "Gunakan sebanyak yang Anda butuhkan dari ketiga kalkulator — masing-masing bekerja secara independen."
+      ],
+      "features": [
+        "Tiga perhitungan persentase dalam satu tempat",
+        "Hasil diperbarui secara instan saat Anda mengetik",
+        "Kenaikan vs. penurunan berlabel jelas untuk perubahan persentase",
+        "Tanpa pendaftaran, sepenuhnya di sisi klien"
+      ],
+      "faq": [
+        {
+          "question": "Bagaimana cara menghitung kenaikan persentase?",
+          "answer": "Gunakan bagian \"Perubahan persentase dari A ke B\" — masukkan nilai awal sebagai A dan nilai baru sebagai B; hasil positif berarti kenaikan."
+        },
+        {
+          "question": "Bagaimana jika nilai \"dari\" adalah nol?",
+          "answer": "Perhitungan yang akan membagi dengan nol mengembalikan 0 alih-alih error, karena persentase dari/ke nol tidak bermakna."
+        },
+        {
+          "question": "Bisakah saya menggunakan desimal?",
+          "answer": "Ya, ketiga kalkulator menerima angka desimal."
+        },
+        {
+          "question": "Apakah ini berguna untuk menghitung diskon atau tip?",
+          "answer": "Ya — \"Berapa X% dari Y\" cocok untuk tip, dan \"perubahan persentase\" berguna untuk perubahan harga atau diskon."
+        }
+      ]
+    },
+    "discount_calculator": {
+      "title": "Kalkulator Diskon",
+      "description": "Masukkan harga asli dan persentase diskon untuk langsung melihat berapa banyak yang Anda hemat dan harga akhir.",
+      "originalPrice": "Harga Asli",
+      "discountPct": "Diskon (%)",
+      "youSave": "Anda Hemat",
+      "finalPrice": "Harga Akhir",
+      "reset": "Reset",
+      "howTo": [
+        "Masukkan harga asli barang.",
+        "Masukkan persentase diskon.",
+        "Lihat jumlah yang Anda hemat dan harga akhir secara instan.",
+        "Reset untuk memulai perhitungan baru."
+      ],
+      "features": [
+        "Perhitungan penghematan dan harga akhir instan",
+        "Bekerja dengan jumlah mata uang apa pun",
+        "Tanpa pendaftaran diperlukan",
+        "Dihitung sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bagaimana harga akhir dihitung?",
+          "answer": "Harga akhir sama dengan harga asli dikurangi jumlah diskon (harga asli × persentase diskon ÷ 100)."
+        },
+        {
+          "question": "Bisakah saya menghitung diskon bertumpuk?",
+          "answer": "Alat ini menangani satu diskon sekaligus; untuk diskon bertumpuk, terapkan hasil satu perhitungan sebagai input untuk perhitungan berikutnya."
+        },
+        {
+          "question": "Apakah ini termasuk pajak penjualan?",
+          "answer": "Tidak, ini hanya menghitung diskon — tambahkan pajak secara terpisah menggunakan kalkulator GST/VAT jika diperlukan."
+        },
+        {
+          "question": "Apakah ada batas untuk harga atau jumlah diskon?",
+          "answer": "Tidak ada batas praktis — masukkan harga dan persentase diskon positif berapa pun."
+        }
+      ]
+    },
+    "gst_vat_calculator": {
+      "title": "Kalkulator GST / VAT",
+      "description": "Tambah atau hapus GST/VAT dari suatu jumlah dan lihat harga dasar, jumlah pajak, dan total secara instan.",
+      "addTax": "Tambah GST/VAT",
+      "removeTax": "Hapus GST/VAT",
+      "amount": "Jumlah",
+      "taxRate": "GST/VAT %",
+      "baseAmount": "Jumlah Dasar",
+      "taxAmount": "GST / VAT",
+      "total": "Total",
+      "reset": "Reset",
+      "howTo": [
+        "Pilih apakah akan menambah atau menghapus GST/VAT.",
+        "Masukkan jumlah dan tarif pajak.",
+        "Lihat jumlah dasar, jumlah pajak, dan total.",
+        "Alihkan mode kapan saja untuk memeriksa perhitungan kebalikannya."
+      ],
+      "features": [
+        "Perhitungan tambah-pajak dan hapus-pajak (kebalikan)",
+        "Bekerja dengan persentase GST atau VAT apa pun",
+        "Hasil instan berlabel jelas",
+        "Tidak ada data yang meninggalkan browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apa bedanya menambah dan menghapus GST/VAT?",
+          "answer": "\"Tambah\" menghitung pajak pada jumlah tanpa pajak; \"Hapus\" mengekstrak harga dasar dan pajak dari total yang sudah termasuk pajak."
+        },
+        {
+          "question": "Tarif GST/VAT apa yang sebaiknya saya gunakan?",
+          "answer": "Gunakan tarif lokal Anda — bervariasi menurut negara dan terkadang menurut kategori produk, jadi periksa otoritas pajak lokal Anda jika tidak yakin."
+        },
+        {
+          "question": "Bisakah saya menggunakan ini untuk pajak penjualan juga?",
+          "answer": "Ya, perhitungannya sama untuk pajak penjualan berbasis persentase apa pun."
+        },
+        {
+          "question": "Apakah perhitungannya tepat?",
+          "answer": "Ya, hasil dihitung secara presisi dan dibulatkan ke dua tempat desimal untuk ditampilkan."
+        }
+      ]
+    },
+    "loan_emi_calculator": {
+      "title": "Kalkulator EMI Pinjaman",
+      "description": "Hitung angsuran bulanan pinjaman Anda (EMI), total bunga, dan total pembayaran berdasarkan jumlah pinjaman, suku bunga, dan tenor.",
+      "loanAmount": "Jumlah Pinjaman",
+      "interestRate": "Suku Bunga Tahunan",
+      "tenureYears": "Tenor (Tahun)",
+      "monthlyEmi": "EMI Bulanan",
+      "totalInterest": "Total Bunga",
+      "totalRepayment": "Total Pembayaran",
+      "reset": "Reset",
+      "howTo": [
+        "Masukkan jumlah pinjaman yang Anda pinjam.",
+        "Masukkan suku bunga tahunan.",
+        "Masukkan tenor pinjaman dalam tahun.",
+        "Lihat EMI bulanan, total bunga, dan total pembayaran Anda."
+      ],
+      "features": [
+        "Rumus EMI saldo menurun standar",
+        "Menampilkan total bunga dan total pembayaran, bukan hanya EMI bulanan",
+        "Bekerja untuk pinjaman pribadi, otomotif, atau pinjaman angsuran suku bunga tetap lainnya",
+        "Perhitungan instan, sepenuhnya di sisi klien"
+      ],
+      "faq": [
+        {
+          "question": "Bagaimana EMI dihitung?",
+          "answer": "EMI menggunakan rumus standar: P × r × (1+r)^n ÷ ((1+r)^n − 1), di mana P adalah pokok, r adalah suku bunga bulanan, dan n adalah jumlah angsuran bulanan."
+        },
+        {
+          "question": "Apakah ini termasuk biaya administrasi atau asuransi?",
+          "answer": "Tidak, ini hanya menghitung pokok dan bunga — tambahkan biaya atau premi asuransi apa pun secara terpisah."
+        },
+        {
+          "question": "Bagaimana jika suku bunga saya berubah selama pinjaman?",
+          "answer": "Kalkulator ini mengasumsikan suku bunga tetap untuk seluruh tenor; pembayaran aktual pinjaman dengan suku bunga variabel mungkin berbeda seiring waktu."
+        },
+        {
+          "question": "Bisakah saya menggunakan ini untuk KPR?",
+          "answer": "Ya, rumus yang sama berlaku — Anda mungkin juga ingin menggunakan Kalkulator KPR khusus untuk rincian pokok/bunga."
+        }
+      ]
+    },
+    "mortgage_calculator": {
+      "title": "Kalkulator KPR",
+      "description": "Perkirakan pembayaran KPR bulanan Anda, total bunga, dan rincian pokok vs. bunga.",
+      "mortgageAmount": "Jumlah KPR",
+      "interestRate": "Suku Bunga Tahunan",
+      "loanTerm": "Jangka Waktu Pinjaman (Tahun)",
+      "monthlyPayment": "Pembayaran Bulanan",
+      "totalInterest": "Total Bunga",
+      "totalRepayment": "Total Pembayaran",
+      "breakdown": "Pokok vs Bunga",
+      "principal": "Pokok",
+      "interest": "Bunga",
+      "reset": "Reset",
+      "howTo": [
+        "Masukkan jumlah KPR yang Anda rencanakan untuk dipinjam.",
+        "Masukkan suku bunga tahunan.",
+        "Masukkan jangka waktu pinjaman dalam tahun.",
+        "Tinjau perkiraan pembayaran bulanan Anda dan rincian pokok vs. bunga."
+      ],
+      "features": [
+        "Perkiraan pembayaran bulanan berdasarkan suku bunga tetap",
+        "Total bunga dan total pembayaran selama jangka waktu penuh",
+        "Rincian visual pokok vs. bunga",
+        "Sepenuhnya di sisi klien — tidak ada data yang dikirim ke mana pun"
+      ],
+      "faq": [
+        {
+          "question": "Apakah ini termasuk pajak properti atau asuransi?",
+          "answer": "Tidak, ini hanya memperkirakan pokok dan bunga. Pembayaran bulanan aktual sering kali juga mencakup pajak properti, asuransi rumah, dan PMI."
+        },
+        {
+          "question": "Apakah perkiraannya tepat?",
+          "answer": "Ini adalah perkiraan yang mendekati berdasarkan suku bunga tetap; ketentuan, biaya, dan jenis suku bunga pemberi pinjaman aktual Anda mungkin menghasilkan angka yang sedikit berbeda."
+        },
+        {
+          "question": "Jangka waktu pinjaman apa yang sebaiknya saya gunakan?",
+          "answer": "Jangka waktu KPR umum adalah 15 atau 30 tahun — gunakan jangka waktu apa pun yang Anda pertimbangkan atau telah ditawarkan."
+        },
+        {
+          "question": "Bisakah saya membandingkan suku bunga atau jangka waktu yang berbeda?",
+          "answer": "Ya — cukup ubah suku bunga atau jangka waktu dan hitung ulang untuk membandingkan skenario secara berdampingan."
+        }
+      ]
+    },
+    "salary_calculator": {
+      "title": "Kalkulator Gaji",
+      "description": "Konversi gaji bulanan menjadi angka tahunan, mingguan, harian, dan per jam secara instan.",
+      "monthlySalary": "Gaji Bulanan",
+      "yearly": "Gaji Tahunan",
+      "weekly": "Gaji Mingguan",
+      "daily": "Gaji Harian",
+      "hourly": "Upah Per Jam",
+      "reset": "Reset",
+      "howTo": [
+        "Masukkan gaji bulanan Anda.",
+        "Lihat angka tahunan, mingguan, harian, dan per jam yang setara secara instan.",
+        "Gunakan angka ini untuk membandingkan tawaran pekerjaan yang dikutip dalam periode pembayaran berbeda.",
+        "Reset untuk menghitung gaji lain."
+      ],
+      "features": [
+        "Mengonversi gaji bulanan ke tahunan, mingguan, harian, dan per jam",
+        "Menggunakan asumsi standar 52 minggu, 260 hari kerja, 8 jam kerja per hari",
+        "Berguna untuk membandingkan tawaran pekerjaan dengan frekuensi pembayaran berbeda",
+        "Dihitung secara instan di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Asumsi apa yang digunakan?",
+          "answer": "Diasumsikan 52 minggu per tahun, 260 hari kerja per tahun (5 hari × 52 minggu), dan 8 jam kerja per hari untuk angka per jam."
+        },
+        {
+          "question": "Apakah ini memperhitungkan pajak?",
+          "answer": "Tidak, ini adalah angka kotor sebelum pajak atau potongan apa pun."
+        },
+        {
+          "question": "Bisakah saya menggunakan ini untuk gaji tahunan sebagai gantinya?",
+          "answer": "Masukkan gaji tahunan Anda dibagi 12 sebagai angka bulanan, dan hasil tahunan akan sesuai dengan gaji tahunan asli Anda."
+        },
+        {
+          "question": "Apakah ini akurat untuk pekerjaan paruh waktu?",
+          "answer": "Angka per jam dan harian mengasumsikan jadwal penuh waktu standar; pekerja paruh waktu sebaiknya menyesuaikan asumsi hari/jam kerja secara manual."
+        }
+      ]
+    },
+    "gpa_calculator": {
+      "title": "Kalkulator IPK",
+      "description": "Hitung Indeks Prestasi Anda dari nilai huruf dan jam kredit untuk setiap mata kuliah.",
+      "credits": "Kredit",
+      "remove": "Hapus",
+      "addCourse": "Tambah Mata Kuliah",
+      "gpaLabel": "IPK",
+      "reset": "Reset",
+      "howTo": [
+        "Pilih nilai huruf yang Anda peroleh untuk setiap mata kuliah.",
+        "Masukkan jam kredit untuk setiap mata kuliah.",
+        "Klik Tambah Mata Kuliah untuk menyertakan lebih banyak mata kuliah.",
+        "IPK Anda diperbarui secara otomatis saat Anda memasukkan nilai."
+      ],
+      "features": [
+        "Skala nilai huruf 4.0 standar (A hingga F, dengan +/-)",
+        "Tambah atau hapus sebanyak mungkin mata kuliah yang Anda butuhkan",
+        "IPK dihitung ulang secara langsung saat Anda mengedit",
+        "Tanpa pendaftaran, bekerja sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Skala penilaian apa yang digunakan?",
+          "answer": "Alat ini menggunakan skala umum AS 4.0, di mana A = 4.0 hingga F = 0, termasuk kenaikan +/-."
+        },
+        {
+          "question": "Bagaimana IPK dihitung?",
+          "answer": "IPK adalah jumlah poin nilai setiap mata kuliah dikalikan jam kreditnya, dibagi dengan total jam kredit."
+        },
+        {
+          "question": "Bisakah saya menghapus mata kuliah yang salah saya tambahkan?",
+          "answer": "Ya, gunakan ikon tempat sampah di sebelah baris mata kuliah mana pun (setidaknya satu mata kuliah harus tersisa)."
+        },
+        {
+          "question": "Apakah ini mendukung skala penilaian lain?",
+          "answer": "Alat ini menggunakan skala 4.0; untuk sistem penilaian nasional lainnya, coba Kalkulator CGPA, yang mendukung banyak negara."
+        }
+      ]
+    },
+    "cgpa_calculator": {
+      "title": "Kalkulator CGPA",
+      "description": "Hitung IPK kumulatif Anda di beberapa semester, dengan dukungan untuk Jerman, AS, Bangladesh, India, Inggris, Kanada, Australia, dan skala penilaian kustom.",
+      "gradingSystem": "Sistem Penilaian",
+      "systems": {
+        "germany": "Jerman (1.0–5.0)",
+        "usa": "AS (IPK 4.0)",
+        "bangladesh": "Bangladesh (4.0)",
+        "india": "India (10.0)",
+        "uk": "Inggris Raya",
+        "canada": "Kanada",
+        "australia": "Australia",
+        "custom": "Skala Kustom"
+      },
+      "maxGrade": "Nilai Maksimum",
+      "semester": "Semester",
+      "subject": "Mata Kuliah",
+      "credits": "Kredit",
+      "remove": "Hapus",
+      "addSubject": "Tambah Mata Kuliah",
+      "addSemester": "Tambah Semester",
+      "cgpaLabel": "CGPA",
+      "totalCredits": "Total Kredit",
+      "lowerIsBetter": "Semakin rendah semakin baik — universitas Jerman menggunakan skala terbalik di mana 1.0 adalah nilai terbaik dan 5.0 berarti gagal.",
+      "higherIsBetter": "CGPA yang lebih tinggi umumnya menunjukkan performa akademik yang lebih baik.",
+      "reset": "Reset Kalkulator",
+      "howTo": [
+        "Pilih sistem penilaian negara Anda, atau skala kustom.",
+        "Masukkan nilai dan jam kredit setiap mata kuliah dalam satu semester.",
+        "Tambahkan lebih banyak mata kuliah atau semester sesuai kebutuhan.",
+        "CGPA dan total kredit Anda diperbarui secara otomatis."
+      ],
+      "features": [
+        "Mendukung Jerman, AS, Bangladesh, India, Inggris, Kanada, Australia, dan skala kustom",
+        "Beberapa semester, masing-masing dengan sejumlah mata kuliah",
+        "Rata-rata berbobot kredit dihitung secara otomatis",
+        "Semua perhitungan berjalan secara lokal di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Mengapa CGPA yang lebih rendah lebih baik dalam sistem Jerman?",
+          "answer": "Universitas Jerman menggunakan skala terbalik: 1.0 adalah nilai terbaik yang mungkin dan 5.0 berarti gagal, kebalikan dari skala kebanyakan negara lain."
+        },
+        {
+          "question": "Bagaimana CGPA dihitung?",
+          "answer": "CGPA adalah jumlah (nilai × kredit) untuk setiap mata kuliah di semua semester, dibagi dengan total kredit — rata-rata berbobot kredit."
+        },
+        {
+          "question": "Bisakah saya menggunakan skala penilaian yang tidak tercantum?",
+          "answer": "Ya — pilih \"Skala Kustom\" dan atur nilai maksimum Anda sendiri."
+        },
+        {
+          "question": "Apakah menambahkan lebih banyak semester mengubah hasil saya?",
+          "answer": "Ya, CGPA bersifat kumulatif di semua semester yang Anda tambahkan, tidak seperti IPK satu semester."
+        }
+      ]
+    },
+    "time_calculator": {
+      "title": "Kalkulator Waktu",
+      "description": "Hitung selisih waktu, tambah atau kurangi jam dan menit, atau konversi total jam menjadi hari dan jam.",
+      "modes": {
+        "difference": "Selisih Waktu",
+        "differenceHint": "Temukan durasi antara dua waktu.",
+        "add": "Tambah / Kurangi",
+        "addHint": "Tambah atau kurangi jam dan menit.",
+        "convert": "Konversi Jam",
+        "convertHint": "Konversi jam menjadi hari dan jam."
+      },
+      "startTime": "Waktu Mulai",
+      "endTime": "Waktu Selesai",
+      "duration": "Durasi",
+      "time": "Waktu",
+      "operation": "Operasi",
+      "add": "Tambah",
+      "subtract": "Kurangi",
+      "hours": "Jam",
+      "minutes": "Menit",
+      "result": "Hasil",
+      "totalHours": "Total Jam",
+      "convertedTime": "Waktu Terkonversi",
+      "d": "h",
+      "h": "j",
+      "m": "m",
+      "reset": "Reset",
+      "howTo": [
+        "Pilih mode: selisih waktu, tambah/kurangi, atau konversi jam.",
+        "Masukkan waktu atau nilai jam yang diperlukan untuk mode tersebut.",
+        "Lihat hasilnya, yang diperbarui secara instan.",
+        "Alihkan mode kapan saja — input Anda untuk setiap mode disimpan secara terpisah."
+      ],
+      "features": [
+        "Tiga perhitungan waktu dalam satu alat",
+        "Menangani waktu yang melewati tengah malam secara otomatis",
+        "Konversi total jam yang besar menjadi hari dan jam",
+        "Tanpa pendaftaran, sepenuhnya di sisi klien"
+      ],
+      "faq": [
+        {
+          "question": "Apakah selisih waktu menangani rentang semalaman?",
+          "answer": "Ya — jika waktu selesai lebih awal dari waktu mulai, itu dianggap melewati ke hari berikutnya."
+        },
+        {
+          "question": "Bisakah saya mengurangi waktu hingga menjadi negatif?",
+          "answer": "Ya, mode Tambah/Kurangi berputar mengelilingi jam 24 jam, jadi mengurangi hingga melewati tengah malam akan masuk ke waktu hari sebelumnya."
+        },
+        {
+          "question": "Untuk apa mode Konversi Jam?",
+          "answer": "Ini mengonversi jumlah total jam (seperti 100 jam kerja) menjadi format hari-dan-jam yang lebih mudah dibaca."
+        },
+        {
+          "question": "Apakah ini berguna untuk penggajian atau lembar waktu?",
+          "answer": "Ya — ini umum digunakan untuk menghitung durasi shift atau mengonversi jam yang dicatat menjadi format ringkasan."
+        }
+      ]
+    },
+    "resize_image": {
+      "title": "Ubah Ukuran Gambar",
+      "description": "Ubah ukuran gambar apa pun ke dimensi piksel yang tepat, dengan opsi mengunci rasio aspek, dan ekspor sebagai JPG, PNG, atau WebP.",
+      "dropzoneTitle": "Letakkan gambar di sini atau klik untuk menelusuri",
+      "dropzoneHint": "JPG, PNG, atau WebP — hingga 25MB",
+      "invalidFile": "Silakan unggah gambar JPG, PNG, atau WebP yang valid.",
+      "width": "Lebar (px)",
+      "height": "Tinggi (px)",
+      "lockAspectRatio": "Kunci rasio aspek",
+      "formatLabel": "Format output",
+      "qualityLabel": "Kualitas",
+      "resizing": "Mengubah ukuran…",
+      "resizeButton": "Ubah ukuran gambar",
+      "resizeFailed": "Tidak dapat mengubah ukuran gambar ini. Coba file lain.",
+      "resultInfo": "Diubah ukurannya menjadi {width}×{height}px — {size}",
+      "howTo": [
+        "Letakkan atau pilih gambar untuk diubah ukurannya.",
+        "Masukkan lebar atau tinggi baru — dimensi lainnya akan menyesuaikan secara otomatis jika kunci diaktifkan.",
+        "Pilih format output dan kualitas.",
+        "Klik Ubah ukuran gambar, lalu unduh hasilnya."
+      ],
+      "features": [
+        "Ubah ukuran ke dimensi piksel yang tepat",
+        "Kunci rasio aspek opsional",
+        "Ekspor sebagai JPG, PNG, atau WebP",
+        "Diproses sepenuhnya di browser Anda — tidak ada yang diunggah"
+      ],
+      "faq": [
+        {
+          "question": "Apakah mengubah ukuran akan mengurangi kualitas gambar?",
+          "answer": "Memperbesar gambar melebihi ukuran aslinya dapat membuatnya terlihat lebih lembut, karena tidak ada detail baru yang dibuat; memperkecil umumnya mempertahankan kualitas dengan baik."
+        },
+        {
+          "question": "Untuk apa kunci rasio aspek?",
+          "answer": "Saat diaktifkan, mengubah lebar akan otomatis menyesuaikan tinggi (dan sebaliknya) agar gambar tidak terlihat melar."
+        },
+        {
+          "question": "Format mana yang sebaiknya saya pilih?",
+          "answer": "WebP biasanya memberikan ukuran file terkecil pada kualitas tertentu; gunakan PNG untuk gambar yang memerlukan transparansi, dan JPG untuk kompatibilitas luas."
+        },
+        {
+          "question": "Apakah ada batas ukuran file?",
+          "answer": "Ya, file hingga 25MB didukung."
+        }
+      ]
+    },
+    "convert_to_webp": {
+      "title": "Konversi ke WebP",
+      "description": "Konversi gambar JPG atau PNG ke format WebP modern untuk ukuran file lebih kecil dengan kualitas yang dapat disesuaikan.",
+      "dropzoneTitle": "Letakkan JPG atau PNG di sini atau klik untuk menelusuri",
+      "dropzoneHint": "JPG atau PNG — hingga 25MB",
+      "invalidFile": "Silakan unggah gambar JPG atau PNG yang valid.",
+      "qualityLabel": "Kualitas",
+      "converting": "Mengonversi…",
+      "convertButton": "Konversi ke WebP",
+      "conversionFailed": "Tidak dapat mengonversi gambar ini. Coba file lain.",
+      "resultInfo": "{originalSize} → {newSize}",
+      "howTo": [
+        "Letakkan atau pilih gambar JPG atau PNG.",
+        "Sesuaikan penggeser kualitas jika diperlukan.",
+        "Klik Konversi ke WebP.",
+        "Unduh file hasil konversi."
+      ],
+      "features": [
+        "Konversi JPG atau PNG ke WebP",
+        "Kualitas yang dapat disesuaikan untuk trade-off ukuran vs. kesetiaan",
+        "Biasanya menghasilkan file yang jauh lebih kecil daripada JPG/PNG",
+        "Berjalan secara lokal di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Mengapa mengonversi ke WebP?",
+          "answer": "WebP biasanya menghasilkan ukuran file lebih kecil daripada JPG atau PNG pada kualitas visual serupa, yang membantu halaman web dimuat lebih cepat."
+        },
+        {
+          "question": "Apakah WebP didukung oleh semua browser?",
+          "answer": "Semua browser modern mendukung WebP; browser yang sangat lama mungkin tidak, jadi simpan format cadangan jika Anda memerlukan kompatibilitas maksimal."
+        },
+        {
+          "question": "Pengaturan kualitas apa yang sebaiknya saya gunakan?",
+          "answer": "Kualitas 80–90% adalah keseimbangan yang baik untuk foto; turunkan jika ukuran file lebih penting daripada detail halus."
+        },
+        {
+          "question": "Apakah ini mempertahankan transparansi?",
+          "answer": "Ya — jika PNG Anda memiliki transparansi, itu dipertahankan dalam hasil WebP."
+        }
+      ]
+    },
+    "jpg_to_png": {
+      "title": "Konverter JPG ke PNG",
+      "description": "Konversi gambar JPG atau JPEG ke format PNG lossless, langsung di browser Anda.",
+      "dropzoneTitle": "Letakkan JPG di sini atau klik untuk menelusuri",
+      "dropzoneHint": "JPG atau JPEG — hingga 25MB",
+      "invalidFile": "Silakan unggah gambar JPG/JPEG.",
+      "converting": "Mengonversi…",
+      "convertButton": "Konversi ke PNG",
+      "conversionFailed": "Tidak dapat mengonversi gambar ini. Coba file lain.",
+      "howTo": [
+        "Letakkan atau pilih gambar JPG.",
+        "Klik Konversi ke PNG.",
+        "Unduh file PNG hasil konversi."
+      ],
+      "features": [
+        "Konversi JPG ke PNG tanpa kehilangan kualitas",
+        "Tidak ada kehilangan kualitas selama konversi",
+        "Alur kerja sederhana, satu klik",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apakah mengonversi JPG ke PNG akan meningkatkan kualitas?",
+          "answer": "Tidak — PNG bersifat lossless ke depannya, tetapi kualitas yang sudah hilang akibat kompresi JPG tidak dapat dipulihkan dengan konversi."
+        },
+        {
+          "question": "Mengapa mengonversi ke PNG?",
+          "answer": "PNG mendukung transparansi dan kompresi lossless, yang berguna untuk logo, grafik, dan gambar yang akan Anda edit lebih lanjut."
+        },
+        {
+          "question": "Apakah ukuran file akan bertambah?",
+          "answer": "Seringkali ya — file PNG biasanya lebih besar daripada JPG untuk gambar yang sama karena JPG menggunakan kompresi lossy."
+        },
+        {
+          "question": "Apakah ada batas ukuran file?",
+          "answer": "Ya, hingga 25MB per gambar."
+        }
+      ]
+    },
+    "background_remover": {
+      "title": "Penghapus Latar Belakang",
+      "description": "Hapus latar belakang dari foto apa pun secara otomatis menggunakan model AI on-device — tanpa unggahan, sepenuhnya privat.",
+      "dropzoneTitle": "Letakkan foto untuk menghapus latar belakangnya",
+      "dropzoneHint": "JPG, PNG, atau WebP — hingga 15MB",
+      "removing": "Menghapus latar belakang…",
+      "removeButton": "Hapus latar belakang",
+      "processingFailed": "Tidak dapat memproses gambar ini. Coba file yang lebih kecil atau foto lain.",
+      "downloadingModel": "Mengunduh model…",
+      "processingImage": "Memproses gambar…",
+      "original": "Asli",
+      "result": "Latar belakang dihapus",
+      "showResult": "Tampilkan hasil",
+      "showOriginal": "Tampilkan asli",
+      "output": "Output",
+      "howTo": [
+        "Letakkan atau pilih foto.",
+        "Klik Hapus latar belakang — proses pertama mengunduh model kecil on-device.",
+        "Alihkan antara asli dan hasil untuk membandingkan.",
+        "Unduh hasilnya sebagai PNG transparan."
+      ],
+      "features": [
+        "Penghapusan latar belakang AI berjalan sepenuhnya di perangkat Anda",
+        "Tidak ada foto yang pernah diunggah ke server",
+        "Bekerja dengan baik pada orang, produk, dan hewan",
+        "Output PNG transparan"
+      ],
+      "faq": [
+        {
+          "question": "Apakah foto saya diunggah ke suatu tempat?",
+          "answer": "Tidak — model AI berjalan sepenuhnya di browser Anda, sehingga foto Anda tidak pernah meninggalkan perangkat Anda."
+        },
+        {
+          "question": "Mengapa proses pertama membutuhkan waktu lebih lama?",
+          "answer": "Penggunaan pertama mengunduh model AI kecil on-device, yang kemudian disimpan dalam cache oleh browser Anda untuk pemrosesan lebih cepat di kemudian hari."
+        },
+        {
+          "question": "Jenis foto apa yang bekerja paling baik?",
+          "answer": "Foto yang jelas dengan subjek yang jelas — orang, produk, hewan — cenderung memberikan hasil paling bersih; latar belakang yang ramai atau kontras rendah bisa lebih sulit."
+        },
+        {
+          "question": "Format apa hasilnya?",
+          "answer": "Hasilnya adalah PNG dengan latar belakang transparan, siap digunakan dalam desain lain."
+        }
+      ]
+    },
+    "merge_pdf": {
+      "title": "Gabungkan PDF",
+      "description": "Gabungkan beberapa file PDF menjadi satu, dengan urutan sesuai pilihan Anda — seret untuk mengatur ulang urutan sebelum digabungkan.",
+      "dropzoneTitle": "Tambahkan file PDF",
+      "dropzoneHint": "Klik atau seret — hingga 20 file",
+      "someFilesSkipped": "Beberapa file dilewati — hanya file PDF yang diterima.",
+      "fileListSummary": "{count} file · {size} total · Seret untuk mengatur ulang urutan",
+      "removeFile": "Hapus {name}",
+      "mergeFailed": "Penggabungan gagal. Silakan coba lagi.",
+      "doneMessage": "PDF gabungan berhasil diunduh!",
+      "mergeButton": "Gabungkan {count} PDF & unduh",
+      "needOneMore": "Tambahkan minimal satu PDF lagi untuk digabungkan.",
+      "howTo": [
+        "Tambahkan dua atau lebih file PDF dengan mengklik atau menyeretnya.",
+        "Seret file ke atas atau bawah untuk mengatur urutan penggabungan.",
+        "Hapus file yang tidak diinginkan dengan tombol X.",
+        "Klik Gabungkan & unduh untuk mendapatkan PDF gabungan Anda."
+      ],
+      "features": [
+        "Gabungkan hingga 20 PDF sekaligus",
+        "Atur ulang urutan dengan seret-dan-lepas sebelum digabungkan",
+        "Mempertahankan teks, font, dan kualitas gambar dari setiap file sumber",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apakah ada batas jumlah file?",
+          "answer": "Anda dapat menggabungkan hingga 20 file PDF dalam satu operasi."
+        },
+        {
+          "question": "Bisakah saya mengubah urutan halaman?",
+          "answer": "Ya — seret dan lepas file dalam daftar untuk mengatur ulang urutannya sebelum digabungkan; halaman akan muncul dalam PDF gabungan sesuai urutan tersebut."
+        },
+        {
+          "question": "Apakah penggabungan memengaruhi kualitas?",
+          "answer": "Tidak, halaman disalin secara struktural, bukan diratakan menjadi gambar, sehingga teks, font, dan kualitas gambar tetap terjaga."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke suatu tempat?",
+          "answer": "Tidak — penggabungan sepenuhnya terjadi di browser Anda; file Anda tidak pernah dikirim ke server."
+        }
+      ]
+    },
+    "split_pdf": {
+      "title": "Pisahkan PDF",
+      "description": "Ekstrak rentang halaman dari PDF, atau pisahkan setiap halaman menjadi file terpisah, diunduh satu per satu atau sebagai zip.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "readFailed": "Tidak dapat membaca PDF ini — mungkin rusak atau dilindungi kata sandi.",
+      "customRange": "Rentang khusus",
+      "splitEveryPage": "Pisahkan setiap halaman",
+      "pagesToExtract": "Halaman yang akan diekstrak",
+      "rangePlaceholder": "mis. 1-3, 5, 8-10",
+      "pageCountHint": "Dokumen ini memiliki {count} halaman.",
+      "disclosure": "Halaman yang diekstrak mempertahankan kualitas asli sepenuhnya — teks tetap dapat dipilih.",
+      "splitFailed": "Pemisahan gagal. Silakan periksa rentang halaman Anda.",
+      "doneMessage": "PDF hasil pemisahan berhasil diunduh.",
+      "splitButton": "Pisahkan PDF",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda pisahkan.",
+        "Pilih rentang halaman khusus, atau pisahkan setiap halaman menjadi file sendiri.",
+        "Untuk rentang khusus, masukkan halaman seperti \"1-3, 5, 8-10\".",
+        "Klik Pisahkan PDF — Anda akan mendapatkan satu file, atau zip jika ada beberapa hasil."
+      ],
+      "features": [
+        "Ekstrak rentang halaman tertentu, atau pisahkan setiap halaman secara individual",
+        "Beberapa hasil secara otomatis dikemas menjadi zip",
+        "Mempertahankan kualitas asli sepenuhnya — teks tetap dapat dipilih",
+        "Tanpa unggah — diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bagaimana cara memasukkan rentang halaman?",
+          "answer": "Gunakan koma untuk memisahkan halaman atau rentang, seperti \"1-3, 5, 8-10\" — ini mengekstrak halaman 1 sampai 3, halaman 5, dan halaman 8 sampai 10."
+        },
+        {
+          "question": "Apa yang terjadi jika saya memilih \"pisahkan setiap halaman\"?",
+          "answer": "Setiap halaman menjadi file PDF tersendiri, dan karena itu beberapa file, semuanya dikemas menjadi satu unduhan zip."
+        },
+        {
+          "question": "Apakah pemisahan mengurangi kualitas?",
+          "answer": "Tidak — halaman disalin secara struktural, bukan dirender ulang sebagai gambar, sehingga kualitas teks dan gambar sepenuhnya terjaga."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak, semua pemrosesan terjadi secara lokal di browser Anda."
+        }
+      ]
+    },
+    "compress_pdf": {
+      "title": "Kompres PDF",
+      "description": "Perkecil ukuran file PDF dengan me-render ulang halaman pada tingkat kualitas pilihan Anda — cocok untuk PDF yang hanya perlu dilihat atau dibagikan.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "levelLabel": "Tingkat kompresi",
+      "levels": {
+        "low": "Rendah (kualitas terbaik)",
+        "medium": "Sedang (seimbang)",
+        "high": "Tinggi (file terkecil)"
+      },
+      "disclosure": "Kompresi me-render ulang setiap halaman sebagai gambar, sehingga ukuran file berkurang banyak tetapi teks pada hasil tidak dapat dipilih. Terbaik untuk PDF yang hanya perlu dilihat atau dibagikan.",
+      "renderingPage": "Merender halaman {page} dari {total}…",
+      "compressionFailed": "Terjadi kesalahan saat mengompres PDF ini. Silakan coba file lain.",
+      "doneSmaller": "PDF terkompresi berhasil diunduh — {size} (lebih kecil {percent}%)",
+      "doneNotSmaller": "PDF terkompresi berhasil diunduh — {size} (sudah sangat optimal — coba tingkat kompresi yang lebih tinggi)",
+      "compressButton": "Kompres PDF",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda kompres.",
+        "Pilih tingkat kompresi — rendah, sedang, atau tinggi.",
+        "Klik Kompres PDF untuk mengunduh file yang lebih kecil.",
+        "Periksa persentase pengurangan ukuran; coba tingkat lebih tinggi jika perlu lebih kecil lagi."
+      ],
+      "features": [
+        "Tiga tingkat kompresi untuk menyeimbangkan ukuran vs. kualitas",
+        "Sering kali memperkecil PDF besar secara signifikan",
+        "Pemberitahuan jelas bahwa teks hasil tidak dapat dipilih",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Mengapa teks di PDF terkompresi saya tidak dapat dipilih?",
+          "answer": "Kompresi bekerja dengan me-render ulang setiap halaman sebagai gambar JPEG untuk mengurangi ukuran, artinya hasilnya tidak memiliki lapisan teks yang dapat dipilih — terbaik untuk dilihat atau dibagikan, bukan diedit."
+        },
+        {
+          "question": "Tingkat kompresi mana yang sebaiknya saya pilih?",
+          "answer": "\"Rendah\" mempertahankan kualitas visual terbaik dengan penghematan ukuran sedang; \"Tinggi\" memberikan file terkecil tetapi gambar terlihat jelas lebih lembut — \"Sedang\" adalah pilihan default yang baik."
+        },
+        {
+          "question": "Bagaimana jika file terkompresi tidak lebih kecil?",
+          "answer": "Beberapa PDF sudah dienkode secara efisien; coba tingkat kompresi lebih tinggi, atau file aslinya mungkin sudah hampir optimal."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke suatu tempat?",
+          "answer": "Tidak, kompresi sepenuhnya terjadi di browser Anda."
+        }
+      ]
+    },
+    "rotate_pdf": {
+      "title": "Putar PDF",
+      "description": "Putar setiap halaman dalam PDF sebesar 90°, 180°, atau 270° — perbaiki hasil pindaian yang miring atau terbalik dalam hitungan detik.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "rotateAllPages": "Putar semua halaman",
+      "angles": {
+        "90": "90° searah jarum jam",
+        "180": "180°",
+        "270": "90° berlawanan arah jarum jam"
+      },
+      "rotationFailed": "Tidak dapat memutar PDF ini — mungkin rusak atau dilindungi kata sandi.",
+      "doneMessage": "PDF hasil putaran berhasil diunduh.",
+      "rotateButton": "Putar PDF",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda putar.",
+        "Pilih sudut putaran: 90°, 180°, atau 270°.",
+        "Klik Putar PDF untuk mengunduh file yang sudah diperbaiki.",
+        "Semua halaman dalam dokumen diputar dengan cara yang sama."
+      ],
+      "features": [
+        "Putar semua halaman sebesar 90°, 180°, atau 270°",
+        "Memperbaiki dokumen hasil pindaian yang miring atau terbalik",
+        "Mempertahankan kualitas teks dan gambar asli",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bisakah saya memutar hanya beberapa halaman saja?",
+          "answer": "Alat ini memutar setiap halaman dalam dokumen dengan sudut yang sama; untuk putaran halaman tertentu, pisahkan PDF terlebih dahulu lalu putar file yang relevan."
+        },
+        {
+          "question": "Apakah memutar memengaruhi kualitas?",
+          "answer": "Tidak — putaran hanya mengubah metadata orientasi halaman, sehingga kualitas teks dan gambar sepenuhnya terjaga."
+        },
+        {
+          "question": "Bagaimana jika hasil pindaian saya terbalik?",
+          "answer": "Gunakan opsi 180° untuk membaliknya menjadi tegak."
+        },
+        {
+          "question": "Apakah file saya diunggah ke suatu tempat?",
+          "answer": "Tidak, putaran sepenuhnya terjadi di browser Anda."
+        }
+      ]
+    },
+    "delete_pdf_pages": {
+      "title": "Hapus Halaman PDF",
+      "description": "Hapus halaman tertentu dari PDF dengan memasukkan nomor halaman atau rentang yang akan dihapus.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "readFailed": "Tidak dapat membaca PDF ini — mungkin rusak atau dilindungi kata sandi.",
+      "pagesToDelete": "Halaman yang akan dihapus",
+      "rangePlaceholder": "mis. 1-3, 5, 8-10",
+      "pageCountHint": "Dokumen ini memiliki {count} halaman.",
+      "deleteFailed": "Penghapusan gagal. Silakan periksa rentang halaman Anda.",
+      "doneMessage": "PDF hasil edit berhasil diunduh.",
+      "deleteButton": "Hapus halaman",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda edit.",
+        "Masukkan nomor halaman atau rentang yang ingin dihapus, seperti \"1-3, 5, 8-10\".",
+        "Klik Hapus halaman untuk mengunduh PDF hasil edit.",
+        "Setidaknya satu halaman harus tersisa dalam dokumen."
+      ],
+      "features": [
+        "Hapus halaman individual atau rentang dalam satu langkah",
+        "Mempertahankan kualitas halaman yang tersisa",
+        "Sintaks rentang sederhana dipisahkan koma",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bisakah saya menghapus semua halaman?",
+          "answer": "Tidak — setidaknya satu halaman harus tersisa dalam dokumen hasil."
+        },
+        {
+          "question": "Bagaimana cara menentukan halaman yang akan dihapus?",
+          "answer": "Gunakan koma untuk memisahkan halaman atau rentang, seperti \"1-3, 5, 8-10\" untuk menghapus halaman 1 sampai 3, halaman 5, dan halaman 8 sampai 10."
+        },
+        {
+          "question": "Apakah ini memengaruhi kualitas halaman yang tersisa?",
+          "answer": "Tidak, halaman yang tersisa disalin tanpa rendering ulang, sehingga kualitas dan teks yang dapat dipilih tetap terjaga."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak, semuanya terjadi secara lokal di browser Anda."
+        }
+      ]
+    },
+    "extract_pdf_pages": {
+      "title": "Ekstrak Halaman PDF",
+      "description": "Ambil halaman tertentu dari PDF menjadi dokumen baru yang lebih kecil.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "readFailed": "Tidak dapat membaca PDF ini — mungkin rusak atau dilindungi kata sandi.",
+      "pagesToExtract": "Halaman yang akan diekstrak",
+      "rangePlaceholder": "mis. 1-3, 5, 8-10",
+      "pageCountHint": "Dokumen ini memiliki {count} halaman.",
+      "extractFailed": "Ekstraksi gagal. Silakan periksa rentang halaman Anda.",
+      "doneMessage": "PDF hasil ekstraksi berhasil diunduh.",
+      "extractButton": "Ekstrak halaman",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda ekstrak halamannya.",
+        "Masukkan nomor halaman atau rentang yang ingin dipertahankan, seperti \"1-3, 5, 8-10\".",
+        "Klik Ekstrak halaman untuk mengunduh PDF baru hanya dengan halaman tersebut.",
+        "File asli tidak akan diubah."
+      ],
+      "features": [
+        "Ekstrak halaman atau rentang tertentu ke PDF baru",
+        "Mempertahankan kualitas penuh dan teks yang dapat dipilih",
+        "Sintaks rentang sederhana dipisahkan koma",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apa bedanya dengan Hapus Halaman PDF?",
+          "answer": "Alat ini hanya mempertahankan halaman yang Anda tentukan (sisanya dibuang); Hapus Halaman PDF melakukan kebalikannya — menghapus halaman yang Anda tentukan dan mempertahankan sisanya."
+        },
+        {
+          "question": "Bagaimana cara menentukan halaman yang akan dipertahankan?",
+          "answer": "Gunakan koma untuk memisahkan halaman atau rentang, seperti \"1-3, 5, 8-10\"."
+        },
+        {
+          "question": "Apakah ekstraksi memengaruhi kualitas?",
+          "answer": "Tidak, halaman disalin secara struktural, mempertahankan kualitas asli dan teks yang dapat dipilih."
+        },
+        {
+          "question": "Apakah file saya diunggah ke suatu tempat?",
+          "answer": "Tidak, ekstraksi sepenuhnya terjadi di browser Anda."
+        }
+      ]
+    },
+    "images_to_pdf": {
+      "title": "Gambar ke PDF",
+      "description": "Gabungkan beberapa gambar JPG atau PNG menjadi satu dokumen PDF, dengan seret-untuk-mengatur-ulang sebelum dikonversi.",
+      "dropzoneTitle": "Tambahkan gambar",
+      "dropzoneHint": "Klik atau seret JPG/PNG — hingga 40 file",
+      "someFilesSkipped": "Beberapa file dilewati — hanya gambar JPG/PNG hingga 20MB yang diterima.",
+      "fileListSummary": "{count} gambar · {size} total · Seret untuk mengatur ulang",
+      "removeFile": "Hapus {name}",
+      "convertFailed": "Tidak dapat membuat PDF — coba hapus gambar yang tidak biasa atau rusak.",
+      "doneMessage": "PDF berhasil diunduh!",
+      "convertButton": "Konversi {count} gambar ke PDF",
+      "howTo": [
+        "Tambahkan dua atau lebih gambar JPG atau PNG dengan mengklik atau menyeretnya.",
+        "Seret gambar ke atas atau bawah untuk mengatur urutan halaman.",
+        "Hapus gambar yang tidak diinginkan dengan tombol X.",
+        "Klik Konversi ke PDF untuk mengunduh dokumen gabungan."
+      ],
+      "features": [
+        "Gabungkan hingga 40 gambar menjadi satu PDF",
+        "Atur ulang urutan dengan seret-dan-lepas sebelum dikonversi",
+        "Setiap gambar menjadi halaman berukuran penuh tersendiri",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Format gambar apa yang didukung?",
+          "answer": "Gambar JPG dan PNG, hingga 20MB masing-masing dan hingga 40 gambar total."
+        },
+        {
+          "question": "Bisakah saya mengubah urutan halaman?",
+          "answer": "Ya — seret dan lepas gambar dalam daftar untuk mengatur ulang urutannya sebelum dikonversi; halaman PDF akan mengikuti urutan tersebut."
+        },
+        {
+          "question": "Berapa ukuran setiap halaman PDF?",
+          "answer": "Setiap halaman sesuai dengan dimensi piksel gambar sumbernya."
+        },
+        {
+          "question": "Apakah gambar saya diunggah ke suatu tempat?",
+          "answer": "Tidak, PDF sepenuhnya dibuat di browser Anda."
+        }
+      ]
+    },
+    "pdf_page_numbers": {
+      "title": "Tambahkan Nomor Halaman ke PDF",
+      "description": "Tambahkan nomor halaman ke setiap halaman PDF, dengan kontrol posisi, nomor awal, dan ukuran font.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "positionLabel": "Posisi",
+      "positions": {
+        "top_left": "Kiri Atas",
+        "top_center": "Tengah Atas",
+        "top_right": "Kanan Atas",
+        "bottom_left": "Kiri Bawah",
+        "bottom_center": "Tengah Bawah",
+        "bottom_right": "Kanan Bawah"
+      },
+      "startNumber": "Nomor awal",
+      "fontSize": "Ukuran font",
+      "skipFirstPage": "Lewati halaman pertama (mis. untuk halaman sampul)",
+      "addFailed": "Tidak dapat menambahkan nomor halaman — file mungkin rusak atau dilindungi kata sandi.",
+      "doneMessage": "PDF bernomor berhasil diunduh.",
+      "addButton": "Tambahkan nomor halaman",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda beri nomor.",
+        "Pilih posisi nomor pada halaman.",
+        "Atur nomor awal dan ukuran font, dan opsional lewati halaman pertama.",
+        "Klik Tambahkan nomor halaman untuk mengunduh hasilnya."
+      ],
+      "features": [
+        "Enam opsi posisi — sudut mana pun atau tengah, atas atau bawah",
+        "Nomor awal dan ukuran font kustom",
+        "Opsi untuk melewati halaman sampul",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bisakah saya melewati penomoran halaman sampul?",
+          "answer": "Ya — aktifkan \"Lewati halaman pertama\" dan penomoran akan dimulai dari halaman kedua sambil mempertahankan nomor awal pilihan Anda."
+        },
+        {
+          "question": "Bisakah saya memulai penomoran selain dari 1?",
+          "answer": "Ya, atur nomor awal apa pun — berguna untuk dokumen yang melanjutkan dari bagian sebelumnya."
+        },
+        {
+          "question": "Apakah ini memengaruhi konten yang sudah ada di halaman?",
+          "answer": "Tidak, nomor halaman ditambahkan sebagai teks baru; tidak menghapus atau mengubah konten yang sudah ada."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke suatu tempat?",
+          "answer": "Tidak, nomor ditambahkan sepenuhnya di browser Anda."
+        }
+      ]
+    },
+    "pdf_to_jpg": {
+      "title": "PDF ke JPG",
+      "description": "Konversi setiap halaman PDF menjadi gambar JPG atau PNG, dengan resolusi yang dapat disesuaikan.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 50MB",
+      "formatLabel": "Format output",
+      "qualityLabel": "Resolusi",
+      "scales": {
+        "1": "Standar",
+        "2": "Tinggi",
+        "3": "Sangat tinggi"
+      },
+      "renderingPage": "Merender halaman {page} dari {total}…",
+      "convertFailed": "Tidak dapat mengonversi PDF ini. Coba file lain.",
+      "doneSingle": "Gambar berhasil diunduh.",
+      "doneZip": "{count} gambar diunduh sebagai zip.",
+      "convertButton": "Konversi ke gambar",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF yang ingin Anda konversi.",
+        "Pilih JPG atau PNG, dan resolusi.",
+        "Klik Konversi ke gambar.",
+        "PDF satu halaman diunduh sebagai satu gambar; PDF banyak halaman diunduh sebagai zip."
+      ],
+      "features": [
+        "Konversi setiap halaman ke JPG atau PNG",
+        "Tiga tingkat resolusi untuk kualitas vs. ukuran file",
+        "PDF banyak halaman dikemas menjadi zip yang praktis",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Resolusi apa yang sebaiknya saya pilih?",
+          "answer": "\"Standar\" cukup untuk melihat cepat; pilih \"Tinggi\" atau \"Sangat tinggi\" jika Anda perlu memperbesar atau mencetak gambar."
+        },
+        {
+          "question": "Sebaiknya saya pilih JPG atau PNG?",
+          "answer": "JPG menghasilkan file lebih kecil dan cocok untuk sebagian besar dokumen; PNG bersifat lossless dan lebih baik jika halaman memiliki teks halus atau line art yang ingin dipertahankan secara persis."
+        },
+        {
+          "question": "Mengapa saya mendapatkan file zip?",
+          "answer": "Ketika PDF Anda memiliki lebih dari satu halaman, setiap halaman menjadi gambar terpisah, sehingga dikemas menjadi zip untuk satu unduhan."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke suatu tempat?",
+          "answer": "Tidak, konversi sepenuhnya terjadi di browser Anda."
+        }
+      ]
+    },
+    "pdf_to_word": {
+      "title": "PDF ke Word",
+      "description": "Konversi PDF berbasis teks menjadi dokumen Word (.docx) yang dapat diedit, mempertahankan judul, paragraf, dan daftar.",
+      "disclosure": "Terbaik untuk PDF berbasis teks — judul, paragraf, dan daftar dikonversi menjadi dokumen Word yang dapat diedit. Halaman hasil pindaian, gambar, dan tabel kompleks tidak diekstrak.",
+      "dropzoneTitle": "Letakkan PDF Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 20MB",
+      "convertFailed": "Tidak dapat mengonversi PDF ini. Silakan coba file lain.",
+      "doneMessage": "Dokumen Word berhasil diunduh.",
+      "convertButton": "Konversi ke Word",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih PDF berbasis teks.",
+        "Klik Konversi ke Word.",
+        "Unduh file .docx hasilnya.",
+        "Buka di Word atau editor kompatibel lainnya untuk melanjutkan pengeditan."
+      ],
+      "features": [
+        "Mendeteksi judul, paragraf, dan daftar secara otomatis",
+        "Menghasilkan dokumen Word yang sepenuhnya dapat diedit dan dipilih",
+        "Bekerja sepenuhnya di sisi klien — tanpa perlu unggah",
+        "Terbaik untuk dokumen bertekstur teks seperti laporan dan surat"
+      ],
+      "faq": [
+        {
+          "question": "Apakah ini berfungsi pada PDF hasil pindaian?",
+          "answer": "Tidak — alat ini mengekstrak lapisan teks yang ada; untuk PDF hasil pindaian atau berupa gambar saja, gunakan alat PDF OCR terlebih dahulu."
+        },
+        {
+          "question": "Apakah tabel dan gambar dipertahankan?",
+          "answer": "Tabel dan gambar kompleks umumnya tidak diekstrak; alat ini berfokus pada judul, paragraf, dan daftar untuk konversi teks yang andal."
+        },
+        {
+          "question": "Bagaimana cara menentukan mana yang merupakan judul?",
+          "answer": "Alat ini menganalisis ukuran font relatif di seluruh dokumen — teks yang jauh lebih besar dari teks isi dianggap sebagai judul."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak, seluruh proses konversi terjadi secara lokal di browser Anda."
+        }
+      ]
+    },
+    "word_to_pdf": {
+      "title": "Word ke PDF",
+      "description": "Konversi dokumen Word (.docx) menjadi PDF, mempertahankan teks, judul, daftar, dan tabel sederhana.",
+      "disclosure": "Terbaik untuk teks, judul, daftar, dan tabel sederhana. Teks dibuat secara native, sehingga tetap dapat dipilih dan dicari dalam PDF hasil. Tata letak kompleks, font persis, dan tata letak kolom dari file Word asli tidak dipertahankan piksel demi piksel.",
+      "dropzoneTitle": "Letakkan dokumen Word Anda di sini",
+      "dropzoneHint": "Hanya .docx · hingga 20MB",
+      "invalidFile": "Silakan unggah file .docx (file .doc lama tidak didukung).",
+      "convertFailed": "Tidak dapat mengonversi dokumen ini. Silakan coba file lain.",
+      "doneMessage": "PDF berhasil diunduh.",
+      "convertButton": "Konversi ke PDF",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih dokumen Word .docx.",
+        "Klik Konversi ke PDF.",
+        "Unduh file PDF hasilnya.",
+        "Teks tetap dapat dipilih dan dicari dalam hasilnya."
+      ],
+      "features": [
+        "Teks yang dapat dipilih dan dicari dalam PDF hasil",
+        "Mempertahankan judul, paragraf, daftar, dan tabel sederhana",
+        "Mendukung gambar tersemat",
+        "Diproses sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Apakah ini mendukung file .doc lama?",
+          "answer": "Tidak, hanya format .docx modern yang didukung — file .doc lama tidak."
+        },
+        {
+          "question": "Apakah tata letak dan font kompleks akan cocok persis?",
+          "answer": "Tidak — PDF dibuat secara native dengan font standar alih-alih merender salinan piksel-sempurna, sehingga font persis, kolom, dan tata letak kompleks tidak dipertahankan 1:1."
+        },
+        {
+          "question": "Apakah gambar disertakan?",
+          "answer": "Ya, gambar tersemat ditempatkan dalam PDF hasil, diskalakan agar sesuai dengan lebar halaman."
+        },
+        {
+          "question": "Apakah dokumen saya diunggah ke suatu tempat?",
+          "answer": "Tidak, seluruh proses konversi terjadi secara lokal di browser Anda."
+        }
+      ]
+    },
+    "pdf_ocr": {
+      "title": "OCR PDF",
+      "description": "Ekstrak teks dari PDF hasil pindaian atau berupa gambar saja menggunakan OCR on-device, lalu unduh sebagai file teks atau dokumen Word.",
+      "disclosure": "Untuk PDF hasil pindaian/berupa gambar saja. Proses pertama mengunduh model bahasa (beberapa MB), lalu setiap halaman membutuhkan waktu beberapa detik — PDF yang lebih besar membutuhkan waktu lebih lama.",
+      "dropzoneTitle": "Letakkan PDF hasil pindaian Anda di sini",
+      "dropzoneHint": "Hanya PDF · hingga 30MB",
+      "loadingEngine": "Memuat mesin OCR…",
+      "renderingPage": "Merender halaman {page} dari {total}…",
+      "readingText": "Membaca teks… {percent}%",
+      "ocrFailed": "OCR gagal. Coba file yang lebih kecil, atau PDF dengan halaman hasil pindaian yang lebih jelas.",
+      "runOcrButton": "Jalankan OCR",
+      "downloadTxt": "Unduh .txt",
+      "downloadDocx": "Unduh .docx",
+      "newFile": "File baru",
+      "page": "Halaman",
+      "howTo": [
+        "Letakkan atau pilih PDF hasil pindaian.",
+        "Klik Jalankan OCR — proses pertama mengunduh model bahasa kecil.",
+        "Tinjau teks yang diekstrak setelah pemrosesan selesai.",
+        "Unduh sebagai file teks biasa atau dokumen Word yang dapat diedit."
+      ],
+      "features": [
+        "OCR on-device — tidak memerlukan unggahan server",
+        "Bekerja pada halaman hasil pindaian dan PDF berupa gambar saja",
+        "Ekspor sebagai .txt atau .docx",
+        "Pratinjau teks per halaman sebelum diunduh"
+      ],
+      "faq": [
+        {
+          "question": "Mengapa proses pertama membutuhkan waktu lebih lama?",
+          "answer": "Penggunaan pertama mengunduh model bahasa OCR kecil, yang kemudian disimpan dalam cache oleh browser Anda untuk pemrosesan lebih cepat pada proses berikutnya."
+        },
+        {
+          "question": "Seberapa akurat ekstraksi teksnya?",
+          "answer": "Akurasi sangat bergantung pada kualitas pindaian — pindaian yang jelas dan beresolusi tinggi dengan font standar memberikan hasil terbaik; pindaian yang buram atau kontras rendah mungkin memiliki lebih banyak kesalahan."
+        },
+        {
+          "question": "Bahasa apa yang didukung?",
+          "answer": "Alat ini saat ini menggunakan model OCR bahasa Inggris."
+        },
+        {
+          "question": "Apakah PDF hasil pindaian saya diunggah ke suatu tempat?",
+          "answer": "Tidak — OCR berjalan sepenuhnya di perangkat Anda menggunakan mesin dalam browser; tidak ada yang dikirim ke server."
+        }
+      ]
+    },
+    "invoice_generator": {
+      "title": "Pembuat Faktur",
+      "description": "Buat faktur profesional dengan detail perusahaan dan klien Anda, item baris, pajak, dan diskon — ekspor sebagai PDF.",
+      "fromLabel": "Dari",
+      "billToLabel": "Ditagihkan Kepada",
+      "companyName": "Nama perusahaan",
+      "companyNamePlaceholder": "Perusahaan Anda",
+      "clientName": "Nama klien",
+      "clientNamePlaceholder": "Perusahaan klien",
+      "address": "Alamat",
+      "email": "Email",
+      "invoiceNumber": "Nomor faktur",
+      "issueDate": "Tanggal penerbitan",
+      "dueDate": "Tanggal jatuh tempo",
+      "itemsLabel": "Item",
+      "itemNamePlaceholder": "Deskripsi item atau layanan",
+      "qty": "Jml",
+      "unitPrice": "Harga satuan",
+      "removeItem": "Hapus item",
+      "addItem": "Tambah item",
+      "taxPercent": "Pajak (%)",
+      "discountPercent": "Diskon (%)",
+      "shipping": "Pengiriman",
+      "notes": "Catatan",
+      "notesPlaceholder": "Ketentuan pembayaran, ucapan terima kasih, dll.",
+      "subtotal": "Subtotal",
+      "discount": "Diskon",
+      "tax": "Pajak",
+      "total": "Total",
+      "downloadButton": "Unduh PDF",
+      "reset": "Mulai ulang",
+      "howTo": [
+        "Isi detail perusahaan Anda dan detail klien Anda.",
+        "Tambahkan item baris dengan kuantitas dan harga satuan.",
+        "Atur pajak, diskon, dan pengiriman jika berlaku.",
+        "Klik Unduh PDF untuk mendapatkan faktur selesai Anda."
+      ],
+      "features": [
+        "Perhitungan subtotal, pajak, diskon, dan total otomatis",
+        "Tambahkan sebanyak mungkin item baris yang Anda butuhkan",
+        "Tata letak PDF yang bersih dan profesional",
+        "Tanpa pendaftaran — dibuat sepenuhnya di browser Anda"
+      ],
+      "faq": [
+        {
+          "question": "Bisakah saya menyesuaikan simbol mata uang?",
+          "answer": "Faktur menggunakan simbol $ secara default; Anda dapat menyesuaikan total secara manual jika Anda memerlukan notasi mata uang berbeda untuk saat ini."
+        },
+        {
+          "question": "Apakah data faktur saya disimpan di suatu tempat?",
+          "answer": "Tidak — semuanya dibuat secara lokal di browser Anda dan tidak ada yang diunggah atau disimpan."
+        },
+        {
+          "question": "Bisakah saya menambahkan logo perusahaan?",
+          "answer": "Unggah logo saat ini tidak didukung; faktur berfokus pada detail berbasis teks yang bersih."
+        },
+        {
+          "question": "Bagaimana total dihitung?",
+          "answer": "Total = (jumlah item baris − diskon) + pajak + pengiriman, di mana diskon dan pajak keduanya adalah persentase yang diterapkan pada subtotal."
+        }
+      ]
+    },
+    "word_formatter": {
+      "title": "Pemformat Dokumen Word",
+      "description": "Format ulang dokumen Word dengan font baru, ukuran judul, spasi, perataan, margin, dan header/footer opsional.",
+      "dropzoneTitle": "Letakkan dokumen Word Anda di sini",
+      "dropzoneHint": "Hanya .docx",
+      "invalidFile": "Silakan unggah file .docx (file .doc lama tidak didukung).",
+      "readFailed": "Tidak dapat membaca dokumen ini — mungkin rusak atau kosong.",
+      "formatFailed": "Pemformatan gagal. Silakan coba file lain.",
+      "doneMessage": "Dokumen terformat berhasil diunduh.",
+      "fontFamily": "Jenis font",
+      "bodySize": "Ukuran teks isi",
+      "alignment": "Perataan teks",
+      "alignments": {
+        "left": "Kiri",
+        "center": "Tengah",
+        "right": "Kanan",
+        "justify": "Rata kanan-kiri"
+      },
+      "heading1Size": "Ukuran Judul 1",
+      "heading2Size": "Ukuran Judul 2",
+      "heading3Size": "Ukuran Judul 3",
+      "lineSpacing": "Spasi baris",
+      "headerText": "Teks header",
+      "footerText": "Teks footer",
+      "optional": "Opsional",
+      "boldHeadings": "Judul tebal",
+      "showPageNumbers": "Tampilkan nomor halaman",
+      "formatButton": "Terapkan pemformatan & unduh",
+      "newFile": "File baru",
+      "howTo": [
+        "Letakkan atau pilih dokumen Word .docx.",
+        "Pilih font, ukuran teks, perataan, dan spasi.",
+        "Opsional tambahkan header, footer, dan nomor halaman.",
+        "Klik Terapkan pemformatan & unduh untuk mendapatkan dokumen terformat Anda."
+      ],
+      "features": [
+        "Ubah font, ukuran judul, dan spasi baris di seluruh dokumen",
+        "Atur perataan teks: kiri, tengah, kanan, atau rata kanan-kiri",
+        "Tambahkan header, footer, dan nomor halaman opsional",
+        "Mempertahankan judul, paragraf, daftar, dan tabel"
+      ],
+      "faq": [
+        {
+          "question": "Apakah format asli saya akan hilang?",
+          "answer": "Ya — alat ini menerapkan kembali pemformatan yang konsisten di seluruh dokumen berdasarkan pengaturan pilihan Anda, menggantikan gaya asli."
+        },
+        {
+          "question": "Apakah gambar dipertahankan?",
+          "answer": "Alat ini berfokus pada struktur teks dan tipografi; gambar tersemat dari dokumen asli tidak dibawa ke hasil yang diformat ulang."
+        },
+        {
+          "question": "Bisakah saya menggunakan font kustom yang tidak ada dalam daftar?",
+          "answer": "Dropdown mencakup font umum; jika Anda memerlukan font tertentu, font tersebut harus terpasang di perangkat yang membuka dokumen hasil agar tampil dengan benar."
+        },
+        {
+          "question": "Apakah dokumen saya diunggah ke suatu tempat?",
+          "answer": "Tidak, semua pemformatan terjadi secara lokal di browser Anda."
+        }
+      ]
+    },
+    "categoryPage": {
+      "titleTemplate": "Alat {category}",
+      "descriptionTemplate": "Alat {category} gratis berbasis browser — cepat, privat, tanpa perlu mendaftar.",
+      "emptyState": "Lebih banyak alat {category} akan segera hadir.",
+      "otherCategories": "Jelajahi kategori lain"
+    }
+  },
+  "blog": {
+    "index": {
+      "title": "Blog",
+      "description": "Panduan, pembaruan produk, dan ulasan mendalam dari tim MugoX.",
+      "emptyTitle": "Belum ada tulisan",
+      "emptyBody": "Blog sedang disiapkan — kembali lagi nanti untuk panduan dan pembaruan."
+    }
+  },
+  "contact": {
+    "eyebrow": "Kontak",
+    "title": "Hubungi kami",
+    "description": "Ada pertanyaan, masukan, atau sesuatu yang tidak berfungsi dengan baik? Kami ingin mendengarnya.",
+    "form": {
+      "nameLabel": "Nama",
+      "nameError": "Silakan masukkan nama Anda.",
+      "emailLabel": "Email",
+      "emailError": "Silakan masukkan alamat email yang valid.",
+      "subjectLabel": "Subjek",
+      "subjectError": "Silakan masukkan subjek.",
+      "messageLabel": "Pesan",
+      "messageError": "Silakan masukkan minimal 10 karakter.",
+      "submitButton": "Kirim pesan",
+      "successTitle": "Pesan terkirim",
+      "successBody": "Terima kasih telah menghubungi kami — kami akan membalas ke alamat email yang Anda berikan.",
+      "sendAnother": "Kirim pesan lain",
+      "errorGeneric": "Terjadi kesalahan saat mengirim pesan Anda. Silakan coba lagi, atau email kami langsung."
+    }
+  },
+  "about": {
+    "eyebrow": "Tentang",
+    "title": "Tentang MugoX",
+    "intro": "MugoX adalah satu platform untuk alat cepat berbasis browser, fitur AI yang berguna, dan pembelajaran bahasa terstruktur — dibangun agar terus berkembang tanpa pernah terasa berantakan.",
+    "whyTitle": "Mengapa MugoX ada",
+    "whyBody": "Sebagian besar alat online tersebar di puluhan situs berbeda, masing-masing dengan iklan, akun, dan standar kualitasnya sendiri. MugoX hadir untuk menyatukan semua itu di satu tempat yang konsisten dan dapat dipercaya: alat yang benar-benar berfungsi, yang menghormati file Anda dengan memprosesnya di browser Anda sendiri bila memungkinkan, dan yang hidup berdampingan dengan hal berguna lainnya — seperti pembelajaran bahasa — dalam satu akun.",
+    "ecosystemTitle": "Apa saja bagian dari MugoX",
+    "pillars": {
+      "tools": {
+        "title": "Alat",
+        "body": "Perpustakaan alat cepat yang terus berkembang untuk gambar, PDF, dokumen, perhitungan, dan tugas teks sehari-hari — sebagian besar berjalan sepenuhnya di browser Anda, tanpa file yang pernah diunggah ke server."
+      },
+      "learning": {
+        "title": "Pembelajaran",
+        "body": "Pembelajaran bahasa terstruktur sedang dibangun berdampingan dengan alat-alat, di bawah akun yang sama — pelajaran, pelacakan kemajuan, dan latihan yang dirancang untuk benar-benar membantu Anda berkembang."
+      },
+      "marketplace": {
+        "title": "Marketplace",
+        "body": "Sebuah marketplace untuk produk digital dan fisik yang berguna direncanakan, sehingga Anda dapat menemukan hal-hal yang layak digunakan berdampingan dengan alat yang sudah Anda andalkan."
+      },
+      "premium": {
+        "title": "Premium",
+        "body": "Tingkatan premium opsional membuka batas penggunaan yang lebih tinggi dan fitur tambahan seiring pertumbuhan platform, tanpa mengubah apa yang tersedia secara gratis."
+      }
+    },
+    "visionTitle": "Ke mana arah ini",
+    "visionBody": "MugoX dibangun untuk berkembang — akun, sistem desain, dan infrastruktur yang sama yang menggerakkan alat-alat hari ini dimaksudkan untuk mendukung ratusan alat lagi, ditambah fitur pembelajaran dan marketplace, tanpa perlu dibangun ulang di sepanjang jalan. Kami lebih memilih untuk berkembang secara sengaja dan jujur daripada menjanjikan lebih dari apa yang benar-benar sudah aktif hari ini."
+  },
+  "disclaimer": {
+    "eyebrow": "Sangkalan",
+    "title": "Sangkalan",
+    "lastUpdated": "Terakhir diperbarui: Agustus 2026",
+    "intro": "MugoX menyediakan berbagai alat, kalkulator, dan fitur bertenaga AI. Halaman ini menjelaskan batasan konten tersebut agar Anda dapat menggunakannya dengan tepat. Sangkalan ini harus dibaca bersama Ketentuan Layanan kami.",
+    "categories": {
+      "financial": {
+        "title": "Kalkulator keuangan",
+        "body": "Alat seperti Kalkulator EMI Pinjaman, KPR, Gaji, GST/VAT, Diskon, dan Persentase memberikan perkiraan untuk tujuan informasi umum saja. Ini bukan nasihat keuangan, pajak, atau investasi. Selalu konfirmasikan angka dengan profesional keuangan yang berkualifikasi atau pemberi pinjaman Anda sebelum membuat keputusan keuangan."
+      },
+      "health": {
+        "title": "Alat terkait kesehatan",
+        "body": "Kalkulator BMI dan alat serupa hanya memberikan perkiraan umum dan bukan nasihat medis. Alat ini tidak memperhitungkan faktor individu seperti massa otot, kepadatan tulang, atau riwayat medis. Konsultasikan dengan penyedia layanan kesehatan untuk panduan yang spesifik untuk Anda."
+      },
+      "ai": {
+        "title": "Hasil yang dihasilkan AI",
+        "body": "Alat seperti Penghapus Latar Belakang dan OCR PDF menggunakan model AI untuk memproses file Anda. Akurasi hasil dapat bervariasi tergantung pada input, dan harus ditinjau sebelum Anda mengandalkannya, terutama untuk ekstraksi teks OCR dari hasil pindaian yang tidak jelas."
+      },
+      "educational": {
+        "title": "Kalkulator edukasi",
+        "body": "Kalkulator IPK dan CGPA adalah alat serbaguna berdasarkan skala penilaian umum. Selalu konfirmasikan IPK/CGPA resmi Anda dengan sekolah atau universitas Anda, karena metode perhitungan institusi dapat berbeda."
+      },
+      "general": {
+        "title": "Umum",
+        "body": "Semua alat di MugoX disediakan untuk tujuan informasi umum dan produktivitas. Alat ini bukan pengganti nasihat profesional di bidang apa pun. Lihat Ketentuan Layanan kami untuk sangkalan jaminan lengkap."
+      }
+    }
+  }
+}

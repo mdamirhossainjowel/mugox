@@ -1,0 +1,1953 @@
+{
+  "nav": {
+    "product": "产品",
+    "pricing": "定价",
+    "docs": "文档",
+    "about": "关于我们",
+    "contact": "联系我们",
+    "privacy": "隐私",
+    "terms": "条款",
+    "login": "登录",
+    "signup": "开始使用",
+    "tools": "工具",
+    "learn": "学习",
+    "marketplace": "市场",
+    "blog": "博客",
+    "dashboard": "仪表盘",
+    "signOut": "退出登录",
+    "disclaimer": "免责声明"
+  },
+  "theme": {
+    "light": "浅色",
+    "dark": "深色",
+    "premium": "高级版",
+    "glass": "玻璃",
+    "ocean": "海洋",
+    "cyber": "赛博",
+    "system": "跟随系统",
+    "toggleLabel": "切换主题"
+  },
+  "dashboard": {
+    "overview": "概览",
+    "profile": "个人资料",
+    "settings": "设置",
+    "search": "在 MugoX 中搜索",
+    "emptyTitle": "这里还没有内容",
+    "emptyBody": "您首次使用的工具将显示在此处。"
+  },
+  "admin": {
+    "users": "用户",
+    "activity": "活动记录",
+    "languages": "语言",
+    "backToDashboard": "返回控制台"
+  },
+  "home": {
+    "eyebrow": "MugoX 平台",
+    "heroTitleLine1": "您需要的一切。",
+    "heroTitleLine2": "尽在一个平台。",
+    "heroBody": "MugoX 将快速的在线工具、实用的 AI 工具、语言学习、不断成长的市场以及未来的数字服务汇聚于一处。",
+    "ctaPrimary": "探索工具",
+    "ctaSecondary": "开始学习",
+    "statToolsLabel": "免费工具",
+    "statToolsValue": "5,000+",
+    "statSpeedLabel": "在您的浏览器中运行",
+    "statSpeedValue": "0毫秒服务器往返",
+    "statUptimeLabel": "为此而生",
+    "statUptimeValue": "从第一天起即可扩展",
+    "featuresEyebrow": "基础",
+    "featuresTitle": "以基础设施而非落地页的标准打造",
+    "footerCta": "探索 MugoX，发现工具、学习内容等更多精彩 —— 一切尽在一处。",
+    "statCategoriesLabel": "工具分类",
+    "statLanguagesLabel": "支持语言",
+    "finalCtaTitle": "您的日常数字工具箱正在不断扩充。",
+    "finalCtaButton": "探索 MugoX",
+    "platform": {
+      "eyebrow": "生态系统",
+      "title": "一个账户，一个不断成长的平台。",
+      "tools": {
+        "title": "工具",
+        "description": "适用于日常任务的快速浏览器端工具。"
+      },
+      "ai": {
+        "title": "AI",
+        "description": "实用的 AI 驱动工具。"
+      },
+      "learning": {
+        "title": "学习",
+        "description": "语言学习与系统化教育。"
+      },
+      "marketplace": {
+        "title": "市场",
+        "description": "实用的数字与实体产品。"
+      },
+      "premium": {
+        "title": "高级版",
+        "description": "更高级的功能与更高的使用额度。"
+      },
+      "services": {
+        "title": "服务",
+        "description": "未来的 MugoX 服务与解决方案。"
+      },
+      "comingSoon": "即将推出"
+    },
+    "categoriesPreview": {
+      "eyebrow": "工具",
+      "title": "快速找到合适的工具",
+      "viewAll": "查看所有工具"
+    },
+    "featured": {
+      "eyebrow": "热门",
+      "title": "精选工具"
+    },
+    "learning": {
+      "eyebrow": "学习",
+      "title": "系统化学习语言，追踪学习进度",
+      "body": "系统化的课程、进度追踪，以及真正能帮助你进步的练习。",
+      "cta": "开始学习"
+    },
+    "marketplace": {
+      "eyebrow": "市场",
+      "title": "发现实用产品",
+      "body": "MugoX 正在打造一个市场，让您在使用现有工具的同时，发现更多实用的数字与实体产品。",
+      "cta": "预览市场",
+      "comingSoonNote": "市场商品即将上线。"
+    },
+    "premium": {
+      "eyebrow": "高级版",
+      "title": "MugoX 高级版",
+      "body": "随着平台不断成长，从每个部分获得更多价值。",
+      "bullet1": "每个工具更高的每日使用额度",
+      "bullet2": "抢先体验高级专属工具",
+      "bullet3": "平台全线高级功能",
+      "bullet4": "优先获取未来的高级学习内容",
+      "cta": "查看高级版套餐"
+    },
+    "why": {
+      "eyebrow": "为什么选择 MugoX",
+      "title": "为成长而生，为长久而建",
+      "point1Title": "一个平台",
+      "point1Body": "工具、AI、学习及更多 —— 一个账户，一个汇聚一切的地方。",
+      "point2Title": "众多工具",
+      "point2Body": "不断扩充的快速、专注、基于浏览器的工具目录。",
+      "point3Title": "多语言支持",
+      "point3Body": "从一开始就为全球用户而设计，而非后期添加。",
+      "point4Title": "极速体验",
+      "point4Body": "大多数工具直接在浏览器中运行 —— 无需服务器往返。",
+      "point5Title": "不断壮大的生态系统",
+      "point5Body": "新的工具、分类和服务持续上线。"
+    }
+  },
+  "footer": {
+    "product": "产品",
+    "company": "公司",
+    "legal": "法律",
+    "rights": "版权所有。"
+  },
+  "auth": {
+    "loginTitle": "欢迎回来",
+    "loginBody": "登录您的 MugoX 账户。",
+    "registerTitle": "创建您的账户",
+    "registerBody": "免费开始 — 随时升级。",
+    "emailLabel": "邮箱",
+    "passwordLabel": "密码",
+    "rememberMe": "记住我",
+    "forgotPassword": "忘记密码？",
+    "continueWithGoogle": "使用 Google 继续",
+    "orDivider": "或"
+  },
+  "pages": {
+    "aboutTitle": "关于 MugoX",
+    "aboutBody": "MugoX 正在作为大规模工具平台的基础而建设 — 本页面很快将包含完整的故事。",
+    "contactTitle": "联系我们",
+    "contactBody": "联系 MugoX 团队 — 在基础建设阶段，本页面仅为占位内容。",
+    "pricingTitle": "简单透明的定价",
+    "pricingBody": "套餐方案正在最终确定中。免费层级和高级基础设施已集成到平台中。",
+    "docsTitle": "文档",
+    "docsBody": "随着平台的发展，开发者和产品文档将呈现在此处。",
+    "privacyTitle": "隐私政策",
+    "privacyBody": "占位内容 — 完整的隐私政策将在正式发布前公布。",
+    "termsTitle": "服务条款",
+    "termsBody": "占位内容 — 完整条款将在正式发布前公布。",
+    "learnTitle": "学习一门语言",
+    "learnBody": "MugoX 的语言学习服务正在建设中 — 短小精悍的课程、真实的进度跟踪，以及提供更深入课程的高级层级。工具和账户访问已经上线；该服务即将推出。",
+    "marketplaceTitle": "市场",
+    "marketplaceBody": "数字产品和联盟精选商品市场即将推出 — 精选工具、模板和合作伙伴产品，与 MugoX 其余部分共用同一套账户和高级系统。"
+  },
+  "errors": {
+    "notFoundTitle": "未找到页面",
+    "notFoundBody": "您要查找的页面不存在或已被移动。",
+    "notFoundCta": "返回首页",
+    "serverErrorTitle": "出了点问题",
+    "serverErrorBody": "我们这边发生了意外错误。请稍后重试。",
+    "serverErrorCta": "重试"
+  },
+  "tools": {
+    "common": {
+      "premium": "高级版",
+      "download": "下载",
+      "share": "分享",
+      "startOver": "重新开始",
+      "removeFile": "移除文件",
+      "compressionFailed": "压缩失败。请尝试其他文件或格式。",
+      "howToUse": "使用方法",
+      "features": "功能特点",
+      "faqTitle": "常见问题",
+      "relatedTools": "相关工具",
+      "breadcrumbTools": "工具",
+      "limitReached": "您今天的 {limit} 次免费使用已用完。升级以获得无限访问权限。",
+      "limitRemaining": "今天还剩 {limit} 次免费使用中的 {remaining} 次。",
+      "upgradeCta": "升级",
+      "categories": {
+        "image": "图片",
+        "pdf": "PDF",
+        "text": "文本",
+        "developer": "开发者",
+        "converter": "转换器",
+        "ai": "AI",
+        "other": "其他",
+        "calculator": "计算器",
+        "business": "商业"
+      },
+      "copyText": "复制文本",
+      "copied": "已复制！",
+      "clear": "清除",
+      "downloadTxt": "下载 .txt",
+      "downloadResult": "下载结果",
+      "copyResult": "复制结果",
+      "reset": "重置",
+      "toolCount": "{count, plural, other {# 个工具}}",
+      "fromTheBlog": "来自博客"
+    },
+    "index": {
+      "title": "免费在线工具",
+      "description": "直接在浏览器中运行的快速、专注的工具 — 无需注册即可开始使用。",
+      "categoriesTitle": "按分类浏览",
+      "allToolsTitle": "所有工具"
+    },
+    "image_compressor": {
+      "title": "图片压缩工具",
+      "description": "直接在浏览器中压缩 JPG、PNG 和 WebP 图片 — 无需上传，无需等待，任何内容都不会离开您的设备。",
+      "dropzoneTitle": "将图片拖放到此处，或点击选择一张图片",
+      "dropzoneHint": "JPG、PNG 或 WebP — 最大 25MB",
+      "formatLabel": "输出格式",
+      "qualityLabel": "质量",
+      "compressButton": "压缩图片",
+      "resultTitle": "完成",
+      "savedPercent": "缩小了 {percent}%",
+      "originalSize": "原始大小",
+      "compressedSize": "压缩后大小",
+      "howTo": [
+        "拖放或选择一张 JPG、PNG 或 WebP 图片。",
+        "选择输出格式，对于 JPG/WebP，还需选择质量等级。",
+        "点击「压缩图片」— 处理过程完全在您的浏览器中进行。",
+        "下载结果，或直接从您的设备分享。"
+      ],
+      "features": [
+        "完全在您的浏览器中运行 — 您的图片永远不会上传到任何地方",
+        "支持 JPG、PNG 和 WebP 的输入与输出",
+        "JPG 和 WebP 输出的质量可调节",
+        "下载前即可查看确切的体积缩减比例"
+      ],
+      "faq": [
+        {
+          "question": "压缩会损失质量吗？",
+          "answer": "JPG 和 WebP 使用高质量的有损压缩 — 在默认设置下视觉上无损，如果想用质量换取更小的文件，也有滑块可供调节。PNG 输出始终是无损的。"
+        },
+        {
+          "question": "我的图片会上传到服务器吗？",
+          "answer": "不会。压缩完全在您的浏览器中使用 Canvas API 完成 — 文件永远不会离开您的设备。"
+        },
+        {
+          "question": "选择哪种格式最好？",
+          "answer": "对于大多数照片，WebP 在保持良好质量的同时提供最小的文件体积。若需要最广泛的兼容性，请使用 JPG；若需要透明度或无损输出，请使用 PNG。"
+        },
+        {
+          "question": "压缩图片的数量有限制吗？",
+          "answer": "免费账户有每日限额；MugoX Pro 会完全取消该限制。"
+        }
+      ]
+    },
+    "word_counter": {
+      "title": "字数统计",
+      "description": "统计文本中的单词、字符、句子和段落数，并显示预计阅读时间——在浏览器中即时完成。",
+      "placeholder": "在此粘贴或输入文本…",
+      "words": "单词数",
+      "characters": "字符数",
+      "noSpaces": "不含空格",
+      "sentences": "句子数",
+      "paragraphs": "段落数",
+      "readTime": "阅读时间",
+      "min": "分钟",
+      "howTo": [
+        "将文本粘贴或输入到框中。",
+        "观察单词数、字符数、句子数和段落数实时更新。",
+        "查看基于平均阅读速度的预计阅读时间。",
+        "复制文本或清空框以重新开始。"
+      ],
+      "features": [
+        "输入时实时统计——无需点击按钮",
+        "统计单词、字符、句子和段落",
+        "按每分钟200个单词估算阅读时间",
+        "不上传任何内容——文本保留在浏览器中"
+      ],
+      "faq": [
+        {
+          "question": "阅读时间是如何计算的？",
+          "answer": "我们使用每分钟200个单词的平均阅读速度，并向上取整到最近的一分钟。"
+        },
+        {
+          "question": "空格是否计入字符数？",
+          "answer": "\"字符数\"统计包括空格；使用\"不含空格\"可获得不含空格的统计。"
+        },
+        {
+          "question": "粘贴文本的长度有限制吗？",
+          "answer": "没有硬性限制——非常大的文档可能需要稍长时间更新。"
+        },
+        {
+          "question": "我的文本会发送到服务器吗？",
+          "answer": "不会。统计完全在浏览器中进行；您输入的任何内容都不会上传。"
+        }
+      ]
+    },
+    "character_counter": {
+      "title": "字符计数器",
+      "description": "输入时统计文本中的字符、单词和行数——免费、即时，完全在浏览器中完成。",
+      "placeholder": "在此输入或粘贴文本…",
+      "characters": "字符数",
+      "noSpaces": "不含空格",
+      "words": "单词数",
+      "lines": "行数",
+      "howTo": [
+        "将文本输入或粘贴到框中。",
+        "输入时字符、单词和行数会实时更新。",
+        "对于忽略空格的字符限制，使用\"不含空格\"统计。",
+        "随时清空框重新开始。"
+      ],
+      "features": [
+        "实时统计字符、单词和行数",
+        "单独统计不含空格的字符数",
+        "无需注册或上传文件",
+        "完全在浏览器中运行"
+      ],
+      "faq": [
+        {
+          "question": "字符统计是否包括标点符号？",
+          "answer": "是的——除非您查看\"不含空格\"数值，否则每个字符（包括标点和空格）都会被计算在内。"
+        },
+        {
+          "question": "Twitter/X等平台是否有字符限制？",
+          "answer": "此工具显示简单的总数；由于各平台限制会随时间变化，请单独查阅特定平台的最新限制。"
+        },
+        {
+          "question": "我的文本会被保存吗？",
+          "answer": "不会——不会上传或存储任何内容。统计在浏览器中本地计算。"
+        },
+        {
+          "question": "我可以统计其他语言或文字的字符吗？",
+          "answer": "可以，此计数器支持任何Unicode文本，包括非拉丁文字。"
+        }
+      ]
+    },
+    "case_converter": {
+      "title": "大小写转换工具",
+      "description": "在大写、小写、标题格式、camelCase、snake_case、kebab-case等格式之间转换文本。",
+      "inputLabel": "输入文本",
+      "placeholder": "在此输入或粘贴文本…",
+      "resultLabel": "结果",
+      "kinds": {
+        "upper": "大写",
+        "lower": "小写",
+        "title": "标题格式",
+        "sentence": "句子格式",
+        "camel": "camelCase",
+        "snake": "snake_case",
+        "kebab": "kebab-case"
+      },
+      "howTo": [
+        "输入或粘贴您想转换的文本。",
+        "点击任意样式——大写、标题格式、camelCase等。",
+        "查看下方的转换结果。",
+        "一键将结果复制到剪贴板。"
+      ],
+      "features": [
+        "一个工具支持七种转换样式",
+        "即时转换，无需刷新页面",
+        "适用于camelCase和snake_case等代码规范",
+        "完全在浏览器中运行"
+      ],
+      "faq": [
+        {
+          "question": "camelCase和snake_case有什么区别？",
+          "answer": "camelCase不使用分隔符连接单词，并将第一个单词后的每个单词首字母大写（myVariable）；snake_case用下划线连接小写单词（my_variable）。"
+        },
+        {
+          "question": "标题格式能正确处理\"a\"或\"the\"等小词吗？",
+          "answer": "为简化起见，此工具将每个单词的首字母大写；如需严格的编辑规则，您可能需要手动调整小词。"
+        },
+        {
+          "question": "我可以转换代码标识符吗？",
+          "answer": "可以——camelCase、snake_case和kebab-case常用于变量、函数和文件的命名规范。"
+        },
+        {
+          "question": "我的文本会上传到哪里吗？",
+          "answer": "不会，所有转换都在浏览器中本地进行。"
+        }
+      ]
+    },
+    "remove_duplicate_lines": {
+      "title": "删除重复行",
+      "description": "粘贴列表或文本块，即可立即删除重复行，可选择区分大小写和处理空行。",
+      "placeholder": "苹果\n香蕉\n苹果\n樱桃\n香蕉",
+      "caseSensitive": "区分大小写",
+      "trimWhitespace": "去除空白",
+      "removeEmpty": "删除空行",
+      "totalLines": "总行数",
+      "uniqueLines": "唯一行数",
+      "removedLines": "已删除",
+      "resultLabel": "结果",
+      "howTo": [
+        "将列表或文本块粘贴到框中。",
+        "根据需要开启区分大小写、去除空白或删除空行。",
+        "查看去重后的结果和已删除的行数。",
+        "复制结果或下载为.txt文件。"
+      ],
+      "features": [
+        "即时删除完全相同的重复行",
+        "可选不区分大小写的匹配",
+        "可选去除首尾空白",
+        "将清理后的列表下载为文本文件"
+      ],
+      "faq": [
+        {
+          "question": "顺序重要吗？",
+          "answer": "每行的第一次出现会被保留，之后的重复项会被删除，因此原始顺序得以保留。"
+        },
+        {
+          "question": "这里的\"区分大小写\"是什么意思？",
+          "answer": "启用后，\"Apple\"和\"apple\"会被视为不同的行；禁用后则会被视为重复项。"
+        },
+        {
+          "question": "我可以用它清理邮件列表吗？",
+          "answer": "可以——每行粘贴一个条目，非常适合清理邮件、URL或关键词等列表中的重复项。"
+        },
+        {
+          "question": "我的数据会发送到服务器吗？",
+          "answer": "不会，一切都在浏览器中本地完成。"
+        }
+      ]
+    },
+    "base64_encoder": {
+      "title": "Base64编码/解码器",
+      "description": "将文本编码为Base64，或将Base64字符串解码回纯文本——即时完成，完全在浏览器中运行。",
+      "encodeMode": "编码为Base64",
+      "decodeMode": "从Base64解码",
+      "textToEncode": "要编码的文本",
+      "base64ToDecode": "要解码的Base64",
+      "encodePlaceholder": "输入纯文本…",
+      "decodePlaceholder": "输入Base64字符串…",
+      "swap": "交换",
+      "resultLabel": "结果",
+      "invalidBase64": "无效的Base64字符串。",
+      "encodingFailed": "编码失败。",
+      "howTo": [
+        "选择编码或解码模式。",
+        "将文本或Base64字符串粘贴到框中。",
+        "点击操作按钮执行转换。",
+        "复制结果，或使用交换功能进行反向转换。"
+      ],
+      "features": [
+        "在同一工具中编码和解码",
+        "支持完整的Unicode文本，不仅限于ASCII",
+        "一键切换编码和解码",
+        "所有内容都不离开您的浏览器"
+      ],
+      "faq": [
+        {
+          "question": "Base64有什么用途？",
+          "answer": "Base64将二进制或文本数据编码为ASCII字符，常用于在URL、JSON或邮件附件中嵌入数据。"
+        },
+        {
+          "question": "为什么解码失败了？",
+          "answer": "输入的不是有效的Base64字符串——请检查是否缺少字符或有多余的空格，然后重试。"
+        },
+        {
+          "question": "这适用于表情符号或非英语文本吗？",
+          "answer": "适用，编码器可以正确处理完整的Unicode文本。"
+        },
+        {
+          "question": "Base64是加密吗？",
+          "answer": "不是——Base64只是一种编码格式，不是加密。任何人都可以将其解码回原始文本。"
+        }
+      ]
+    },
+    "json_formatter": {
+      "title": "JSON格式化工具",
+      "description": "格式化或压缩JSON，即时验证并提供清晰的错误信息——直接在浏览器中完成。",
+      "inputLabel": "输入JSON",
+      "inputPlaceholder": "{\"示例\": \"在此粘贴您的JSON\"}",
+      "outputLabel": "输出",
+      "outputPlaceholder": "格式化后的JSON将显示在此处…",
+      "prettify": "美化",
+      "minify": "压缩",
+      "howTo": [
+        "将JSON粘贴到输入框中。",
+        "点击美化以获得可读的缩进输出，或点击压缩以压缩它。",
+        "如果JSON无效，请查看错误信息。",
+        "将格式化的结果复制到剪贴板。"
+      ],
+      "features": [
+        "以2空格缩进格式化，或压缩为一行",
+        "针对无效JSON提供清晰、具体的错误信息",
+        "处理深层嵌套的对象和数组",
+        "完全在客户端运行——您的数据不会被上传"
+      ],
+      "faq": [
+        {
+          "question": "为什么显示我的JSON无效？",
+          "answer": "常见原因是尾随逗号、使用单引号而非双引号，或缺少括号——错误信息会指出解析器发现的问题。"
+        },
+        {
+          "question": "美化和压缩有什么区别？",
+          "answer": "美化会添加缩进和换行以提高可读性；压缩会删除所有不必要的空白，以生成尽可能小的输出。"
+        },
+        {
+          "question": "有大小限制吗？",
+          "answer": "没有硬性限制，但非常大的JSON文件处理时间可能会稍长。"
+        },
+        {
+          "question": "我的JSON数据会发送到服务器吗？",
+          "answer": "不会——格式化完全在浏览器中进行。"
+        }
+      ]
+    },
+    "bmi_calculator": {
+      "title": "BMI计算器",
+      "description": "根据身高和体重计算体重指数（BMI），支持公制或英制单位。",
+      "metric": "公制",
+      "imperial": "英制",
+      "weightKg": "体重（公斤）",
+      "weightLbs": "体重（磅）",
+      "heightCm": "身高（厘米）",
+      "heightIn": "身高（英寸）",
+      "calculate": "计算BMI",
+      "categories": {
+        "underweight": "偏瘦",
+        "normal": "正常体重",
+        "overweight": "超重",
+        "obese": "肥胖"
+      },
+      "howTo": [
+        "选择公制或英制单位。",
+        "输入您的体重和身高。",
+        "点击计算BMI。",
+        "查看您的BMI值和体重分类。"
+      ],
+      "features": [
+        "支持公制和英制单位",
+        "即时显示结果及体重分类",
+        "直观显示BMI所在区间的可视化刻度",
+        "任何数据都不会离开您的浏览器"
+      ],
+      "faq": [
+        {
+          "question": "健康的BMI范围是多少？",
+          "answer": "对大多数成年人来说，18.5到24.9之间的BMI通常被认为是正常、健康的体重范围。"
+        },
+        {
+          "question": "BMI对所有人都准确吗？",
+          "answer": "BMI不考虑肌肉量、骨密度或身体成分，因此对运动员、老年人和其他群体可能不够准确。"
+        },
+        {
+          "question": "BMI是如何计算的？",
+          "answer": "BMI是体重（千克）除以身高（米）的平方（或体重（磅）乘以703，再除以身高（英寸）的平方）。"
+        },
+        {
+          "question": "我应该用这个来做医疗决定吗？",
+          "answer": "此工具仅供一般信息参考——个性化医疗建议请咨询医疗专业人士。"
+        }
+      ]
+    },
+    "age_calculator": {
+      "title": "年龄计算器",
+      "description": "计算两个日期之间的确切年龄（年、月、日），并显示总天数、周数和月数。",
+      "dobLabel": "出生日期",
+      "atLabel": "计算日期",
+      "invalidDate": "请输入不晚于目标日期的有效出生日期。",
+      "calculate": "计算年龄",
+      "years": "年",
+      "months": "月",
+      "days": "天",
+      "totalDays": "总天数",
+      "totalWeeks": "总周数",
+      "totalMonths": "总月数",
+      "howTo": [
+        "输入您的出生日期。",
+        "可选择更改\"计算日期\"——默认为今天。",
+        "点击计算年龄。",
+        "查看确切年龄，以及已度过的总天数、周数和月数。"
+      ],
+      "features": [
+        "精确到年、月、日的年龄",
+        "可计算任意日期的年龄，不限于今天",
+        "同时显示总天数、周数和月数",
+        "完全在浏览器中运行"
+      ],
+      "faq": [
+        {
+          "question": "我可以计算未来或过去日期的年龄吗？",
+          "answer": "可以——将\"计算日期\"更改为任意日期；默认为今天的日期。"
+        },
+        {
+          "question": "闰年是如何处理的？",
+          "answer": "计算会考虑实际的日历天数，因此闰年会被正确处理。"
+        },
+        {
+          "question": "为什么总天数和总月数与年/月/日数值看起来不同？",
+          "answer": "总天数/周数/月数是自出生以来的简单总和，而年/月/日数值则将同一时间段划分为日历单位。"
+        },
+        {
+          "question": "我的出生日期会被存储在某处吗？",
+          "answer": "不会——计算在浏览器中本地进行，不会保存或上传任何内容。"
+        }
+      ]
+    },
+    "percentage_calculator": {
+      "title": "百分比计算器",
+      "description": "一个工具集成三种常见的百分比计算：数字的百分比、一个数字占另一个数字的百分比，以及百分比变化。",
+      "section1Title": "Y的X%是多少？",
+      "percentX": "X (%)",
+      "of": "的",
+      "numberY": "Y",
+      "section2Title": "X是Y的百分之几？",
+      "partX": "X（部分）",
+      "isWhatPercentOf": "是Y的百分之几",
+      "totalY": "Y（总数）",
+      "section3Title": "从A到B的百分比变化",
+      "fromA": "从（A）",
+      "to": "到",
+      "toB": "到（B）",
+      "increase": "增加",
+      "decrease": "减少",
+      "howTo": [
+        "选择您需要的计算——数字的百分比、部分占整体的百分比，或百分比变化。",
+        "输入该计算所需的两个数字。",
+        "查看结果即时更新。",
+        "根据需要使用三个计算器中的任意一个——它们独立运行。"
+      ],
+      "features": [
+        "一处集成三种百分比计算",
+        "输入时结果即时更新",
+        "百分比变化的增加与减少清晰标注",
+        "无需注册，完全在客户端运行"
+      ],
+      "faq": [
+        {
+          "question": "如何计算百分比增长？",
+          "answer": "使用\"从A到B的百分比变化\"部分——将起始值输入为A，新值输入为B；正结果表示增长。"
+        },
+        {
+          "question": "如果\"的\"值为零会怎样？",
+          "answer": "会导致除以零的计算将返回0而非错误，因为零的/从零的百分比没有意义。"
+        },
+        {
+          "question": "我可以使用小数吗？",
+          "answer": "可以，三个计算器都接受小数。"
+        },
+        {
+          "question": "这对计算折扣或小费有用吗？",
+          "answer": "有用——\"Y的X%是多少\"很适合计算小费，而\"百分比变化\"适用于价格变化或折扣。"
+        }
+      ]
+    },
+    "discount_calculator": {
+      "title": "折扣计算器",
+      "description": "输入原价和折扣百分比，即可立即看到您节省的金额和最终价格。",
+      "originalPrice": "原价",
+      "discountPct": "折扣（%）",
+      "youSave": "您节省了",
+      "finalPrice": "最终价格",
+      "reset": "重置",
+      "howTo": [
+        "输入商品的原价。",
+        "输入折扣百分比。",
+        "立即查看节省的金额和最终价格。",
+        "重置以开始新的计算。"
+      ],
+      "features": [
+        "即时计算节省金额和最终价格",
+        "适用于任何货币金额",
+        "无需注册",
+        "完全在浏览器中计算"
+      ],
+      "faq": [
+        {
+          "question": "最终价格是如何计算的？",
+          "answer": "最终价格等于原价减去折扣金额（原价×折扣百分比÷100）。"
+        },
+        {
+          "question": "我可以计算叠加折扣吗？",
+          "answer": "此工具一次处理一个折扣；对于叠加折扣，请将一次计算的结果作为下一次计算的输入。"
+        },
+        {
+          "question": "这包括销售税吗？",
+          "answer": "不包括，这只计算折扣——如有需要，请使用GST/VAT计算器单独添加税费。"
+        },
+        {
+          "question": "价格或折扣金额有限制吗？",
+          "answer": "没有实际限制——输入任何正的价格和折扣百分比即可。"
+        }
+      ]
+    },
+    "gst_vat_calculator": {
+      "title": "GST/VAT计算器",
+      "description": "为金额添加或去除GST/VAT，即时查看基础价格、税额和总额。",
+      "addTax": "添加GST/VAT",
+      "removeTax": "去除GST/VAT",
+      "amount": "金额",
+      "taxRate": "GST/VAT %",
+      "baseAmount": "基础金额",
+      "taxAmount": "GST / VAT",
+      "total": "总额",
+      "reset": "重置",
+      "howTo": [
+        "选择添加或去除GST/VAT。",
+        "输入金额和税率。",
+        "查看基础金额、税额和总额。",
+        "随时切换模式以查看反向计算。"
+      ],
+      "features": [
+        "支持添加税和去除税（反向）两种计算",
+        "适用于任何GST或VAT百分比",
+        "即时且清晰标注的结果",
+        "任何数据都不会离开您的浏览器"
+      ],
+      "faq": [
+        {
+          "question": "添加和去除GST/VAT有什么区别？",
+          "answer": "\"添加\"是在不含税金额上计算税费；\"去除\"是从含税总额中提取基础价格和税费。"
+        },
+        {
+          "question": "我应该使用哪个GST/VAT税率？",
+          "answer": "请使用当地税率——各国不同，有时还因商品类别而异，如有疑问请查询当地税务机关。"
+        },
+        {
+          "question": "这也可以用于销售税吗？",
+          "answer": "可以，对于任何基于百分比的销售税，计算方式相同。"
+        },
+        {
+          "question": "计算准确吗？",
+          "answer": "准确，结果经过精确计算，并四舍五入到小数点后两位以显示。"
+        }
+      ]
+    },
+    "loan_emi_calculator": {
+      "title": "贷款月供计算器（EMI）",
+      "description": "根据贷款金额、利率和期限计算您的月供（EMI）、总利息和总还款额。",
+      "loanAmount": "贷款金额",
+      "interestRate": "年利率",
+      "tenureYears": "期限（年）",
+      "monthlyEmi": "月供",
+      "totalInterest": "总利息",
+      "totalRepayment": "总还款额",
+      "reset": "重置",
+      "howTo": [
+        "输入您要借的贷款金额。",
+        "输入年利率。",
+        "输入以年为单位的贷款期限。",
+        "查看您的月供、总利息和总还款额。"
+      ],
+      "features": [
+        "采用标准余额递减月供公式",
+        "不仅显示月供，还显示总利息和总还款额",
+        "适用于个人贷款、汽车贷款或任何固定利率贷款",
+        "即时计算，完全在客户端运行"
+      ],
+      "faq": [
+        {
+          "question": "月供是如何计算的？",
+          "answer": "月供使用标准公式：P × r × (1+r)^n ÷ ((1+r)^n − 1)，其中P为本金，r为月利率，n为月供期数。"
+        },
+        {
+          "question": "这包括手续费或保险吗？",
+          "answer": "不包括，这只计算本金和利息——请单独添加任何手续费或保险费。"
+        },
+        {
+          "question": "如果贷款期间利率变化怎么办？",
+          "answer": "此计算器假设整个期限内利率固定；浮动利率贷款的实际还款额可能随时间变化。"
+        },
+        {
+          "question": "我可以用它计算房贷吗？",
+          "answer": "可以，公式相同——您也可以使用专门的房贷计算器来查看本金/利息明细。"
+        }
+      ]
+    },
+    "mortgage_calculator": {
+      "title": "房贷计算器",
+      "description": "估算您的月供、总利息，以及本金与利息的明细分解。",
+      "mortgageAmount": "房贷金额",
+      "interestRate": "年利率",
+      "loanTerm": "贷款期限（年）",
+      "monthlyPayment": "月供",
+      "totalInterest": "总利息",
+      "totalRepayment": "总还款额",
+      "breakdown": "本金与利息",
+      "principal": "本金",
+      "interest": "利息",
+      "reset": "重置",
+      "howTo": [
+        "输入您计划借的房贷金额。",
+        "输入年利率。",
+        "输入以年为单位的贷款期限。",
+        "查看估算的月供以及本金与利息的明细分解。"
+      ],
+      "features": [
+        "基于固定利率的月供估算",
+        "整个期限的总利息和总还款额",
+        "本金与利息的可视化明细",
+        "完全在客户端运行——任何数据都不会发送到任何地方"
+      ],
+      "faq": [
+        {
+          "question": "这包括房产税或保险吗？",
+          "answer": "不包括，这只估算本金和利息。实际月供通常还包括房产税、房屋保险和PMI。"
+        },
+        {
+          "question": "估算准确吗？",
+          "answer": "这是基于固定利率的近似估算；您贷款机构的实际条款、费用和利率类型可能会产生略有不同的数字。"
+        },
+        {
+          "question": "我应该使用什么贷款期限？",
+          "answer": "常见的房贷期限是15年或30年——使用您正在考虑或已获得的期限。"
+        },
+        {
+          "question": "我可以比较不同的利率或期限吗？",
+          "answer": "可以——只需更改利率或期限并重新计算，即可并排比较不同方案。"
+        }
+      ]
+    },
+    "salary_calculator": {
+      "title": "工资计算器",
+      "description": "即时将月薪转换为年薪、周薪、日薪和时薪。",
+      "monthlySalary": "月薪",
+      "yearly": "年薪",
+      "weekly": "周薪",
+      "daily": "日薪",
+      "hourly": "时薪",
+      "reset": "重置",
+      "howTo": [
+        "输入您的月薪。",
+        "立即查看对应的年薪、周薪、日薪和时薪。",
+        "使用这些数字比较以不同薪资周期报价的工作机会。",
+        "重置以计算不同的薪资。"
+      ],
+      "features": [
+        "将月薪转换为年薪、周薪、日薪和时薪",
+        "使用52周、260个工作日、每天8小时的标准假设",
+        "便于比较不同薪资频率的工作机会",
+        "在浏览器中即时计算"
+      ],
+      "faq": [
+        {
+          "question": "这使用了什么假设？",
+          "answer": "假设每年52周，每年260个工作日（5天×52周），时薪计算基于每天8小时工作制。"
+        },
+        {
+          "question": "这考虑税费吗？",
+          "answer": "不考虑，这些是扣税或扣除前的总额数字。"
+        },
+        {
+          "question": "我可以用它来计算年薪吗？",
+          "answer": "将您的年薪除以12作为月薪数字输入，年薪结果将与您原始的年薪相符。"
+        },
+        {
+          "question": "这对兼职工作准确吗？",
+          "answer": "时薪和日薪数字假设标准全职工作制；兼职人员应手动调整工作天数/小时的假设。"
+        }
+      ]
+    },
+    "gpa_calculator": {
+      "title": "绩点（GPA）计算器",
+      "description": "根据每门课程的字母等级和学分计算您的平均绩点。",
+      "credits": "学分",
+      "remove": "删除",
+      "addCourse": "添加课程",
+      "gpaLabel": "GPA",
+      "reset": "重置",
+      "howTo": [
+        "选择您在每门课程中获得的字母等级。",
+        "输入每门课程的学分。",
+        "点击添加课程以包含更多课程。",
+        "随着您输入成绩，GPA会自动更新。"
+      ],
+      "features": [
+        "标准4.0字母等级制（A到F，含+/-）",
+        "根据需要添加或删除任意数量的课程",
+        "编辑时GPA实时重新计算",
+        "无需注册，完全在浏览器中运行"
+      ],
+      "faq": [
+        {
+          "question": "这使用什么评分制？",
+          "answer": "使用常见的美国4.0制，A = 4.0直到F = 0，包括+/-增量。"
+        },
+        {
+          "question": "GPA是如何计算的？",
+          "answer": "GPA是每门课程的绩点乘以学分之和，除以总学分。"
+        },
+        {
+          "question": "我可以删除误添加的课程吗？",
+          "answer": "可以，使用任意课程行旁边的垃圾桶图标（至少必须保留一门课程）。"
+        },
+        {
+          "question": "这支持其他评分制吗？",
+          "answer": "此工具使用4.0制；对于其他国家的评分系统，请尝试支持多个国家的CGPA计算器。"
+        }
+      ]
+    },
+    "cgpa_calculator": {
+      "title": "CGPA计算器",
+      "description": "计算多个学期的累计GPA，支持德国、美国、孟加拉国、印度、英国、加拿大、澳大利亚和自定义评分制。",
+      "gradingSystem": "评分制",
+      "systems": {
+        "germany": "德国（1.0–5.0）",
+        "usa": "美国（GPA 4.0）",
+        "bangladesh": "孟加拉国（4.0）",
+        "india": "印度（10.0）",
+        "uk": "英国",
+        "canada": "加拿大",
+        "australia": "澳大利亚",
+        "custom": "自定义评分制"
+      },
+      "maxGrade": "最高分",
+      "semester": "学期",
+      "subject": "科目",
+      "credits": "学分",
+      "remove": "删除",
+      "addSubject": "添加科目",
+      "addSemester": "添加学期",
+      "cgpaLabel": "CGPA",
+      "totalCredits": "总学分",
+      "lowerIsBetter": "分数越低越好——德国大学采用反向评分制，1.0为最高分，5.0表示不及格。",
+      "higherIsBetter": "CGPA越高通常表示学业成绩越好。",
+      "reset": "重置计算器",
+      "howTo": [
+        "选择您所在国家的评分制，或自定义评分制。",
+        "在学期内输入每门科目的成绩和学分。",
+        "根据需要添加更多科目或学期。",
+        "您的CGPA和总学分会自动更新。"
+      ],
+      "features": [
+        "支持德国、美国、孟加拉国、印度、英国、加拿大、澳大利亚和自定义评分制",
+        "多个学期，每个学期可包含任意数量的科目",
+        "自动计算学分加权平均值",
+        "所有计算均在浏览器中本地完成"
+      ],
+      "faq": [
+        {
+          "question": "为什么德国评分制中较低的CGPA更好？",
+          "answer": "德国大学采用反向评分制：1.0是可能的最高分，5.0表示不及格，与大多数其他国家的评分制相反。"
+        },
+        {
+          "question": "CGPA是如何计算的？",
+          "answer": "CGPA是所有学期中每门科目的（成绩×学分）之和，除以总学分——即学分加权平均值。"
+        },
+        {
+          "question": "我可以使用未列出的评分制吗？",
+          "answer": "可以——选择\"自定义评分制\"并设置您自己的最高分值。"
+        },
+        {
+          "question": "添加更多学期会改变我的结果吗？",
+          "answer": "会，与单学期GPA不同，CGPA是您添加的所有学期的累计值。"
+        }
+      ]
+    },
+    "time_calculator": {
+      "title": "时间计算器",
+      "description": "计算时间差、加减小时和分钟，或将总小时数转换为天数和小时数。",
+      "modes": {
+        "difference": "时间差",
+        "differenceHint": "查找两个时间之间的时长。",
+        "add": "加/减",
+        "addHint": "加减小时和分钟。",
+        "convert": "转换小时",
+        "convertHint": "将小时转换为天数和小时。"
+      },
+      "startTime": "开始时间",
+      "endTime": "结束时间",
+      "duration": "时长",
+      "time": "时间",
+      "operation": "操作",
+      "add": "加",
+      "subtract": "减",
+      "hours": "小时",
+      "minutes": "分钟",
+      "result": "结果",
+      "totalHours": "总小时数",
+      "convertedTime": "转换后的时间",
+      "d": "天",
+      "h": "小时",
+      "m": "分",
+      "reset": "重置",
+      "howTo": [
+        "选择模式：时间差、加/减，或转换小时。",
+        "输入该模式所需的时间或小时数值。",
+        "查看即时更新的结果。",
+        "随时切换模式——每种模式的输入内容会分别保留。"
+      ],
+      "features": [
+        "一个工具集成三种时间计算",
+        "自动处理跨越午夜的时间",
+        "将较大的小时总数转换为天数和小时",
+        "无需注册，完全在客户端运行"
+      ],
+      "faq": [
+        {
+          "question": "时间差能处理跨夜的情况吗？",
+          "answer": "可以——如果结束时间早于开始时间，将被视为跨越到第二天。"
+        },
+        {
+          "question": "我可以减去导致负值的时间吗？",
+          "answer": "可以，加/减模式在24小时制上循环，因此超过午夜后减去的时间会转到前一天的时间。"
+        },
+        {
+          "question": "转换小时模式是用来做什么的？",
+          "answer": "它将总小时数（如100个工作小时）转换为更易读的天数和小时格式。"
+        },
+        {
+          "question": "这对工资单或工时表有用吗？",
+          "answer": "有用——它常用于计算班次时长或将记录的工时转换为汇总格式。"
+        }
+      ]
+    },
+    "resize_image": {
+      "title": "调整图片大小",
+      "description": "将任何图片调整为精确的像素尺寸，可选择锁定宽高比，并导出为JPG、PNG或WebP格式。",
+      "dropzoneTitle": "将图片拖放到此处或点击浏览",
+      "dropzoneHint": "JPG、PNG或WebP——最大25MB",
+      "invalidFile": "请上传有效的JPG、PNG或WebP图片。",
+      "width": "宽度（像素）",
+      "height": "高度（像素）",
+      "lockAspectRatio": "锁定宽高比",
+      "formatLabel": "输出格式",
+      "qualityLabel": "质量",
+      "resizing": "正在调整大小…",
+      "resizeButton": "调整图片大小",
+      "resizeFailed": "无法调整此图片大小。请尝试其他文件。",
+      "resultInfo": "已调整为{width}×{height}像素——{size}",
+      "howTo": [
+        "拖放或选择要调整大小的图片。",
+        "输入新的宽度或高度——如果锁定已启用，另一维度会自动调整。",
+        "选择输出格式和质量。",
+        "点击调整图片大小，然后下载结果。"
+      ],
+      "features": [
+        "调整为精确的像素尺寸",
+        "可选的宽高比锁定",
+        "导出为JPG、PNG或WebP",
+        "完全在浏览器中处理——不会上传任何内容"
+      ],
+      "faq": [
+        {
+          "question": "调整大小会降低图片质量吗？",
+          "answer": "将图片放大超过原始尺寸可能会使其看起来更模糊，因为不会创建新的细节；缩小通常能很好地保持质量。"
+        },
+        {
+          "question": "宽高比锁定是做什么用的？",
+          "answer": "启用后，更改宽度会自动调整高度（反之亦然），以防止图片看起来变形。"
+        },
+        {
+          "question": "我应该选择哪种格式？",
+          "answer": "在相同质量下，WebP通常能提供最小的文件大小；需要透明度的图片使用PNG，广泛兼容性则使用JPG。"
+        },
+        {
+          "question": "文件大小有限制吗？",
+          "answer": "有，支持最大25MB的文件。"
+        }
+      ]
+    },
+    "convert_to_webp": {
+      "title": "转换为WebP",
+      "description": "将JPG或PNG图片转换为现代的WebP格式，质量可调，以获得更小的文件大小。",
+      "dropzoneTitle": "将JPG或PNG拖放到此处或点击浏览",
+      "dropzoneHint": "JPG或PNG——最大25MB",
+      "invalidFile": "请上传有效的JPG或PNG图片。",
+      "qualityLabel": "质量",
+      "converting": "正在转换…",
+      "convertButton": "转换为WebP",
+      "conversionFailed": "无法转换此图片。请尝试其他文件。",
+      "resultInfo": "{originalSize} → {newSize}",
+      "howTo": [
+        "拖放或选择JPG或PNG图片。",
+        "如有需要，调整质量滑块。",
+        "点击转换为WebP。",
+        "下载转换后的文件。"
+      ],
+      "features": [
+        "将JPG或PNG转换为WebP",
+        "质量可调，平衡大小与保真度",
+        "通常生成比JPG/PNG小得多的文件",
+        "在浏览器中本地运行"
+      ],
+      "faq": [
+        {
+          "question": "为什么要转换为WebP？",
+          "answer": "在相似的视觉质量下，WebP通常能生成比JPG或PNG更小的文件，有助于网页加载更快。"
+        },
+        {
+          "question": "所有浏览器都支持WebP吗？",
+          "answer": "所有现代浏览器都支持WebP；非常旧的浏览器可能不支持，因此如需最大兼容性请保留备用格式。"
+        },
+        {
+          "question": "我应该使用什么质量设置？",
+          "answer": "对于照片来说，80-90%的质量是一个不错的平衡点；如果文件大小比细节更重要，可以进一步降低。"
+        },
+        {
+          "question": "这会保留透明度吗？",
+          "answer": "会——如果您的PNG有透明度，它会在WebP输出中保留。"
+        }
+      ]
+    },
+    "jpg_to_png": {
+      "title": "JPG转PNG工具",
+      "description": "将JPG或JPEG图片无损转换为PNG格式，直接在浏览器中完成。",
+      "dropzoneTitle": "将JPG拖放到此处或点击浏览",
+      "dropzoneHint": "JPG或JPEG——最大25MB",
+      "invalidFile": "请上传JPG/JPEG图片。",
+      "converting": "正在转换…",
+      "convertButton": "转换为PNG",
+      "conversionFailed": "无法转换此图片。请尝试其他文件。",
+      "howTo": [
+        "拖放或选择JPG图片。",
+        "点击转换为PNG。",
+        "下载转换后的PNG文件。"
+      ],
+      "features": [
+        "JPG到PNG的无损转换",
+        "转换过程中无质量损失",
+        "简单的一键式工作流程",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "将JPG转换为PNG会提高质量吗？",
+          "answer": "不会——从此以后PNG是无损的，但JPG压缩已经损失的质量无法通过转换恢复。"
+        },
+        {
+          "question": "为什么要转换为PNG？",
+          "answer": "PNG支持透明度和无损压缩，适用于徽标、图形以及您将进一步编辑的图片。"
+        },
+        {
+          "question": "文件大小会增加吗？",
+          "answer": "通常会——由于JPG使用有损压缩，同一图片的PNG文件通常更大。"
+        },
+        {
+          "question": "文件大小有限制吗？",
+          "answer": "有，每张图片最大25MB。"
+        }
+      ]
+    },
+    "background_remover": {
+      "title": "背景去除工具",
+      "description": "使用设备端AI模型自动去除任何照片的背景——无需上传，完全私密。",
+      "dropzoneTitle": "拖放照片以去除其背景",
+      "dropzoneHint": "JPG、PNG或WebP——最大15MB",
+      "removing": "正在去除背景…",
+      "removeButton": "去除背景",
+      "processingFailed": "无法处理此图片。请尝试更小的文件或不同的照片。",
+      "downloadingModel": "正在下载模型…",
+      "processingImage": "正在处理图片…",
+      "original": "原图",
+      "result": "已去除背景",
+      "showResult": "显示结果",
+      "showOriginal": "显示原图",
+      "output": "输出",
+      "howTo": [
+        "拖放或选择照片。",
+        "点击去除背景——首次使用会在设备上下载一个小模型。",
+        "在原图和结果之间切换以进行比较。",
+        "将结果下载为透明PNG。"
+      ],
+      "features": [
+        "AI背景去除完全在您的设备上运行",
+        "任何照片都不会被上传到服务器",
+        "对人物、产品和动物效果良好",
+        "透明PNG输出"
+      ],
+      "faq": [
+        {
+          "question": "我的照片会被上传到哪里吗？",
+          "answer": "不会——AI模型完全在您的浏览器中运行，因此您的照片不会离开您的设备。"
+        },
+        {
+          "question": "为什么首次运行需要更长时间？",
+          "answer": "首次使用会在设备上下载一个小型AI模型，之后浏览器会将其缓存以便下次处理更快。"
+        },
+        {
+          "question": "什么类型的照片效果最好？",
+          "answer": "主体清晰的照片——人物、产品、动物——往往能产生最干净的结果；杂乱或低对比度的背景可能更具挑战性。"
+        },
+        {
+          "question": "输出的格式是什么？",
+          "answer": "结果是背景透明的PNG，可立即用于其他设计。"
+        }
+      ]
+    },
+    "merge_pdf": {
+      "title": "合并PDF",
+      "description": "按您选择的顺序将多个PDF文件合并为一个——合并前可拖动重新排序。",
+      "dropzoneTitle": "添加PDF文件",
+      "dropzoneHint": "点击或拖动——最多20个文件",
+      "someFilesSkipped": "部分文件已被跳过——仅接受PDF文件。",
+      "fileListSummary": "共{count}个文件·{size}·拖动可重新排序",
+      "removeFile": "移除{name}",
+      "mergeFailed": "合并失败，请重试。",
+      "doneMessage": "已下载合并后的PDF！",
+      "mergeButton": "合并{count}个PDF并下载",
+      "needOneMore": "请再添加至少一个PDF以进行合并。",
+      "howTo": [
+        "点击或拖动添加两个或更多PDF文件。",
+        "上下拖动文件以设置合并顺序。",
+        "使用X按钮移除任何不需要的文件。",
+        "点击合并并下载以获取合并后的PDF。"
+      ],
+      "features": [
+        "一次最多可合并20个PDF",
+        "合并前可拖放重新排序",
+        "保留每个源文件的文本、字体和图片质量",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "文件数量有限制吗？",
+          "answer": "一次操作最多可合并20个PDF文件。"
+        },
+        {
+          "question": "我可以更改页面顺序吗？",
+          "answer": "可以——合并前在列表中拖放文件即可重新排序；合并后的PDF页面会按该顺序排列。"
+        },
+        {
+          "question": "合并会影响质量吗？",
+          "answer": "不会，页面是按结构复制而非展平为图片，因此文本、字体和图片质量得以保留。"
+        },
+        {
+          "question": "我的PDF会被上传到哪里吗？",
+          "answer": "不会——合并完全在浏览器中进行；您的文件不会被发送到服务器。"
+        }
+      ]
+    },
+    "split_pdf": {
+      "title": "拆分PDF",
+      "description": "从PDF中提取页面范围，或将每一页拆分为单独的文件，分别下载或作为zip压缩包下载。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "readFailed": "无法读取此PDF——可能已损坏或受密码保护。",
+      "customRange": "自定义范围",
+      "splitEveryPage": "拆分每一页",
+      "pagesToExtract": "要提取的页面",
+      "rangePlaceholder": "例如：1-3, 5, 8-10",
+      "pageCountHint": "此文档共有{count}页。",
+      "disclosure": "提取的页面保留完整的原始质量——文本仍可选中。",
+      "splitFailed": "拆分失败，请检查您的页面范围。",
+      "doneMessage": "已成功下载拆分后的PDF。",
+      "splitButton": "拆分PDF",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要拆分的PDF。",
+        "选择自定义页面范围，或将每一页拆分为单独的文件。",
+        "对于自定义范围，输入类似\"1-3, 5, 8-10\"的页面。",
+        "点击拆分PDF——您将获得单个文件，或在有多个输出时获得zip压缩包。"
+      ],
+      "features": [
+        "提取特定页面范围，或单独拆分每一页",
+        "多个输出会自动打包为zip",
+        "保留完整的原始质量——文本仍可选中",
+        "无需上传——完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "如何输入页面范围？",
+          "answer": "使用逗号分隔页面或范围，例如\"1-3, 5, 8-10\"——这将提取第1至3页、第5页和第8至10页。"
+        },
+        {
+          "question": "如果我选择\"拆分每一页\"会怎样？",
+          "answer": "每一页都会变成独立的PDF文件，由于是多个文件，它们会被打包成一个zip压缩包下载。"
+        },
+        {
+          "question": "拆分会降低质量吗？",
+          "answer": "不会——页面是结构化复制的，而非重新渲染为图片，因此文本和图片质量得以完全保留。"
+        },
+        {
+          "question": "我的PDF会被上传到服务器吗？",
+          "answer": "不会，所有处理都在浏览器中本地完成。"
+        }
+      ]
+    },
+    "compress_pdf": {
+      "title": "压缩PDF",
+      "description": "通过以选定的质量级别重新渲染页面来缩小PDF的文件大小——非常适合只需查看或分享的PDF。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "levelLabel": "压缩级别",
+      "levels": {
+        "low": "低（最佳质量）",
+        "medium": "中（平衡）",
+        "high": "高（最小文件）"
+      },
+      "disclosure": "压缩会将每一页重新渲染为图片，因此文件大小会大幅减小，但输出中的文本将无法选中。最适合只需查看或分享的PDF。",
+      "renderingPage": "正在渲染第{page}页，共{total}页…",
+      "compressionFailed": "压缩此PDF时出现问题，请尝试其他文件。",
+      "doneSmaller": "已下载压缩后的PDF——{size}（缩小了{percent}%）",
+      "doneNotSmaller": "已下载压缩后的PDF——{size}（已经过高度优化——请尝试更高的压缩级别）",
+      "compressButton": "压缩PDF",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要压缩的PDF。",
+        "选择压缩级别——低、中或高。",
+        "点击压缩PDF以下载更小的文件。",
+        "查看报告的大小缩减情况；如需更小可尝试更高的级别。"
+      ],
+      "features": [
+        "三种压缩级别，平衡大小与质量",
+        "通常能显著缩小大型PDF",
+        "明确说明输出文本将无法选中",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "为什么压缩后的PDF文本无法选中？",
+          "answer": "压缩通过将每一页重新渲染为JPEG图片来缩小大小，这意味着输出没有可选中的文本层——最适合查看或分享，不适合编辑。"
+        },
+        {
+          "question": "我应该选择哪个压缩级别？",
+          "answer": "\"低\"以适度的大小节省保持最佳视觉质量；\"高\"提供最小的文件，但图片会明显模糊——\"中\"是不错的默认选择。"
+        },
+        {
+          "question": "如果压缩后的文件没有变小怎么办？",
+          "answer": "有些PDF已经高效编码；请尝试更高的压缩级别，或者原文件可能已接近最优化状态。"
+        },
+        {
+          "question": "我的PDF会被上传到哪里吗？",
+          "answer": "不会，压缩完全在浏览器中进行。"
+        }
+      ]
+    },
+    "rotate_pdf": {
+      "title": "旋转PDF",
+      "description": "将PDF的每一页旋转90°、180°或270°——几秒钟内修正歪斜或颠倒的扫描件。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "rotateAllPages": "旋转所有页面",
+      "angles": {
+        "90": "顺时针90°",
+        "180": "180°",
+        "270": "逆时针90°"
+      },
+      "rotationFailed": "无法旋转此PDF——可能已损坏或受密码保护。",
+      "doneMessage": "已成功下载旋转后的PDF。",
+      "rotateButton": "旋转PDF",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要旋转的PDF。",
+        "选择旋转角度：90°、180°或270°。",
+        "点击旋转PDF以下载修正后的文件。",
+        "文档的所有页面都会以相同方式旋转。"
+      ],
+      "features": [
+        "将所有页面旋转90°、180°或270°",
+        "修正歪斜或颠倒的扫描文档",
+        "保留原始文本和图片质量",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "我可以只旋转部分页面吗？",
+          "answer": "此工具会将文档的每一页旋转相同的角度；如需针对特定页面旋转，请先拆分PDF，然后旋转相关文件。"
+        },
+        {
+          "question": "旋转会影响质量吗？",
+          "answer": "不会——旋转只更改页面方向的元数据，因此文本和图片质量完全保留。"
+        },
+        {
+          "question": "如果我的扫描件是颠倒的怎么办？",
+          "answer": "使用180°选项将其翻转为正确方向。"
+        },
+        {
+          "question": "我的文件会被上传到哪里吗？",
+          "answer": "不会，旋转完全在浏览器中进行。"
+        }
+      ]
+    },
+    "delete_pdf_pages": {
+      "title": "删除PDF页面",
+      "description": "输入要删除的页码或范围，从PDF中移除特定页面。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "readFailed": "无法读取此PDF——可能已损坏或受密码保护。",
+      "pagesToDelete": "要删除的页面",
+      "rangePlaceholder": "例如：1-3, 5, 8-10",
+      "pageCountHint": "此文档共有{count}页。",
+      "deleteFailed": "删除失败，请检查您的页面范围。",
+      "doneMessage": "已成功下载编辑后的PDF。",
+      "deleteButton": "删除页面",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要编辑的PDF。",
+        "输入要移除的页码或范围，例如\"1-3, 5, 8-10\"。",
+        "点击删除页面以下载编辑后的PDF。",
+        "文档中至少必须保留一页。"
+      ],
+      "features": [
+        "一步删除单个页面或多个范围",
+        "保留剩余页面的质量",
+        "简单的逗号分隔范围语法",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "我可以删除所有页面吗？",
+          "answer": "不可以——输出文档中至少必须保留一页。"
+        },
+        {
+          "question": "如何指定要删除的页面？",
+          "answer": "使用逗号分隔页面或范围，例如\"1-3, 5, 8-10\"表示删除第1至3页、第5页和第8至10页。"
+        },
+        {
+          "question": "这会影响剩余页面的质量吗？",
+          "answer": "不会，剩余页面是复制而非重新渲染，因此质量和可选中的文本都得以保留。"
+        },
+        {
+          "question": "我的PDF会被上传到服务器吗？",
+          "answer": "不会，所有操作都在浏览器中本地完成。"
+        }
+      ]
+    },
+    "extract_pdf_pages": {
+      "title": "提取PDF页面",
+      "description": "从PDF中提取特定页面到一个新的、更小的文档中。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "readFailed": "无法读取此PDF——可能已损坏或受密码保护。",
+      "pagesToExtract": "要提取的页面",
+      "rangePlaceholder": "例如：1-3, 5, 8-10",
+      "pageCountHint": "此文档共有{count}页。",
+      "extractFailed": "提取失败，请检查您的页面范围。",
+      "doneMessage": "已成功下载提取后的PDF。",
+      "extractButton": "提取页面",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要从中提取页面的PDF。",
+        "输入要保留的页码或范围，例如\"1-3, 5, 8-10\"。",
+        "点击提取页面以下载仅包含这些页面的新PDF。",
+        "原文件保持不变。"
+      ],
+      "features": [
+        "将特定页面或范围提取到新PDF中",
+        "保留完整质量和可选中的文本",
+        "简单的逗号分隔范围语法",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "这与删除PDF页面有什么区别？",
+          "answer": "此工具只保留您指定的页面（其余全部丢弃）；删除PDF页面则相反——它会删除您指定的页面并保留其余部分。"
+        },
+        {
+          "question": "如何指定要保留的页面？",
+          "answer": "使用逗号分隔页面或范围，例如\"1-3, 5, 8-10\"。"
+        },
+        {
+          "question": "提取会影响质量吗？",
+          "answer": "不会，页面是按结构复制的，因此原始质量和可选中的文本都得以保留。"
+        },
+        {
+          "question": "我的文件会被上传到哪里吗？",
+          "answer": "不会，提取完全在浏览器中进行。"
+        }
+      ]
+    },
+    "images_to_pdf": {
+      "title": "图片转PDF",
+      "description": "将多张JPG或PNG图片合并为一个PDF文档，转换前可拖放重新排序。",
+      "dropzoneTitle": "添加图片",
+      "dropzoneHint": "点击或拖动JPG/PNG——最多40个文件",
+      "someFilesSkipped": "部分文件已被跳过——仅接受最大20MB的JPG/PNG图片。",
+      "fileListSummary": "共{count}张图片·{size}·拖动可重新排序",
+      "removeFile": "移除{name}",
+      "convertFailed": "无法创建PDF——请尝试移除不寻常或损坏的图片。",
+      "doneMessage": "已成功下载PDF！",
+      "convertButton": "将{count}张图片转换为PDF",
+      "howTo": [
+        "点击或拖动添加两张或更多JPG或PNG图片。",
+        "上下拖动图片以设置页面顺序。",
+        "使用X按钮移除任何不需要的图片。",
+        "点击转换为PDF以下载合并后的文档。"
+      ],
+      "features": [
+        "最多可将40张图片合并为一个PDF",
+        "转换前可拖放重新排序",
+        "每张图片都会成为独立的全尺寸页面",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "支持哪些图片格式？",
+          "answer": "JPG和PNG图片，每张最大20MB，总共最多40张图片。"
+        },
+        {
+          "question": "我可以更改页面顺序吗？",
+          "answer": "可以——转换前在列表中拖放图片即可重新排序；PDF页面会按该顺序排列。"
+        },
+        {
+          "question": "每个PDF页面的大小是多少？",
+          "answer": "每个页面都与其源图片的像素尺寸相匹配。"
+        },
+        {
+          "question": "我的图片会被上传到哪里吗？",
+          "answer": "不会，PDF完全在浏览器中构建。"
+        }
+      ]
+    },
+    "pdf_page_numbers": {
+      "title": "为PDF添加页码",
+      "description": "为PDF的每一页添加页码，可控制位置、起始编号和字体大小。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "positionLabel": "位置",
+      "positions": {
+        "top_left": "左上",
+        "top_center": "上中",
+        "top_right": "右上",
+        "bottom_left": "左下",
+        "bottom_center": "下中",
+        "bottom_right": "右下"
+      },
+      "startNumber": "起始编号",
+      "fontSize": "字体大小",
+      "skipFirstPage": "跳过首页（例如用于封面）",
+      "addFailed": "无法添加页码——文件可能已损坏或受密码保护。",
+      "doneMessage": "已成功下载添加页码的PDF。",
+      "addButton": "添加页码",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要添加页码的PDF。",
+        "选择页码在页面上的位置。",
+        "设置起始编号和字体大小，并可选择跳过首页。",
+        "点击添加页码以下载结果。"
+      ],
+      "features": [
+        "六种位置选项——任意角落或居中，顶部或底部",
+        "自定义起始编号和字体大小",
+        "可选择跳过封面",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "我可以跳过封面的编号吗？",
+          "answer": "可以——启用\"跳过首页\"后，编号将从第二页开始，同时保留您选择的起始编号。"
+        },
+        {
+          "question": "我可以从1以外的数字开始编号吗？",
+          "answer": "可以，设置任意起始编号——适用于延续前一部分的文档。"
+        },
+        {
+          "question": "这会影响页面上现有的内容吗？",
+          "answer": "不会，页码作为新文本添加；不会移除或更改任何现有内容。"
+        },
+        {
+          "question": "我的PDF会被上传到哪里吗？",
+          "answer": "不会，页码完全在浏览器中添加。"
+        }
+      ]
+    },
+    "pdf_to_jpg": {
+      "title": "PDF转JPG",
+      "description": "将PDF的每一页转换为JPG或PNG图片，分辨率可调。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大50MB",
+      "formatLabel": "输出格式",
+      "qualityLabel": "分辨率",
+      "scales": {
+        "1": "标准",
+        "2": "高",
+        "3": "极高"
+      },
+      "renderingPage": "正在渲染第{page}页，共{total}页…",
+      "convertFailed": "无法转换此PDF。请尝试其他文件。",
+      "doneSingle": "已成功下载图片。",
+      "doneZip": "已将{count}张图片下载为zip压缩包。",
+      "convertButton": "转换为图片",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择要转换的PDF。",
+        "选择JPG或PNG，以及分辨率。",
+        "点击转换为图片。",
+        "单页PDF将下载为单张图片；多页PDF将下载为zip压缩包。"
+      ],
+      "features": [
+        "将每一页转换为JPG或PNG",
+        "三种分辨率级别，平衡质量与文件大小",
+        "多页PDF会打包为方便的zip压缩包",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "我应该选择哪种分辨率？",
+          "answer": "\"标准\"适合快速查看；如需放大或打印图片，请选择\"高\"或\"极高\"。"
+        },
+        {
+          "question": "我应该选择JPG还是PNG？",
+          "answer": "JPG生成的文件更小，适合大多数文档；PNG是无损的，如果页面有细小文字或线条图形需要精确保留，PNG更合适。"
+        },
+        {
+          "question": "为什么我得到的是zip文件？",
+          "answer": "当您的PDF有多页时，每一页都会变成单独的图片，因此它们会打包为一个zip文件以便单次下载。"
+        },
+        {
+          "question": "我的PDF会被上传到哪里吗？",
+          "answer": "不会，转换完全在浏览器中进行。"
+        }
+      ]
+    },
+    "pdf_to_word": {
+      "title": "PDF转Word",
+      "description": "将基于文本的PDF转换为可编辑的Word文档（.docx），保留标题、段落和列表。",
+      "disclosure": "最适合基于文本的PDF——标题、段落和列表会转换为可编辑的Word文档。扫描页面、图片和复杂表格不会被提取。",
+      "dropzoneTitle": "将PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大20MB",
+      "convertFailed": "无法转换此PDF，请尝试其他文件。",
+      "doneMessage": "已成功下载Word文档。",
+      "convertButton": "转换为Word",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择基于文本的PDF。",
+        "点击转换为Word。",
+        "下载生成的.docx文件。",
+        "在Word或任何兼容的编辑器中打开以继续编辑。"
+      ],
+      "features": [
+        "自动检测标题、段落和列表",
+        "生成完全可编辑、可选中的Word文档",
+        "完全在客户端运行——无需上传",
+        "最适合报告和信函等文本较多的文档"
+      ],
+      "faq": [
+        {
+          "question": "这适用于扫描的PDF吗？",
+          "answer": "不适用——此工具提取现有的文本层；对于扫描或纯图片的PDF，请先使用PDF OCR工具。"
+        },
+        {
+          "question": "表格和图片会被保留吗？",
+          "answer": "复杂表格和图片通常不会被提取；该工具专注于标题、段落和列表，以实现可靠的文本转换。"
+        },
+        {
+          "question": "它如何判断什么是标题？",
+          "answer": "它会分析整个文档中的相对字体大小——明显大于正文文本的文本会被视为标题。"
+        },
+        {
+          "question": "我的PDF会被上传到服务器吗？",
+          "answer": "不会，所有转换都在浏览器中本地完成。"
+        }
+      ]
+    },
+    "word_to_pdf": {
+      "title": "Word转PDF",
+      "description": "将Word文档（.docx）转换为PDF，保留文本、标题、列表和简单表格。",
+      "disclosure": "最适合文本、标题、列表和简单表格。文本以原生方式生成，因此在输出PDF中保持可选中和可搜索。原始Word文件的复杂布局、精确字体和分栏布局不会逐像素保留。",
+      "dropzoneTitle": "将Word文档拖放到此处",
+      "dropzoneHint": "仅限.docx·最大20MB",
+      "invalidFile": "请上传.docx文件（不支持旧版.doc文件）。",
+      "convertFailed": "无法转换此文档，请尝试其他文件。",
+      "doneMessage": "已成功下载PDF。",
+      "convertButton": "转换为PDF",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择.docx Word文档。",
+        "点击转换为PDF。",
+        "下载生成的PDF文件。",
+        "输出中的文本保持可选中和可搜索。"
+      ],
+      "features": [
+        "输出PDF中的文本可选中、可搜索",
+        "保留标题、段落、列表和简单表格",
+        "支持嵌入的图片",
+        "完全在浏览器中处理"
+      ],
+      "faq": [
+        {
+          "question": "这支持旧版.doc文件吗？",
+          "answer": "不支持，仅支持现代的.docx格式——不支持旧版.doc文件。"
+        },
+        {
+          "question": "复杂的布局和字体会完全一致吗？",
+          "answer": "不会——PDF是使用标准字体原生生成的，而非渲染像素完美的副本，因此精确字体、分栏和复杂布局不会1:1保留。"
+        },
+        {
+          "question": "图片会包含在内吗？",
+          "answer": "会，嵌入的图片会按页面宽度缩放并放置在输出PDF中。"
+        },
+        {
+          "question": "我的文档会被上传到哪里吗？",
+          "answer": "不会，所有转换都在浏览器中本地完成。"
+        }
+      ]
+    },
+    "pdf_ocr": {
+      "title": "PDF OCR文字识别",
+      "description": "使用设备端OCR从扫描或纯图片PDF中提取文本，然后下载为文本文件或Word文档。",
+      "disclosure": "适用于扫描/纯图片PDF。首次运行会下载语言模型（几MB），之后每页需要几秒钟——较大的PDF需要更长时间。",
+      "dropzoneTitle": "将扫描的PDF拖放到此处",
+      "dropzoneHint": "仅限PDF·最大30MB",
+      "loadingEngine": "正在加载OCR引擎…",
+      "renderingPage": "正在渲染第{page}页，共{total}页…",
+      "readingText": "正在读取文本…{percent}%",
+      "ocrFailed": "OCR失败，请尝试更小的文件，或扫描页面更清晰的PDF。",
+      "runOcrButton": "运行OCR",
+      "downloadTxt": "下载.txt",
+      "downloadDocx": "下载.docx",
+      "newFile": "新文件",
+      "page": "第",
+      "howTo": [
+        "拖放或选择扫描的PDF。",
+        "点击运行OCR——首次运行会下载一个小型语言模型。",
+        "处理完成后查看提取的文本。",
+        "下载为纯文本文件或可编辑的Word文档。"
+      ],
+      "features": [
+        "设备端OCR——无需上传服务器",
+        "适用于扫描页面和纯图片PDF",
+        "可导出为.txt或.docx",
+        "下载前可按页预览文本"
+      ],
+      "faq": [
+        {
+          "question": "为什么首次运行需要更长时间？",
+          "answer": "首次使用会下载一个小型OCR语言模型，之后浏览器会将其缓存以便未来运行更快。"
+        },
+        {
+          "question": "文本提取的准确度如何？",
+          "answer": "准确度很大程度上取决于扫描质量——使用标准字体的清晰、高分辨率扫描效果最好；模糊或低对比度的扫描可能出现更多错误。"
+        },
+        {
+          "question": "支持哪些语言？",
+          "answer": "此工具目前使用英语OCR模型。"
+        },
+        {
+          "question": "我扫描的PDF会被上传到哪里吗？",
+          "answer": "不会——OCR使用浏览器内引擎完全在您的设备上运行；不会向服务器发送任何内容。"
+        }
+      ]
+    },
+    "invoice_generator": {
+      "title": "发票生成器",
+      "description": "创建包含公司和客户详情、项目、税费和折扣的专业发票——导出为PDF。",
+      "fromLabel": "发件方",
+      "billToLabel": "收件方",
+      "companyName": "公司名称",
+      "companyNamePlaceholder": "您的公司",
+      "clientName": "客户名称",
+      "clientNamePlaceholder": "客户公司",
+      "address": "地址",
+      "email": "电子邮箱",
+      "invoiceNumber": "发票编号",
+      "issueDate": "开具日期",
+      "dueDate": "到期日期",
+      "itemsLabel": "项目",
+      "itemNamePlaceholder": "项目或服务描述",
+      "qty": "数量",
+      "unitPrice": "单价",
+      "removeItem": "移除项目",
+      "addItem": "添加项目",
+      "taxPercent": "税费（%）",
+      "discountPercent": "折扣（%）",
+      "shipping": "运费",
+      "notes": "备注",
+      "notesPlaceholder": "付款条款、感谢语等",
+      "subtotal": "小计",
+      "discount": "折扣",
+      "tax": "税费",
+      "total": "总计",
+      "downloadButton": "下载PDF",
+      "reset": "重新开始",
+      "howTo": [
+        "填写您的公司信息和客户信息。",
+        "添加项目及其数量和单价。",
+        "如适用，设置税费、折扣和运费。",
+        "点击下载PDF以获取完成的发票。"
+      ],
+      "features": [
+        "自动计算小计、税费、折扣和总计",
+        "根据需要添加任意数量的项目",
+        "简洁专业的PDF布局",
+        "无需注册——完全在浏览器中生成"
+      ],
+      "faq": [
+        {
+          "question": "我可以自定义货币符号吗？",
+          "answer": "发票默认使用$符号；如果目前需要不同的货币表示方式，您可以手动调整总额。"
+        },
+        {
+          "question": "我的发票数据会被保存在某处吗？",
+          "answer": "不会——一切都在浏览器中本地生成，不会上传或存储任何内容。"
+        },
+        {
+          "question": "我可以添加公司徽标吗？",
+          "answer": "目前不支持上传徽标；发票专注于简洁的文本详情。"
+        },
+        {
+          "question": "总计是如何计算的？",
+          "answer": "总计 = （项目总和 − 折扣）+ 税费 + 运费，其中折扣和税费都是应用于小计的百分比。"
+        }
+      ]
+    },
+    "word_formatter": {
+      "title": "Word文档格式化工具",
+      "description": "使用新字体、标题大小、间距、对齐方式、页边距以及可选的页眉/页脚重新格式化Word文档。",
+      "dropzoneTitle": "将Word文档拖放到此处",
+      "dropzoneHint": "仅限.docx",
+      "invalidFile": "请上传.docx文件（不支持旧版.doc文件）。",
+      "readFailed": "无法读取此文档——可能已损坏或为空。",
+      "formatFailed": "格式化失败，请尝试其他文件。",
+      "doneMessage": "已成功下载格式化后的文档。",
+      "fontFamily": "字体系列",
+      "bodySize": "正文大小",
+      "alignment": "文本对齐",
+      "alignments": {
+        "left": "左对齐",
+        "center": "居中",
+        "right": "右对齐",
+        "justify": "两端对齐"
+      },
+      "heading1Size": "标题1大小",
+      "heading2Size": "标题2大小",
+      "heading3Size": "标题3大小",
+      "lineSpacing": "行距",
+      "headerText": "页眉文本",
+      "footerText": "页脚文本",
+      "optional": "可选",
+      "boldHeadings": "标题加粗",
+      "showPageNumbers": "显示页码",
+      "formatButton": "应用格式并下载",
+      "newFile": "新文件",
+      "howTo": [
+        "拖放或选择.docx Word文档。",
+        "选择字体、文本大小、对齐方式和间距。",
+        "可选择添加页眉、页脚和页码。",
+        "点击应用格式并下载以获取重新格式化的文档。"
+      ],
+      "features": [
+        "更改整个文档的字体、标题大小和行距",
+        "设置文本对齐方式：左对齐、居中、右对齐或两端对齐",
+        "添加可选的页眉、页脚和页码",
+        "保留标题、段落、列表和表格"
+      ],
+      "faq": [
+        {
+          "question": "我的原始格式会丢失吗？",
+          "answer": "会——此工具会根据您选择的设置在整个文档中重新应用一致的格式，替换原始样式。"
+        },
+        {
+          "question": "图片会被保留吗？",
+          "answer": "此工具专注于文本结构和排版；原始文档中的嵌入图片不会转移到重新格式化的输出中。"
+        },
+        {
+          "question": "我可以使用列表中没有的自定义字体吗？",
+          "answer": "下拉菜单涵盖了常见字体；如果您需要特定字体，它必须安装在打开生成文档的设备上才能正确显示。"
+        },
+        {
+          "question": "我的文档会被上传到哪里吗？",
+          "answer": "不会，所有格式化都在浏览器中本地完成。"
+        }
+      ]
+    },
+    "categoryPage": {
+      "titleTemplate": "{category}工具",
+      "descriptionTemplate": "免费的浏览器端{category}工具 —— 快速、私密、无需注册。",
+      "emptyState": "更多{category}工具即将上线。",
+      "otherCategories": "浏览其他分类"
+    }
+  },
+  "blog": {
+    "index": {
+      "title": "博客",
+      "description": "来自 MugoX 团队的指南、产品更新和深度解析。",
+      "emptyTitle": "暂无文章",
+      "emptyBody": "博客正在建设中 — 请稍后回来查看指南和更新内容。"
+    }
+  },
+  "contact": {
+    "eyebrow": "联系我们",
+    "title": "联系我们",
+    "description": "有问题、反馈，或发现某些功能无法正常使用？我们很想听听您的意见。",
+    "form": {
+      "nameLabel": "姓名",
+      "nameError": "请输入您的姓名。",
+      "emailLabel": "电子邮箱",
+      "emailError": "请输入有效的电子邮箱地址。",
+      "subjectLabel": "主题",
+      "subjectError": "请输入主题。",
+      "messageLabel": "留言",
+      "messageError": "请至少输入 10 个字符。",
+      "submitButton": "发送消息",
+      "successTitle": "消息已发送",
+      "successBody": "感谢您的联系 —— 我们会通过您提供的电子邮箱地址回复您。",
+      "sendAnother": "再发送一条消息",
+      "errorGeneric": "发送消息时出错。请重试，或直接给我们发送电子邮件。"
+    }
+  },
+  "about": {
+    "eyebrow": "关于我们",
+    "title": "关于 MugoX",
+    "intro": "MugoX 是一个集快速浏览器端工具、实用 AI 功能和系统化语言学习于一体的平台 —— 旨在持续成长，同时保持整洁不失焦。",
+    "whyTitle": "为什么会有 MugoX",
+    "whyBody": "大多数在线工具分散在数十个不同的网站上，每个网站都有各自的广告、账户体系和质量标准。MugoX 的存在，就是要把这一切汇聚到一个一致、可信赖的地方：真正好用的工具、尽可能在您自己的浏览器中处理文件以保护隐私的工具，以及与其他实用功能——比如语言学习——共存于同一账户下的工具。",
+    "ecosystemTitle": "MugoX 包含哪些部分",
+    "pillars": {
+      "tools": {
+        "title": "工具",
+        "body": "不断扩充的快速工具库，涵盖图片、PDF、文档、计算以及日常文本处理任务 —— 其中大多数完全在您的浏览器中运行，任何文件都不会上传到服务器。"
+      },
+      "learning": {
+        "title": "学习",
+        "body": "系统化的语言学习正在与工具同步开发，使用同一账户 —— 课程、进度追踪，以及真正能帮助您提升水平的练习。"
+      },
+      "marketplace": {
+        "title": "市场",
+        "body": "计划推出一个实用数字与实体产品市场，让您在使用现有工具的同时，也能发现值得使用的产品。"
+      },
+      "premium": {
+        "title": "高级版",
+        "body": "可选的高级版会随着平台的发展解锁更高的使用额度和更多功能，而不会改变免费提供的内容。"
+      }
+    },
+    "visionTitle": "未来方向",
+    "visionBody": "MugoX 的设计初衷就是为了成长 —— 支撑今天这些工具的同一套账户体系、设计系统和基础设施，未来将支持数百个新工具，以及学习和市场功能，而无需在这个过程中推倒重来。相比承诺超出今天实际可用范围的东西，我们更愿意脚踏实地、诚实地成长。"
+  },
+  "disclaimer": {
+    "eyebrow": "免责声明",
+    "title": "免责声明",
+    "lastUpdated": "最近更新：2026 年 8 月",
+    "intro": "MugoX 提供多种工具、计算器和 AI 驱动的功能。本页说明这些内容的局限性，以便您能够恰当地使用它们。请将本免责声明与我们的服务条款一并阅读。",
+    "categories": {
+      "financial": {
+        "title": "财务计算器",
+        "body": "贷款月供（EMI）、房贷、薪资、GST/VAT、折扣和百分比等计算器仅提供一般信息用途的估算。它们不构成财务、税务或投资建议。在做出财务决策之前，请务必向合格的财务专业人士或您的贷款机构核实相关数字。"
+      },
+      "health": {
+        "title": "健康相关工具",
+        "body": "BMI 计算器及类似工具仅提供一般性估算，不构成医疗建议。它们未考虑肌肉量、骨密度或病史等个体因素。如需针对您个人的具体建议，请咨询医疗专业人士。"
+      },
+      "ai": {
+        "title": "AI 生成结果",
+        "body": "背景移除和 PDF OCR 等工具使用 AI 模型处理您的文件。结果的准确性可能因输入内容而异，在您依赖这些结果之前应先进行核对，尤其是从不清晰的扫描件中提取 OCR 文本时。"
+      },
+      "educational": {
+        "title": "教育类计算器",
+        "body": "GPA 和 CGPA 计算器是基于常见评分标准的通用工具。由于不同院校的计算方法可能有所不同，请务必向您的学校或大学核实官方 GPA/CGPA。"
+      },
+      "general": {
+        "title": "一般说明",
+        "body": "MugoX 上的所有工具均出于一般信息和效率提升目的提供，并不能替代任何领域的专业建议。完整的担保免责声明请参见我们的服务条款。"
+      }
+    }
+  }
+}

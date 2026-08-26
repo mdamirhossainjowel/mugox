@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   MugoX Design Token System
+   Every theme sets the SAME variable names to different values. Components
+   never hardcode a color — they consume --color-* tokens only, so adding an
+   8th theme means adding one block below, nothing else.
+   ========================================================================== */
+
+@theme inline {
+  --font-display: var(--mugox-font-display);
+  --font-body: var(--mugox-font-body);
+  --font-mono: var(--mugox-font-mono);
+
+  --color-canvas: var(--mugox-canvas);
+  --color-surface: var(--mugox-surface);
+  --color-surface-raised: var(--mugox-surface-raised);
+  --color-border: var(--mugox-border);
+  --color-border-strong: var(--mugox-border-strong);
+  --color-ink: var(--mugox-ink);
+  --color-ink-muted: var(--mugox-ink-muted);
+  --color-ink-faint: var(--mugox-ink-faint);
+
+  --color-accent: var(--mugox-accent);
+  --color-accent-ink: var(--mugox-accent-ink);
+  --color-accent-2: var(--mugox-accent-2);
+  --color-premium: var(--mugox-premium);
+  --color-danger: var(--mugox-danger);
+  --color-success: var(--mugox-success);
+
+  --shadow-color: var(--mugox-shadow-color);
+
+  --radius-sm: 0.5rem;
+  --radius-md: 0.75rem;
+  --radius-lg: 1rem;
+  --radius-xl: 1.5rem;
+
+  --animate-drift: drift 24s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+  --animate-shimmer: shimmer 2.2s linear infinite;
+}
+
+/* -------------------------------------------------------------------------
+   Base theme: dark (default — MugoX ships dark-first, per the brief's own
+   Linear / Vercel / Raycast reference points)
+   ------------------------------------------------------------------------- */
+:root,
+[data-theme="dark"] {
+  --mugox-canvas: #09090d;
+  --mugox-surface: #121218;
+  --mugox-surface-raised: #191922;
+  --mugox-border: rgba(255, 255, 255, 0.08);
+  --mugox-border-strong: rgba(255, 255, 255, 0.16);
+  --mugox-ink: #f0f0f5;
+  --mugox-ink-muted: #a3a3b2;
+  --mugox-ink-faint: #6c6c7a;
+
+  --mugox-accent: #7c5cff;
+  --mugox-accent-ink: #ffffff;
+  --mugox-accent-2: #22d3ee;
+  --mugox-premium: #f5a623;
+  --mugox-danger: #ff5c7a;
+  --mugox-success: #34d399;
+  --mugox-shadow-color: 250 60% 3%;
+}
+
+/* Light */
+[data-theme="light"] {
+  --mugox-canvas: #fafafc;
+  --mugox-surface: #ffffff;
+  --mugox-surface-raised: #ffffff;
+  --mugox-border: rgba(20, 20, 26, 0.09);
+  --mugox-border-strong: rgba(20, 20, 26, 0.16);
+  --mugox-ink: #14141a;
+  --mugox-ink-muted: #5b5b68;
+  --mugox-ink-faint: #93939f;
+
+  --mugox-accent: #6d3ef1;
+  --mugox-accent-ink: #ffffff;
+  --mugox-accent-2: #0891a8;
+  --mugox-premium: #b4780f;
+  --mugox-danger: #d9365a;
+  --mugox-success: #0f9d68;
+  --mugox-shadow-color: 250 30% 60%;
+}
+
+/* Premium — dark, amber/violet forward, richer gradients for paying tiers */
+[data-theme="premium"] {
+  --mugox-canvas: #0c0910;
+  --mugox-surface: #17111f;
+  --mugox-surface-raised: #201829;
+  --mugox-border: rgba(245, 166, 35, 0.14);
+  --mugox-border-strong: rgba(245, 166, 35, 0.28);
+  --mugox-ink: #f6f0ff;
+  --mugox-ink-muted: #b3a3c4;
+  --mugox-ink-faint: #7a6c8a;
+
+  --mugox-accent: #f5a623;
+  --mugox-accent-ink: #1a1206;
+  --mugox-accent-2: #9d6bff;
+  --mugox-premium: #f5a623;
+  --mugox-danger: #ff5c7a;
+  --mugox-success: #34d399;
+  --mugox-shadow-color: 35 70% 4%;
+}
+
+/* Glass — light, high translucency; leans on backdrop-blur everywhere */
+[data-theme="glass"] {
+  --mugox-canvas: #eef0f6;
+  --mugox-surface: rgba(255, 255, 255, 0.55);
+  --mugox-surface-raised: rgba(255, 255, 255, 0.75);
+  --mugox-border: rgba(255, 255, 255, 0.6);
+  --mugox-border-strong: rgba(255, 255, 255, 0.85);
+  --mugox-ink: #1a1a24;
+  --mugox-ink-muted: #565668;
+  --mugox-ink-faint: #8b8b9c;
+
+  --mugox-accent: #5b6cff;
+  --mugox-accent-ink: #ffffff;
+  --mugox-accent-2: #17c3e6;
+  --mugox-premium: #c68a1f;
+  --mugox-danger: #e0466a;
+  --mugox-success: #14b17e;
+  --mugox-shadow-color: 220 40% 70%;
+}
+
+/* Ocean — deep teal/blue dark theme */
+[data-theme="ocean"] {
+  --mugox-canvas: #061218;
+  --mugox-surface: #0b1e28;
+  --mugox-surface-raised: #102934;
+  --mugox-border: rgba(94, 234, 212, 0.12);
+  --mugox-border-strong: rgba(94, 234, 212, 0.24);
+  --mugox-ink: #e9f8f6;
+  --mugox-ink-muted: #8fb3ae;
+  --mugox-ink-faint: #5c7c78;
+
+  --mugox-accent: #22b8cf;
+  --mugox-accent-ink: #04191d;
+  --mugox-accent-2: #5eead4;
+  --mugox-premium: #f5c563;
+  --mugox-danger: #ff6b7a;
+  --mugox-success: #34d399;
+  --mugox-shadow-color: 190 80% 3%;
+}
+
+/* Cyber — near-black, neon magenta/green, high contrast */
+[data-theme="cyber"] {
+  --mugox-canvas: #060608;
+  --mugox-surface: #0e0e13;
+  --mugox-surface-raised: #16161e;
+  --mugox-border: rgba(255, 45, 149, 0.18);
+  --mugox-border-strong: rgba(255, 45, 149, 0.35);
+  --mugox-ink: #f2f2fa;
+  --mugox-ink-muted: #9797ab;
+  --mugox-ink-faint: #5f5f70;
+
+  --mugox-accent: #ff2d95;
+  --mugox-accent-ink: #ffffff;
+  --mugox-accent-2: #39ff88;
+  --mugox-premium: #ffd23f;
+  --mugox-danger: #ff2d55;
+  --mugox-success: #39ff88;
+  --mugox-shadow-color: 320 90% 3%;
+}
+
+/* Font stack — curated system stack today; swap to next/font/local later
+   without touching a single component (they consume font-display / font-body). */
+:root {
+  --mugox-font-display: ui-sans-serif, "Inter Display", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mugox-font-body: ui-sans-serif, "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --mugox-font-mono: ui-monospace, "SF Mono", "Cascadia Code", Menlo, Consolas, monospace;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    color-scheme: dark;
+  }
+  [data-theme="light"],
+  [data-theme="glass"] {
+    color-scheme: light;
+  }
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    font-family: var(--font-body);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+  ::selection {
+    background-color: color-mix(in oklab, var(--color-accent) 35%, transparent);
+    color: var(--color-ink);
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    background-color: color-mix(in oklab, var(--color-surface) 70%, transparent);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+    border: 1px solid var(--color-border);
+  }
+  .text-gradient-accent {
+    background-image: linear-gradient(120deg, var(--color-accent), var(--color-accent-2));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+  }
+  .shadow-ambient {
+    box-shadow: 0 1px 2px hsl(var(--shadow-color) / 0.4), 0 24px 48px -16px hsl(var(--shadow-color) / 0.5);
+  }
+}
+
+@keyframes drift {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(2%, -3%, 0) scale(1.04); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shimmer {
+  from { background-position: -200% 0; }
+  to { background-position: 200% 0; }
+}

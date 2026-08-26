@@ -1,0 +1,1953 @@
+{
+  "nav": {
+    "product": "Sản phẩm",
+    "pricing": "Bảng giá",
+    "docs": "Tài liệu",
+    "about": "Giới thiệu",
+    "contact": "Liên hệ",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "login": "Đăng nhập",
+    "signup": "Bắt đầu",
+    "tools": "Công cụ",
+    "learn": "Học",
+    "marketplace": "Chợ",
+    "blog": "Blog",
+    "dashboard": "Bảng điều khiển",
+    "signOut": "Đăng xuất",
+    "disclaimer": "Tuyên bố miễn trừ trách nhiệm"
+  },
+  "theme": {
+    "light": "Sáng",
+    "dark": "Tối",
+    "premium": "Premium",
+    "glass": "Kính",
+    "ocean": "Đại dương",
+    "cyber": "Cyber",
+    "system": "Hệ thống",
+    "toggleLabel": "Đổi giao diện"
+  },
+  "dashboard": {
+    "overview": "Tổng quan",
+    "profile": "Hồ sơ",
+    "settings": "Cài đặt",
+    "search": "Tìm kiếm trên MugoX",
+    "emptyTitle": "Chưa có gì ở đây",
+    "emptyBody": "Lần sử dụng công cụ đầu tiên của bạn sẽ xuất hiện ở đây."
+  },
+  "admin": {
+    "users": "Người dùng",
+    "activity": "Hoạt động",
+    "languages": "Ngôn ngữ",
+    "backToDashboard": "Quay lại bảng điều khiển"
+  },
+  "home": {
+    "eyebrow": "Nền tảng MugoX",
+    "heroTitleLine1": "Mọi thứ bạn cần.",
+    "heroTitleLine2": "Trên một nền tảng duy nhất.",
+    "heroBody": "MugoX kết hợp các công cụ trực tuyến nhanh chóng, tiện ích AI hữu ích, học ngôn ngữ, một chợ sản phẩm đang phát triển và các dịch vụ số trong tương lai, tất cả trong một nơi.",
+    "ctaPrimary": "Khám phá công cụ",
+    "ctaSecondary": "Bắt đầu học",
+    "statToolsLabel": "Công cụ miễn phí",
+    "statToolsValue": "5.000+",
+    "statSpeedLabel": "Chạy trên trình duyệt của bạn",
+    "statSpeedValue": "0ms độ trễ máy chủ",
+    "statUptimeLabel": "Được xây dựng để",
+    "statUptimeValue": "Mở rộng ngay từ ngày đầu",
+    "featuresEyebrow": "Nền tảng cốt lõi",
+    "featuresTitle": "Được xây dựng như hạ tầng, không phải trang đích",
+    "footerCta": "Khám phá MugoX và tìm hiểu công cụ, học tập và nhiều hơn nữa — tất cả trong một nơi.",
+    "statCategoriesLabel": "Danh mục công cụ",
+    "statLanguagesLabel": "Ngôn ngữ hỗ trợ",
+    "finalCtaTitle": "Bộ công cụ số hằng ngày của bạn vẫn đang ngày càng phát triển.",
+    "finalCtaButton": "Khám phá MugoX",
+    "platform": {
+      "eyebrow": "Hệ sinh thái",
+      "title": "Một tài khoản. Một nền tảng đang phát triển.",
+      "tools": {
+        "title": "Công cụ",
+        "description": "Các công cụ nhanh chạy trên trình duyệt cho công việc hằng ngày."
+      },
+      "ai": {
+        "title": "AI",
+        "description": "Các tiện ích hữu ích được hỗ trợ bởi AI."
+      },
+      "learning": {
+        "title": "Học tập",
+        "description": "Học ngôn ngữ và giáo dục có cấu trúc."
+      },
+      "marketplace": {
+        "title": "Chợ sản phẩm",
+        "description": "Các sản phẩm số và vật lý hữu ích."
+      },
+      "premium": {
+        "title": "Premium",
+        "description": "Tính năng nâng cao và giới hạn sử dụng cao hơn."
+      },
+      "services": {
+        "title": "Dịch vụ",
+        "description": "Các dịch vụ và giải pháp MugoX trong tương lai."
+      },
+      "comingSoon": "Sắp ra mắt"
+    },
+    "categoriesPreview": {
+      "eyebrow": "Công cụ",
+      "title": "Tìm đúng công cụ thật nhanh",
+      "viewAll": "Xem tất cả công cụ"
+    },
+    "featured": {
+      "eyebrow": "Phổ biến",
+      "title": "Công cụ nổi bật"
+    },
+    "learning": {
+      "eyebrow": "Học tập",
+      "title": "Học ngôn ngữ một cách có cấu trúc và theo dõi tiến độ",
+      "body": "Các bài học có cấu trúc, theo dõi tiến độ và luyện tập được thiết kế để giúp bạn tiến bộ thực sự.",
+      "cta": "Bắt đầu học"
+    },
+    "marketplace": {
+      "eyebrow": "Chợ sản phẩm",
+      "title": "Khám phá các sản phẩm hữu ích",
+      "body": "MugoX đang xây dựng một chợ sản phẩm nơi bạn có thể khám phá các sản phẩm số và vật lý hữu ích, bên cạnh những công cụ bạn đã sử dụng.",
+      "cta": "Xem trước chợ sản phẩm",
+      "comingSoonNote": "Các sản phẩm trên chợ sẽ sớm ra mắt."
+    },
+    "premium": {
+      "eyebrow": "Premium",
+      "title": "MugoX Premium",
+      "body": "Tận dụng nhiều hơn từ mọi phần của nền tảng khi nó phát triển.",
+      "bullet1": "Giới hạn sử dụng hằng ngày cao hơn cho mỗi công cụ",
+      "bullet2": "Truy cập sớm vào các công cụ chỉ dành cho premium",
+      "bullet3": "Tính năng nâng cao trên toàn nền tảng",
+      "bullet4": "Truy cập ưu tiên vào nội dung học tập premium trong tương lai",
+      "cta": "Xem các gói premium"
+    },
+    "why": {
+      "eyebrow": "Vì sao chọn MugoX",
+      "title": "Được xây dựng để phát triển, được tạo ra để bền vững",
+      "point1Title": "Một nền tảng",
+      "point1Body": "Công cụ, AI, học tập và nhiều hơn nữa — một tài khoản, một nơi tất cả cùng tồn tại.",
+      "point2Title": "Nhiều công cụ",
+      "point2Body": "Danh mục ngày càng phát triển gồm các công cụ nhanh, tập trung, chạy trên trình duyệt.",
+      "point3Title": "Nhiều ngôn ngữ",
+      "point3Body": "Được xây dựng cho người dùng toàn cầu ngay từ đầu, không phải thêm vào sau.",
+      "point4Title": "Trải nghiệm nhanh",
+      "point4Body": "Hầu hết công cụ chạy trực tiếp trên trình duyệt của bạn — không cần gửi dữ liệu lên máy chủ.",
+      "point5Title": "Hệ sinh thái đang phát triển",
+      "point5Body": "Các công cụ, danh mục và dịch vụ mới liên tục được ra mắt."
+    }
+  },
+  "footer": {
+    "product": "Sản phẩm",
+    "company": "Công ty",
+    "legal": "Pháp lý",
+    "rights": "Đã đăng ký bản quyền."
+  },
+  "auth": {
+    "loginTitle": "Chào mừng trở lại",
+    "loginBody": "Đăng nhập vào tài khoản MugoX của bạn.",
+    "registerTitle": "Tạo tài khoản của bạn",
+    "registerBody": "Bắt đầu miễn phí — nâng cấp bất cứ lúc nào.",
+    "emailLabel": "Email",
+    "passwordLabel": "Mật khẩu",
+    "rememberMe": "Ghi nhớ đăng nhập",
+    "forgotPassword": "Quên mật khẩu?",
+    "continueWithGoogle": "Tiếp tục với Google",
+    "orDivider": "hoặc"
+  },
+  "pages": {
+    "aboutTitle": "Giới thiệu về MugoX",
+    "aboutBody": "MugoX đang được xây dựng làm nền tảng cho một nền tảng công cụ quy mô lớn — trang này sẽ sớm có đầy đủ câu chuyện.",
+    "contactTitle": "Liên hệ với chúng tôi",
+    "contactBody": "Liên hệ với đội ngũ MugoX — trang này là chỗ giữ tạm thời trong giai đoạn xây dựng nền tảng.",
+    "pricingTitle": "Giá cả đơn giản, minh bạch",
+    "pricingBody": "Các gói đang được hoàn thiện. Gói miễn phí và hạ tầng premium đã được tích hợp vào nền tảng.",
+    "docsTitle": "Tài liệu",
+    "docsBody": "Tài liệu dành cho nhà phát triển và sản phẩm sẽ có ở đây khi nền tảng phát triển.",
+    "privacyTitle": "Chính sách quyền riêng tư",
+    "privacyBody": "Chỗ giữ tạm thời — chính sách quyền riêng tư đầy đủ sẽ được công bố trước khi ra mắt.",
+    "termsTitle": "Điều khoản dịch vụ",
+    "termsBody": "Chỗ giữ tạm thời — điều khoản đầy đủ sẽ được công bố trước khi ra mắt.",
+    "learnTitle": "Học một ngôn ngữ",
+    "learnBody": "Dịch vụ học ngôn ngữ của MugoX đang được xây dựng — các bài học ngắn gọn, theo dõi tiến độ thực sự, và gói premium với các khóa học chuyên sâu hơn. Công cụ và quyền truy cập tài khoản đã hoạt động; dịch vụ này là bước tiếp theo.",
+    "marketplaceTitle": "Chợ",
+    "marketplaceBody": "Một chợ sản phẩm kỹ thuật số và lựa chọn liên kết đang được phát triển — công cụ được tuyển chọn, mẫu và sản phẩm đối tác, được tích hợp với cùng hệ thống tài khoản và premium như phần còn lại của MugoX."
+  },
+  "errors": {
+    "notFoundTitle": "Không tìm thấy trang",
+    "notFoundBody": "Trang bạn đang tìm không tồn tại hoặc đã được di chuyển.",
+    "notFoundCta": "Về trang chủ",
+    "serverErrorTitle": "Đã xảy ra sự cố",
+    "serverErrorBody": "Đã xảy ra lỗi không mong muốn từ phía chúng tôi. Hãy thử lại sau một lát.",
+    "serverErrorCta": "Thử lại"
+  },
+  "tools": {
+    "common": {
+      "premium": "Premium",
+      "download": "Tải xuống",
+      "share": "Chia sẻ",
+      "startOver": "Bắt đầu lại",
+      "removeFile": "Xóa tệp",
+      "compressionFailed": "Nén thất bại. Hãy thử tệp hoặc định dạng khác.",
+      "howToUse": "Cách sử dụng",
+      "features": "Tính năng",
+      "faqTitle": "Câu hỏi thường gặp",
+      "relatedTools": "Công cụ liên quan",
+      "breadcrumbTools": "Công cụ",
+      "limitReached": "Bạn đã sử dụng hết {limit} lượt miễn phí hôm nay. Nâng cấp để truy cập không giới hạn.",
+      "limitRemaining": "Còn {remaining} trong số {limit} lượt miễn phí hôm nay.",
+      "upgradeCta": "Nâng cấp",
+      "categories": {
+        "image": "Hình ảnh",
+        "pdf": "PDF",
+        "text": "Văn bản",
+        "developer": "Nhà phát triển",
+        "converter": "Bộ chuyển đổi",
+        "ai": "AI",
+        "other": "Khác",
+        "calculator": "Máy tính",
+        "business": "Kinh doanh"
+      },
+      "copyText": "Sao chép văn bản",
+      "copied": "Đã sao chép!",
+      "clear": "Xóa",
+      "downloadTxt": "Tải xuống .txt",
+      "downloadResult": "Tải kết quả",
+      "copyResult": "Sao chép kết quả",
+      "reset": "Đặt lại",
+      "toolCount": "{count, plural, other {# công cụ}}",
+      "fromTheBlog": "Từ blog"
+    },
+    "index": {
+      "title": "Công cụ trực tuyến miễn phí",
+      "description": "Các công cụ nhanh, tập trung chạy trực tiếp trên trình duyệt của bạn — không cần đăng ký để bắt đầu.",
+      "categoriesTitle": "Duyệt theo danh mục",
+      "allToolsTitle": "Tất cả công cụ"
+    },
+    "image_compressor": {
+      "title": "Công cụ nén ảnh",
+      "description": "Nén ảnh JPG, PNG và WebP trực tiếp trên trình duyệt của bạn — không tải lên, không chờ đợi, không có gì rời khỏi thiết bị của bạn.",
+      "dropzoneTitle": "Thả ảnh vào đây, hoặc nhấp để chọn một ảnh",
+      "dropzoneHint": "JPG, PNG hoặc WebP — tối đa 25MB",
+      "formatLabel": "Định dạng đầu ra",
+      "qualityLabel": "Chất lượng",
+      "compressButton": "Nén ảnh",
+      "resultTitle": "Hoàn tất",
+      "savedPercent": "Nhỏ hơn {percent}%",
+      "originalSize": "Kích thước gốc",
+      "compressedSize": "Kích thước đã nén",
+      "howTo": [
+        "Thả hoặc chọn một ảnh JPG, PNG hoặc WebP.",
+        "Chọn định dạng đầu ra và, đối với JPG/WebP, một mức chất lượng.",
+        "Nhấp vào Nén ảnh — quá trình xử lý diễn ra hoàn toàn trên trình duyệt của bạn.",
+        "Tải xuống kết quả hoặc chia sẻ trực tiếp từ thiết bị của bạn."
+      ],
+      "features": [
+        "Chạy hoàn toàn trên trình duyệt của bạn — ảnh của bạn không bao giờ được tải lên bất kỳ đâu",
+        "Hỗ trợ JPG, PNG và WebP, cả đầu vào và đầu ra",
+        "Chất lượng có thể điều chỉnh cho đầu ra JPG và WebP",
+        "Xem mức giảm kích thước chính xác trước khi tải xuống"
+      ],
+      "faq": [
+        {
+          "question": "Nén có làm giảm chất lượng không?",
+          "answer": "JPG và WebP sử dụng nén có tổn hao chất lượng cao — về mặt hình ảnh không tổn hao ở cài đặt mặc định, với thanh trượt nếu bạn muốn đánh đổi chất lượng lấy tệp nhỏ hơn. Đầu ra PNG luôn không tổn hao."
+        },
+        {
+          "question": "Ảnh của tôi có được tải lên máy chủ không?",
+          "answer": "Không. Việc nén diễn ra hoàn toàn trên trình duyệt của bạn bằng Canvas API — tệp không bao giờ rời khỏi thiết bị của bạn."
+        },
+        {
+          "question": "Định dạng nào tốt nhất để chọn?",
+          "answer": "WebP cho ra tệp nhỏ nhất đối với hầu hết ảnh trong khi vẫn giữ chất lượng tốt. Dùng JPG để có khả năng tương thích rộng nhất, hoặc PNG khi bạn cần độ trong suốt hoặc đầu ra không tổn hao."
+        },
+        {
+          "question": "Có giới hạn số lượng ảnh tôi có thể nén không?",
+          "answer": "Tài khoản miễn phí có giới hạn hàng ngày; MugoX Pro loại bỏ hoàn toàn giới hạn này."
+        }
+      ]
+    },
+    "word_counter": {
+      "title": "Đếm Từ",
+      "description": "Đếm số từ, ký tự, câu và đoạn văn trong văn bản của bạn, cùng với thời gian đọc ước tính — ngay lập tức trong trình duyệt của bạn.",
+      "placeholder": "Dán hoặc nhập văn bản của bạn tại đây…",
+      "words": "Từ",
+      "characters": "Ký tự",
+      "noSpaces": "Không khoảng trắng",
+      "sentences": "Câu",
+      "paragraphs": "Đoạn văn",
+      "readTime": "Thời gian đọc",
+      "min": "phút",
+      "howTo": [
+        "Dán hoặc nhập văn bản vào ô.",
+        "Xem số từ, ký tự, câu và đoạn văn cập nhật trực tiếp.",
+        "Kiểm tra thời gian đọc ước tính dựa trên tốc độ đọc trung bình.",
+        "Sao chép văn bản của bạn hoặc xóa ô để bắt đầu lại."
+      ],
+      "features": [
+        "Đếm trực tiếp khi gõ — không cần nhấn nút",
+        "Đếm từ, ký tự, câu và đoạn văn",
+        "Thời gian đọc ước tính ở tốc độ 200 từ mỗi phút",
+        "Không có gì được tải lên — văn bản của bạn ở lại trong trình duyệt"
+      ],
+      "faq": [
+        {
+          "question": "Thời gian đọc được tính như thế nào?",
+          "answer": "Chúng tôi sử dụng tốc độ đọc trung bình 200 từ mỗi phút, làm tròn lên phút gần nhất."
+        },
+        {
+          "question": "Khoảng trắng có được tính là ký tự không?",
+          "answer": "Số liệu \"Ký tự\" bao gồm khoảng trắng; sử dụng \"Không khoảng trắng\" để đếm mà không có chúng."
+        },
+        {
+          "question": "Có giới hạn văn bản tôi có thể dán không?",
+          "answer": "Không có giới hạn cứng — các tài liệu rất lớn có thể mất thêm chút thời gian để cập nhật."
+        },
+        {
+          "question": "Văn bản của tôi có được gửi đến máy chủ không?",
+          "answer": "Không. Việc đếm diễn ra hoàn toàn trong trình duyệt của bạn; không có gì bạn gõ được tải lên."
+        }
+      ]
+    },
+    "character_counter": {
+      "title": "Đếm Ký Tự",
+      "description": "Đếm ký tự, từ và dòng trong văn bản của bạn khi bạn gõ — miễn phí, tức thì và hoàn toàn trong trình duyệt của bạn.",
+      "placeholder": "Nhập hoặc dán văn bản của bạn tại đây…",
+      "characters": "Ký tự",
+      "noSpaces": "Không khoảng trắng",
+      "words": "Từ",
+      "lines": "Dòng",
+      "howTo": [
+        "Nhập hoặc dán văn bản vào ô.",
+        "Số ký tự, từ và dòng cập nhật khi bạn gõ.",
+        "Sử dụng số đếm \"Không khoảng trắng\" cho giới hạn ký tự bỏ qua khoảng trắng.",
+        "Xóa ô và bắt đầu lại bất cứ lúc nào."
+      ],
+      "features": [
+        "Đếm trực tiếp ký tự, từ và dòng",
+        "Đếm riêng cho ký tự không có khoảng trắng",
+        "Không cần đăng ký hay tải file lên",
+        "Hoạt động hoàn toàn trong trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Điều này có bao gồm dấu câu trong đếm ký tự không?",
+          "answer": "Có — mọi ký tự, bao gồm dấu câu và khoảng trắng, đều được đếm trừ khi bạn xem con số \"Không khoảng trắng\"."
+        },
+        {
+          "question": "Có giới hạn ký tự cho các nền tảng như Twitter/X không?",
+          "answer": "Công cụ này hiển thị tổng số đơn giản; hãy kiểm tra riêng giới hạn hiện tại của nền tảng cụ thể, vì các giới hạn thay đổi theo thời gian."
+        },
+        {
+          "question": "Văn bản của tôi có được lưu ở đâu không?",
+          "answer": "Không — không có gì được tải lên hoặc lưu trữ. Số đếm được tính toán cục bộ trong trình duyệt của bạn."
+        },
+        {
+          "question": "Tôi có thể đếm ký tự bằng ngôn ngữ hoặc chữ viết khác không?",
+          "answer": "Có, bộ đếm này hoạt động với bất kỳ văn bản Unicode nào, bao gồm cả chữ viết không phải Latin."
+        }
+      ]
+    },
+    "case_converter": {
+      "title": "Công Cụ Chuyển Đổi Chữ Hoa/Thường",
+      "description": "Chuyển đổi văn bản giữa CHỮ HOA, chữ thường, Title Case, camelCase, snake_case, kebab-case và nhiều hơn nữa.",
+      "inputLabel": "Văn bản đầu vào",
+      "placeholder": "Nhập hoặc dán văn bản của bạn vào đây…",
+      "resultLabel": "Kết quả",
+      "kinds": {
+        "upper": "CHỮ HOA",
+        "lower": "chữ thường",
+        "title": "Title Case",
+        "sentence": "Kiểu câu",
+        "camel": "camelCase",
+        "snake": "snake_case",
+        "kebab": "kebab-case"
+      },
+      "howTo": [
+        "Nhập hoặc dán văn bản bạn muốn chuyển đổi.",
+        "Nhấp vào bất kỳ kiểu chữ nào — CHỮ HOA, Title Case, camelCase và nhiều hơn nữa.",
+        "Xem lại kết quả đã chuyển đổi bên dưới.",
+        "Sao chép kết quả vào bộ nhớ tạm chỉ bằng một cú nhấp."
+      ],
+      "features": [
+        "Bảy kiểu chữ trong một công cụ",
+        "Chuyển đổi tức thì, không cần tải lại trang",
+        "Hữu ích cho các quy ước lập trình như camelCase và snake_case",
+        "Chạy hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Sự khác biệt giữa camelCase và snake_case là gì?",
+          "answer": "camelCase ghép các từ không có dấu phân cách và viết hoa mỗi từ sau từ đầu tiên (myVariableName); snake_case ghép các từ bằng dấu gạch dưới ở dạng chữ thường (my_variable_name)."
+        },
+        {
+          "question": "Title Case có xử lý đúng các từ nhỏ như \"a\" hay \"the\" không?",
+          "answer": "Công cụ này viết hoa chữ cái đầu của mỗi từ để đơn giản; đối với quy tắc title-case biên tập nghiêm ngặt, bạn có thể cần điều chỉnh các từ nhỏ theo cách thủ công."
+        },
+        {
+          "question": "Tôi có thể chuyển đổi các định danh trong code không?",
+          "answer": "Có — camelCase, snake_case và kebab-case thường được dùng cho quy ước đặt tên biến, hàm và tệp."
+        },
+        {
+          "question": "Văn bản của tôi có được tải lên đâu không?",
+          "answer": "Không, mọi chuyển đổi diễn ra cục bộ trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "remove_duplicate_lines": {
+      "title": "Xóa Dòng Trùng Lặp",
+      "description": "Dán một danh sách hoặc khối văn bản và xóa ngay lập tức các dòng trùng lặp, với các tùy chọn phân biệt chữ hoa/thường và dòng trống.",
+      "placeholder": "táo\nchuối\ntáo\nanh đào\nChuối",
+      "caseSensitive": "Phân biệt chữ hoa/thường",
+      "trimWhitespace": "Cắt khoảng trắng",
+      "removeEmpty": "Xóa dòng trống",
+      "totalLines": "Tổng số dòng",
+      "uniqueLines": "Dòng duy nhất",
+      "removedLines": "Đã xóa",
+      "resultLabel": "Kết quả",
+      "howTo": [
+        "Dán danh sách hoặc khối văn bản của bạn vào ô.",
+        "Bật phân biệt chữ hoa/thường, cắt khoảng trắng hoặc xóa dòng trống theo nhu cầu.",
+        "Xem lại kết quả đã loại bỏ trùng lặp và số dòng đã xóa.",
+        "Sao chép kết quả hoặc tải xuống dưới dạng tệp .txt."
+      ],
+      "features": [
+        "Xóa ngay lập tức các dòng trùng lặp chính xác",
+        "Tùy chọn khớp không phân biệt chữ hoa/thường",
+        "Tùy chọn cắt khoảng trắng đầu/cuối",
+        "Tải xuống danh sách đã làm sạch dưới dạng tệp văn bản"
+      ],
+      "faq": [
+        {
+          "question": "Thứ tự có quan trọng không?",
+          "answer": "Lần xuất hiện đầu tiên của mỗi dòng được giữ lại và các bản trùng lặp sau đó bị xóa, vì vậy thứ tự ban đầu được bảo toàn."
+        },
+        {
+          "question": "\"Phân biệt chữ hoa/thường\" ở đây có nghĩa là gì?",
+          "answer": "Khi bật, \"Apple\" và \"apple\" được coi là các dòng khác nhau; tắt tùy chọn này để coi chúng là trùng lặp."
+        },
+        {
+          "question": "Tôi có thể sử dụng cái này để làm sạch danh sách email không?",
+          "answer": "Có — dán mỗi mục trên một dòng và nó hoạt động tốt để loại bỏ trùng lặp từ các danh sách như email, URL hoặc từ khóa."
+        },
+        {
+          "question": "Dữ liệu của tôi có được gửi đến máy chủ không?",
+          "answer": "Không, mọi thứ diễn ra cục bộ trong trình duyệt của bạn."
+        }
+      ]
+    },
+    "base64_encoder": {
+      "title": "Mã Hóa/Giải Mã Base64",
+      "description": "Mã hóa văn bản sang Base64 hoặc giải mã chuỗi Base64 trở lại văn bản thuần túy — ngay lập tức và hoàn toàn trong trình duyệt của bạn.",
+      "encodeMode": "Mã hóa sang Base64",
+      "decodeMode": "Giải mã từ Base64",
+      "textToEncode": "Văn bản cần mã hóa",
+      "base64ToDecode": "Base64 cần giải mã",
+      "encodePlaceholder": "Nhập văn bản thuần túy…",
+      "decodePlaceholder": "Nhập chuỗi Base64…",
+      "swap": "Đổi chỗ",
+      "resultLabel": "Kết quả",
+      "invalidBase64": "Chuỗi Base64 không hợp lệ.",
+      "encodingFailed": "Mã hóa thất bại.",
+      "howTo": [
+        "Chọn chế độ Mã hóa hoặc Giải mã.",
+        "Dán văn bản hoặc chuỗi Base64 của bạn vào ô.",
+        "Nhấp vào nút hành động để thực hiện chuyển đổi.",
+        "Sao chép kết quả, hoặc sử dụng Đổi chỗ để chuyển đổi ngược lại."
+      ],
+      "features": [
+        "Mã hóa và giải mã trong cùng một công cụ",
+        "Hỗ trợ văn bản Unicode đầy đủ, không chỉ ASCII",
+        "Đổi chỗ chỉ với một cú nhấp giữa mã hóa và giải mã",
+        "Không có gì rời khỏi trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Base64 được sử dụng để làm gì?",
+          "answer": "Base64 mã hóa dữ liệu nhị phân hoặc văn bản thành các ký tự ASCII, thường được sử dụng để nhúng dữ liệu trong URL, JSON hoặc tệp đính kèm email."
+        },
+        {
+          "question": "Tại sao giải mã thất bại?",
+          "answer": "Đầu vào không phải là chuỗi Base64 hợp lệ — kiểm tra các ký tự bị thiếu hoặc khoảng trắng thừa và thử lại."
+        },
+        {
+          "question": "Điều này có hoạt động với biểu tượng cảm xúc hoặc văn bản không phải tiếng Anh không?",
+          "answer": "Có, bộ mã hóa xử lý chính xác văn bản Unicode đầy đủ."
+        },
+        {
+          "question": "Base64 có phải là mã hóa bảo mật không?",
+          "answer": "Không — Base64 chỉ là định dạng mã hóa, không phải mã hóa bảo mật. Bất kỳ ai cũng có thể giải mã nó trở lại văn bản gốc."
+        }
+      ]
+    },
+    "json_formatter": {
+      "title": "Định Dạng JSON",
+      "description": "Định dạng hoặc rút gọn JSON với xác thực tức thì và thông báo lỗi rõ ràng — trực tiếp trong trình duyệt của bạn.",
+      "inputLabel": "JSON đầu vào",
+      "inputPlaceholder": "{\"vi_du\": \"dán JSON của bạn tại đây\"}",
+      "outputLabel": "Đầu ra",
+      "outputPlaceholder": "JSON đã định dạng sẽ xuất hiện tại đây…",
+      "prettify": "Định dạng",
+      "minify": "Rút gọn",
+      "howTo": [
+        "Dán JSON của bạn vào ô đầu vào.",
+        "Nhấp Định dạng để có đầu ra dễ đọc, có thụt lề, hoặc Rút gọn để nén nó lại.",
+        "Kiểm tra thông báo lỗi nếu JSON của bạn không hợp lệ.",
+        "Sao chép kết quả đã định dạng vào clipboard của bạn."
+      ],
+      "features": [
+        "Định dạng với thụt lề 2 khoảng trắng hoặc rút gọn thành một dòng",
+        "Thông báo lỗi rõ ràng, cụ thể cho JSON không hợp lệ",
+        "Xử lý các đối tượng và mảng lồng nhau sâu",
+        "Hoạt động hoàn toàn phía máy khách — dữ liệu của bạn không được tải lên"
+      ],
+      "faq": [
+        {
+          "question": "Tại sao nó nói JSON của tôi không hợp lệ?",
+          "answer": "Nguyên nhân phổ biến là dấu phẩy cuối, dấu ngoặc kép đơn thay vì kép, hoặc thiếu dấu ngoặc — thông báo lỗi cho biết trình phân tích cú pháp đã tìm thấy gì."
+        },
+        {
+          "question": "Sự khác biệt giữa định dạng và rút gọn là gì?",
+          "answer": "Định dạng thêm thụt lề và ngắt dòng để dễ đọc; rút gọn loại bỏ tất cả khoảng trắng không cần thiết để tạo ra đầu ra nhỏ nhất có thể."
+        },
+        {
+          "question": "Có giới hạn kích thước không?",
+          "answer": "Không có giới hạn cứng, mặc dù các tệp JSON rất lớn có thể mất thêm chút thời gian để xử lý."
+        },
+        {
+          "question": "Dữ liệu JSON của tôi có được gửi đến máy chủ không?",
+          "answer": "Không — việc định dạng diễn ra hoàn toàn trong trình duyệt của bạn."
+        }
+      ]
+    },
+    "bmi_calculator": {
+      "title": "Máy Tính BMI",
+      "description": "Tính Chỉ Số Khối Cơ Thể (BMI) của bạn từ chiều cao và cân nặng, theo đơn vị mét hoặc đơn vị Anh.",
+      "metric": "Hệ mét",
+      "imperial": "Hệ Anh",
+      "weightKg": "Cân nặng (kg)",
+      "weightLbs": "Cân nặng (lbs)",
+      "heightCm": "Chiều cao (cm)",
+      "heightIn": "Chiều cao (in)",
+      "calculate": "Tính BMI",
+      "categories": {
+        "underweight": "Thiếu cân",
+        "normal": "Cân nặng bình thường",
+        "overweight": "Thừa cân",
+        "obese": "Béo phì"
+      },
+      "howTo": [
+        "Chọn đơn vị mét hoặc đơn vị Anh.",
+        "Nhập cân nặng và chiều cao của bạn.",
+        "Nhấp vào Tính BMI.",
+        "Xem giá trị BMI và loại cân nặng của bạn."
+      ],
+      "features": [
+        "Hỗ trợ cả đơn vị mét và đơn vị Anh",
+        "Kết quả tức thì với loại cân nặng",
+        "Thang đo trực quan hiển thị vị trí BMI của bạn",
+        "Không có dữ liệu nào rời khỏi trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Phạm vi BMI khỏe mạnh là gì?",
+          "answer": "BMI từ 18.5 đến 24.9 thường được coi là phạm vi cân nặng bình thường, khỏe mạnh đối với hầu hết người lớn."
+        },
+        {
+          "question": "BMI có chính xác cho mọi người không?",
+          "answer": "BMI không tính đến khối lượng cơ, mật độ xương hoặc thành phần cơ thể, vì vậy nó có thể kém chính xác hơn đối với vận động viên, người cao tuổi và các nhóm khác."
+        },
+        {
+          "question": "BMI được tính như thế nào?",
+          "answer": "BMI là cân nặng tính bằng kilogram chia cho bình phương chiều cao tính bằng mét (hoặc cân nặng tính bằng pound nhân 703, chia cho bình phương chiều cao tính bằng inch)."
+        },
+        {
+          "question": "Tôi có nên sử dụng điều này cho các quyết định y tế không?",
+          "answer": "Công cụ này chỉ nhằm mục đích cung cấp thông tin chung — hãy trao đổi với nhà cung cấp dịch vụ chăm sóc sức khỏe để được tư vấn y tế cá nhân hóa."
+        }
+      ]
+    },
+    "age_calculator": {
+      "title": "Máy Tính Tuổi",
+      "description": "Tính tuổi chính xác theo năm, tháng và ngày giữa hai ngày, cùng với tổng số ngày, tuần và tháng.",
+      "dobLabel": "Ngày sinh",
+      "atLabel": "Tuổi tại ngày",
+      "invalidDate": "Vui lòng nhập ngày sinh hợp lệ không muộn hơn ngày mục tiêu.",
+      "calculate": "Tính tuổi",
+      "years": "năm",
+      "months": "tháng",
+      "days": "ngày",
+      "totalDays": "Tổng số ngày",
+      "totalWeeks": "Tổng số tuần",
+      "totalMonths": "Tổng số tháng",
+      "howTo": [
+        "Nhập ngày sinh của bạn.",
+        "Tùy chọn thay đổi ngày \"tuổi tại\" — mặc định là hôm nay.",
+        "Nhấp vào Tính tuổi.",
+        "Xem tuổi chính xác của bạn cùng với tổng số ngày, tuần và tháng đã sống."
+      ],
+      "features": [
+        "Tuổi chính xác theo năm, tháng và ngày",
+        "Tính tuổi tại bất kỳ ngày nào, không chỉ hôm nay",
+        "Cũng hiển thị tổng số ngày, tuần và tháng",
+        "Hoạt động hoàn toàn trong trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tôi có thể tính tuổi tại một ngày trong tương lai hoặc quá khứ không?",
+          "answer": "Có — thay đổi ngày \"tuổi tại\" thành bất kỳ ngày nào; mặc định là ngày hôm nay."
+        },
+        {
+          "question": "Năm nhuận được xử lý như thế nào?",
+          "answer": "Phép tính xem xét các ngày lịch thực tế, vì vậy năm nhuận được xử lý chính xác."
+        },
+        {
+          "question": "Tại sao tổng số ngày và tháng trông khác với con số năm/tháng/ngày?",
+          "answer": "Tổng số ngày/tuần/tháng là tổng đơn giản kể từ khi sinh, trong khi con số năm/tháng/ngày chia cùng khoảng thời gian đó thành các đơn vị lịch."
+        },
+        {
+          "question": "Ngày sinh của tôi có được lưu trữ ở đâu không?",
+          "answer": "Không — phép tính diễn ra cục bộ trong trình duyệt của bạn và không có gì được lưu hoặc tải lên."
+        }
+      ]
+    },
+    "percentage_calculator": {
+      "title": "Máy Tính Phần Trăm",
+      "description": "Ba phép tính phần trăm phổ biến trong một công cụ: phần trăm của một số, một số là bao nhiêu phần trăm của số khác, và phần trăm thay đổi.",
+      "section1Title": "X% của Y là bao nhiêu?",
+      "percentX": "X (%)",
+      "of": "của",
+      "numberY": "Y",
+      "section2Title": "X là bao nhiêu % của Y?",
+      "partX": "X (phần)",
+      "isWhatPercentOf": "là bao nhiêu % của",
+      "totalY": "Y (tổng)",
+      "section3Title": "Phần trăm thay đổi từ A đến B",
+      "fromA": "Từ (A)",
+      "to": "đến",
+      "toB": "Đến (B)",
+      "increase": "Tăng",
+      "decrease": "Giảm",
+      "howTo": [
+        "Chọn phép tính bạn cần — phần trăm của một số, phần trăm phần-trên-tổng, hoặc phần trăm thay đổi.",
+        "Nhập hai số cho phép tính đó.",
+        "Xem kết quả cập nhật ngay lập tức.",
+        "Dùng bao nhiêu trong ba máy tính tùy ý — chúng hoạt động độc lập."
+      ],
+      "features": [
+        "Ba phép tính phần trăm trong một nơi",
+        "Kết quả cập nhật ngay khi bạn nhập",
+        "Tăng và giảm được ghi nhãn rõ ràng cho phần trăm thay đổi",
+        "Không cần đăng ký, hoàn toàn phía trình duyệt"
+      ],
+      "faq": [
+        {
+          "question": "Làm thế nào để tính phần trăm tăng?",
+          "answer": "Dùng phần \"Phần trăm thay đổi từ A đến B\" — nhập giá trị ban đầu là A và giá trị mới là B; kết quả dương là tăng."
+        },
+        {
+          "question": "Điều gì xảy ra nếu giá trị \"của\" là số 0?",
+          "answer": "Các phép tính chia cho 0 sẽ trả về 0 thay vì lỗi, vì phần trăm của/từ số 0 không có ý nghĩa."
+        },
+        {
+          "question": "Tôi có thể dùng số thập phân không?",
+          "answer": "Có, cả ba máy tính đều chấp nhận số thập phân."
+        },
+        {
+          "question": "Điều này có hữu ích để tính giảm giá hoặc tiền tip không?",
+          "answer": "Có — \"X% của Y là bao nhiêu\" phù hợp cho tiền tip, và \"phần trăm thay đổi\" hữu ích cho thay đổi giá hoặc giảm giá."
+        }
+      ]
+    },
+    "discount_calculator": {
+      "title": "Máy Tính Giảm Giá",
+      "description": "Nhập giá gốc và phần trăm giảm giá để xem ngay lập tức bạn tiết kiệm được bao nhiêu và giá cuối cùng.",
+      "originalPrice": "Giá Gốc",
+      "discountPct": "Giảm giá (%)",
+      "youSave": "Bạn Tiết Kiệm",
+      "finalPrice": "Giá Cuối Cùng",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Nhập giá gốc của mặt hàng.",
+        "Nhập phần trăm giảm giá.",
+        "Xem số tiền tiết kiệm và giá cuối cùng ngay lập tức.",
+        "Đặt lại để bắt đầu phép tính mới."
+      ],
+      "features": [
+        "Tính toán tức thì số tiền tiết kiệm và giá cuối cùng",
+        "Hoạt động với bất kỳ số tiền theo bất kỳ đơn vị tiền tệ nào",
+        "Không cần đăng ký",
+        "Tính toán hoàn toàn trong trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Giá cuối cùng được tính như thế nào?",
+          "answer": "Giá cuối cùng bằng giá gốc trừ đi số tiền giảm giá (giá gốc × phần trăm giảm giá ÷ 100)."
+        },
+        {
+          "question": "Tôi có thể tính giảm giá chồng không?",
+          "answer": "Công cụ này xử lý một giảm giá tại một thời điểm; đối với giảm giá chồng, áp dụng kết quả của một phép tính làm đầu vào cho phép tính tiếp theo."
+        },
+        {
+          "question": "Điều này có bao gồm thuế bán hàng không?",
+          "answer": "Không, điều này chỉ tính giảm giá — thêm thuế riêng bằng cách sử dụng máy tính GST/VAT nếu cần."
+        },
+        {
+          "question": "Có giới hạn về giá hoặc số tiền giảm giá không?",
+          "answer": "Không có giới hạn thực tế — nhập bất kỳ giá và phần trăm giảm giá dương nào."
+        }
+      ]
+    },
+    "gst_vat_calculator": {
+      "title": "Máy Tính GST / VAT",
+      "description": "Thêm hoặc bỏ GST/VAT khỏi một khoản tiền và xem giá cơ bản, số tiền thuế, và tổng cộng ngay lập tức.",
+      "addTax": "Thêm GST/VAT",
+      "removeTax": "Bỏ GST/VAT",
+      "amount": "Số tiền",
+      "taxRate": "GST/VAT %",
+      "baseAmount": "Số Tiền Cơ Bản",
+      "taxAmount": "GST / VAT",
+      "total": "Tổng cộng",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Chọn thêm hay bỏ GST/VAT.",
+        "Nhập số tiền và mức thuế.",
+        "Xem số tiền cơ bản, số tiền thuế và tổng cộng.",
+        "Chuyển đổi chế độ bất cứ lúc nào để kiểm tra phép tính ngược lại."
+      ],
+      "features": [
+        "Cả tính năng thêm thuế và bỏ thuế (ngược)",
+        "Hoạt động với bất kỳ tỷ lệ GST hay VAT nào",
+        "Kết quả tức thì, được ghi nhãn rõ ràng",
+        "Không có dữ liệu nào rời khỏi trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Sự khác biệt giữa thêm và bỏ GST/VAT là gì?",
+          "answer": "\"Thêm\" tính thuế trên một số tiền chưa bao gồm thuế; \"Bỏ\" trích xuất giá cơ bản và thuế từ một tổng số đã bao gồm thuế."
+        },
+        {
+          "question": "Tôi nên dùng mức GST/VAT nào?",
+          "answer": "Dùng mức thuế địa phương của bạn — mức này khác nhau theo quốc gia và đôi khi theo danh mục sản phẩm, vì vậy hãy kiểm tra cơ quan thuế địa phương nếu không chắc chắn."
+        },
+        {
+          "question": "Tôi có thể dùng công cụ này cho thuế bán hàng không?",
+          "answer": "Có, cách tính hoạt động giống nhau cho bất kỳ loại thuế bán hàng dựa trên phần trăm nào."
+        },
+        {
+          "question": "Phép tính có chính xác không?",
+          "answer": "Có, kết quả được tính chính xác và làm tròn đến hai chữ số thập phân để hiển thị."
+        }
+      ]
+    },
+    "loan_emi_calculator": {
+      "title": "Máy Tính Trả Góp Khoản Vay (EMI)",
+      "description": "Tính khoản trả góp hàng tháng (EMI), tổng lãi suất và tổng số tiền phải trả dựa trên số tiền vay, lãi suất và thời hạn.",
+      "loanAmount": "Số Tiền Vay",
+      "interestRate": "Lãi Suất Hàng Năm",
+      "tenureYears": "Thời Hạn (Năm)",
+      "monthlyEmi": "EMI Hàng Tháng",
+      "totalInterest": "Tổng Lãi Suất",
+      "totalRepayment": "Tổng Số Tiền Trả",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Nhập số tiền vay bạn đang vay.",
+        "Nhập lãi suất hàng năm.",
+        "Nhập thời hạn vay theo năm.",
+        "Xem khoản trả góp hàng tháng, tổng lãi suất và tổng số tiền phải trả."
+      ],
+      "features": [
+        "Công thức trả góp giảm dần số dư tiêu chuẩn",
+        "Hiển thị tổng lãi suất và tổng số tiền phải trả, không chỉ EMI hàng tháng",
+        "Hoạt động cho vay cá nhân, vay mua xe hoặc bất kỳ khoản vay lãi suất cố định nào",
+        "Tính toán tức thì, hoàn toàn phía máy khách"
+      ],
+      "faq": [
+        {
+          "question": "EMI được tính như thế nào?",
+          "answer": "EMI sử dụng công thức tiêu chuẩn: P × r × (1+r)^n ÷ ((1+r)^n − 1), trong đó P là số tiền gốc, r là lãi suất hàng tháng, và n là số lần trả góp hàng tháng."
+        },
+        {
+          "question": "Điều này có bao gồm phí xử lý hoặc bảo hiểm không?",
+          "answer": "Không, điều này chỉ tính gốc và lãi — thêm bất kỳ phí hoặc phí bảo hiểm riêng."
+        },
+        {
+          "question": "Điều gì xảy ra nếu lãi suất của tôi thay đổi trong thời gian vay?",
+          "answer": "Máy tính này giả định lãi suất cố định trong toàn bộ thời hạn; khoản vay lãi suất thả nổi có thể có khoản thanh toán thực tế khác nhau theo thời gian."
+        },
+        {
+          "question": "Tôi có thể sử dụng điều này cho khoản vay mua nhà không?",
+          "answer": "Có, công thức tương tự áp dụng — bạn cũng có thể sử dụng Máy Tính Vay Mua Nhà chuyên dụng để phân tích gốc/lãi."
+        }
+      ]
+    },
+    "mortgage_calculator": {
+      "title": "Máy Tính Vay Mua Nhà",
+      "description": "Ước tính khoản thanh toán vay mua nhà hàng tháng, tổng lãi suất và phân tích gốc so với lãi.",
+      "mortgageAmount": "Số Tiền Vay Mua Nhà",
+      "interestRate": "Lãi Suất Hàng Năm",
+      "loanTerm": "Thời Hạn Vay (Năm)",
+      "monthlyPayment": "Thanh Toán Hàng Tháng",
+      "totalInterest": "Tổng Lãi Suất",
+      "totalRepayment": "Tổng Số Tiền Trả",
+      "breakdown": "Gốc so với Lãi",
+      "principal": "Gốc",
+      "interest": "Lãi",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Nhập số tiền vay mua nhà bạn dự định vay.",
+        "Nhập lãi suất hàng năm.",
+        "Nhập thời hạn vay theo năm.",
+        "Xem lại khoản thanh toán hàng tháng ước tính và phân tích gốc so với lãi."
+      ],
+      "features": [
+        "Khoản thanh toán hàng tháng ước tính dựa trên lãi suất cố định",
+        "Tổng lãi suất và tổng số tiền phải trả trong toàn bộ thời hạn",
+        "Phân tích trực quan gốc so với lãi",
+        "Hoàn toàn phía máy khách — không có dữ liệu nào được gửi đi bất cứ đâu"
+      ],
+      "faq": [
+        {
+          "question": "Điều này có bao gồm thuế tài sản hoặc bảo hiểm không?",
+          "answer": "Không, điều này chỉ ước tính gốc và lãi. Các khoản thanh toán hàng tháng thực tế thường cũng bao gồm thuế tài sản, bảo hiểm nhà và PMI."
+        },
+        {
+          "question": "Ước tính có chính xác không?",
+          "answer": "Đây là ước tính gần đúng dựa trên lãi suất cố định; các điều khoản, phí và loại lãi suất thực tế của người cho vay của bạn có thể tạo ra con số khác một chút."
+        },
+        {
+          "question": "Tôi nên sử dụng thời hạn vay nào?",
+          "answer": "Thời hạn vay mua nhà phổ biến là 15 hoặc 30 năm — sử dụng thời hạn bạn đang cân nhắc hoặc đã được đề nghị."
+        },
+        {
+          "question": "Tôi có thể so sánh các lãi suất hoặc thời hạn khác nhau không?",
+          "answer": "Có — chỉ cần thay đổi lãi suất hoặc thời hạn và tính toán lại để so sánh các kịch bản cạnh nhau."
+        }
+      ]
+    },
+    "salary_calculator": {
+      "title": "Máy Tính Lương",
+      "description": "Chuyển đổi lương hàng tháng thành số liệu hàng năm, hàng tuần, hàng ngày và theo giờ ngay lập tức.",
+      "monthlySalary": "Lương Hàng Tháng",
+      "yearly": "Lương Hàng Năm",
+      "weekly": "Lương Hàng Tuần",
+      "daily": "Lương Hàng Ngày",
+      "hourly": "Lương Theo Giờ",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Nhập lương hàng tháng của bạn.",
+        "Xem số liệu tương đương hàng năm, hàng tuần, hàng ngày và theo giờ ngay lập tức.",
+        "Sử dụng những con số này để so sánh các lời mời làm việc được báo giá theo các kỳ trả lương khác nhau.",
+        "Đặt lại để tính toán một mức lương khác."
+      ],
+      "features": [
+        "Chuyển đổi lương hàng tháng thành hàng năm, hàng tuần, hàng ngày và theo giờ",
+        "Sử dụng giả định tiêu chuẩn 52 tuần, 260 ngày làm việc, ngày làm việc 8 giờ",
+        "Hữu ích để so sánh các lời mời làm việc với tần suất trả lương khác nhau",
+        "Tính toán ngay lập tức trong trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Điều này sử dụng những giả định nào?",
+          "answer": "Nó giả định 52 tuần mỗi năm, 260 ngày làm việc mỗi năm (5 ngày × 52 tuần), và ngày làm việc 8 giờ cho con số theo giờ."
+        },
+        {
+          "question": "Điều này có tính đến thuế không?",
+          "answer": "Không, đây là những con số tổng trước bất kỳ khoản thuế hoặc khấu trừ nào."
+        },
+        {
+          "question": "Tôi có thể sử dụng điều này cho lương hàng năm thay thế không?",
+          "answer": "Nhập lương hàng năm của bạn chia cho 12 làm con số hàng tháng, và kết quả hàng năm sẽ khớp với lương hàng năm ban đầu của bạn."
+        },
+        {
+          "question": "Điều này có chính xác cho công việc bán thời gian không?",
+          "answer": "Số liệu theo giờ và hàng ngày giả định lịch trình toàn thời gian tiêu chuẩn; người lao động bán thời gian nên điều chỉnh thủ công giả định về ngày/giờ làm việc."
+        }
+      ]
+    },
+    "gpa_calculator": {
+      "title": "Máy Tính GPA",
+      "description": "Tính Điểm Trung Bình Tích Lũy của bạn từ điểm chữ và số tín chỉ cho mỗi môn học.",
+      "credits": "Tín chỉ",
+      "remove": "Xóa",
+      "addCourse": "Thêm Môn Học",
+      "gpaLabel": "GPA",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Chọn điểm chữ bạn đạt được cho mỗi môn học.",
+        "Nhập số tín chỉ cho mỗi môn học.",
+        "Nhấp Thêm Môn Học để thêm nhiều môn học hơn.",
+        "GPA của bạn cập nhật tự động khi bạn nhập điểm."
+      ],
+      "features": [
+        "Thang điểm chữ 4.0 chuẩn (từ A đến F, có +/-)",
+        "Thêm hoặc xóa bao nhiêu môn học tùy ý",
+        "GPA tính lại trực tiếp khi bạn chỉnh sửa",
+        "Không cần đăng ký, hoạt động hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Công cụ này dùng thang điểm nào?",
+          "answer": "Nó dùng thang điểm 4.0 phổ biến của Mỹ, trong đó A = 4.0 đến F = 0, bao gồm cả các mức +/-."
+        },
+        {
+          "question": "GPA được tính như thế nào?",
+          "answer": "GPA là tổng điểm số của mỗi môn học nhân với số tín chỉ, chia cho tổng số tín chỉ."
+        },
+        {
+          "question": "Tôi có thể xóa một môn học đã thêm nhầm không?",
+          "answer": "Có, dùng biểu tượng thùng rác bên cạnh bất kỳ hàng môn học nào (phải còn lại ít nhất một môn học)."
+        },
+        {
+          "question": "Công cụ này có hỗ trợ các thang điểm khác không?",
+          "answer": "Công cụ này dùng thang điểm 4.0; đối với các hệ thống chấm điểm quốc gia khác, hãy thử Máy Tính CGPA, hỗ trợ nhiều quốc gia."
+        }
+      ]
+    },
+    "cgpa_calculator": {
+      "title": "Máy Tính CGPA",
+      "description": "Tính GPA tích lũy của bạn qua nhiều học kỳ, hỗ trợ Đức, Mỹ, Bangladesh, Ấn Độ, Anh, Canada, Úc và thang điểm tùy chỉnh.",
+      "gradingSystem": "Hệ Thống Chấm Điểm",
+      "systems": {
+        "germany": "Đức (1.0–5.0)",
+        "usa": "Mỹ (GPA 4.0)",
+        "bangladesh": "Bangladesh (4.0)",
+        "india": "Ấn Độ (10.0)",
+        "uk": "Vương Quốc Anh",
+        "canada": "Canada",
+        "australia": "Úc",
+        "custom": "Thang Điểm Tùy Chỉnh"
+      },
+      "maxGrade": "Điểm Tối Đa",
+      "semester": "Học Kỳ",
+      "subject": "Môn Học",
+      "credits": "Tín chỉ",
+      "remove": "Xóa",
+      "addSubject": "Thêm Môn Học",
+      "addSemester": "Thêm Học Kỳ",
+      "cgpaLabel": "CGPA",
+      "totalCredits": "Tổng Tín Chỉ",
+      "lowerIsBetter": "Thấp hơn thì tốt hơn — các trường đại học Đức dùng thang điểm ngược, trong đó 1.0 là điểm tốt nhất và 5.0 nghĩa là rớt.",
+      "higherIsBetter": "CGPA càng cao thường cho thấy thành tích học tập càng tốt.",
+      "reset": "Đặt Lại Máy Tính",
+      "howTo": [
+        "Chọn hệ thống chấm điểm của quốc gia bạn, hoặc một thang điểm tùy chỉnh.",
+        "Nhập điểm và số tín chỉ của mỗi môn học trong một học kỳ.",
+        "Thêm môn học hoặc học kỳ khi cần.",
+        "CGPA và tổng tín chỉ của bạn cập nhật tự động."
+      ],
+      "features": [
+        "Hỗ trợ Đức, Mỹ, Bangladesh, Ấn Độ, Anh, Canada, Úc và thang điểm tùy chỉnh",
+        "Nhiều học kỳ, mỗi học kỳ có bất kỳ số môn học nào",
+        "Tự động tính trung bình theo trọng số tín chỉ",
+        "Mọi phép tính chạy cục bộ trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tại sao CGPA thấp hơn lại tốt hơn trong hệ thống Đức?",
+          "answer": "Các trường đại học Đức dùng thang điểm ngược: 1.0 là điểm tốt nhất có thể và 5.0 nghĩa là rớt, ngược lại với thang điểm của hầu hết các quốc gia khác."
+        },
+        {
+          "question": "CGPA được tính như thế nào?",
+          "answer": "CGPA là tổng của (điểm × tín chỉ) cho mỗi môn học qua tất cả học kỳ, chia cho tổng tín chỉ — một trung bình theo trọng số tín chỉ."
+        },
+        {
+          "question": "Tôi có thể dùng một thang điểm không có trong danh sách không?",
+          "answer": "Có — chọn \"Thang Điểm Tùy Chỉnh\" và đặt giá trị điểm tối đa của riêng bạn."
+        },
+        {
+          "question": "Thêm học kỳ có làm thay đổi kết quả của tôi không?",
+          "answer": "Có, CGPA mang tính tích lũy qua mọi học kỳ bạn đã thêm, khác với GPA của một học kỳ đơn lẻ."
+        }
+      ]
+    },
+    "time_calculator": {
+      "title": "Máy Tính Thời Gian",
+      "description": "Tính chênh lệch thời gian, cộng hoặc trừ giờ và phút, hoặc chuyển đổi tổng số giờ thành ngày và giờ.",
+      "modes": {
+        "difference": "Chênh Lệch Thời Gian",
+        "differenceHint": "Tìm khoảng thời gian giữa hai mốc thời gian.",
+        "add": "Cộng / Trừ",
+        "addHint": "Cộng hoặc trừ giờ và phút.",
+        "convert": "Chuyển Đổi Giờ",
+        "convertHint": "Chuyển đổi giờ thành ngày và giờ."
+      },
+      "startTime": "Thời Gian Bắt Đầu",
+      "endTime": "Thời Gian Kết Thúc",
+      "duration": "Khoảng Thời Gian",
+      "time": "Thời Gian",
+      "operation": "Phép Toán",
+      "add": "Cộng",
+      "subtract": "Trừ",
+      "hours": "Giờ",
+      "minutes": "Phút",
+      "result": "Kết Quả",
+      "totalHours": "Tổng Số Giờ",
+      "convertedTime": "Thời Gian Đã Chuyển Đổi",
+      "d": "ng",
+      "h": "g",
+      "m": "p",
+      "reset": "Đặt lại",
+      "howTo": [
+        "Chọn một chế độ: chênh lệch thời gian, cộng/trừ, hoặc chuyển đổi giờ.",
+        "Nhập thời gian hoặc giá trị giờ cần thiết cho chế độ đó.",
+        "Xem kết quả, cập nhật ngay lập tức.",
+        "Chuyển đổi chế độ bất cứ lúc nào — đầu vào của bạn cho mỗi chế độ được giữ riêng biệt."
+      ],
+      "features": [
+        "Ba phép tính thời gian trong một công cụ",
+        "Tự động xử lý thời gian vượt qua nửa đêm",
+        "Chuyển đổi tổng số giờ lớn thành ngày và giờ",
+        "Không cần đăng ký, hoàn toàn phía máy khách"
+      ],
+      "faq": [
+        {
+          "question": "Chênh lệch thời gian có xử lý khoảng thời gian qua đêm không?",
+          "answer": "Có — nếu thời gian kết thúc sớm hơn thời gian bắt đầu, nó được coi là vượt qua sang ngày hôm sau."
+        },
+        {
+          "question": "Tôi có thể trừ thời gian trở thành âm không?",
+          "answer": "Có, chế độ Cộng/Trừ xoay quanh đồng hồ 24 giờ, vì vậy trừ qua nửa đêm sẽ chuyển sang thời gian của ngày hôm trước."
+        },
+        {
+          "question": "Chế độ Chuyển Đổi Giờ dùng để làm gì?",
+          "answer": "Nó chuyển đổi tổng số giờ (như 100 giờ làm việc) thành định dạng ngày-và-giờ dễ đọc hơn."
+        },
+        {
+          "question": "Điều này có hữu ích cho bảng lương hoặc bảng chấm công không?",
+          "answer": "Có — nó thường được sử dụng để tính thời lượng ca làm việc hoặc chuyển đổi giờ đã ghi nhận thành định dạng tóm tắt."
+        }
+      ]
+    },
+    "resize_image": {
+      "title": "Thay Đổi Kích Thước Ảnh",
+      "description": "Thay đổi kích thước bất kỳ ảnh nào theo đúng kích thước điểm ảnh, với tùy chọn khóa tỷ lệ khung hình, và xuất dưới dạng JPG, PNG hoặc WebP.",
+      "dropzoneTitle": "Thả một ảnh vào đây hoặc nhấp để duyệt",
+      "dropzoneHint": "JPG, PNG hoặc WebP — tối đa 25MB",
+      "invalidFile": "Vui lòng tải lên ảnh JPG, PNG hoặc WebP hợp lệ.",
+      "width": "Chiều rộng (px)",
+      "height": "Chiều cao (px)",
+      "lockAspectRatio": "Khóa tỷ lệ khung hình",
+      "formatLabel": "Định dạng đầu ra",
+      "qualityLabel": "Chất lượng",
+      "resizing": "Đang thay đổi kích thước…",
+      "resizeButton": "Thay đổi kích thước ảnh",
+      "resizeFailed": "Không thể thay đổi kích thước ảnh này. Hãy thử một tệp khác.",
+      "resultInfo": "Đã đổi kích thước thành {width}×{height}px — {size}",
+      "howTo": [
+        "Thả hoặc chọn một ảnh để thay đổi kích thước.",
+        "Nhập chiều rộng hoặc chiều cao mới — kích thước còn lại sẽ tự động điều chỉnh nếu khóa được bật.",
+        "Chọn định dạng đầu ra và chất lượng.",
+        "Nhấp Thay đổi kích thước ảnh, sau đó tải xuống kết quả."
+      ],
+      "features": [
+        "Thay đổi kích thước theo đúng kích thước điểm ảnh",
+        "Tùy chọn khóa tỷ lệ khung hình",
+        "Xuất dưới dạng JPG, PNG hoặc WebP",
+        "Xử lý hoàn toàn trên trình duyệt của bạn — không có gì được tải lên"
+      ],
+      "faq": [
+        {
+          "question": "Việc thay đổi kích thước có làm giảm chất lượng ảnh không?",
+          "answer": "Phóng to ảnh vượt quá kích thước gốc có thể khiến ảnh trông mờ hơn, vì không có chi tiết mới nào được tạo ra; thu nhỏ thường giữ chất lượng tốt."
+        },
+        {
+          "question": "Khóa tỷ lệ khung hình dùng để làm gì?",
+          "answer": "Khi được bật, thay đổi chiều rộng sẽ tự động điều chỉnh chiều cao (và ngược lại) để ảnh không bị kéo giãn méo mó."
+        },
+        {
+          "question": "Tôi nên chọn định dạng nào?",
+          "answer": "WebP thường cho dung lượng tệp nhỏ nhất ở một mức chất lượng nhất định; dùng PNG cho ảnh cần độ trong suốt, và JPG để tương thích rộng rãi."
+        },
+        {
+          "question": "Có giới hạn dung lượng tệp không?",
+          "answer": "Có, hỗ trợ tệp lên đến 25MB."
+        }
+      ]
+    },
+    "convert_to_webp": {
+      "title": "Chuyển đổi sang WebP",
+      "description": "Chuyển đổi ảnh JPG hoặc PNG sang định dạng WebP hiện đại để có dung lượng tệp nhỏ hơn với chất lượng có thể điều chỉnh.",
+      "dropzoneTitle": "Thả một tệp JPG hoặc PNG vào đây hoặc nhấp để duyệt",
+      "dropzoneHint": "JPG hoặc PNG — tối đa 25MB",
+      "invalidFile": "Vui lòng tải lên ảnh JPG hoặc PNG hợp lệ.",
+      "qualityLabel": "Chất lượng",
+      "converting": "Đang chuyển đổi…",
+      "convertButton": "Chuyển đổi sang WebP",
+      "conversionFailed": "Không thể chuyển đổi ảnh này. Hãy thử một tệp khác.",
+      "resultInfo": "{originalSize} → {newSize}",
+      "howTo": [
+        "Thả hoặc chọn một ảnh JPG hoặc PNG.",
+        "Điều chỉnh thanh trượt chất lượng nếu cần.",
+        "Nhấp Chuyển đổi sang WebP.",
+        "Tải xuống tệp đã chuyển đổi."
+      ],
+      "features": [
+        "Chuyển đổi JPG hoặc PNG sang WebP",
+        "Chất lượng có thể điều chỉnh để cân bằng giữa dung lượng và độ trung thực",
+        "Thường tạo ra tệp nhỏ hơn đáng kể so với JPG/PNG",
+        "Chạy cục bộ trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tại sao nên chuyển đổi sang WebP?",
+          "answer": "WebP thường tạo ra dung lượng tệp nhỏ hơn so với JPG hoặc PNG ở chất lượng hình ảnh tương tự, giúp trang web tải nhanh hơn."
+        },
+        {
+          "question": "WebP có được tất cả trình duyệt hỗ trợ không?",
+          "answer": "Tất cả các trình duyệt hiện đại đều hỗ trợ WebP; các trình duyệt rất cũ có thể không, vì vậy hãy giữ một định dạng dự phòng nếu bạn cần khả năng tương thích tối đa."
+        },
+        {
+          "question": "Tôi nên dùng mức chất lượng nào?",
+          "answer": "Chất lượng 80–90% là mức cân bằng tốt cho ảnh chụp; giảm thấp hơn nếu dung lượng tệp quan trọng hơn chi tiết nhỏ."
+        },
+        {
+          "question": "Điều này có giữ nguyên độ trong suốt không?",
+          "answer": "Có — nếu PNG của bạn có độ trong suốt, nó sẽ được giữ nguyên trong kết quả WebP."
+        }
+      ]
+    },
+    "jpg_to_png": {
+      "title": "Công cụ chuyển đổi JPG sang PNG",
+      "description": "Chuyển đổi ảnh JPG hoặc JPEG sang định dạng PNG không mất dữ liệu, ngay trên trình duyệt của bạn.",
+      "dropzoneTitle": "Thả một tệp JPG vào đây hoặc nhấp để duyệt",
+      "dropzoneHint": "JPG hoặc JPEG — tối đa 25MB",
+      "invalidFile": "Vui lòng tải lên ảnh JPG/JPEG.",
+      "converting": "Đang chuyển đổi…",
+      "convertButton": "Chuyển đổi sang PNG",
+      "conversionFailed": "Không thể chuyển đổi ảnh này. Hãy thử một tệp khác.",
+      "howTo": [
+        "Thả hoặc chọn một ảnh JPG.",
+        "Nhấp Chuyển đổi sang PNG.",
+        "Tải xuống tệp PNG đã chuyển đổi."
+      ],
+      "features": [
+        "Chuyển đổi JPG sang PNG không mất dữ liệu",
+        "Không mất chất lượng trong quá trình chuyển đổi",
+        "Quy trình đơn giản, chỉ một cú nhấp",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Chuyển đổi JPG sang PNG có cải thiện chất lượng không?",
+          "answer": "Không — PNG không mất dữ liệu kể từ đây trở đi, nhưng chất lượng đã mất do nén JPG trước đó không thể khôi phục bằng cách chuyển đổi."
+        },
+        {
+          "question": "Tại sao nên chuyển đổi sang PNG?",
+          "answer": "PNG hỗ trợ độ trong suốt và nén không mất dữ liệu, hữu ích cho logo, đồ họa và những ảnh bạn sẽ chỉnh sửa thêm."
+        },
+        {
+          "question": "Dung lượng tệp có tăng lên không?",
+          "answer": "Thường là có — tệp PNG thường lớn hơn tệp JPG của cùng một ảnh vì JPG sử dụng nén mất dữ liệu."
+        },
+        {
+          "question": "Có giới hạn dung lượng tệp không?",
+          "answer": "Có, tối đa 25MB mỗi ảnh."
+        }
+      ]
+    },
+    "background_remover": {
+      "title": "Xóa Phông Nền",
+      "description": "Tự động xóa phông nền khỏi bất kỳ ảnh nào bằng mô hình AI chạy trên thiết bị — không tải lên, hoàn toàn riêng tư.",
+      "dropzoneTitle": "Thả một ảnh vào để xóa phông nền",
+      "dropzoneHint": "JPG, PNG hoặc WebP — tối đa 15MB",
+      "removing": "Đang xóa phông nền…",
+      "removeButton": "Xóa phông nền",
+      "processingFailed": "Không thể xử lý ảnh này. Hãy thử một tệp nhỏ hơn hoặc một ảnh khác.",
+      "downloadingModel": "Đang tải mô hình…",
+      "processingImage": "Đang xử lý ảnh…",
+      "original": "Bản gốc",
+      "result": "Đã xóa phông nền",
+      "showResult": "Hiện kết quả",
+      "showOriginal": "Hiện bản gốc",
+      "output": "Kết quả",
+      "howTo": [
+        "Thả hoặc chọn một ảnh.",
+        "Nhấp Xóa phông nền — lần chạy đầu tiên sẽ tải xuống một mô hình nhỏ trên thiết bị.",
+        "Chuyển đổi giữa bản gốc và kết quả để so sánh.",
+        "Tải xuống kết quả dưới dạng PNG trong suốt."
+      ],
+      "features": [
+        "Xóa phông nền bằng AI chạy hoàn toàn trên thiết bị của bạn",
+        "Ảnh không bao giờ được tải lên máy chủ",
+        "Hoạt động tốt với người, sản phẩm và động vật",
+        "Kết quả đầu ra là PNG trong suốt"
+      ],
+      "faq": [
+        {
+          "question": "Ảnh của tôi có được tải lên đâu không?",
+          "answer": "Không — mô hình AI chạy hoàn toàn trên trình duyệt của bạn, vì vậy ảnh của bạn không bao giờ rời khỏi thiết bị."
+        },
+        {
+          "question": "Tại sao lần chạy đầu tiên mất nhiều thời gian hơn?",
+          "answer": "Lần sử dụng đầu tiên sẽ tải xuống một mô hình AI nhỏ trên thiết bị, sau đó được trình duyệt của bạn lưu vào bộ nhớ đệm để xử lý nhanh hơn trong lần sau."
+        },
+        {
+          "question": "Loại ảnh nào cho kết quả tốt nhất?",
+          "answer": "Ảnh rõ nét với chủ thể rõ ràng — người, sản phẩm, động vật — thường cho kết quả sạch nhất; phông nền phức tạp hoặc độ tương phản thấp có thể khó hơn."
+        },
+        {
+          "question": "Định dạng đầu ra là gì?",
+          "answer": "Kết quả là một tệp PNG có phông nền trong suốt, sẵn sàng sử dụng trong các thiết kế khác."
+        }
+      ]
+    },
+    "merge_pdf": {
+      "title": "Ghép PDF",
+      "description": "Kết hợp nhiều tệp PDF thành một, theo bất kỳ thứ tự nào bạn chọn — kéo để sắp xếp lại trước khi ghép.",
+      "dropzoneTitle": "Thêm tệp PDF",
+      "dropzoneHint": "Nhấp hoặc kéo — tối đa 20 tệp",
+      "someFilesSkipped": "Một số tệp đã bị bỏ qua — chỉ chấp nhận tệp PDF.",
+      "fileListSummary": "{count} tệp · {size} tổng cộng · Kéo để sắp xếp lại",
+      "removeFile": "Xóa {name}",
+      "mergeFailed": "Ghép thất bại. Vui lòng thử lại.",
+      "doneMessage": "Đã tải xuống PDF đã ghép!",
+      "mergeButton": "Ghép {count} PDF & tải xuống",
+      "needOneMore": "Thêm ít nhất một PDF nữa để ghép.",
+      "howTo": [
+        "Thêm hai tệp PDF trở lên bằng cách nhấp hoặc kéo chúng vào.",
+        "Kéo các tệp lên hoặc xuống để đặt thứ tự chúng sẽ được ghép.",
+        "Xóa bất kỳ tệp nào bạn không muốn bằng nút X.",
+        "Nhấp vào Ghép & tải xuống để nhận tệp PDF đã kết hợp."
+      ],
+      "features": [
+        "Ghép tối đa 20 tệp PDF cùng lúc",
+        "Sắp xếp lại bằng kéo-thả trước khi ghép",
+        "Giữ nguyên văn bản, phông chữ và chất lượng hình ảnh từ mọi tệp gốc",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Có giới hạn số lượng tệp không?",
+          "answer": "Bạn có thể ghép tối đa 20 tệp PDF trong một lần thao tác."
+        },
+        {
+          "question": "Tôi có thể thay đổi thứ tự các trang không?",
+          "answer": "Có — kéo và thả các tệp trong danh sách để sắp xếp lại trước khi ghép; các trang sẽ xuất hiện trong PDF đã ghép theo thứ tự đó."
+        },
+        {
+          "question": "Việc ghép có ảnh hưởng đến chất lượng không?",
+          "answer": "Không, các trang được sao chép theo cấu trúc thay vì làm phẳng thành hình ảnh, vì vậy văn bản, phông chữ và chất lượng hình ảnh được giữ nguyên."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên đâu không?",
+          "answer": "Không — việc ghép diễn ra hoàn toàn trên trình duyệt của bạn; tệp của bạn không bao giờ được gửi đến máy chủ."
+        }
+      ]
+    },
+    "split_pdf": {
+      "title": "Tách PDF",
+      "description": "Trích xuất một dải trang từ PDF, hoặc tách mỗi trang thành một tệp riêng, tải xuống từng tệp hoặc dưới dạng zip.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "readFailed": "Không thể đọc tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
+      "customRange": "Dải tùy chỉnh",
+      "splitEveryPage": "Tách mọi trang",
+      "pagesToExtract": "Các trang cần trích xuất",
+      "rangePlaceholder": "vd. 1-3, 5, 8-10",
+      "pageCountHint": "Tài liệu này có {count} trang.",
+      "disclosure": "Các trang được trích xuất giữ nguyên chất lượng gốc hoàn toàn — văn bản vẫn có thể chọn được.",
+      "splitFailed": "Tách thất bại. Vui lòng kiểm tra lại dải trang của bạn.",
+      "doneMessage": "Đã tải xuống PDF đã tách thành công.",
+      "splitButton": "Tách PDF",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn tách.",
+        "Chọn dải trang tùy chỉnh, hoặc tách mọi trang thành tệp riêng.",
+        "Với dải tùy chỉnh, nhập các trang như \"1-3, 5, 8-10\".",
+        "Nhấp Tách PDF — bạn sẽ nhận được một tệp, hoặc một tệp zip nếu có nhiều kết quả."
+      ],
+      "features": [
+        "Trích xuất một dải trang cụ thể, hoặc tách từng trang riêng lẻ",
+        "Nhiều kết quả sẽ tự động được đóng gói thành một tệp zip",
+        "Giữ nguyên chất lượng gốc hoàn toàn — văn bản vẫn có thể chọn được",
+        "Không tải lên — xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Làm thế nào để nhập dải trang?",
+          "answer": "Dùng dấu phẩy để phân tách các trang hoặc dải trang, như \"1-3, 5, 8-10\" — thao tác này trích xuất trang 1 đến 3, trang 5, và trang 8 đến 10."
+        },
+        {
+          "question": "Điều gì xảy ra nếu tôi chọn \"tách mọi trang\"?",
+          "answer": "Mỗi trang sẽ trở thành một tệp PDF riêng, và vì đó là nhiều tệp, chúng sẽ được đóng gói thành một tệp zip duy nhất để tải xuống."
+        },
+        {
+          "question": "Việc tách có làm giảm chất lượng không?",
+          "answer": "Không — các trang được sao chép theo cấu trúc, không được kết xuất lại thành hình ảnh, vì vậy chất lượng văn bản và hình ảnh được giữ nguyên hoàn toàn."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên máy chủ không?",
+          "answer": "Không, toàn bộ quá trình xử lý diễn ra cục bộ trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "compress_pdf": {
+      "title": "Nén PDF",
+      "description": "Giảm kích thước tệp PDF bằng cách kết xuất lại các trang ở mức chất lượng bạn chọn — rất phù hợp cho các PDF bạn chỉ cần xem hoặc chia sẻ.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "levelLabel": "Mức độ nén",
+      "levels": {
+        "low": "Thấp (chất lượng tốt nhất)",
+        "medium": "Trung bình (cân bằng)",
+        "high": "Cao (tệp nhỏ nhất)"
+      },
+      "disclosure": "Nén sẽ kết xuất lại mỗi trang dưới dạng hình ảnh, vì vậy kích thước tệp giảm nhiều nhưng văn bản trong kết quả sẽ không thể chọn được. Phù hợp nhất cho các PDF bạn chỉ cần xem hoặc chia sẻ.",
+      "renderingPage": "Đang kết xuất trang {page} trong {total}…",
+      "compressionFailed": "Đã xảy ra lỗi khi nén tệp PDF này. Vui lòng thử một tệp khác.",
+      "doneSmaller": "Đã tải xuống PDF đã nén — {size} (nhỏ hơn {percent}%)",
+      "doneNotSmaller": "Đã tải xuống PDF đã nén — {size} (đã được tối ưu hóa cao — hãy thử mức nén cao hơn)",
+      "compressButton": "Nén PDF",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn nén.",
+        "Chọn mức độ nén — thấp, trung bình hoặc cao.",
+        "Nhấp Nén PDF để tải xuống tệp nhỏ hơn.",
+        "Kiểm tra tỷ lệ giảm kích thước được báo cáo; thử mức cao hơn nếu bạn cần tệp nhỏ hơn nữa."
+      ],
+      "features": [
+        "Ba mức nén để cân bằng giữa kích thước và chất lượng",
+        "Thường giảm đáng kể kích thước các PDF lớn",
+        "Thông báo rõ ràng rằng văn bản kết quả sẽ không thể chọn được",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tại sao văn bản trong PDF đã nén của tôi không thể chọn được?",
+          "answer": "Nén hoạt động bằng cách kết xuất lại mỗi trang thành hình ảnh JPEG để giảm kích thước, nghĩa là kết quả không có lớp văn bản có thể chọn được — phù hợp nhất để xem hoặc chia sẻ, không phải để chỉnh sửa."
+        },
+        {
+          "question": "Tôi nên chọn mức nén nào?",
+          "answer": "\"Thấp\" giữ chất lượng hình ảnh tốt nhất với mức tiết kiệm dung lượng khiêm tốn; \"Cao\" cho ra tệp nhỏ nhất nhưng hình ảnh sẽ mềm hơn rõ rệt — \"Trung bình\" là lựa chọn mặc định tốt."
+        },
+        {
+          "question": "Nếu tệp đã nén không nhỏ hơn thì sao?",
+          "answer": "Một số PDF đã được mã hóa hiệu quả sẵn; hãy thử mức nén cao hơn, hoặc tệp gốc có thể đã gần như tối ưu."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên đâu không?",
+          "answer": "Không, việc nén diễn ra hoàn toàn trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "rotate_pdf": {
+      "title": "Xoay PDF",
+      "description": "Xoay mọi trang trong PDF theo góc 90°, 180° hoặc 270° — sửa các bản quét bị nghiêng hoặc lộn ngược chỉ trong vài giây.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "rotateAllPages": "Xoay tất cả các trang",
+      "angles": {
+        "90": "90° theo chiều kim đồng hồ",
+        "180": "180°",
+        "270": "90° ngược chiều kim đồng hồ"
+      },
+      "rotationFailed": "Không thể xoay tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
+      "doneMessage": "Đã tải xuống PDF đã xoay thành công.",
+      "rotateButton": "Xoay PDF",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn xoay.",
+        "Chọn góc xoay: 90°, 180° hoặc 270°.",
+        "Nhấp Xoay PDF để tải xuống tệp đã được sửa.",
+        "Tất cả các trang trong tài liệu đều được xoay theo cùng một cách."
+      ],
+      "features": [
+        "Xoay tất cả các trang theo góc 90°, 180° hoặc 270°",
+        "Sửa các tài liệu quét bị nghiêng hoặc lộn ngược",
+        "Giữ nguyên chất lượng văn bản và hình ảnh gốc",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tôi có thể chỉ xoay một số trang không?",
+          "answer": "Công cụ này xoay mọi trang trong tài liệu theo cùng một góc; để xoay theo trang cụ thể, hãy tách PDF trước rồi xoay tệp liên quan."
+        },
+        {
+          "question": "Việc xoay có ảnh hưởng đến chất lượng không?",
+          "answer": "Không — xoay chỉ thay đổi siêu dữ liệu hướng trang, vì vậy chất lượng văn bản và hình ảnh được giữ nguyên hoàn toàn."
+        },
+        {
+          "question": "Nếu bản quét của tôi bị lộn ngược thì sao?",
+          "answer": "Sử dụng tùy chọn 180° để lật lại đúng chiều."
+        },
+        {
+          "question": "Tệp của tôi có được tải lên đâu không?",
+          "answer": "Không, việc xoay diễn ra hoàn toàn trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "delete_pdf_pages": {
+      "title": "Xóa Trang PDF",
+      "description": "Xóa các trang cụ thể khỏi PDF bằng cách nhập số trang hoặc dải trang cần xóa.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "readFailed": "Không thể đọc tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
+      "pagesToDelete": "Các trang cần xóa",
+      "rangePlaceholder": "vd. 1-3, 5, 8-10",
+      "pageCountHint": "Tài liệu này có {count} trang.",
+      "deleteFailed": "Xóa thất bại. Vui lòng kiểm tra lại dải trang của bạn.",
+      "doneMessage": "Đã tải xuống PDF đã chỉnh sửa thành công.",
+      "deleteButton": "Xóa trang",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn chỉnh sửa.",
+        "Nhập số trang hoặc dải trang bạn muốn xóa, như \"1-3, 5, 8-10\".",
+        "Nhấp Xóa trang để tải xuống PDF đã chỉnh sửa.",
+        "Phải còn lại ít nhất một trang trong tài liệu."
+      ],
+      "features": [
+        "Xóa từng trang riêng lẻ hoặc dải trang chỉ trong một bước",
+        "Giữ nguyên chất lượng của các trang còn lại",
+        "Cú pháp dải trang đơn giản, phân tách bằng dấu phẩy",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tôi có thể xóa hết tất cả các trang không?",
+          "answer": "Không — phải còn lại ít nhất một trang trong tài liệu kết quả."
+        },
+        {
+          "question": "Làm thế nào để chỉ định các trang cần xóa?",
+          "answer": "Dùng dấu phẩy để phân tách các trang hoặc dải trang, như \"1-3, 5, 8-10\" để xóa trang 1 đến 3, trang 5, và trang 8 đến 10."
+        },
+        {
+          "question": "Điều này có ảnh hưởng đến chất lượng của các trang còn lại không?",
+          "answer": "Không, các trang còn lại được sao chép mà không kết xuất lại, vì vậy chất lượng và văn bản có thể chọn được vẫn được giữ nguyên."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên máy chủ không?",
+          "answer": "Không, mọi thứ diễn ra cục bộ trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "extract_pdf_pages": {
+      "title": "Trích Xuất Trang PDF",
+      "description": "Lấy ra các trang cụ thể từ PDF thành một tài liệu mới, nhỏ hơn.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "readFailed": "Không thể đọc tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
+      "pagesToExtract": "Các trang cần trích xuất",
+      "rangePlaceholder": "vd. 1-3, 5, 8-10",
+      "pageCountHint": "Tài liệu này có {count} trang.",
+      "extractFailed": "Trích xuất thất bại. Vui lòng kiểm tra lại dải trang của bạn.",
+      "doneMessage": "Đã tải xuống PDF đã trích xuất thành công.",
+      "extractButton": "Trích xuất trang",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn trích xuất trang.",
+        "Nhập số trang hoặc dải trang bạn muốn giữ lại, như \"1-3, 5, 8-10\".",
+        "Nhấp Trích xuất trang để tải xuống PDF mới chỉ chứa những trang đó.",
+        "Tệp gốc không bị thay đổi."
+      ],
+      "features": [
+        "Trích xuất các trang hoặc dải trang cụ thể thành PDF mới",
+        "Giữ nguyên chất lượng đầy đủ và văn bản có thể chọn được",
+        "Cú pháp dải trang đơn giản, phân tách bằng dấu phẩy",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Sự khác biệt giữa công cụ này và Xóa Trang PDF là gì?",
+          "answer": "Công cụ này chỉ giữ lại các trang bạn chỉ định (mọi thứ khác bị loại bỏ); Xóa Trang PDF làm điều ngược lại — nó xóa các trang bạn chỉ định và giữ lại phần còn lại."
+        },
+        {
+          "question": "Làm thế nào để chỉ định các trang cần giữ lại?",
+          "answer": "Dùng dấu phẩy để phân tách các trang hoặc dải trang, như \"1-3, 5, 8-10\"."
+        },
+        {
+          "question": "Việc trích xuất có ảnh hưởng đến chất lượng không?",
+          "answer": "Không, các trang được sao chép theo cấu trúc, giữ nguyên chất lượng gốc và văn bản có thể chọn được."
+        },
+        {
+          "question": "Tệp của tôi có được tải lên đâu không?",
+          "answer": "Không, việc trích xuất diễn ra hoàn toàn trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "images_to_pdf": {
+      "title": "Ảnh sang PDF",
+      "description": "Kết hợp nhiều ảnh JPG hoặc PNG thành một tài liệu PDF duy nhất, kéo để sắp xếp lại trước khi chuyển đổi.",
+      "dropzoneTitle": "Thêm ảnh",
+      "dropzoneHint": "Nhấp hoặc kéo JPG/PNG — tối đa 40 tệp",
+      "someFilesSkipped": "Một số tệp đã bị bỏ qua — chỉ chấp nhận ảnh JPG/PNG tối đa 20MB.",
+      "fileListSummary": "{count} ảnh · {size} tổng cộng · Kéo để sắp xếp lại",
+      "removeFile": "Xóa {name}",
+      "convertFailed": "Không thể tạo PDF — hãy thử xóa những ảnh bất thường hoặc bị hỏng.",
+      "doneMessage": "Đã tải xuống PDF thành công!",
+      "convertButton": "Chuyển đổi {count} ảnh sang PDF",
+      "howTo": [
+        "Thêm hai ảnh JPG hoặc PNG trở lên bằng cách nhấp hoặc kéo chúng vào.",
+        "Kéo ảnh lên hoặc xuống để đặt thứ tự trang.",
+        "Xóa bất kỳ ảnh nào bạn không muốn bằng nút X.",
+        "Nhấp Chuyển đổi sang PDF để tải xuống tài liệu đã kết hợp."
+      ],
+      "features": [
+        "Kết hợp tối đa 40 ảnh thành một PDF",
+        "Sắp xếp lại bằng kéo-thả trước khi chuyển đổi",
+        "Mỗi ảnh trở thành một trang có kích thước đầy đủ riêng",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Những định dạng ảnh nào được hỗ trợ?",
+          "answer": "Ảnh JPG và PNG, tối đa 20MB mỗi ảnh và tối đa 40 ảnh tổng cộng."
+        },
+        {
+          "question": "Tôi có thể thay đổi thứ tự trang không?",
+          "answer": "Có — kéo và thả ảnh trong danh sách để sắp xếp lại trước khi chuyển đổi; các trang PDF sẽ theo thứ tự đó."
+        },
+        {
+          "question": "Mỗi trang PDF sẽ có kích thước bao nhiêu?",
+          "answer": "Mỗi trang khớp với kích thước điểm ảnh của ảnh nguồn."
+        },
+        {
+          "question": "Ảnh của tôi có được tải lên đâu không?",
+          "answer": "Không, PDF được tạo hoàn toàn trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "pdf_page_numbers": {
+      "title": "Thêm Số Trang vào PDF",
+      "description": "Thêm số trang vào mọi trang của PDF, với khả năng kiểm soát vị trí, số bắt đầu và cỡ chữ.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "positionLabel": "Vị trí",
+      "positions": {
+        "top_left": "Trên Trái",
+        "top_center": "Trên Giữa",
+        "top_right": "Trên Phải",
+        "bottom_left": "Dưới Trái",
+        "bottom_center": "Dưới Giữa",
+        "bottom_right": "Dưới Phải"
+      },
+      "startNumber": "Số bắt đầu",
+      "fontSize": "Cỡ chữ",
+      "skipFirstPage": "Bỏ qua trang đầu tiên (vd. cho trang bìa)",
+      "addFailed": "Không thể thêm số trang — tệp có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
+      "doneMessage": "Đã tải xuống PDF đã đánh số thành công.",
+      "addButton": "Thêm số trang",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn đánh số.",
+        "Chọn vị trí trên trang cho số trang.",
+        "Đặt số bắt đầu và cỡ chữ, tùy chọn bỏ qua trang đầu tiên.",
+        "Nhấp Thêm số trang để tải xuống kết quả."
+      ],
+      "features": [
+        "Sáu tùy chọn vị trí — bất kỳ góc nào hoặc giữa, trên hoặc dưới",
+        "Số bắt đầu và cỡ chữ tùy chỉnh",
+        "Tùy chọn bỏ qua trang bìa",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tôi có thể bỏ qua việc đánh số trang bìa không?",
+          "answer": "Có — bật \"Bỏ qua trang đầu tiên\" và việc đánh số sẽ bắt đầu từ trang thứ hai trong khi vẫn giữ số bắt đầu bạn đã chọn."
+        },
+        {
+          "question": "Tôi có thể bắt đầu đánh số từ số khác ngoài 1 không?",
+          "answer": "Có, hãy đặt bất kỳ số bắt đầu nào — hữu ích cho các tài liệu tiếp nối từ một phần trước đó."
+        },
+        {
+          "question": "Điều này có ảnh hưởng đến nội dung hiện có trên trang không?",
+          "answer": "Không, số trang được thêm vào dưới dạng văn bản mới; nó không xóa hoặc thay đổi bất kỳ nội dung hiện có nào."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên đâu không?",
+          "answer": "Không, số trang được thêm hoàn toàn trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "pdf_to_jpg": {
+      "title": "PDF sang JPG",
+      "description": "Chuyển đổi mọi trang của PDF thành ảnh JPG hoặc PNG, với độ phân giải có thể điều chỉnh.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 50MB",
+      "formatLabel": "Định dạng đầu ra",
+      "qualityLabel": "Độ phân giải",
+      "scales": {
+        "1": "Tiêu chuẩn",
+        "2": "Cao",
+        "3": "Rất cao"
+      },
+      "renderingPage": "Đang kết xuất trang {page} trong {total}…",
+      "convertFailed": "Không thể chuyển đổi tệp PDF này. Hãy thử một tệp khác.",
+      "doneSingle": "Đã tải xuống ảnh thành công.",
+      "doneZip": "{count} ảnh đã được tải xuống dưới dạng zip.",
+      "convertButton": "Chuyển đổi sang ảnh",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn PDF bạn muốn chuyển đổi.",
+        "Chọn JPG hoặc PNG, và độ phân giải.",
+        "Nhấp Chuyển đổi sang ảnh.",
+        "PDF một trang sẽ tải xuống dưới dạng một ảnh; PDF nhiều trang sẽ tải xuống dưới dạng zip."
+      ],
+      "features": [
+        "Chuyển đổi mọi trang sang JPG hoặc PNG",
+        "Ba mức độ phân giải để cân bằng chất lượng và dung lượng tệp",
+        "PDF nhiều trang được đóng gói thành một tệp zip tiện lợi",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tôi nên chọn độ phân giải nào?",
+          "answer": "\"Tiêu chuẩn\" phù hợp để xem nhanh; chọn \"Cao\" hoặc \"Rất cao\" nếu bạn cần phóng to hoặc in ảnh."
+        },
+        {
+          "question": "Tôi nên chọn JPG hay PNG?",
+          "answer": "JPG tạo ra tệp nhỏ hơn và phù hợp với hầu hết tài liệu; PNG không mất dữ liệu và tốt hơn nếu trang có văn bản nhỏ hoặc hình vẽ đường nét bạn muốn giữ nguyên chính xác."
+        },
+        {
+          "question": "Tại sao tôi nhận được tệp zip?",
+          "answer": "Khi PDF của bạn có nhiều hơn một trang, mỗi trang sẽ trở thành một ảnh riêng, vì vậy chúng được đóng gói thành zip để tải xuống một lần."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên đâu không?",
+          "answer": "Không, việc chuyển đổi diễn ra hoàn toàn trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "pdf_to_word": {
+      "title": "PDF sang Word",
+      "description": "Chuyển đổi PDF dạng văn bản thành tài liệu Word (.docx) có thể chỉnh sửa, giữ nguyên tiêu đề, đoạn văn và danh sách.",
+      "disclosure": "Phù hợp nhất với PDF dạng văn bản — tiêu đề, đoạn văn và danh sách được chuyển đổi thành tài liệu Word có thể chỉnh sửa. Các trang được quét, hình ảnh và bảng phức tạp sẽ không được trích xuất.",
+      "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 20MB",
+      "convertFailed": "Không thể chuyển đổi tệp PDF này. Vui lòng thử một tệp khác.",
+      "doneMessage": "Đã tải xuống tài liệu Word thành công.",
+      "convertButton": "Chuyển đổi sang Word",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn một tệp PDF dạng văn bản.",
+        "Nhấp Chuyển đổi sang Word.",
+        "Tải xuống tệp .docx kết quả.",
+        "Mở tệp trong Word hoặc trình chỉnh sửa tương thích khác để tiếp tục chỉnh sửa."
+      ],
+      "features": [
+        "Tự động phát hiện tiêu đề, đoạn văn và danh sách",
+        "Tạo ra tài liệu Word có thể chỉnh sửa và chọn hoàn toàn",
+        "Hoạt động hoàn toàn phía trình duyệt — không cần tải lên",
+        "Phù hợp nhất cho tài liệu nhiều văn bản như báo cáo và thư"
+      ],
+      "faq": [
+        {
+          "question": "Công cụ này có hoạt động với PDF được quét không?",
+          "answer": "Không — công cụ này trích xuất các lớp văn bản có sẵn; đối với PDF được quét hoặc chỉ chứa hình ảnh, hãy dùng công cụ PDF OCR trước."
+        },
+        {
+          "question": "Bảng và hình ảnh có được giữ nguyên không?",
+          "answer": "Các bảng và hình ảnh phức tạp thường không được trích xuất; công cụ tập trung vào tiêu đề, đoạn văn và danh sách để chuyển đổi văn bản đáng tin cậy."
+        },
+        {
+          "question": "Công cụ xác định tiêu đề như thế nào?",
+          "answer": "Nó phân tích kích thước phông chữ tương đối trong toàn bộ tài liệu — văn bản lớn hơn đáng kể so với văn bản nội dung được coi là tiêu đề."
+        },
+        {
+          "question": "Tệp PDF của tôi có được tải lên máy chủ không?",
+          "answer": "Không, toàn bộ quá trình chuyển đổi diễn ra cục bộ trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "word_to_pdf": {
+      "title": "Word sang PDF",
+      "description": "Chuyển đổi tài liệu Word (.docx) thành PDF, giữ nguyên văn bản, tiêu đề, danh sách và bảng đơn giản.",
+      "disclosure": "Phù hợp nhất với văn bản, tiêu đề, danh sách và bảng đơn giản. Văn bản được tạo trực tiếp, vì vậy vẫn có thể chọn và tìm kiếm được trong PDF kết quả. Các bố cục phức tạp, phông chữ chính xác và bố cục cột từ tệp Word gốc sẽ không được giữ nguyên từng điểm ảnh.",
+      "dropzoneTitle": "Thả tài liệu Word của bạn vào đây",
+      "dropzoneHint": "Chỉ .docx · tối đa 20MB",
+      "invalidFile": "Vui lòng tải lên tệp .docx (tệp .doc cũ không được hỗ trợ).",
+      "convertFailed": "Không thể chuyển đổi tài liệu này. Vui lòng thử một tệp khác.",
+      "doneMessage": "Đã tải xuống PDF thành công.",
+      "convertButton": "Chuyển đổi sang PDF",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn một tài liệu Word .docx.",
+        "Nhấp Chuyển đổi sang PDF.",
+        "Tải xuống tệp PDF kết quả.",
+        "Văn bản vẫn có thể chọn và tìm kiếm được trong kết quả."
+      ],
+      "features": [
+        "Văn bản có thể chọn, tìm kiếm được trong PDF kết quả",
+        "Giữ nguyên tiêu đề, đoạn văn, danh sách và bảng đơn giản",
+        "Hỗ trợ hình ảnh nhúng",
+        "Xử lý hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Công cụ này có hỗ trợ tệp .doc cũ không?",
+          "answer": "Không, chỉ hỗ trợ định dạng .docx hiện đại — tệp .doc cũ thì không."
+        },
+        {
+          "question": "Bố cục và phông chữ phức tạp có khớp chính xác không?",
+          "answer": "Không — PDF được tạo trực tiếp với phông chữ tiêu chuẩn thay vì kết xuất bản sao hoàn hảo từng điểm ảnh, vì vậy phông chữ chính xác, cột và bố cục phức tạp không được giữ nguyên 1:1."
+        },
+        {
+          "question": "Hình ảnh có được bao gồm không?",
+          "answer": "Có, hình ảnh nhúng được đặt trong PDF kết quả, được co giãn để vừa với chiều rộng trang."
+        },
+        {
+          "question": "Tài liệu của tôi có được tải lên đâu không?",
+          "answer": "Không, toàn bộ quá trình chuyển đổi diễn ra cục bộ trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "pdf_ocr": {
+      "title": "OCR PDF",
+      "description": "Trích xuất văn bản từ PDF được quét hoặc chỉ chứa hình ảnh bằng OCR trên thiết bị, sau đó tải xuống dưới dạng tệp văn bản hoặc tài liệu Word.",
+      "disclosure": "Dành cho PDF được quét/chỉ chứa hình ảnh. Lần chạy đầu tiên sẽ tải xuống một mô hình ngôn ngữ (vài MB), sau đó mỗi trang mất vài giây — PDF lớn hơn sẽ mất nhiều thời gian hơn.",
+      "dropzoneTitle": "Thả tệp PDF đã quét của bạn vào đây",
+      "dropzoneHint": "Chỉ PDF · tối đa 30MB",
+      "loadingEngine": "Đang tải công cụ OCR…",
+      "renderingPage": "Đang kết xuất trang {page} trong {total}…",
+      "readingText": "Đang đọc văn bản… {percent}%",
+      "ocrFailed": "OCR thất bại. Hãy thử một tệp nhỏ hơn, hoặc một PDF có các trang quét rõ ràng hơn.",
+      "runOcrButton": "Chạy OCR",
+      "downloadTxt": "Tải xuống .txt",
+      "downloadDocx": "Tải xuống .docx",
+      "newFile": "Tệp mới",
+      "page": "Trang",
+      "howTo": [
+        "Thả hoặc chọn một PDF đã quét.",
+        "Nhấp Chạy OCR — lần chạy đầu tiên sẽ tải xuống một mô hình ngôn ngữ nhỏ.",
+        "Xem lại văn bản đã trích xuất sau khi xử lý xong.",
+        "Tải xuống dưới dạng tệp văn bản thuần túy hoặc tài liệu Word có thể chỉnh sửa."
+      ],
+      "features": [
+        "OCR trên thiết bị — không cần tải lên máy chủ",
+        "Hoạt động với các trang đã quét và PDF chỉ chứa hình ảnh",
+        "Xuất dưới dạng .txt hoặc .docx",
+        "Xem trước văn bản từng trang trước khi tải xuống"
+      ],
+      "faq": [
+        {
+          "question": "Tại sao lần chạy đầu tiên mất nhiều thời gian hơn?",
+          "answer": "Lần sử dụng đầu tiên sẽ tải xuống một mô hình ngôn ngữ OCR nhỏ, sau đó được trình duyệt của bạn lưu vào bộ nhớ đệm để xử lý nhanh hơn trong các lần chạy sau."
+        },
+        {
+          "question": "Độ chính xác của việc trích xuất văn bản như thế nào?",
+          "answer": "Độ chính xác phụ thuộc rất nhiều vào chất lượng bản quét — các bản quét rõ nét, độ phân giải cao với phông chữ tiêu chuẩn cho kết quả tốt nhất; bản quét mờ hoặc độ tương phản thấp có thể có nhiều lỗi hơn."
+        },
+        {
+          "question": "Những ngôn ngữ nào được hỗ trợ?",
+          "answer": "Công cụ này hiện đang sử dụng mô hình OCR tiếng Anh."
+        },
+        {
+          "question": "Tệp PDF đã quét của tôi có được tải lên đâu không?",
+          "answer": "Không — OCR chạy hoàn toàn trên thiết bị của bạn bằng một công cụ trong trình duyệt; không có gì được gửi đến máy chủ."
+        }
+      ]
+    },
+    "invoice_generator": {
+      "title": "Tạo Hóa Đơn",
+      "description": "Tạo hóa đơn chuyên nghiệp với thông tin công ty và khách hàng, các mục chi tiết, thuế và giảm giá — xuất dưới dạng PDF.",
+      "fromLabel": "Từ",
+      "billToLabel": "Gửi Đến",
+      "companyName": "Tên công ty",
+      "companyNamePlaceholder": "Công ty của bạn",
+      "clientName": "Tên khách hàng",
+      "clientNamePlaceholder": "Công ty khách hàng",
+      "address": "Địa chỉ",
+      "email": "Email",
+      "invoiceNumber": "Số hóa đơn",
+      "issueDate": "Ngày phát hành",
+      "dueDate": "Ngày đến hạn",
+      "itemsLabel": "Các mục",
+      "itemNamePlaceholder": "Mô tả sản phẩm hoặc dịch vụ",
+      "qty": "SL",
+      "unitPrice": "Đơn giá",
+      "removeItem": "Xóa mục",
+      "addItem": "Thêm mục",
+      "taxPercent": "Thuế (%)",
+      "discountPercent": "Giảm giá (%)",
+      "shipping": "Phí vận chuyển",
+      "notes": "Ghi chú",
+      "notesPlaceholder": "Điều khoản thanh toán, lời cảm ơn, v.v.",
+      "subtotal": "Tạm tính",
+      "discount": "Giảm giá",
+      "tax": "Thuế",
+      "total": "Tổng cộng",
+      "downloadButton": "Tải xuống PDF",
+      "reset": "Bắt đầu lại",
+      "howTo": [
+        "Điền thông tin công ty của bạn và thông tin khách hàng.",
+        "Thêm các mục chi tiết với số lượng và đơn giá.",
+        "Thiết lập thuế, giảm giá và phí vận chuyển nếu có.",
+        "Nhấp Tải xuống PDF để nhận hóa đơn hoàn chỉnh của bạn."
+      ],
+      "features": [
+        "Tự động tính tạm tính, thuế, giảm giá và tổng cộng",
+        "Thêm bao nhiêu mục chi tiết tùy ý",
+        "Bố cục PDF gọn gàng, chuyên nghiệp",
+        "Không cần đăng ký — được tạo hoàn toàn trên trình duyệt của bạn"
+      ],
+      "faq": [
+        {
+          "question": "Tôi có thể tùy chỉnh ký hiệu tiền tệ không?",
+          "answer": "Hóa đơn sử dụng ký hiệu $ theo mặc định; bạn có thể điều chỉnh tổng số theo cách thủ công nếu hiện tại cần một ký hiệu tiền tệ khác."
+        },
+        {
+          "question": "Dữ liệu hóa đơn của tôi có được lưu ở đâu không?",
+          "answer": "Không — mọi thứ được tạo cục bộ trên trình duyệt của bạn và không có gì được tải lên hoặc lưu trữ."
+        },
+        {
+          "question": "Tôi có thể thêm logo công ty không?",
+          "answer": "Hiện chưa hỗ trợ tải lên logo; hóa đơn tập trung vào các chi tiết dạng văn bản gọn gàng."
+        },
+        {
+          "question": "Tổng cộng được tính như thế nào?",
+          "answer": "Tổng cộng = (tổng các mục − giảm giá) + thuế + phí vận chuyển, trong đó giảm giá và thuế đều là phần trăm áp dụng trên tạm tính."
+        }
+      ]
+    },
+    "word_formatter": {
+      "title": "Định Dạng Tài Liệu Word",
+      "description": "Định dạng lại tài liệu Word với phông chữ mới, cỡ tiêu đề, khoảng cách, căn lề, lề trang, và tiêu đề/chân trang tùy chọn.",
+      "dropzoneTitle": "Thả tài liệu Word của bạn vào đây",
+      "dropzoneHint": "Chỉ .docx",
+      "invalidFile": "Vui lòng tải lên tệp .docx (tệp .doc cũ không được hỗ trợ).",
+      "readFailed": "Không thể đọc tài liệu này — có thể bị hỏng hoặc trống.",
+      "formatFailed": "Định dạng thất bại. Vui lòng thử một tệp khác.",
+      "doneMessage": "Đã tải xuống tài liệu đã định dạng thành công.",
+      "fontFamily": "Họ phông chữ",
+      "bodySize": "Cỡ chữ nội dung",
+      "alignment": "Căn chỉnh văn bản",
+      "alignments": {
+        "left": "Trái",
+        "center": "Giữa",
+        "right": "Phải",
+        "justify": "Đều hai bên"
+      },
+      "heading1Size": "Cỡ Tiêu đề 1",
+      "heading2Size": "Cỡ Tiêu đề 2",
+      "heading3Size": "Cỡ Tiêu đề 3",
+      "lineSpacing": "Giãn dòng",
+      "headerText": "Văn bản tiêu đề đầu trang",
+      "footerText": "Văn bản chân trang",
+      "optional": "Tùy chọn",
+      "boldHeadings": "Tiêu đề in đậm",
+      "showPageNumbers": "Hiện số trang",
+      "formatButton": "Áp dụng định dạng & tải xuống",
+      "newFile": "Tệp mới",
+      "howTo": [
+        "Thả hoặc chọn một tài liệu Word .docx.",
+        "Chọn phông chữ, cỡ chữ, căn chỉnh và khoảng cách.",
+        "Tùy chọn thêm tiêu đề đầu trang, chân trang và số trang.",
+        "Nhấp Áp dụng định dạng & tải xuống để nhận tài liệu đã định dạng lại."
+      ],
+      "features": [
+        "Thay đổi phông chữ, cỡ tiêu đề và giãn dòng trên toàn tài liệu",
+        "Đặt căn chỉnh văn bản: trái, giữa, phải, hoặc đều hai bên",
+        "Thêm tiêu đề đầu trang, chân trang và số trang tùy chọn",
+        "Giữ nguyên tiêu đề, đoạn văn, danh sách và bảng"
+      ],
+      "faq": [
+        {
+          "question": "Định dạng gốc của tôi có bị mất không?",
+          "answer": "Có — công cụ này áp dụng lại định dạng nhất quán trên toàn bộ tài liệu dựa trên cài đặt bạn chọn, thay thế kiểu định dạng gốc."
+        },
+        {
+          "question": "Hình ảnh có được giữ nguyên không?",
+          "answer": "Công cụ này tập trung vào cấu trúc văn bản và kiểu chữ; hình ảnh nhúng từ tài liệu gốc sẽ không được chuyển sang kết quả đã định dạng lại."
+        },
+        {
+          "question": "Tôi có thể dùng phông chữ tùy chỉnh không có trong danh sách không?",
+          "answer": "Danh sách thả xuống bao gồm các phông chữ phổ biến; nếu bạn cần một phông chữ cụ thể, phông chữ đó phải được cài đặt trên thiết bị mở tài liệu kết quả để hiển thị chính xác."
+        },
+        {
+          "question": "Tài liệu của tôi có được tải lên đâu không?",
+          "answer": "Không, toàn bộ việc định dạng diễn ra cục bộ trên trình duyệt của bạn."
+        }
+      ]
+    },
+    "categoryPage": {
+      "titleTemplate": "Công cụ {category}",
+      "descriptionTemplate": "Công cụ {category} miễn phí, chạy trên trình duyệt — nhanh, riêng tư, không cần đăng ký.",
+      "emptyState": "Thêm công cụ {category} sẽ sớm ra mắt.",
+      "otherCategories": "Xem các danh mục khác"
+    }
+  },
+  "blog": {
+    "index": {
+      "title": "Blog",
+      "description": "Hướng dẫn, cập nhật sản phẩm và bài phân tích chuyên sâu từ đội ngũ MugoX.",
+      "emptyTitle": "Chưa có bài viết nào",
+      "emptyBody": "Blog đang được thiết lập — hãy quay lại sớm để xem hướng dẫn và cập nhật."
+    }
+  },
+  "contact": {
+    "eyebrow": "Liên hệ",
+    "title": "Liên hệ với chúng tôi",
+    "description": "Có câu hỏi, phản hồi, hoặc điều gì đó không hoạt động đúng? Chúng tôi rất muốn được biết.",
+    "form": {
+      "nameLabel": "Tên",
+      "nameError": "Vui lòng nhập tên của bạn.",
+      "emailLabel": "Email",
+      "emailError": "Vui lòng nhập địa chỉ email hợp lệ.",
+      "subjectLabel": "Chủ đề",
+      "subjectError": "Vui lòng nhập chủ đề.",
+      "messageLabel": "Tin nhắn",
+      "messageError": "Vui lòng nhập ít nhất 10 ký tự.",
+      "submitButton": "Gửi tin nhắn",
+      "successTitle": "Đã gửi tin nhắn",
+      "successBody": "Cảm ơn bạn đã liên hệ — chúng tôi sẽ phản hồi qua địa chỉ email bạn đã cung cấp.",
+      "sendAnother": "Gửi tin nhắn khác",
+      "errorGeneric": "Đã xảy ra lỗi khi gửi tin nhắn của bạn. Vui lòng thử lại, hoặc gửi email trực tiếp cho chúng tôi."
+    }
+  },
+  "about": {
+    "eyebrow": "Giới thiệu",
+    "title": "Giới thiệu về MugoX",
+    "intro": "MugoX là một nền tảng duy nhất cho các công cụ nhanh chạy trên trình duyệt, các tính năng AI hữu ích, và học ngôn ngữ có cấu trúc — được xây dựng để tiếp tục phát triển mà không bao giờ trở nên rời rạc.",
+    "whyTitle": "Tại sao MugoX tồn tại",
+    "whyBody": "Hầu hết các công cụ trực tuyến nằm rải rác trên hàng chục trang web khác nhau, mỗi trang có quảng cáo, tài khoản và tiêu chuẩn chất lượng riêng. MugoX ra đời để tập hợp tất cả vào một nơi nhất quán, đáng tin cậy: các công cụ thực sự hoạt động tốt, tôn trọng tệp của bạn bằng cách xử lý chúng ngay trên trình duyệt của bạn khi có thể, và cùng tồn tại với những thứ hữu ích khác — như học ngôn ngữ — trong cùng một tài khoản.",
+    "ecosystemTitle": "Những gì thuộc về MugoX",
+    "pillars": {
+      "tools": {
+        "title": "Công cụ",
+        "body": "Một thư viện công cụ nhanh ngày càng phát triển cho hình ảnh, PDF, tài liệu, tính toán và các tác vụ văn bản hằng ngày — hầu hết chạy hoàn toàn trên trình duyệt của bạn, không có tệp nào từng được tải lên máy chủ."
+      },
+      "learning": {
+        "title": "Học tập",
+        "body": "Việc học ngôn ngữ có cấu trúc đang được xây dựng song song với các công cụ, trong cùng một tài khoản — các bài học, theo dõi tiến độ và luyện tập được thiết kế để thực sự giúp bạn tiến bộ."
+      },
+      "marketplace": {
+        "title": "Chợ sản phẩm",
+        "body": "Một chợ sản phẩm số và vật lý hữu ích đang được lên kế hoạch, để bạn có thể khám phá những thứ đáng dùng bên cạnh các công cụ bạn đã sử dụng."
+      },
+      "premium": {
+        "title": "Premium",
+        "body": "Một gói premium tùy chọn mở khóa giới hạn sử dụng cao hơn và các tính năng bổ sung khi nền tảng phát triển, mà không thay đổi những gì có sẵn miễn phí."
+      }
+    },
+    "visionTitle": "Hướng đi tiếp theo",
+    "visionBody": "MugoX được xây dựng để phát triển — cùng một tài khoản, hệ thống thiết kế và hạ tầng đang vận hành các công cụ hôm nay được thiết kế để hỗ trợ hàng trăm công cụ nữa, cùng với các tính năng học tập và chợ sản phẩm, mà không cần xây dựng lại giữa chừng. Chúng tôi thà phát triển một cách thận trọng và trung thực còn hơn hứa hẹn nhiều hơn những gì thực sự đang hoạt động ngày hôm nay."
+  },
+  "disclaimer": {
+    "eyebrow": "Tuyên bố miễn trừ trách nhiệm",
+    "title": "Tuyên bố miễn trừ trách nhiệm",
+    "lastUpdated": "Cập nhật lần cuối: Tháng 8 năm 2026",
+    "intro": "MugoX cung cấp nhiều công cụ, máy tính và tính năng hỗ trợ bởi AI. Trang này giải thích giới hạn của nội dung đó để bạn có thể sử dụng phù hợp. Tuyên bố miễn trừ trách nhiệm này nên được đọc cùng với Điều khoản Dịch vụ của chúng tôi.",
+    "categories": {
+      "financial": {
+        "title": "Máy tính tài chính",
+        "body": "Các công cụ như Máy tính trả góp khoản vay (EMI), Vay thế chấp, Lương, GST/VAT, Giảm giá và Phần trăm chỉ cung cấp ước tính cho mục đích thông tin chung. Đây không phải là lời khuyên tài chính, thuế hay đầu tư. Luôn xác nhận số liệu với chuyên gia tài chính có trình độ hoặc bên cho vay của bạn trước khi đưa ra quyết định tài chính."
+      },
+      "health": {
+        "title": "Công cụ liên quan đến sức khỏe",
+        "body": "Máy tính BMI và các công cụ tương tự chỉ cung cấp ước tính chung và không phải là lời khuyên y tế. Chúng không tính đến các yếu tố cá nhân như khối lượng cơ, mật độ xương hoặc tiền sử bệnh. Hãy tham khảo ý kiến bác sĩ để được tư vấn phù hợp với bạn."
+      },
+      "ai": {
+        "title": "Kết quả do AI tạo ra",
+        "body": "Các công cụ như Xóa Phông Nền và OCR PDF sử dụng mô hình AI để xử lý tệp của bạn. Độ chính xác của kết quả có thể khác nhau tùy vào đầu vào, và nên được xem xét kỹ trước khi bạn tin tưởng sử dụng, đặc biệt là khi trích xuất văn bản OCR từ các bản quét không rõ nét."
+      },
+      "educational": {
+        "title": "Máy tính giáo dục",
+        "body": "Máy tính GPA và CGPA là công cụ đa dụng dựa trên các thang điểm phổ biến. Luôn xác nhận GPA/CGPA chính thức của bạn với trường học hoặc trường đại học, vì phương pháp tính toán của từng cơ sở có thể khác nhau."
+      },
+      "general": {
+        "title": "Chung",
+        "body": "Tất cả công cụ trên MugoX được cung cấp cho mục đích thông tin chung và năng suất. Chúng không thay thế cho lời khuyên chuyên môn trong bất kỳ lĩnh vực nào. Xem Điều khoản Dịch vụ của chúng tôi để biết tuyên bố miễn trừ bảo đảm đầy đủ."
+      }
+    }
+  }
+}

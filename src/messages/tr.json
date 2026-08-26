@@ -1,0 +1,1953 @@
+{
+  "nav": {
+    "product": "Ürün",
+    "pricing": "Fiyatlandırma",
+    "docs": "Dokümantasyon",
+    "about": "Hakkımızda",
+    "contact": "İletişim",
+    "privacy": "Gizlilik",
+    "terms": "Şartlar",
+    "login": "Giriş yap",
+    "signup": "Başla",
+    "tools": "Araçlar",
+    "learn": "Öğren",
+    "marketplace": "Pazar Yeri",
+    "blog": "Blog",
+    "dashboard": "Panel",
+    "signOut": "Çıkış yap",
+    "disclaimer": "Feragatname"
+  },
+  "theme": {
+    "light": "Açık",
+    "dark": "Koyu",
+    "premium": "Premium",
+    "glass": "Cam",
+    "ocean": "Okyanus",
+    "cyber": "Siber",
+    "system": "Sistem",
+    "toggleLabel": "Temayı değiştir"
+  },
+  "dashboard": {
+    "overview": "Genel Bakış",
+    "profile": "Profil",
+    "settings": "Ayarlar",
+    "search": "MugoX'te ara",
+    "emptyTitle": "Henüz burada bir şey yok",
+    "emptyBody": "İlk araç kullanımlarınız bu alanda görünecek."
+  },
+  "admin": {
+    "users": "Kullanıcılar",
+    "activity": "Etkinlik",
+    "languages": "Diller",
+    "backToDashboard": "Panele dön"
+  },
+  "home": {
+    "eyebrow": "MugoX Platformu",
+    "heroTitleLine1": "İhtiyacınız olan her şey.",
+    "heroTitleLine2": "Tek bir platformda.",
+    "heroBody": "MugoX; hızlı çevrimiçi araçları, kullanışlı yapay zeka özelliklerini, dil öğrenimini, büyüyen bir pazar yerini ve gelecekteki dijital hizmetleri tek bir yerde bir araya getirir.",
+    "ctaPrimary": "Araçları Keşfet",
+    "ctaSecondary": "Öğrenmeye Başla",
+    "statToolsLabel": "Ücretsiz araçlar",
+    "statToolsValue": "5.000+",
+    "statSpeedLabel": "Tarayıcınızda çalışır",
+    "statSpeedValue": "0ms sunucu gidiş-dönüşü",
+    "statUptimeLabel": "Şunun için tasarlandı",
+    "statUptimeValue": "İlk günden itibaren ölçeklenme",
+    "featuresEyebrow": "Temel",
+    "featuresTitle": "Bir açılış sayfası değil, altyapı gibi inşa edildi",
+    "footerCta": "MugoX'u keşfedin; araçları, öğrenmeyi ve daha fazlasını tek bir yerde bulun.",
+    "statCategoriesLabel": "Araç kategorileri",
+    "statLanguagesLabel": "Desteklenen diller",
+    "finalCtaTitle": "Günlük dijital araç setiniz büyümeye devam ediyor.",
+    "finalCtaButton": "MugoX'u Keşfet",
+    "platform": {
+      "eyebrow": "Ekosistem",
+      "title": "Tek hesap. Büyüyen bir platform.",
+      "tools": {
+        "title": "Araçlar",
+        "description": "Günlük görevler için hızlı, tarayıcı tabanlı araçlar."
+      },
+      "ai": {
+        "title": "Yapay Zeka",
+        "description": "Kullanışlı yapay zeka destekli özellikler."
+      },
+      "learning": {
+        "title": "Öğrenme",
+        "description": "Dil öğrenimi ve yapılandırılmış eğitim."
+      },
+      "marketplace": {
+        "title": "Pazar Yeri",
+        "description": "Kullanışlı dijital ve fiziksel ürünler."
+      },
+      "premium": {
+        "title": "Premium",
+        "description": "Gelişmiş özellikler ve daha yüksek kullanım limitleri."
+      },
+      "services": {
+        "title": "Hizmetler",
+        "description": "Gelecekteki MugoX hizmetleri ve çözümleri."
+      },
+      "comingSoon": "Yakında"
+    },
+    "categoriesPreview": {
+      "eyebrow": "Araçlar",
+      "title": "Doğru aracı hızlıca bulun",
+      "viewAll": "Tüm araçları görüntüle"
+    },
+    "featured": {
+      "eyebrow": "Popüler",
+      "title": "Öne çıkan araçlar"
+    },
+    "learning": {
+      "eyebrow": "Öğrenme",
+      "title": "Dilleri yapılandırılmış şekilde öğrenin, ilerlemenizi takip edin",
+      "body": "Yapılandırılmış dersler, ilerleme takibi ve gerçekten gelişmenize yardımcı olacak alıştırmalar.",
+      "cta": "Öğrenmeye Başla"
+    },
+    "marketplace": {
+      "eyebrow": "Pazar Yeri",
+      "title": "Kullanışlı ürünleri keşfedin",
+      "body": "MugoX, zaten kullandığınız araçların yanında, kullanışlı dijital ve fiziksel ürünleri keşfedebileceğiniz bir pazar yeri oluşturuyor.",
+      "cta": "Pazar yerini önizle",
+      "comingSoonNote": "Pazar yeri ürünleri yakında geliyor."
+    },
+    "premium": {
+      "eyebrow": "Premium",
+      "title": "MugoX Premium",
+      "body": "Platform büyüdükçe her bölümünden daha fazlasını elde edin.",
+      "bullet1": "Her araçta daha yüksek günlük kullanım limiti",
+      "bullet2": "Yalnızca premium araçlara erken erişim",
+      "bullet3": "Platform genelinde gelişmiş özellikler",
+      "bullet4": "Gelecekteki premium öğrenme içeriklerine öncelikli erişim",
+      "cta": "Premium planları görüntüle"
+    },
+    "why": {
+      "eyebrow": "Neden MugoX",
+      "title": "Büyümek için tasarlandı, kalıcı olmak için yapıldı",
+      "point1Title": "Tek platform",
+      "point1Body": "Araçlar, yapay zeka, öğrenme ve daha fazlası — tek hesap, her şeyin bir arada olduğu tek yer.",
+      "point2Title": "Çok sayıda araç",
+      "point2Body": "Hızlı, odaklanmış, tarayıcı tabanlı araçlardan oluşan büyüyen bir katalog.",
+      "point3Title": "Birden fazla dil",
+      "point3Body": "Sonradan eklenmedi; en baştan küresel bir kitle için tasarlandı.",
+      "point4Title": "Hızlı deneyim",
+      "point4Body": "Araçların çoğu doğrudan tarayıcınızda çalışır — sunucuya gidiş dönüş olmadan.",
+      "point5Title": "Büyüyen ekosistem",
+      "point5Body": "Yeni araçlar, kategoriler ve hizmetler sürekli olarak yayınlanıyor."
+    }
+  },
+  "footer": {
+    "product": "Ürün",
+    "company": "Şirket",
+    "legal": "Yasal",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "auth": {
+    "loginTitle": "Tekrar hoş geldiniz",
+    "loginBody": "MugoX hesabınıza giriş yapın.",
+    "registerTitle": "Hesabınızı oluşturun",
+    "registerBody": "Ücretsiz başlayın — istediğiniz zaman yükseltin.",
+    "emailLabel": "E-posta",
+    "passwordLabel": "Şifre",
+    "rememberMe": "Beni hatırla",
+    "forgotPassword": "Şifrenizi mi unuttunuz?",
+    "continueWithGoogle": "Google ile devam et",
+    "orDivider": "veya"
+  },
+  "pages": {
+    "aboutTitle": "MugoX Hakkında",
+    "aboutBody": "MugoX, büyük ölçekli bir araç platformunun temeli olarak inşa ediliyor — bu sayfa yakında tam hikayeyi içerecek.",
+    "contactTitle": "Bize ulaşın",
+    "contactBody": "MugoX ekibine ulaşın — bu sayfa temel aşamasında bir yer tutucudur.",
+    "pricingTitle": "Basit, şeffaf fiyatlandırma",
+    "pricingBody": "Planlar son haline getiriliyor. Ücretsiz katman ve premium altyapı platforma zaten entegre edildi.",
+    "docsTitle": "Dokümantasyon",
+    "docsBody": "Platform büyüdükçe geliştirici ve ürün dokümantasyonu burada yer alacak.",
+    "privacyTitle": "Gizlilik Politikası",
+    "privacyBody": "Yer tutucu — tam gizlilik politikası lansmandan önce yayınlanacak.",
+    "termsTitle": "Kullanım Şartları",
+    "termsBody": "Yer tutucu — tam şartlar lansmandan önce yayınlanacak.",
+    "learnTitle": "Bir dil öğrenin",
+    "learnBody": "MugoX'ün dil öğrenme hizmeti inşa ediliyor — kısa dersler, gerçek ilerleme takibi ve daha derin kurslarla premium bir katman. Araçlar ve hesap erişimi zaten aktif; sıradaki hizmet bu.",
+    "marketplaceTitle": "Pazar Yeri",
+    "marketplaceBody": "Dijital ürünler ve iş ortaklığı seçimleri için bir pazar yeri geliyor — MugoX'ün geri kalanıyla aynı hesap ve premium sistemine entegre, seçilmiş araçlar, şablonlar ve ortak ürünler."
+  },
+  "errors": {
+    "notFoundTitle": "Sayfa bulunamadı",
+    "notFoundBody": "Aradığınız sayfa mevcut değil veya taşınmış.",
+    "notFoundCta": "Ana sayfaya dön",
+    "serverErrorTitle": "Bir şeyler ters gitti",
+    "serverErrorBody": "Bizim tarafımızda beklenmeyen bir hata oluştu. Bir dakika sonra tekrar deneyin.",
+    "serverErrorCta": "Tekrar dene"
+  },
+  "tools": {
+    "common": {
+      "premium": "Premium",
+      "download": "İndir",
+      "share": "Paylaş",
+      "startOver": "Yeniden başla",
+      "removeFile": "Dosyayı kaldır",
+      "compressionFailed": "Sıkıştırma başarısız oldu. Başka bir dosya veya format deneyin.",
+      "howToUse": "Nasıl kullanılır",
+      "features": "Özellikler",
+      "faqTitle": "Sıkça sorulan sorular",
+      "relatedTools": "İlgili araçlar",
+      "breadcrumbTools": "Araçlar",
+      "limitReached": "Bugünkü {limit} ücretsiz çalıştırmanızı kullandınız. Sınırsız erişim için yükseltin.",
+      "limitRemaining": "Bugün {limit} ücretsiz çalıştırmadan {remaining} tanesi kaldı.",
+      "upgradeCta": "Yükselt",
+      "categories": {
+        "image": "Görsel",
+        "pdf": "PDF",
+        "text": "Metin",
+        "developer": "Geliştirici",
+        "converter": "Dönüştürücü",
+        "ai": "Yapay Zeka",
+        "other": "Diğer",
+        "calculator": "Hesap Makinesi",
+        "business": "İşletme"
+      },
+      "copyText": "Metni kopyala",
+      "copied": "Kopyalandı!",
+      "clear": "Temizle",
+      "downloadTxt": ".txt indir",
+      "downloadResult": "Sonucu indir",
+      "copyResult": "Sonucu kopyala",
+      "reset": "Sıfırla",
+      "toolCount": "{count, plural, one {# araç} other {# araç}}",
+      "fromTheBlog": "Blogdan"
+    },
+    "index": {
+      "title": "Ücretsiz çevrimiçi araçlar",
+      "description": "Tarayıcınızda doğrudan çalışan hızlı, odaklı araçlar — başlamak için kayıt gerekmez.",
+      "categoriesTitle": "Kategoriye göre gözat",
+      "allToolsTitle": "Tüm araçlar"
+    },
+    "image_compressor": {
+      "title": "Görsel Sıkıştırıcı",
+      "description": "JPG, PNG ve WebP görsellerini doğrudan tarayıcınızda sıkıştırın — yükleme yok, bekleme yok, hiçbir şey cihazınızdan ayrılmaz.",
+      "dropzoneTitle": "Buraya bir görsel bırakın veya seçmek için tıklayın",
+      "dropzoneHint": "JPG, PNG veya WebP — 25MB'a kadar",
+      "formatLabel": "Çıktı formatı",
+      "qualityLabel": "Kalite",
+      "compressButton": "Görseli sıkıştır",
+      "resultTitle": "Tamamlandı",
+      "savedPercent": "%{percent} daha küçük",
+      "originalSize": "Orijinal boyut",
+      "compressedSize": "Sıkıştırılmış boyut",
+      "howTo": [
+        "Bir JPG, PNG veya WebP görseli bırakın veya seçin.",
+        "Bir çıktı formatı ve JPG/WebP için bir kalite düzeyi seçin.",
+        "Görseli sıkıştır'a tıklayın — işlem tamamen tarayıcınızda gerçekleşir.",
+        "Sonucu indirin veya doğrudan cihazınızdan paylaşın."
+      ],
+      "features": [
+        "Tamamen tarayıcınızda çalışır — görseliniz asla hiçbir yere yüklenmez",
+        "JPG, PNG ve WebP'yi hem girişte hem çıkışta destekler",
+        "JPG ve WebP çıktısı için ayarlanabilir kalite",
+        "İndirmeden önce tam boyut azalmasını görün"
+      ],
+      "faq": [
+        {
+          "question": "Sıkıştırma kalite kaybına neden olur mu?",
+          "answer": "JPG ve WebP yüksek kaliteli kayıplı sıkıştırma kullanır — varsayılan ayarda görsel olarak kayıpsızdır, daha küçük bir dosya için kaliteyi değiştirmek isterseniz bir kaydırıcı vardır. PNG çıktısı her zaman kayıpsızdır."
+        },
+        {
+          "question": "Görselim bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Sıkıştırma, Canvas API kullanılarak tamamen tarayıcınızda gerçekleşir — dosya asla cihazınızdan ayrılmaz."
+        },
+        {
+          "question": "Hangi format en iyisi?",
+          "answer": "WebP, iyi kaliteyi korurken çoğu fotoğraf için en küçük dosyaları verir. En geniş uyumluluk için JPG, şeffaflık veya kayıpsız çıktı gerektiğinde PNG kullanın."
+        },
+        {
+          "question": "Kaç görsel sıkıştırabileceğime dair bir sınır var mı?",
+          "answer": "Ücretsiz hesapların günlük bir sınırı vardır; MugoX Pro sınırı tamamen kaldırır."
+        }
+      ]
+    },
+    "word_counter": {
+      "title": "Kelime Sayacı",
+      "description": "Metninizdeki kelimeleri, karakterleri, cümleleri ve paragrafları, ayrıca tahmini okuma süresini anında, doğrudan tarayıcınızda sayın.",
+      "placeholder": "Metninizi buraya yapıştırın veya yazın…",
+      "words": "Kelimeler",
+      "characters": "Karakterler",
+      "noSpaces": "Boşluksuz",
+      "sentences": "Cümleler",
+      "paragraphs": "Paragraflar",
+      "readTime": "Okuma süresi",
+      "min": "dk",
+      "howTo": [
+        "Metninizi kutuya yapıştırın veya yazın.",
+        "Kelime, karakter, cümle ve paragraf sayılarının canlı olarak güncellendiğini izleyin.",
+        "Ortalama okuma hızına dayalı tahmini okuma süresini kontrol edin.",
+        "Metninizi kopyalayın veya yeniden başlamak için kutuyu temizleyin."
+      ],
+      "features": [
+        "Yazarken canlı sayımlar — tıklanacak düğme yok",
+        "Kelimeleri, karakterleri, cümleleri ve paragrafları sayar",
+        "Dakikada 200 kelime hızında tahmini okuma süresi",
+        "Hiçbir şey yüklenmez — metniniz tarayıcınızda kalır"
+      ],
+      "faq": [
+        {
+          "question": "Okuma süresi nasıl hesaplanır?",
+          "answer": "Dakikada 200 kelimelik ortalama bir yetişkin okuma hızı kullanılır ve en yakın dakikaya yuvarlanır."
+        },
+        {
+          "question": "Bu, boşlukları karakter olarak sayıyor mu?",
+          "answer": "\"Karakterler\" istatistiği boşlukları içerir; boşluksuz bir sayım için \"Boşluksuz\"u kullanın."
+        },
+        {
+          "question": "Yapıştırabileceğim metin miktarında bir sınır var mı?",
+          "answer": "Kesin bir sınır yok — çok büyük belgelerin güncellenmesi biraz daha uzun sürebilir."
+        },
+        {
+          "question": "Metnim bir sunucuya gönderiliyor mu?",
+          "answer": "Hayır. Sayım tamamen tarayıcınızda gerçekleşir; yazdığınız hiçbir şey yüklenmez."
+        }
+      ]
+    },
+    "character_counter": {
+      "title": "Karakter Sayacı",
+      "description": "Yazarken metninizdeki karakterleri, kelimeleri ve satırları sayın — ücretsiz, anında ve tamamen tarayıcınızda.",
+      "placeholder": "Metninizi buraya yazın veya yapıştırın…",
+      "characters": "Karakterler",
+      "noSpaces": "Boşluksuz",
+      "words": "Kelimeler",
+      "lines": "Satırlar",
+      "howTo": [
+        "Metninizi kutuya yazın veya yapıştırın.",
+        "Karakter, kelime ve satır sayıları yazdıkça güncellenir.",
+        "Boşlukları göz ardı eden karakter sınırlarını kontrol etmek için \"Boşluksuz\" sayımını kullanın.",
+        "İstediğiniz zaman kutuyu temizleyip yeniden başlayın."
+      ],
+      "features": [
+        "Canlı karakter, kelime ve satır sayıları",
+        "Boşluklar hariç karakterler için ayrı sayım",
+        "Kayıt veya dosya yükleme gerekmez",
+        "Tamamen tarayıcınızda çalışır"
+      ],
+      "faq": [
+        {
+          "question": "Bu, karakter sayısına noktalama işaretlerini dahil ediyor mu?",
+          "answer": "Evet — \"Boşluksuz\" rakamına bakmadığınız sürece noktalama işaretleri ve boşluklar dahil her karakter sayılır."
+        },
+        {
+          "question": "Twitter/X gibi platformlar için bir karakter sınırı var mı?",
+          "answer": "Bu araç düz bir toplam gösterir; sınırlar zamanla değiştiğinden belirli platformun güncel sınırını ayrıca kontrol edin."
+        },
+        {
+          "question": "Metnim herhangi bir yerde saklanıyor mu?",
+          "answer": "Hayır — hiçbir şey yüklenmez veya depolanmaz. Sayım tarayıcınızda yerel olarak hesaplanır."
+        },
+        {
+          "question": "Farklı bir dil veya yazı sisteminde karakter sayabilir miyim?",
+          "answer": "Evet, sayaç Latin olmayan yazı sistemleri dahil herhangi bir Unicode metinle çalışır."
+        }
+      ]
+    },
+    "case_converter": {
+      "title": "Büyük/Küçük Harf Dönüştürücü",
+      "description": "Metni BÜYÜK HARF, küçük harf, Title Case, camelCase, snake_case, kebab-case ve daha fazlası arasında dönüştürün.",
+      "inputLabel": "Giriş metni",
+      "placeholder": "Metninizi buraya yazın veya yapıştırın…",
+      "resultLabel": "Sonuç",
+      "kinds": {
+        "upper": "BÜYÜK HARF",
+        "lower": "küçük harf",
+        "title": "Title Case",
+        "sentence": "Cümle düzeni",
+        "camel": "camelCase",
+        "snake": "snake_case",
+        "kebab": "kebab-case"
+      },
+      "howTo": [
+        "Dönüştürmek istediğiniz metni yazın veya yapıştırın.",
+        "Herhangi bir harf stiline tıklayın — BÜYÜK HARF, Title Case, camelCase ve daha fazlası.",
+        "Aşağıdaki dönüştürülmüş sonucu gözden geçirin.",
+        "Sonucu tek tıklamayla panonuza kopyalayın."
+      ],
+      "features": [
+        "Tek bir araçta yedi harf stili",
+        "Sayfa yenileme olmadan anında dönüştürme",
+        "camelCase ve snake_case gibi kodlama kuralları için kullanışlı",
+        "Tamamen tarayıcınızda çalışır"
+      ],
+      "faq": [
+        {
+          "question": "camelCase ile snake_case arasındaki fark nedir?",
+          "answer": "camelCase kelimeleri ayırıcı olmadan birleştirir ve ilkinden sonraki her kelimeyi büyük harfle başlatır (myVariableName); snake_case kelimeleri küçük harfle alt çizgiyle birleştirir (my_variable_name)."
+        },
+        {
+          "question": "Title Case, \"a\" veya \"the\" gibi küçük kelimeleri doğru şekilde ele alıyor mu?",
+          "answer": "Bu araç basitlik için her kelimenin ilk harfini büyük yapar; katı editoryal title-case kuralları için küçük kelimeleri manuel olarak ayarlamanız gerekebilir."
+        },
+        {
+          "question": "Kod tanımlayıcılarını dönüştürebilir miyim?",
+          "answer": "Evet — camelCase, snake_case ve kebab-case yaygın olarak değişken, fonksiyon ve dosya adlandırma kuralları için kullanılır."
+        },
+        {
+          "question": "Metnim herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, tüm dönüşüm tarayıcınızda yerel olarak gerçekleşir."
+        }
+      ]
+    },
+    "remove_duplicate_lines": {
+      "title": "Yinelenen Satırları Kaldır",
+      "description": "Bir liste veya metin bloğu yapıştırın ve büyük/küçük harf duyarlılığı ile boş satırlar için seçenekler kullanarak yinelenen satırları anında kaldırın.",
+      "placeholder": "elma\nmuz\nelma\nkiraz\nMuz",
+      "caseSensitive": "Büyük/küçük harf duyarlı",
+      "trimWhitespace": "Boşlukları kırp",
+      "removeEmpty": "Boş satırları kaldır",
+      "totalLines": "Toplam satır",
+      "uniqueLines": "Benzersiz satır",
+      "removedLines": "Kaldırılan",
+      "resultLabel": "Sonuç",
+      "howTo": [
+        "Liste veya metin bloğunuzu kutuya yapıştırın.",
+        "Gerektiğinde büyük/küçük harf duyarlılığını, boşluk kırpmayı veya boş satır kaldırmayı açın/kapatın.",
+        "Yinelemesi kaldırılmış sonucu ve kaldırılan satır sayısını gözden geçirin.",
+        "Sonucu kopyalayın veya .txt dosyası olarak indirin."
+      ],
+      "features": [
+        "Tam olarak yinelenen satırları anında kaldırır",
+        "İsteğe bağlı büyük/küçük harfe duyarsız eşleştirme",
+        "İsteğe bağlı baştaki/sondaki boşlukların kırpılması",
+        "Temizlenmiş listeyi metin dosyası olarak indirin"
+      ],
+      "faq": [
+        {
+          "question": "Sıra önemli mi?",
+          "answer": "Her satırın ilk görünümü korunur ve sonraki yinelemeler kaldırılır, böylece orijinal sıra korunur."
+        },
+        {
+          "question": "Burada \"büyük/küçük harf duyarlı\" ne anlama gelir?",
+          "answer": "Etkinleştirildiğinde, \"Elma\" ve \"elma\" farklı satırlar olarak ele alınır; onları yinelenen olarak ele almak için devre dışı bırakın."
+        },
+        {
+          "question": "Bunu bir e-posta listesini temizlemek için kullanabilir miyim?",
+          "answer": "Evet — satır başına bir giriş yapıştırın; e-postalar, URL'ler veya anahtar kelimeler gibi listelerin yinelemesini kaldırmak için iyi çalışır."
+        },
+        {
+          "question": "Verilerim bir sunucuya yükleniyor mu?",
+          "answer": "Hayır, her şey tarayıcınızda yerel olarak çalışır."
+        }
+      ]
+    },
+    "base64_encoder": {
+      "title": "Base64 Kodlayıcı / Çözücü",
+      "description": "Metni Base64'e kodlayın veya bir Base64 dizesini düz metne geri çözün, anında ve tamamen tarayıcınızda.",
+      "encodeMode": "Base64'e Kodla",
+      "decodeMode": "Base64'ten Çöz",
+      "textToEncode": "Kodlanacak metin",
+      "base64ToDecode": "Çözülecek Base64",
+      "encodePlaceholder": "Düz metin girin…",
+      "decodePlaceholder": "Base64 dizesi girin…",
+      "swap": "Değiştir",
+      "resultLabel": "Sonuç",
+      "invalidBase64": "Geçersiz Base64 dizesi.",
+      "encodingFailed": "Kodlama başarısız oldu.",
+      "howTo": [
+        "Kodla veya Çöz modunu seçin.",
+        "Metninizi veya Base64 dizenizi kutuya yapıştırın.",
+        "Dönüşümü çalıştırmak için işlem düğmesine tıklayın.",
+        "Sonucu kopyalayın veya geri dönüştürmek için Değiştir'i kullanın."
+      ],
+      "features": [
+        "Aynı araçta kodlama ve çözme",
+        "Yalnızca ASCII değil, tam Unicode metni destekler",
+        "Kodlama ve çözme arasında tek tıklamayla geçiş",
+        "Hiçbir şey tarayıcınızdan ayrılmaz"
+      ],
+      "faq": [
+        {
+          "question": "Base64 ne için kullanılır?",
+          "answer": "Base64, ikili veya metin verilerini ASCII karakterlerine kodlar; genellikle URL'lere, JSON'a veya e-posta eklerine veri gömmek için kullanılır."
+        },
+        {
+          "question": "Çözme neden başarısız oldu?",
+          "answer": "Giriş geçerli bir Base64 dizesi değil — eksik karakterler veya fazladan boşluk olup olmadığını kontrol edip tekrar deneyin."
+        },
+        {
+          "question": "Bu, emoji veya İngilizce olmayan metinlerle çalışıyor mu?",
+          "answer": "Evet, kodlayıcı tam Unicode metni doğru şekilde işler."
+        },
+        {
+          "question": "Base64 şifreleme midir?",
+          "answer": "Hayır — Base64 yalnızca bir kodlama formatıdır, şifreleme değildir. Herkes onu orijinal metne geri çözebilir."
+        }
+      ]
+    },
+    "json_formatter": {
+      "title": "JSON Biçimlendirici",
+      "description": "Anında doğrulama ve net hata mesajlarıyla JSON'u güzelleştirin veya küçültün — doğrudan tarayıcınızda.",
+      "inputLabel": "Giriş JSON",
+      "inputPlaceholder": "{\"örnek\": \"JSON'unuzu buraya yapıştırın\"}",
+      "outputLabel": "Çıktı",
+      "outputPlaceholder": "Biçimlendirilmiş JSON burada görünecek…",
+      "prettify": "Güzelleştir",
+      "minify": "Küçült",
+      "howTo": [
+        "JSON'unuzu giriş kutusuna yapıştırın.",
+        "Okunabilir, girintili çıktı için Güzelleştir'e, sıkıştırmak için Küçült'e tıklayın.",
+        "JSON'unuz geçersizse hata mesajını kontrol edin.",
+        "Biçimlendirilmiş sonucu panonuza kopyalayın."
+      ],
+      "features": [
+        "2 boşluklu girinti ile güzelleştirin veya tek satıra küçültün",
+        "Geçersiz JSON için net, spesifik hata mesajları",
+        "Derinlemesine iç içe geçmiş nesneleri ve dizileri işler",
+        "Tamamen istemci tarafında çalışır — verileriniz yüklenmez"
+      ],
+      "faq": [
+        {
+          "question": "Neden JSON'umun geçersiz olduğu söyleniyor?",
+          "answer": "Yaygın nedenler sondaki virgüller, çift tırnak yerine tek tırnak veya eksik parantezlerdir — hata mesajı ayrıştırıcının ne bulduğunu gösterir."
+        },
+        {
+          "question": "Güzelleştirme ile küçültme arasındaki fark nedir?",
+          "answer": "Güzelleştirme, okunabilirlik için girinti ve satır sonları ekler; küçültme, mümkün olan en küçük çıktıyı üretmek için tüm gereksiz boşlukları kaldırır."
+        },
+        {
+          "question": "Bir boyut sınırı var mı?",
+          "answer": "Kesin bir sınır yok, ancak çok büyük JSON dosyalarının işlenmesi biraz daha uzun sürebilir."
+        },
+        {
+          "question": "JSON verilerim bir sunucuya gönderiliyor mu?",
+          "answer": "Hayır — biçimlendirme tamamen tarayıcınızda gerçekleşir."
+        }
+      ]
+    },
+    "bmi_calculator": {
+      "title": "VKİ Hesaplayıcı",
+      "description": "Boy ve kilonuzdan Vücut Kitle İndeksinizi (VKİ) metrik veya emperyal birimlerle hesaplayın.",
+      "metric": "Metrik",
+      "imperial": "Emperyal",
+      "weightKg": "Kilo (kg)",
+      "weightLbs": "Kilo (lbs)",
+      "heightCm": "Boy (cm)",
+      "heightIn": "Boy (inç)",
+      "calculate": "VKİ Hesapla",
+      "categories": {
+        "underweight": "Zayıf",
+        "normal": "Normal kilolu",
+        "overweight": "Fazla kilolu",
+        "obese": "Obez"
+      },
+      "howTo": [
+        "Metrik veya emperyal birim seçin.",
+        "Kilonuzu ve boyunuzu girin.",
+        "VKİ Hesapla'ya tıklayın.",
+        "VKİ değerinizi ve kilo kategorinizi görün."
+      ],
+      "features": [
+        "Hem metrik hem de emperyal birimleri destekler",
+        "Kilo kategorisiyle birlikte anlık sonuç",
+        "VKİ'nizin nereye düştüğünü gösteren görsel ölçek",
+        "Hiçbir veri tarayıcınızdan ayrılmaz"
+      ],
+      "faq": [
+        {
+          "question": "Sağlıklı VKİ aralığı nedir?",
+          "answer": "18,5 ile 24,9 arasındaki bir VKİ, çoğu yetişkin için genellikle normal, sağlıklı bir kilo aralığı olarak kabul edilir."
+        },
+        {
+          "question": "VKİ herkes için doğru mudur?",
+          "answer": "VKİ kas kütlesini, kemik yoğunluğunu veya vücut kompozisyonunu hesaba katmaz, bu yüzden sporcular, yaşlı yetişkinler ve bazı diğer gruplar için daha az doğru olabilir."
+        },
+        {
+          "question": "VKİ nasıl hesaplanır?",
+          "answer": "VKİ, kilogram cinsinden kilonun, metre cinsinden boyun karesine bölünmesiyle hesaplanır (veya pound cinsinden kilo 703 ile çarpılıp inç cinsinden boyun karesine bölünür)."
+        },
+        {
+          "question": "Bunu tıbbi kararlar için kullanmalı mıyım?",
+          "answer": "Bu araç yalnızca genel bilgilendirme amaçlıdır — kişiselleştirilmiş tıbbi tavsiye için bir sağlık uzmanına danışın."
+        }
+      ]
+    },
+    "age_calculator": {
+      "title": "Yaş Hesaplayıcı",
+      "description": "İki tarih arasındaki tam yaşı yıl, ay ve gün olarak, ayrıca toplam gün, hafta ve ay olarak hesaplayın.",
+      "dobLabel": "Doğum tarihi",
+      "atLabel": "Yaş tarihi",
+      "invalidDate": "Lütfen hedef tarihten sonra olmayan geçerli bir doğum tarihi girin.",
+      "calculate": "Yaşı hesapla",
+      "years": "yıl",
+      "months": "ay",
+      "days": "gün",
+      "totalDays": "Toplam gün",
+      "totalWeeks": "Toplam hafta",
+      "totalMonths": "Toplam ay",
+      "howTo": [
+        "Doğum tarihinizi girin.",
+        "İsteğe bağlı olarak \"yaş tarihi\"ni değiştirin — varsayılan olarak bugündür.",
+        "Yaşı hesapla'ya tıklayın.",
+        "Tam yaşınızı ve yaşadığınız toplam gün, hafta ve ayı görün."
+      ],
+      "features": [
+        "Yıl, ay ve gün olarak tam yaş",
+        "Yalnızca bugün değil, herhangi bir tarihe göre yaş hesaplayın",
+        "Toplam gün, hafta ve ayı da gösterir",
+        "Tamamen tarayıcınızda çalışır"
+      ],
+      "faq": [
+        {
+          "question": "Gelecekteki veya geçmişteki bir tarihe göre yaş hesaplayabilir miyim?",
+          "answer": "Evet — \"yaş tarihi\"ni herhangi bir tarihe değiştirin; varsayılan olarak bugünün tarihidir."
+        },
+        {
+          "question": "Artık yıllar nasıl ele alınır?",
+          "answer": "Hesaplama gerçek takvim günlerini hesaba katar, bu yüzden artık yıllar doğru şekilde ele alınır."
+        },
+        {
+          "question": "Toplam gün ve toplam ay neden yıl/ay/gün rakamından farklı görünüyor?",
+          "answer": "Toplam gün/hafta/ay, doğumdan bu yana basit toplamlardır; yıl/ay/gün rakamı ise aynı süreyi takvim birimlerine ayırır."
+        },
+        {
+          "question": "Doğum tarihim herhangi bir yerde saklanıyor mu?",
+          "answer": "Hayır — hesaplama tarayıcınızda yerel olarak gerçekleşir ve hiçbir şey kaydedilmez veya yüklenmez."
+        }
+      ]
+    },
+    "percentage_calculator": {
+      "title": "Yüzde Hesaplayıcı",
+      "description": "Tek bir araçta üç yaygın yüzde hesaplaması: bir sayının yüzdesi, bir sayının başka bir sayının yüzde kaçı olduğu ve yüzde değişimi.",
+      "section1Title": "Y'nin X%'i nedir?",
+      "percentX": "X (%)",
+      "of": "of",
+      "numberY": "Y",
+      "section2Title": "X, Y'nin yüzde kaçıdır?",
+      "partX": "X (parça)",
+      "isWhatPercentOf": "yüzde kaçıdır",
+      "totalY": "Y (toplam)",
+      "section3Title": "A'dan B'ye yüzde değişimi",
+      "fromA": "Başlangıç (A)",
+      "to": "→",
+      "toB": "Bitiş (B)",
+      "increase": "Artış",
+      "decrease": "Azalış",
+      "howTo": [
+        "İhtiyacınız olan hesaplamayı seçin — bir sayının yüzdesi, parça-bütün yüzdesi veya yüzde değişimi.",
+        "O hesaplama için iki sayıyı girin.",
+        "Sonucun anında güncellendiğini görün.",
+        "Üç hesaplayıcıdan ihtiyacınız kadarını kullanın — bağımsız olarak çalışırlar."
+      ],
+      "features": [
+        "Tek yerde üç yüzde hesaplaması",
+        "Yazarken sonuçlar anında güncellenir",
+        "Yüzde değişimi için açıkça etiketlenmiş artış ve azalış",
+        "Kayıt gerekmez, tamamen istemci tarafında"
+      ],
+      "faq": [
+        {
+          "question": "Yüzde artışı nasıl hesaplarım?",
+          "answer": "\"A'dan B'ye yüzde değişimi\" bölümünü kullanın — başlangıç değerini A, yeni değeri B olarak girin; pozitif bir sonuç artış demektir."
+        },
+        {
+          "question": "\"of\" değeri sıfırsa ne olur?",
+          "answer": "Sıfıra bölünecek hesaplamalar hata yerine 0 döndürür, çünkü sıfırın veya sıfırdan bir yüzde anlamlı değildir."
+        },
+        {
+          "question": "Ondalık sayılar kullanabilir miyim?",
+          "answer": "Evet, üç hesaplayıcı da ondalık sayıları kabul eder."
+        },
+        {
+          "question": "Bu, indirim veya bahşiş hesaplamak için yararlı mı?",
+          "answer": "Evet — \"Y'nin X%'i nedir\" bahşişler için iyi çalışır, \"yüzde değişimi\" ise fiyat değişiklikleri veya indirimler için kullanışlıdır."
+        }
+      ]
+    },
+    "discount_calculator": {
+      "title": "İndirim Hesaplayıcı",
+      "description": "Ne kadar tasarruf ettiğinizi ve son fiyatı anında görmek için bir orijinal fiyat ve indirim yüzdesi girin.",
+      "originalPrice": "Orijinal Fiyat",
+      "discountPct": "İndirim (%)",
+      "youSave": "Tasarrufunuz",
+      "finalPrice": "Son Fiyat",
+      "reset": "Sıfırla",
+      "howTo": [
+        "Ürünün orijinal fiyatını girin.",
+        "İndirim yüzdesini girin.",
+        "Tasarruf ettiğiniz miktarı ve son fiyatı anında görün.",
+        "Yeni bir hesaplama başlatmak için sıfırlayın."
+      ],
+      "features": [
+        "Anında tasarruf ve son fiyat hesaplaması",
+        "Herhangi bir para birimi miktarıyla çalışır",
+        "Kayıt gerekmez",
+        "Tamamen tarayıcınızda hesaplanır"
+      ],
+      "faq": [
+        {
+          "question": "Son fiyat nasıl hesaplanır?",
+          "answer": "Son fiyat, orijinal fiyat eksi indirim tutarına eşittir (orijinal fiyat × indirim yüzdesi ÷ 100)."
+        },
+        {
+          "question": "Üst üste binen indirimleri hesaplayabilir miyim?",
+          "answer": "Bu araç aynı anda tek bir indirimi işler; üst üste binen indirimler için bir hesaplamanın sonucunu bir sonrakine girdi olarak uygulayın."
+        },
+        {
+          "question": "Bu, satış vergisini içeriyor mu?",
+          "answer": "Hayır, bu yalnızca indirimi hesaplar — gerekiyorsa GST/KDV hesaplayıcısını kullanarak vergiyi ayrıca ekleyin."
+        },
+        {
+          "question": "Fiyat veya indirim tutarında bir sınır var mı?",
+          "answer": "Pratik bir sınır yok — herhangi bir pozitif fiyat ve indirim yüzdesi girin."
+        }
+      ]
+    },
+    "gst_vat_calculator": {
+      "title": "GST / KDV Hesaplayıcı",
+      "description": "Bir tutara GST/KDV ekleyin veya çıkarın ve taban fiyatı, vergi tutarını ve toplamı anında görün.",
+      "addTax": "GST/KDV Ekle",
+      "removeTax": "GST/KDV Çıkar",
+      "amount": "Tutar",
+      "taxRate": "GST/KDV %",
+      "baseAmount": "Taban Tutar",
+      "taxAmount": "GST / KDV",
+      "total": "Toplam",
+      "reset": "Sıfırla",
+      "howTo": [
+        "GST/KDV eklemek mi yoksa çıkarmak mı istediğinizi seçin.",
+        "Tutarı ve vergi oranını girin.",
+        "Taban tutarı, vergi tutarını ve toplamı görüntüleyin.",
+        "Ters hesaplamayı kontrol etmek için modu istediğiniz zaman değiştirin."
+      ],
+      "features": [
+        "Hem vergi ekleme hem de vergi çıkarma (ters) hesaplamaları",
+        "Herhangi bir GST veya KDV yüzdesiyle çalışır",
+        "Anında, açıkça etiketlenmiş sonuçlar",
+        "Hiçbir veri tarayıcınızdan ayrılmaz"
+      ],
+      "faq": [
+        {
+          "question": "GST/KDV eklemek ve çıkarmak arasındaki fark nedir?",
+          "answer": "\"Ekle\", vergi hariç bir tutar üzerinden vergiyi hesaplar; \"Çıkar\" ise vergi dahil bir toplamdan taban fiyatı ve vergiyi çıkarır."
+        },
+        {
+          "question": "Hangi GST/KDV oranını kullanmalıyım?",
+          "answer": "Yerel oranınızı kullanın — ülkeye ve bazen ürün kategorisine göre değişir, bu yüzden emin değilseniz yerel vergi dairenizi kontrol edin."
+        },
+        {
+          "question": "Bunu satış vergisi için de kullanabilir miyim?",
+          "answer": "Evet, matematik herhangi bir yüzde bazlı satış vergisi için aynı şekilde çalışır."
+        },
+        {
+          "question": "Hesaplama tam mı?",
+          "answer": "Evet, sonuçlar hassas şekilde hesaplanır ve görüntüleme için iki ondalık basamağa yuvarlanır."
+        }
+      ]
+    },
+    "loan_emi_calculator": {
+      "title": "Kredi Taksit (EMI) Hesaplayıcı",
+      "description": "Kredi tutarı, faiz oranı ve vadeye göre aylık kredi taksitinizi (EMI), toplam faizi ve toplam geri ödemeyi hesaplayın.",
+      "loanAmount": "Kredi Tutarı",
+      "interestRate": "Yıllık Faiz Oranı",
+      "tenureYears": "Vade (Yıl)",
+      "monthlyEmi": "Aylık Taksit",
+      "totalInterest": "Toplam Faiz",
+      "totalRepayment": "Toplam Geri Ödeme",
+      "reset": "Sıfırla",
+      "howTo": [
+        "Borç aldığınız kredi tutarını girin.",
+        "Yıllık faiz oranını girin.",
+        "Kredi vadesini yıl olarak girin.",
+        "Aylık taksitinizi, toplam faizinizi ve toplam geri ödemenizi görüntüleyin."
+      ],
+      "features": [
+        "Standart azalan bakiye taksit formülü",
+        "Yalnızca aylık taksiti değil, toplam faizi ve toplam geri ödemeyi de gösterir",
+        "Kişisel, taşıt veya sabit faizli herhangi bir taksitli kredi için çalışır",
+        "Anında hesaplama, tamamen istemci tarafında"
+      ],
+      "faq": [
+        {
+          "question": "Taksit nasıl hesaplanır?",
+          "answer": "Taksit, standart formülü kullanır: P × r × (1+r)^n ÷ ((1+r)^n − 1); burada P anapara, r aylık faiz oranı ve n aylık taksit sayısıdır."
+        },
+        {
+          "question": "Bu, işlem ücretlerini veya sigortayı içeriyor mu?",
+          "answer": "Hayır, bu yalnızca anapara ve faizi hesaplar — ücretleri veya sigorta primlerini ayrıca ekleyin."
+        },
+        {
+          "question": "Kredi süresince faiz oranım değişirse ne olur?",
+          "answer": "Bu hesaplayıcı, tüm vade boyunca sabit bir faiz oranı varsayar; değişken faizli bir kredinin gerçek ödemeleri zamanla farklılık gösterebilir."
+        },
+        {
+          "question": "Bunu bir konut kredisi için kullanabilir miyim?",
+          "answer": "Evet, aynı formül geçerlidir — anapara/faiz dökümü için özel Konut Kredisi Hesaplayıcı'yı da kullanmak isteyebilirsiniz."
+        }
+      ]
+    },
+    "mortgage_calculator": {
+      "title": "Konut Kredisi Hesaplayıcı",
+      "description": "Aylık konut kredisi ödemenizi, toplam faizi ve anapara-faiz dökümünü tahmin edin.",
+      "mortgageAmount": "Konut Kredisi Tutarı",
+      "interestRate": "Yıllık Faiz Oranı",
+      "loanTerm": "Kredi Vadesi (Yıl)",
+      "monthlyPayment": "Aylık Ödeme",
+      "totalInterest": "Toplam Faiz",
+      "totalRepayment": "Toplam Geri Ödeme",
+      "breakdown": "Anapara ve Faiz",
+      "principal": "Anapara",
+      "interest": "Faiz",
+      "reset": "Sıfırla",
+      "howTo": [
+        "Borçlanmayı planladığınız konut kredisi tutarını girin.",
+        "Yıllık faiz oranını girin.",
+        "Kredi vadesini yıl olarak girin.",
+        "Tahmini aylık ödemenizi ve anapara-faiz dökümünü gözden geçirin."
+      ],
+      "features": [
+        "Sabit faiz oranına dayalı tahmini aylık ödeme",
+        "Tüm vade boyunca toplam faiz ve toplam geri ödeme",
+        "Görsel anapara-faiz dökümü",
+        "Tamamen istemci tarafında — hiçbir veri hiçbir yere gönderilmez"
+      ],
+      "faq": [
+        {
+          "question": "Bu, emlak vergisini veya sigortayı içeriyor mu?",
+          "answer": "Hayır, bu yalnızca anapara ve faizi tahmin eder. Gerçek aylık ödemeler genellikle emlak vergisi, ev sahibi sigortası ve PMI'yi de içerir."
+        },
+        {
+          "question": "Tahmin tam mı?",
+          "answer": "Sabit bir orana dayalı yakın bir tahmindir; gerçek borç vereninizin koşulları, ücretleri ve faiz türü biraz farklı bir rakam üretebilir."
+        },
+        {
+          "question": "Hangi kredi vadesini kullanmalıyım?",
+          "answer": "Yaygın konut kredisi vadeleri 15 veya 30 yıldır — düşündüğünüz veya size teklif edilen vadeyi kullanın."
+        },
+        {
+          "question": "Farklı oranları veya vadeleri karşılaştırabilir miyim?",
+          "answer": "Evet — senaryoları yan yana karşılaştırmak için faiz oranını veya vadeyi değiştirip yeniden hesaplayın."
+        }
+      ]
+    },
+    "salary_calculator": {
+      "title": "Maaş Hesaplayıcı",
+      "description": "Aylık maaşı anında yıllık, haftalık, günlük ve saatlik rakamlara dönüştürün.",
+      "monthlySalary": "Aylık Maaş",
+      "yearly": "Yıllık Maaş",
+      "weekly": "Haftalık Maaş",
+      "daily": "Günlük Maaş",
+      "hourly": "Saatlik Ücret",
+      "reset": "Sıfırla",
+      "howTo": [
+        "Aylık maaşınızı girin.",
+        "Eşdeğer yıllık, haftalık, günlük ve saatlik rakamları anında görüntüleyin.",
+        "Farklı ödeme dönemlerinde belirtilen iş tekliflerini karşılaştırmak için bu rakamları kullanın.",
+        "Farklı bir maaş hesaplamak için sıfırlayın."
+      ],
+      "features": [
+        "Aylık maaşı yıllık, haftalık, günlük ve saatliğe dönüştürür",
+        "Standart 52 hafta, 260 iş günü, 8 saatlik gün varsayımlarını kullanır",
+        "Farklı ödeme sıklıklarına sahip iş tekliflerini karşılaştırmak için kullanışlı",
+        "Tarayıcınızda anında hesaplanır"
+      ],
+      "faq": [
+        {
+          "question": "Bu hangi varsayımları kullanıyor?",
+          "answer": "Yılda 52 hafta, yılda 260 iş günü (5 gün × 52 hafta) ve saatlik rakam için 8 saatlik iş günleri varsayar."
+        },
+        {
+          "question": "Bu, vergileri hesaba katıyor mu?",
+          "answer": "Hayır, bunlar herhangi bir vergi veya kesinti öncesi brüt rakamlardır."
+        },
+        {
+          "question": "Bunu bunun yerine yıllık maaş için kullanabilir miyim?",
+          "answer": "Yıllık maaşınızı 12'ye bölerek aylık rakam olarak girin; yıllık sonuç orijinal yıllık maaşınızla eşleşecektir."
+        },
+        {
+          "question": "Bu, yarı zamanlı iş için doğru mu?",
+          "answer": "Saatlik ve günlük rakamlar standart tam zamanlı bir programı varsayar; yarı zamanlı çalışanlar çalışma günü/saati varsayımını manuel olarak ayarlamalıdır."
+        }
+      ]
+    },
+    "gpa_calculator": {
+      "title": "Not Ortalaması Hesaplayıcı",
+      "description": "Her ders için harf notları ve kredi saatlerinden Not Ortalamanızı (GPA) hesaplayın.",
+      "credits": "Kredi",
+      "remove": "Kaldır",
+      "addCourse": "Ders Ekle",
+      "gpaLabel": "GPA",
+      "reset": "Sıfırla",
+      "howTo": [
+        "Her ders için aldığınız harf notunu seçin.",
+        "Her ders için kredi saatlerini girin.",
+        "Daha fazla ders eklemek için Ders Ekle'ye tıklayın.",
+        "Notları girdikçe GPA'nız otomatik olarak güncellenir."
+      ],
+      "features": [
+        "Standart 4.0 harf notu ölçeği (A'dan F'ye, +/- ile)",
+        "İhtiyacınız kadar ders ekleyin veya kaldırın",
+        "Düzenledikçe GPA canlı olarak yeniden hesaplanır",
+        "Kayıt gerekmez, tamamen tarayıcınızda çalışır"
+      ],
+      "faq": [
+        {
+          "question": "Bu hangi not ölçeğini kullanıyor?",
+          "answer": "A = 4.0'dan F = 0'a kadar, +/- artışlar dahil, yaygın ABD 4.0 ölçeğini kullanır."
+        },
+        {
+          "question": "GPA nasıl hesaplanır?",
+          "answer": "GPA, her dersin not puanının kredi saatiyle çarpımlarının toplamının, toplam kredi saatine bölünmesiyle hesaplanır."
+        },
+        {
+          "question": "Yanlışlıkla eklediğim bir dersi kaldırabilir miyim?",
+          "answer": "Evet, herhangi bir ders satırının yanındaki çöp kutusu simgesini kullanın (en az bir ders kalmalıdır)."
+        },
+        {
+          "question": "Bu, başka not ölçeklerini destekliyor mu?",
+          "answer": "Bu araç 4.0 ölçeğini kullanır; diğer ulusal not sistemleri için, birden fazla ülkeyi destekleyen CGPA Hesaplayıcı'yı deneyin."
+        }
+      ]
+    },
+    "cgpa_calculator": {
+      "title": "CGPA Hesaplayıcı",
+      "description": "Almanya, ABD, Bangladeş, Hindistan, Birleşik Krallık, Kanada, Avustralya ve özel not ölçekleri desteğiyle birden fazla dönemdeki kümülatif GPA'nızı hesaplayın.",
+      "gradingSystem": "Not Sistemi",
+      "systems": {
+        "germany": "Almanya (1.0–5.0)",
+        "usa": "ABD (4.0 GPA)",
+        "bangladesh": "Bangladeş (4.0)",
+        "india": "Hindistan (10.0)",
+        "uk": "Birleşik Krallık",
+        "canada": "Kanada",
+        "australia": "Avustralya",
+        "custom": "Özel Ölçek"
+      },
+      "maxGrade": "Maksimum Not",
+      "semester": "Dönem",
+      "subject": "Ders",
+      "credits": "Kredi",
+      "remove": "Kaldır",
+      "addSubject": "Ders Ekle",
+      "addSemester": "Dönem Ekle",
+      "cgpaLabel": "CGPA",
+      "totalCredits": "Toplam Kredi",
+      "lowerIsBetter": "Düşük olan daha iyidir — Alman üniversiteleri, 1.0'ın en iyi not ve 5.0'ın kalma anlamına geldiği ters bir ölçek kullanır.",
+      "higherIsBetter": "Daha yüksek CGPA genellikle daha iyi akademik performans anlamına gelir.",
+      "reset": "Hesaplayıcıyı Sıfırla",
+      "howTo": [
+        "Ülkenizin not sistemini veya özel bir ölçek seçin.",
+        "Bir dönem içindeki her dersin notunu ve kredi saatlerini girin.",
+        "Gerektiğinde daha fazla ders veya dönem ekleyin.",
+        "CGPA'nız ve toplam krediniz otomatik olarak güncellenir."
+      ],
+      "features": [
+        "Almanya, ABD, Bangladeş, Hindistan, Birleşik Krallık, Kanada, Avustralya ve özel ölçekleri destekler",
+        "Her biri istenildiği kadar ders içeren birden fazla dönem",
+        "Kredi ağırlıklı ortalama otomatik olarak hesaplanır",
+        "Tüm hesaplamalar tarayıcınızda yerel olarak çalışır"
+      ],
+      "faq": [
+        {
+          "question": "Alman sisteminde neden daha düşük CGPA daha iyidir?",
+          "answer": "Alman üniversiteleri ters bir ölçek kullanır: 1.0 mümkün olan en iyi not, 5.0 ise kalmak anlamına gelir; bu, diğer çoğu ülkenin ölçeğinin tam tersidir."
+        },
+        {
+          "question": "CGPA nasıl hesaplanır?",
+          "answer": "CGPA, tüm dönemlerdeki her ders için (not × kredi) toplamının, toplam krediye bölünmesiyle hesaplanır — kredi ağırlıklı bir ortalama."
+        },
+        {
+          "question": "Listelenmemiş bir not ölçeği kullanabilir miyim?",
+          "answer": "Evet — \"Özel Ölçek\"i seçin ve kendi maksimum not değerinizi ayarlayın."
+        },
+        {
+          "question": "Daha fazla dönem eklemek sonucumu değiştirir mi?",
+          "answer": "Evet, CGPA tek dönemlik bir GPA'nın aksine, eklediğiniz her dönem boyunca kümülatiftir."
+        }
+      ]
+    },
+    "time_calculator": {
+      "title": "Zaman Hesaplayıcı",
+      "description": "Zaman farklarını hesaplayın, saat ve dakika ekleyin veya çıkarın, ya da toplam saatleri gün ve saate dönüştürün.",
+      "modes": {
+        "difference": "Zaman Farkı",
+        "differenceHint": "İki zaman arasındaki süreyi bulun.",
+        "add": "Ekle / Çıkar",
+        "addHint": "Saat ve dakika ekleyin veya çıkarın.",
+        "convert": "Saat Dönüştür",
+        "convertHint": "Saatleri gün ve saate dönüştürün."
+      },
+      "startTime": "Başlangıç Saati",
+      "endTime": "Bitiş Saati",
+      "duration": "Süre",
+      "time": "Saat",
+      "operation": "İşlem",
+      "add": "Ekle",
+      "subtract": "Çıkar",
+      "hours": "Saat",
+      "minutes": "Dakika",
+      "result": "Sonuç",
+      "totalHours": "Toplam Saat",
+      "convertedTime": "Dönüştürülen Zaman",
+      "d": "g",
+      "h": "s",
+      "m": "d",
+      "reset": "Sıfırla",
+      "howTo": [
+        "Bir mod seçin: zaman farkı, ekle/çıkar veya saat dönüştür.",
+        "O mod için gereken saatleri veya saat değerlerini girin.",
+        "Anında güncellenen sonucu görüntüleyin.",
+        "Modları istediğiniz zaman değiştirin — her modun girdileri ayrı tutulur."
+      ],
+      "features": [
+        "Tek bir araçta üç zaman hesaplaması",
+        "Gece yarısını geçen zamanları otomatik olarak işler",
+        "Büyük saat toplamlarını gün ve saate dönüştürün",
+        "Kayıt gerekmez, tamamen istemci tarafında"
+      ],
+      "faq": [
+        {
+          "question": "Zaman farkı, gece boyunca süren aralıkları işler mi?",
+          "answer": "Evet — bitiş saati başlangıç saatinden daha erkeyse, ertesi güne geçtiği kabul edilir."
+        },
+        {
+          "question": "Negatife giden bir zamanı çıkarabilir miyim?",
+          "answer": "Evet, Ekle/Çıkar modu 24 saatlik bir saat etrafında döner, bu yüzden gece yarısını geçerek çıkarma işlemi önceki günün zamanına döner."
+        },
+        {
+          "question": "Saat Dönüştür modu ne için?",
+          "answer": "Toplam saat sayısını (örneğin 100 saat çalışma) daha okunabilir bir gün-ve-saat formatına dönüştürür."
+        },
+        {
+          "question": "Bu, bordro veya zaman çizelgeleri için yararlı mı?",
+          "answer": "Evet — genellikle vardiya sürelerini hesaplamak veya kaydedilen saatleri bir özet formatına dönüştürmek için kullanılır."
+        }
+      ]
+    },
+    "resize_image": {
+      "title": "Görsel Boyutlandır",
+      "description": "Herhangi bir görseli tam piksel boyutlarına yeniden boyutlandırın, en boy oranını kilitleme seçeneğiyle; JPG, PNG veya WebP olarak dışa aktarın.",
+      "dropzoneTitle": "Bir görseli buraya bırakın veya göz atmak için tıklayın",
+      "dropzoneHint": "JPG, PNG veya WebP — en fazla 25MB",
+      "invalidFile": "Lütfen geçerli bir JPG, PNG veya WebP görseli yükleyin.",
+      "width": "Genişlik (px)",
+      "height": "Yükseklik (px)",
+      "lockAspectRatio": "En boy oranını kilitle",
+      "formatLabel": "Çıktı formatı",
+      "qualityLabel": "Kalite",
+      "resizing": "Yeniden boyutlandırılıyor…",
+      "resizeButton": "Görseli yeniden boyutlandır",
+      "resizeFailed": "Bu görsel yeniden boyutlandırılamadı. Farklı bir dosya deneyin.",
+      "resultInfo": "{width}×{height}px olarak yeniden boyutlandırıldı — {size}",
+      "howTo": [
+        "Yeniden boyutlandırmak için bir görsel bırakın veya seçin.",
+        "Yeni bir genişlik veya yükseklik girin — kilit açıksa diğer boyut otomatik olarak ayarlanır.",
+        "Bir çıktı formatı ve kalite seçin.",
+        "Görseli yeniden boyutlandır'a tıklayın, ardından sonucu indirin."
+      ],
+      "features": [
+        "Tam piksel boyutlarına yeniden boyutlandırın",
+        "İsteğe bağlı en boy oranı kilidi",
+        "JPG, PNG veya WebP olarak dışa aktarın",
+        "Tamamen tarayıcınızda işlenir — hiçbir şey yüklenmez"
+      ],
+      "faq": [
+        {
+          "question": "Yeniden boyutlandırma görsel kalitesini düşürür mü?",
+          "answer": "Bir görseli orijinal boyutunun ötesinde büyütmek, yeni bir ayrıntı oluşturulmadığından daha yumuşak görünmesine neden olabilir; küçültme genellikle kaliteyi iyi korur."
+        },
+        {
+          "question": "En boy oranı kilidi ne için?",
+          "answer": "Etkinleştirildiğinde, genişliği değiştirmek otomatik olarak yüksekliği ayarlar (ve tersi de geçerlidir), böylece görsel gerilmiş görünmez."
+        },
+        {
+          "question": "Hangi formatı seçmeliyim?",
+          "answer": "WebP genellikle belirli bir kalitede en küçük dosya boyutunu verir; şeffaflık gerektiren görseller için PNG, geniş uyumluluk için JPG kullanın."
+        },
+        {
+          "question": "Bir dosya boyutu sınırı var mı?",
+          "answer": "Evet, 25MB'a kadar dosyalar desteklenir."
+        }
+      ]
+    },
+    "convert_to_webp": {
+      "title": "WebP'ye Dönüştür",
+      "description": "JPG veya PNG görsellerini, ayarlanabilir kaliteyle daha küçük dosya boyutları için modern WebP formatına dönüştürün.",
+      "dropzoneTitle": "Bir JPG veya PNG'yi buraya bırakın veya göz atmak için tıklayın",
+      "dropzoneHint": "JPG veya PNG — en fazla 25MB",
+      "invalidFile": "Lütfen geçerli bir JPG veya PNG görseli yükleyin.",
+      "qualityLabel": "Kalite",
+      "converting": "Dönüştürülüyor…",
+      "convertButton": "WebP'ye dönüştür",
+      "conversionFailed": "Bu görsel dönüştürülemedi. Farklı bir dosya deneyin.",
+      "resultInfo": "{originalSize} → {newSize}",
+      "howTo": [
+        "Bir JPG veya PNG görseli bırakın veya seçin.",
+        "Gerekirse kalite kaydırıcısını ayarlayın.",
+        "WebP'ye dönüştür'e tıklayın.",
+        "Dönüştürülen dosyayı indirin."
+      ],
+      "features": [
+        "JPG veya PNG'yi WebP'ye dönüştürün",
+        "Boyut ile sadakat arasında denge için ayarlanabilir kalite",
+        "Genellikle JPG/PNG'den önemli ölçüde daha küçük dosyalar üretir",
+        "Tarayıcınızda yerel olarak çalışır"
+      ],
+      "faq": [
+        {
+          "question": "Neden WebP'ye dönüştürmeliyim?",
+          "answer": "WebP genellikle benzer görsel kalitede JPG veya PNG'den daha küçük dosya boyutları üretir, bu da web sayfalarının daha hızlı yüklenmesine yardımcı olur."
+        },
+        {
+          "question": "WebP tüm tarayıcılar tarafından destekleniyor mu?",
+          "answer": "Tüm modern tarayıcılar WebP'yi destekler; çok eski tarayıcılar desteklemeyebilir, bu yüzden maksimum uyumluluk gerekiyorsa yedek bir format bulundurun."
+        },
+        {
+          "question": "Hangi kalite ayarını kullanmalıyım?",
+          "answer": "Fotoğraflar için %80–90 kalite iyi bir dengedir; dosya boyutu ince detaydan daha önemliyse daha düşük ayarlayın."
+        },
+        {
+          "question": "Bu, şeffaflığı korur mu?",
+          "answer": "Evet — PNG'nizde şeffaflık varsa, WebP çıktısında korunur."
+        }
+      ]
+    },
+    "jpg_to_png": {
+      "title": "JPG'den PNG'ye Dönüştürücü",
+      "description": "JPG veya JPEG görsellerini, doğrudan tarayıcınızda kayıpsız PNG formatına dönüştürün.",
+      "dropzoneTitle": "Bir JPG'yi buraya bırakın veya göz atmak için tıklayın",
+      "dropzoneHint": "JPG veya JPEG — en fazla 25MB",
+      "invalidFile": "Lütfen bir JPG/JPEG görseli yükleyin.",
+      "converting": "Dönüştürülüyor…",
+      "convertButton": "PNG'ye dönüştür",
+      "conversionFailed": "Bu görsel dönüştürülemedi. Farklı bir dosya deneyin.",
+      "howTo": [
+        "Bir JPG görseli bırakın veya seçin.",
+        "PNG'ye dönüştür'e tıklayın.",
+        "Dönüştürülen PNG dosyasını indirin."
+      ],
+      "features": [
+        "Kayıpsız JPG'den PNG'ye dönüşüm",
+        "Dönüştürme sırasında kalite kaybı yok",
+        "Basit, tek tıklamalı iş akışı",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "JPG'yi PNG'ye dönüştürmek kaliteyi artırır mı?",
+          "answer": "Hayır — PNG bundan sonrası için kayıpsızdır, ancak JPG sıkıştırmasıyla zaten kaybedilen kalite dönüştürmeyle geri kazanılamaz."
+        },
+        {
+          "question": "Neden PNG'ye dönüştürmeliyim?",
+          "answer": "PNG şeffaflığı ve kayıpsız sıkıştırmayı destekler, bu da logolar, grafikler ve daha fazla düzenleyeceğiniz görseller için kullanışlıdır."
+        },
+        {
+          "question": "Dosya boyutu artacak mı?",
+          "answer": "Genellikle evet — PNG dosyaları, JPG kayıplı sıkıştırma kullandığından, aynı görselin JPG'sinden genellikle daha büyüktür."
+        },
+        {
+          "question": "Bir dosya boyutu sınırı var mı?",
+          "answer": "Evet, görsel başına en fazla 25MB."
+        }
+      ]
+    },
+    "background_remover": {
+      "title": "Arka Plan Kaldırıcı",
+      "description": "Cihaz üzerinde çalışan bir yapay zeka modeli kullanarak herhangi bir fotoğrafın arka planını otomatik olarak kaldırın — yükleme yok, tamamen gizli.",
+      "dropzoneTitle": "Arka planını kaldırmak için bir fotoğraf bırakın",
+      "dropzoneHint": "JPG, PNG veya WebP — en fazla 15MB",
+      "removing": "Arka plan kaldırılıyor…",
+      "removeButton": "Arka planı kaldır",
+      "processingFailed": "Bu görsel işlenemedi. Daha küçük bir dosya veya farklı bir fotoğraf deneyin.",
+      "downloadingModel": "Model indiriliyor…",
+      "processingImage": "Görsel işleniyor…",
+      "original": "Orijinal",
+      "result": "Arka plan kaldırıldı",
+      "showResult": "Sonucu göster",
+      "showOriginal": "Orijinali göster",
+      "output": "Çıktı",
+      "howTo": [
+        "Bir fotoğraf bırakın veya seçin.",
+        "Arka planı kaldır'a tıklayın — ilk çalıştırma küçük bir cihaz üzerinde model indirir.",
+        "Karşılaştırmak için orijinal ve sonuç arasında geçiş yapın.",
+        "Sonucu şeffaf bir PNG olarak indirin."
+      ],
+      "features": [
+        "Yapay zeka arka plan kaldırma tamamen cihazınızda çalışır",
+        "Fotoğraflar hiçbir zaman bir sunucuya yüklenmez",
+        "İnsanlar, ürünler ve hayvanlar üzerinde iyi çalışır",
+        "Şeffaf PNG çıktısı"
+      ],
+      "faq": [
+        {
+          "question": "Fotoğrafım herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır — yapay zeka modeli tamamen tarayıcınızda çalışır, bu yüzden fotoğrafınız cihazınızdan asla ayrılmaz."
+        },
+        {
+          "question": "İlk çalıştırma neden daha uzun sürüyor?",
+          "answer": "İlk kullanım, cihaz üzerinde küçük bir yapay zeka modeli indirir; bu model daha sonra tarayıcınız tarafından önbelleğe alınarak bir sonraki seferde daha hızlı işlem yapılmasını sağlar."
+        },
+        {
+          "question": "Hangi tür fotoğraflar en iyi sonucu verir?",
+          "answer": "Belirgin bir konusu olan net fotoğraflar — insanlar, ürünler, hayvanlar — en temiz sonuçları verme eğilimindedir; karmaşık veya düşük kontrastlı arka planlar daha zor olabilir."
+        },
+        {
+          "question": "Çıktı hangi formatta?",
+          "answer": "Sonuç, diğer tasarımlarda kullanıma hazır, şeffaf arka planlı bir PNG'dir."
+        }
+      ]
+    },
+    "merge_pdf": {
+      "title": "PDF Birleştir",
+      "description": "Birden fazla PDF dosyasını istediğiniz sırayla tek bir dosyada birleştirin — birleştirmeden önce sürükleyerek sırayı değiştirin.",
+      "dropzoneTitle": "PDF dosyaları ekleyin",
+      "dropzoneHint": "Tıklayın veya sürükleyin — en fazla 20 dosya",
+      "someFilesSkipped": "Bazı dosyalar atlandı — yalnızca PDF dosyaları kabul edilir.",
+      "fileListSummary": "{count} dosya · {size} toplam · Sırayı değiştirmek için sürükleyin",
+      "removeFile": "{name} dosyasını kaldır",
+      "mergeFailed": "Birleştirme başarısız oldu. Lütfen tekrar deneyin.",
+      "doneMessage": "Birleştirilmiş PDF indirildi!",
+      "mergeButton": "{count} PDF'yi birleştir ve indir",
+      "needOneMore": "Birleştirmek için en az bir PDF daha ekleyin.",
+      "howTo": [
+        "Tıklayarak veya sürükleyerek iki veya daha fazla PDF dosyası ekleyin.",
+        "Birleştirme sırasını belirlemek için dosyaları yukarı veya aşağı sürükleyin.",
+        "İstemediğiniz dosyayı X düğmesiyle kaldırın.",
+        "Birleştirilmiş PDF'nizi almak için Birleştir ve indir'e tıklayın."
+      ],
+      "features": [
+        "Tek seferde 20 adede kadar PDF birleştirin",
+        "Birleştirmeden önce sürükle-bırak ile sıralama",
+        "Her kaynak dosyadaki metin, yazı tipi ve görsel kalitesini korur",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Dosya sayısında bir sınır var mı?",
+          "answer": "Tek bir işlemde en fazla 20 PDF dosyasını birleştirebilirsiniz."
+        },
+        {
+          "question": "Sayfaların sırasını değiştirebilir miyim?",
+          "answer": "Evet — birleştirmeden önce sırayı değiştirmek için listedeki dosyaları sürükleyip bırakın; sayfalar birleştirilmiş PDF'de bu sırayla görünür."
+        },
+        {
+          "question": "Birleştirme kaliteyi etkiler mi?",
+          "answer": "Hayır, sayfalar görüntüye dönüştürülmek yerine yapısal olarak kopyalanır, böylece metin, yazı tipi ve görsel kalitesi korunur."
+        },
+        {
+          "question": "PDF'lerim herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır — birleştirme tamamen tarayıcınızda gerçekleşir; dosyalarınız hiçbir zaman bir sunucuya gönderilmez."
+        }
+      ]
+    },
+    "split_pdf": {
+      "title": "PDF Böl",
+      "description": "Bir PDF'den sayfa aralığı çıkarın veya her sayfayı ayrı ayrı dosya olarak bölün; tek tek veya zip olarak indirin.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "readFailed": "Bu PDF okunamadı — bozuk veya parola korumalı olabilir.",
+      "customRange": "Özel aralık",
+      "splitEveryPage": "Her sayfayı böl",
+      "pagesToExtract": "Çıkarılacak sayfalar",
+      "rangePlaceholder": "örn. 1-3, 5, 8-10",
+      "pageCountHint": "Bu belgede {count} sayfa var.",
+      "disclosure": "Çıkarılan sayfalar orijinal kalitesini tamamen korur — metin seçilebilir kalır.",
+      "splitFailed": "Bölme başarısız oldu. Lütfen sayfa aralıklarınızı kontrol edin.",
+      "doneMessage": "Bölünmüş PDF başarıyla indirildi.",
+      "splitButton": "PDF'yi Böl",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Bölmek istediğiniz PDF'yi bırakın veya seçin.",
+        "Özel bir sayfa aralığı seçin ya da her sayfayı kendi dosyasına bölün.",
+        "Özel aralık için sayfaları \"1-3, 5, 8-10\" gibi girin.",
+        "PDF'yi Böl'e tıklayın — tek bir dosya veya birden fazla çıktı varsa bir zip alacaksınız."
+      ],
+      "features": [
+        "Belirli bir sayfa aralığını çıkarın veya her sayfayı ayrı ayrı bölün",
+        "Birden fazla çıktı otomatik olarak bir zip'e paketlenir",
+        "Orijinal kaliteyi tamamen korur — metin seçilebilir kalır",
+        "Yükleme yok — tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Sayfa aralığını nasıl girerim?",
+          "answer": "Sayfaları veya aralıkları ayırmak için virgül kullanın, örneğin \"1-3, 5, 8-10\" — bu, 1'den 3'e kadar sayfaları, 5. sayfayı ve 8'den 10'a kadar sayfaları çıkarır."
+        },
+        {
+          "question": "\"Her sayfayı böl\"ü seçersem ne olur?",
+          "answer": "Her sayfa kendi PDF dosyası olur ve bu birden fazla dosya olduğundan, tek bir zip indirmesinde paketlenirler."
+        },
+        {
+          "question": "Bölme kaliteyi düşürür mü?",
+          "answer": "Hayır — sayfalar görüntü olarak yeniden oluşturulmak yerine yapısal olarak kopyalanır, böylece metin ve görsel kalitesi tamamen korunur."
+        },
+        {
+          "question": "PDF'im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır, tüm işlem tarayıcınızda yerel olarak gerçekleşir."
+        }
+      ]
+    },
+    "compress_pdf": {
+      "title": "PDF Sıkıştır",
+      "description": "Sayfaları seçtiğiniz kalite düzeyinde yeniden oluşturarak bir PDF'nin dosya boyutunu küçültün — yalnızca görüntülemeniz veya paylaşmanız gereken PDF'ler için idealdir.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "levelLabel": "Sıkıştırma düzeyi",
+      "levels": {
+        "low": "Düşük (en iyi kalite)",
+        "medium": "Orta (dengeli)",
+        "high": "Yüksek (en küçük dosya)"
+      },
+      "disclosure": "Sıkıştırma her sayfayı görüntü olarak yeniden oluşturur, bu nedenle dosya boyutu büyük ölçüde azalır ancak çıktıda metin seçilemez hale gelir. Yalnızca görüntülemeniz veya paylaşmanız gereken PDF'ler için idealdir.",
+      "renderingPage": "{total} sayfadan {page}. sayfa oluşturuluyor…",
+      "compressionFailed": "Bu PDF sıkıştırılırken bir sorun oluştu. Lütfen başka bir dosya deneyin.",
+      "doneSmaller": "Sıkıştırılmış PDF indirildi — {size} (%{percent} daha küçük)",
+      "doneNotSmaller": "Sıkıştırılmış PDF indirildi — {size} (zaten oldukça optimize edilmiş — daha yüksek bir sıkıştırma düzeyi deneyin)",
+      "compressButton": "PDF'yi Sıkıştır",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Sıkıştırmak istediğiniz PDF'yi bırakın veya seçin.",
+        "Bir sıkıştırma düzeyi seçin — düşük, orta veya yüksek.",
+        "Daha küçük dosyayı indirmek için PDF'yi Sıkıştır'a tıklayın.",
+        "Bildirilen boyut azalmasını kontrol edin; daha küçük gerekiyorsa daha yüksek bir düzey deneyin."
+      ],
+      "features": [
+        "Boyut ile kalite arasında denge kurmak için üç sıkıştırma düzeyi",
+        "Genellikle büyük PDF'leri önemli ölçüde küçültür",
+        "Çıktı metninin seçilemeyeceğine dair net bilgilendirme",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Sıkıştırılmış PDF'imde metin neden seçilemiyor?",
+          "answer": "Sıkıştırma, boyutu azaltmak için her sayfayı bir JPEG görüntüsü olarak yeniden oluşturarak çalışır, bu da çıktının seçilebilir bir metin katmanına sahip olmadığı anlamına gelir — düzenleme için değil, görüntüleme veya paylaşım için idealdir."
+        },
+        {
+          "question": "Hangi sıkıştırma düzeyini seçmeliyim?",
+          "answer": "\"Düşük\", mütevazı boyut tasarrufuyla en iyi görsel kaliteyi korur; \"Yüksek\" en küçük dosyayı verir ama görüntüler belirgin şekilde daha yumuşak olur — \"Orta\" iyi bir varsayılan seçimdir."
+        },
+        {
+          "question": "Sıkıştırılmış dosya daha küçük değilse ne olur?",
+          "answer": "Bazı PDF'ler zaten verimli şekilde kodlanmıştır; daha yüksek bir sıkıştırma düzeyi deneyin veya orijinal dosya zaten neredeyse optimal olabilir."
+        },
+        {
+          "question": "PDF'im herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, sıkıştırma tamamen tarayıcınızda gerçekleşir."
+        }
+      ]
+    },
+    "rotate_pdf": {
+      "title": "PDF Döndür",
+      "description": "Bir PDF'deki her sayfayı 90°, 180° veya 270° döndürün — yan yatmış veya baş aşağı taramaları saniyeler içinde düzeltin.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "rotateAllPages": "Tüm sayfaları döndür",
+      "angles": {
+        "90": "90° saat yönünde",
+        "180": "180°",
+        "270": "90° saat yönünün tersine"
+      },
+      "rotationFailed": "Bu PDF döndürülemedi — bozuk veya parola korumalı olabilir.",
+      "doneMessage": "Döndürülmüş PDF başarıyla indirildi.",
+      "rotateButton": "PDF'yi Döndür",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Döndürmek istediğiniz PDF'yi bırakın veya seçin.",
+        "Bir döndürme açısı seçin: 90°, 180° veya 270°.",
+        "Düzeltilmiş dosyayı indirmek için PDF'yi Döndür'e tıklayın.",
+        "Belgedeki tüm sayfalar aynı şekilde döndürülür."
+      ],
+      "features": [
+        "Tüm sayfaları 90°, 180° veya 270° döndürün",
+        "Yan yatmış veya baş aşağı taranmış belgeleri düzeltir",
+        "Orijinal metin ve görsel kalitesini korur",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Yalnızca bazı sayfaları döndürebilir miyim?",
+          "answer": "Bu araç belgedeki her sayfayı aynı açıyla döndürür; sayfaya özel döndürme için önce PDF'yi bölün ve ilgili dosyayı döndürün."
+        },
+        {
+          "question": "Döndürme kaliteyi etkiler mi?",
+          "answer": "Hayır — döndürme yalnızca sayfa yönü meta verisini değiştirir, böylece metin ve görsel kalitesi tamamen korunur."
+        },
+        {
+          "question": "Taramam baş aşağıysa ne yapmalıyım?",
+          "answer": "Doğru yöne çevirmek için 180° seçeneğini kullanın."
+        },
+        {
+          "question": "Dosyam herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, döndürme tamamen tarayıcınızda gerçekleşir."
+        }
+      ]
+    },
+    "delete_pdf_pages": {
+      "title": "PDF Sayfalarını Sil",
+      "description": "Silinecek sayfa numaralarını veya aralıklarını girerek bir PDF'den belirli sayfaları kaldırın.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "readFailed": "Bu PDF okunamadı — bozuk veya parola korumalı olabilir.",
+      "pagesToDelete": "Silinecek sayfalar",
+      "rangePlaceholder": "örn. 1-3, 5, 8-10",
+      "pageCountHint": "Bu belgede {count} sayfa var.",
+      "deleteFailed": "Silme başarısız oldu. Lütfen sayfa aralıklarınızı kontrol edin.",
+      "doneMessage": "Düzenlenmiş PDF başarıyla indirildi.",
+      "deleteButton": "Sayfaları sil",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Düzenlemek istediğiniz PDF'yi bırakın veya seçin.",
+        "Kaldırmak istediğiniz sayfa numaralarını veya aralıklarını girin, örneğin \"1-3, 5, 8-10\".",
+        "Düzenlenmiş PDF'yi indirmek için Sayfaları sil'e tıklayın.",
+        "Belgede en az bir sayfa kalmalıdır."
+      ],
+      "features": [
+        "Tek adımda tek tek sayfaları veya aralıkları silin",
+        "Kalan sayfaların kalitesini korur",
+        "Basit virgülle ayrılmış aralık söz dizimi",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Tüm sayfaları silebilir miyim?",
+          "answer": "Hayır — çıktı belgesinde en az bir sayfa kalmalıdır."
+        },
+        {
+          "question": "Hangi sayfaların silineceğini nasıl belirtirim?",
+          "answer": "Sayfaları veya aralıkları ayırmak için virgül kullanın, örneğin \"1-3, 5, 8-10\" ile 1'den 3'e kadar sayfaları, 5. sayfayı ve 8'den 10'a kadar sayfaları kaldırırsınız."
+        },
+        {
+          "question": "Bu, kalan sayfaların kalitesini etkiler mi?",
+          "answer": "Hayır, kalan sayfalar herhangi bir yeniden oluşturma olmadan kopyalanır, böylece kalite ve seçilebilir metin korunur."
+        },
+        {
+          "question": "PDF'im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır, her şey tarayıcınızda yerel olarak gerçekleşir."
+        }
+      ]
+    },
+    "extract_pdf_pages": {
+      "title": "PDF Sayfalarını Çıkar",
+      "description": "Bir PDF'den belirli sayfaları alıp yeni, daha küçük bir belgeye aktarın.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "readFailed": "Bu PDF okunamadı — bozuk veya parola korumalı olabilir.",
+      "pagesToExtract": "Çıkarılacak sayfalar",
+      "rangePlaceholder": "örn. 1-3, 5, 8-10",
+      "pageCountHint": "Bu belgede {count} sayfa var.",
+      "extractFailed": "Çıkarma başarısız oldu. Lütfen sayfa aralıklarınızı kontrol edin.",
+      "doneMessage": "Çıkarılan PDF başarıyla indirildi.",
+      "extractButton": "Sayfaları çıkar",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Sayfalarını çıkarmak istediğiniz PDF'yi bırakın veya seçin.",
+        "Tutmak istediğiniz sayfa numaralarını veya aralıklarını girin, örneğin \"1-3, 5, 8-10\".",
+        "Yalnızca o sayfaları içeren yeni bir PDF indirmek için Sayfaları çıkar'a tıklayın.",
+        "Orijinal dosya değiştirilmeden kalır."
+      ],
+      "features": [
+        "Belirli sayfaları veya aralıkları yeni bir PDF'ye çıkarın",
+        "Tam kaliteyi ve seçilebilir metni korur",
+        "Basit virgülle ayrılmış aralık söz dizimi",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Bunun PDF Sayfalarını Sil'den farkı nedir?",
+          "answer": "Bu araç yalnızca belirttiğiniz sayfaları tutar (geri kalan her şey atılır); PDF Sayfalarını Sil bunun tersini yapar — belirttiğiniz sayfaları kaldırır ve geri kalanını tutar."
+        },
+        {
+          "question": "Hangi sayfaların tutulacağını nasıl belirtirim?",
+          "answer": "Sayfaları veya aralıkları ayırmak için virgül kullanın, örneğin \"1-3, 5, 8-10\"."
+        },
+        {
+          "question": "Çıkarma kaliteyi etkiler mi?",
+          "answer": "Hayır, sayfalar yapısal olarak kopyalanır, orijinal kalite ve seçilebilir metin korunur."
+        },
+        {
+          "question": "Dosyam herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, çıkarma tamamen tarayıcınızda gerçekleşir."
+        }
+      ]
+    },
+    "images_to_pdf": {
+      "title": "Görselden PDF'ye",
+      "description": "Birden fazla JPG veya PNG görselini tek bir PDF belgesinde birleştirin; dönüştürmeden önce sürükleyerek sırayı değiştirin.",
+      "dropzoneTitle": "Görsel ekleyin",
+      "dropzoneHint": "JPG/PNG'yi tıklayın veya sürükleyin — en fazla 40 dosya",
+      "someFilesSkipped": "Bazı dosyalar atlandı — yalnızca 20MB'a kadar JPG/PNG görseller kabul edilir.",
+      "fileListSummary": "{count} görsel · {size} toplam · Sırayı değiştirmek için sürükleyin",
+      "removeFile": "{name} dosyasını kaldır",
+      "convertFailed": "PDF oluşturulamadı — alışılmadık veya bozuk görselleri kaldırmayı deneyin.",
+      "doneMessage": "PDF başarıyla indirildi!",
+      "convertButton": "{count} görseli PDF'ye dönüştür",
+      "howTo": [
+        "Tıklayarak veya sürükleyerek iki veya daha fazla JPG ya da PNG görseli ekleyin.",
+        "Sayfa sırasını belirlemek için görselleri yukarı veya aşağı sürükleyin.",
+        "İstemediğiniz görseli X düğmesiyle kaldırın.",
+        "Birleştirilmiş belgeyi indirmek için PDF'ye Dönüştür'e tıklayın."
+      ],
+      "features": [
+        "En fazla 40 görseli tek bir PDF'de birleştirin",
+        "Dönüştürmeden önce sürükle-bırak ile sıralama",
+        "Her görsel kendi tam boyutlu sayfası olur",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Hangi görsel formatları destekleniyor?",
+          "answer": "JPG ve PNG görseller, her biri en fazla 20MB ve toplamda en fazla 40 görsel."
+        },
+        {
+          "question": "Sayfa sırasını değiştirebilir miyim?",
+          "answer": "Evet — dönüştürmeden önce sırayı değiştirmek için listedeki görselleri sürükleyip bırakın; PDF sayfaları bu sırayı izler."
+        },
+        {
+          "question": "Her PDF sayfası ne boyutta olacak?",
+          "answer": "Her sayfa, kaynak görselinin piksel boyutlarıyla eşleşir."
+        },
+        {
+          "question": "Görsellerim herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, PDF tamamen tarayıcınızda oluşturulur."
+        }
+      ]
+    },
+    "pdf_page_numbers": {
+      "title": "PDF'ye Sayfa Numarası Ekle",
+      "description": "Bir PDF'nin her sayfasına, konum, başlangıç numarası ve yazı tipi boyutu üzerinde denetime sahip olarak sayfa numarası ekleyin.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "positionLabel": "Konum",
+      "positions": {
+        "top_left": "Sol Üst",
+        "top_center": "Üst Orta",
+        "top_right": "Sağ Üst",
+        "bottom_left": "Sol Alt",
+        "bottom_center": "Alt Orta",
+        "bottom_right": "Sağ Alt"
+      },
+      "startNumber": "Başlangıç numarası",
+      "fontSize": "Yazı tipi boyutu",
+      "skipFirstPage": "İlk sayfayı atla (örn. kapak sayfası için)",
+      "addFailed": "Sayfa numaraları eklenemedi — dosya bozuk veya parola korumalı olabilir.",
+      "doneMessage": "Numaralandırılmış PDF başarıyla indirildi.",
+      "addButton": "Sayfa numarası ekle",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Numaralandırmak istediğiniz PDF'yi bırakın veya seçin.",
+        "Numaralar için sayfada bir konum seçin.",
+        "Bir başlangıç numarası ve yazı tipi boyutu ayarlayın, isteğe bağlı olarak ilk sayfayı atlayın.",
+        "Sonucu indirmek için Sayfa numarası ekle'ye tıklayın."
+      ],
+      "features": [
+        "Altı konum seçeneği — herhangi bir köşe veya orta, üst veya alt",
+        "Özel başlangıç numarası ve yazı tipi boyutu",
+        "Kapak sayfasını atlama seçeneği",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Kapak sayfasının numaralandırılmasını atlayabilir miyim?",
+          "answer": "Evet — \"İlk sayfayı atla\" seçeneğini etkinleştirin; numaralandırma, seçtiğiniz başlangıç numarasını korurken ikinci sayfadan başlar."
+        },
+        {
+          "question": "Numaralandırmaya 1'den başka bir sayıdan başlayabilir miyim?",
+          "answer": "Evet, istediğiniz herhangi bir başlangıç numarasını ayarlayın — önceki bir bölümden devam eden belgeler için kullanışlıdır."
+        },
+        {
+          "question": "Bu, sayfadaki mevcut içeriği etkiler mi?",
+          "answer": "Hayır, sayfa numarası yeni metin olarak eklenir; mevcut içeriği kaldırmaz veya değiştirmez."
+        },
+        {
+          "question": "PDF'im herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, numaralar tamamen tarayıcınızda eklenir."
+        }
+      ]
+    },
+    "pdf_to_jpg": {
+      "title": "PDF'den JPG'ye",
+      "description": "Bir PDF'nin her sayfasını, ayarlanabilir çözünürlükle JPG veya PNG görseline dönüştürün.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
+      "formatLabel": "Çıktı formatı",
+      "qualityLabel": "Çözünürlük",
+      "scales": {
+        "1": "Standart",
+        "2": "Yüksek",
+        "3": "Çok yüksek"
+      },
+      "renderingPage": "{total} sayfadan {page}. sayfa oluşturuluyor…",
+      "convertFailed": "Bu PDF dönüştürülemedi. Başka bir dosya deneyin.",
+      "doneSingle": "Görsel başarıyla indirildi.",
+      "doneZip": "{count} görsel zip olarak indirildi.",
+      "convertButton": "Görsellere dönüştür",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Dönüştürmek istediğiniz PDF'yi bırakın veya seçin.",
+        "JPG veya PNG ile bir çözünürlük seçin.",
+        "Görsellere dönüştür'e tıklayın.",
+        "Tek sayfalık bir PDF tek görsel olarak indirilir; çok sayfalı PDF'ler zip olarak indirilir."
+      ],
+      "features": [
+        "Her sayfayı JPG veya PNG'ye dönüştürün",
+        "Kalite ile dosya boyutu arasında üç çözünürlük düzeyi",
+        "Çok sayfalı PDF'ler kullanışlı bir zip'e paketlenir",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Hangi çözünürlüğü seçmeliyim?",
+          "answer": "Hızlı görüntüleme için \"Standart\" yeterlidir; görsellere yakınlaşmanız veya yazdırmanız gerekiyorsa \"Yüksek\" veya \"Çok yüksek\"i seçin."
+        },
+        {
+          "question": "JPG mi PNG mi seçmeliyim?",
+          "answer": "JPG daha küçük dosyalar üretir ve çoğu belge için iyi çalışır; PNG kayıpsızdır ve sayfada tam olarak korumak istediğiniz ince metin veya çizgi grafikleri varsa daha iyidir."
+        },
+        {
+          "question": "Neden bir zip dosyası aldım?",
+          "answer": "PDF'inizde birden fazla sayfa olduğunda, her sayfa ayrı bir görsel olur, bu yüzden tek bir indirme için zip'e paketlenirler."
+        },
+        {
+          "question": "PDF'im herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, dönüştürme tamamen tarayıcınızda gerçekleşir."
+        }
+      ]
+    },
+    "pdf_to_word": {
+      "title": "PDF'den Word'e",
+      "description": "Metin tabanlı bir PDF'yi, başlıkları, paragrafları ve listeleri koruyarak düzenlenebilir bir Word (.docx) belgesine dönüştürün.",
+      "disclosure": "Metin tabanlı PDF'ler için en iyisidir — başlıklar, paragraflar ve listeler düzenlenebilir bir Word belgesine dönüştürülür. Taranmış sayfalar, görseller ve karmaşık tablolar çıkarılmaz.",
+      "dropzoneTitle": "PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 20MB",
+      "convertFailed": "Bu PDF dönüştürülemedi. Lütfen başka bir dosya deneyin.",
+      "doneMessage": "Word belgesi başarıyla indirildi.",
+      "convertButton": "Word'e dönüştür",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Metin tabanlı bir PDF bırakın veya seçin.",
+        "Word'e dönüştür'e tıklayın.",
+        "Ortaya çıkan .docx dosyasını indirin.",
+        "Düzenlemeye devam etmek için Word'de veya uyumlu bir düzenleyicide açın."
+      ],
+      "features": [
+        "Başlıkları, paragrafları ve listeleri otomatik olarak algılar",
+        "Tamamen düzenlenebilir, seçilebilir bir Word belgesi üretir",
+        "Tamamen istemci tarafında çalışır — yükleme gerekmez",
+        "Raporlar ve mektuplar gibi metin ağırlıklı belgeler için en iyisidir"
+      ],
+      "faq": [
+        {
+          "question": "Bu, taranmış bir PDF'de çalışır mı?",
+          "answer": "Hayır — bu araç mevcut metin katmanlarını çıkarır; taranmış veya yalnızca görsel içeren PDF'ler için önce PDF OCR aracını kullanın."
+        },
+        {
+          "question": "Tablolar ve görseller korunur mu?",
+          "answer": "Karmaşık tablolar ve görseller genellikle çıkarılmaz; araç, güvenilir metin dönüşümü için başlıklara, paragraflara ve listelere odaklanır."
+        },
+        {
+          "question": "Neyin başlık olduğuna nasıl karar verir?",
+          "answer": "Belge genelindeki göreceli yazı tipi boyutlarını analiz eder — gövde metninden belirgin şekilde büyük olan metin başlık olarak kabul edilir."
+        },
+        {
+          "question": "PDF'im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır, dönüşümün tamamı tarayıcınızda yerel olarak gerçekleşir."
+        }
+      ]
+    },
+    "word_to_pdf": {
+      "title": "Word'den PDF'ye",
+      "description": "Bir Word (.docx) belgesini, metni, başlıkları, listeleri ve basit tabloları koruyarak PDF'ye dönüştürün.",
+      "disclosure": "Metin, başlıklar, listeler ve basit tablolar için en iyisidir. Metin doğal olarak oluşturulur, bu nedenle çıktı PDF'de seçilebilir ve aranabilir kalır. Orijinal Word dosyasındaki karmaşık düzenler, tam yazı tipleri ve sütun düzenleri piksel piksel korunmaz.",
+      "dropzoneTitle": "Word belgenizi buraya bırakın",
+      "dropzoneHint": "Yalnızca .docx · en fazla 20MB",
+      "invalidFile": "Lütfen bir .docx dosyası yükleyin (eski .doc dosyaları desteklenmez).",
+      "convertFailed": "Bu belge dönüştürülemedi. Lütfen başka bir dosya deneyin.",
+      "doneMessage": "PDF başarıyla indirildi.",
+      "convertButton": "PDF'ye dönüştür",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Bir .docx Word belgesi bırakın veya seçin.",
+        "PDF'ye dönüştür'e tıklayın.",
+        "Ortaya çıkan PDF dosyasını indirin.",
+        "Metin, çıktıda seçilebilir ve aranabilir kalır."
+      ],
+      "features": [
+        "Çıktı PDF'de seçilebilir, aranabilir metin",
+        "Başlıkları, paragrafları, listeleri ve basit tabloları korur",
+        "Gömülü görselleri destekler",
+        "Tamamen tarayıcınızda işlenir"
+      ],
+      "faq": [
+        {
+          "question": "Bu, eski .doc dosyalarını destekliyor mu?",
+          "answer": "Hayır, yalnızca modern .docx formatı desteklenir — eski .doc dosyaları desteklenmez."
+        },
+        {
+          "question": "Karmaşık düzenler ve yazı tipleri tam olarak eşleşecek mi?",
+          "answer": "Hayır — PDF, piksel-mükemmel bir kopya oluşturmak yerine standart bir yazı tipiyle doğal olarak oluşturulur, bu nedenle tam yazı tipleri, sütunlar ve karmaşık düzenler 1:1 korunmaz."
+        },
+        {
+          "question": "Görseller dahil mi?",
+          "answer": "Evet, gömülü görseller çıktı PDF'ye yerleştirilir ve sayfa genişliğine sığacak şekilde ölçeklendirilir."
+        },
+        {
+          "question": "Belgem herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, dönüşümün tamamı tarayıcınızda yerel olarak gerçekleşir."
+        }
+      ]
+    },
+    "pdf_ocr": {
+      "title": "PDF OCR",
+      "description": "Cihaz üzerinde OCR kullanarak taranmış veya yalnızca görsel içeren PDF'lerden metin çıkarın, ardından metin dosyası veya Word belgesi olarak indirin.",
+      "disclosure": "Taranmış/yalnızca görsel içeren PDF'ler için. İlk çalıştırma bir dil modeli indirir (birkaç MB), ardından her sayfa birkaç saniye sürer — daha büyük PDF'ler daha uzun sürer.",
+      "dropzoneTitle": "Taranmış PDF'nizi buraya bırakın",
+      "dropzoneHint": "Yalnızca PDF · en fazla 30MB",
+      "loadingEngine": "OCR motoru yükleniyor…",
+      "renderingPage": "{total} sayfadan {page}. sayfa oluşturuluyor…",
+      "readingText": "Metin okunuyor… %{percent}",
+      "ocrFailed": "OCR başarısız oldu. Daha küçük bir dosya veya daha net taranmış sayfalara sahip bir PDF deneyin.",
+      "runOcrButton": "OCR'yi Çalıştır",
+      "downloadTxt": ".txt indir",
+      "downloadDocx": ".docx indir",
+      "newFile": "Yeni dosya",
+      "page": "Sayfa",
+      "howTo": [
+        "Taranmış bir PDF bırakın veya seçin.",
+        "OCR'yi Çalıştır'a tıklayın — ilk çalıştırma küçük bir dil modeli indirir.",
+        "İşlem tamamlandığında çıkarılan metni gözden geçirin.",
+        "Düz metin dosyası veya düzenlenebilir bir Word belgesi olarak indirin."
+      ],
+      "features": [
+        "Cihaz üzerinde OCR — sunucuya yükleme gerekmez",
+        "Taranmış sayfalarda ve yalnızca görsel içeren PDF'lerde çalışır",
+        ".txt veya .docx olarak dışa aktarın",
+        "İndirmeden önce sayfa sayfa metin önizlemesi"
+      ],
+      "faq": [
+        {
+          "question": "İlk çalıştırma neden daha uzun sürüyor?",
+          "answer": "İlk kullanım küçük bir OCR dil modeli indirir; tarayıcınız bunu daha sonraki çalıştırmalarda daha hızlı işlem için önbelleğe alır."
+        },
+        {
+          "question": "Metin çıkarma ne kadar doğru?",
+          "answer": "Doğruluk büyük ölçüde tarama kalitesine bağlıdır — standart yazı tipleriyle net, yüksek çözünürlüklü taramalar en iyi sonuçları verir; bulanık veya düşük kontrastlı taramalarda daha fazla hata olabilir."
+        },
+        {
+          "question": "Hangi diller destekleniyor?",
+          "answer": "Bu araç şu anda İngilizce OCR modelini kullanmaktadır."
+        },
+        {
+          "question": "Taranmış PDF'im herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır — OCR tamamen cihazınızda, tarayıcı içi bir motor kullanılarak çalışır; hiçbir şey bir sunucuya gönderilmez."
+        }
+      ]
+    },
+    "invoice_generator": {
+      "title": "Fatura Oluşturucu",
+      "description": "Şirket ve müşteri bilgilerinizle, kalemlerle, vergi ve indirimlerle profesyonel bir fatura oluşturun — PDF olarak dışa aktarın.",
+      "fromLabel": "Gönderen",
+      "billToLabel": "Fatura Adresi",
+      "companyName": "Şirket adı",
+      "companyNamePlaceholder": "Şirketiniz",
+      "clientName": "Müşteri adı",
+      "clientNamePlaceholder": "Müşteri şirketi",
+      "address": "Adres",
+      "email": "E-posta",
+      "invoiceNumber": "Fatura numarası",
+      "issueDate": "Düzenleme tarihi",
+      "dueDate": "Vade tarihi",
+      "itemsLabel": "Kalemler",
+      "itemNamePlaceholder": "Ürün veya hizmet açıklaması",
+      "qty": "Adet",
+      "unitPrice": "Birim fiyat",
+      "removeItem": "Kalemi kaldır",
+      "addItem": "Kalem ekle",
+      "taxPercent": "Vergi (%)",
+      "discountPercent": "İndirim (%)",
+      "shipping": "Kargo",
+      "notes": "Notlar",
+      "notesPlaceholder": "Ödeme koşulları, teşekkür notu vb.",
+      "subtotal": "Ara toplam",
+      "discount": "İndirim",
+      "tax": "Vergi",
+      "total": "Toplam",
+      "downloadButton": "PDF İndir",
+      "reset": "Yeniden başla",
+      "howTo": [
+        "Şirket bilgilerinizi ve müşterinizin bilgilerini doldurun.",
+        "Miktar ve birim fiyatla kalemler ekleyin.",
+        "Varsa vergi, indirim ve kargoyu ayarlayın.",
+        "Tamamlanmış faturanızı almak için PDF İndir'e tıklayın."
+      ],
+      "features": [
+        "Otomatik ara toplam, vergi, indirim ve toplam hesaplamaları",
+        "İhtiyacınız kadar kalem ekleyin",
+        "Temiz, profesyonel PDF düzeni",
+        "Kayıt gerekmez — tamamen tarayıcınızda oluşturulur"
+      ],
+      "faq": [
+        {
+          "question": "Para birimi simgesini özelleştirebilir miyim?",
+          "answer": "Fatura varsayılan olarak $ simgesini kullanır; şimdilik farklı bir para birimi gösterimine ihtiyacınız varsa toplamları manuel olarak ayarlayabilirsiniz."
+        },
+        {
+          "question": "Fatura verilerim herhangi bir yerde saklanıyor mu?",
+          "answer": "Hayır — her şey tarayıcınızda yerel olarak oluşturulur ve hiçbir şey yüklenmez veya depolanmaz."
+        },
+        {
+          "question": "Şirket logosu ekleyebilir miyim?",
+          "answer": "Logo yükleme şu anda desteklenmiyor; fatura temiz, metin tabanlı ayrıntılara odaklanır."
+        },
+        {
+          "question": "Toplam nasıl hesaplanır?",
+          "answer": "Toplam = (kalemlerin toplamı − indirim) + vergi + kargo; burada indirim ve vergi, ara toplama uygulanan yüzdelerdir."
+        }
+      ]
+    },
+    "word_formatter": {
+      "title": "Word Belgesi Biçimlendirici",
+      "description": "Bir Word belgesini yeni bir yazı tipi, başlık boyutları, aralık, hizalama, kenar boşlukları ve isteğe bağlı üstbilgi/altbilgi ile yeniden biçimlendirin.",
+      "dropzoneTitle": "Word belgenizi buraya bırakın",
+      "dropzoneHint": "Yalnızca .docx",
+      "invalidFile": "Lütfen bir .docx dosyası yükleyin (eski .doc dosyaları desteklenmez).",
+      "readFailed": "Bu belge okunamadı — bozuk veya boş olabilir.",
+      "formatFailed": "Biçimlendirme başarısız oldu. Lütfen başka bir dosya deneyin.",
+      "doneMessage": "Biçimlendirilmiş belge başarıyla indirildi.",
+      "fontFamily": "Yazı tipi ailesi",
+      "bodySize": "Gövde metni boyutu",
+      "alignment": "Metin hizalaması",
+      "alignments": {
+        "left": "Sol",
+        "center": "Orta",
+        "right": "Sağ",
+        "justify": "İki Yana Yasla"
+      },
+      "heading1Size": "Başlık 1 boyutu",
+      "heading2Size": "Başlık 2 boyutu",
+      "heading3Size": "Başlık 3 boyutu",
+      "lineSpacing": "Satır aralığı",
+      "headerText": "Üstbilgi metni",
+      "footerText": "Altbilgi metni",
+      "optional": "İsteğe bağlı",
+      "boldHeadings": "Kalın başlıklar",
+      "showPageNumbers": "Sayfa numaralarını göster",
+      "formatButton": "Biçimlendirmeyi uygula ve indir",
+      "newFile": "Yeni dosya",
+      "howTo": [
+        "Bir .docx Word belgesi bırakın veya seçin.",
+        "Bir yazı tipi, metin boyutları, hizalama ve aralık seçin.",
+        "İsteğe bağlı olarak üstbilgi, altbilgi ve sayfa numaraları ekleyin.",
+        "Yeniden biçimlendirilmiş belgenizi almak için Biçimlendirmeyi uygula ve indir'e tıklayın."
+      ],
+      "features": [
+        "Belge genelinde yazı tipi, başlık boyutları ve satır aralığını değiştirin",
+        "Metin hizalamasını ayarlayın: sol, orta, sağ veya iki yana yasla",
+        "İsteğe bağlı üstbilgi, altbilgi ve sayfa numaraları ekleyin",
+        "Başlıkları, paragrafları, listeleri ve tabloları korur"
+      ],
+      "faq": [
+        {
+          "question": "Orijinal biçimlendirmem kaybolacak mı?",
+          "answer": "Evet — bu araç, seçtiğiniz ayarlara göre belgenin tamamında tutarlı biçimlendirmeyi yeniden uygular ve orijinal stili değiştirir."
+        },
+        {
+          "question": "Görseller korunur mu?",
+          "answer": "Bu araç metin yapısına ve tipografiye odaklanır; orijinal belgedeki gömülü görseller yeniden biçimlendirilmiş çıktıya taşınmaz."
+        },
+        {
+          "question": "Listede olmayan özel bir yazı tipi kullanabilir miyim?",
+          "answer": "Açılır menü yaygın yazı tiplerini kapsar; belirli bir yazı tipine ihtiyacınız varsa, sonuç belgenin doğru görüntülenmesi için o yazı tipinin belgeyi açan cihazda yüklü olması gerekir."
+        },
+        {
+          "question": "Belgem herhangi bir yere yükleniyor mu?",
+          "answer": "Hayır, tüm biçimlendirme tarayıcınızda yerel olarak gerçekleşir."
+        }
+      ]
+    },
+    "categoryPage": {
+      "titleTemplate": "{category} Araçları",
+      "descriptionTemplate": "Ücretsiz, tarayıcı tabanlı {category} araçları — hızlı, gizli, kayıt gerektirmez.",
+      "emptyState": "Daha fazla {category} aracı yakında geliyor.",
+      "otherCategories": "Diğer kategorilere göz atın"
+    }
+  },
+  "blog": {
+    "index": {
+      "title": "Blog",
+      "description": "MugoX ekibinden rehberler, ürün güncellemeleri ve derinlemesine incelemeler.",
+      "emptyTitle": "Henüz yazı yok",
+      "emptyBody": "Blog kuruluyor — rehberler ve güncellemeler için yakında tekrar gelin."
+    }
+  },
+  "contact": {
+    "eyebrow": "İletişim",
+    "title": "Bizimle iletişime geçin",
+    "description": "Sorularınız, geri bildiriminiz mi var ya da bir şey düzgün çalışmıyor mu? Bunu duymak isteriz.",
+    "form": {
+      "nameLabel": "Ad",
+      "nameError": "Lütfen adınızı girin.",
+      "emailLabel": "E-posta",
+      "emailError": "Lütfen geçerli bir e-posta adresi girin.",
+      "subjectLabel": "Konu",
+      "subjectError": "Lütfen bir konu girin.",
+      "messageLabel": "Mesaj",
+      "messageError": "Lütfen en az 10 karakter girin.",
+      "submitButton": "Mesaj gönder",
+      "successTitle": "Mesaj gönderildi",
+      "successBody": "Bize ulaştığınız için teşekkürler — belirttiğiniz e-posta adresinden size geri döneceğiz.",
+      "sendAnother": "Başka bir mesaj gönder",
+      "errorGeneric": "Mesajınızı gönderirken bir sorun oluştu. Lütfen tekrar deneyin veya doğrudan bize e-posta gönderin."
+    }
+  },
+  "about": {
+    "eyebrow": "Hakkımızda",
+    "title": "MugoX Hakkında",
+    "intro": "MugoX; hızlı, tarayıcı tabanlı araçları, kullanışlı yapay zeka özelliklerini ve yapılandırılmış dil öğrenimini tek bir platformda buluşturur — hiçbir zaman dağınık hissettirmeden büyümeye devam edecek şekilde tasarlanmıştır.",
+    "whyTitle": "MugoX neden var",
+    "whyBody": "Çoğu çevrimiçi araç, her biri kendi reklamlarına, hesaplarına ve kalite standardına sahip düzinelerce farklı sitede dağınık halde bulunur. MugoX, bunların hepsini tek, tutarlı ve güvenilir bir yerde toplamak için var: gerçekten işe yarayan, mümkün olduğunda dosyalarınızı kendi tarayıcınızda işleyerek onlara saygı gösteren ve dil öğrenimi gibi diğer kullanışlı şeylerle aynı hesap altında bir arada var olan araçlar.",
+    "ecosystemTitle": "MugoX'un parçaları",
+    "pillars": {
+      "tools": {
+        "title": "Araçlar",
+        "body": "Görseller, PDF'ler, belgeler, hesaplamalar ve günlük metin görevleri için sürekli büyüyen hızlı araçlar kütüphanesi — çoğu tamamen tarayıcınızda çalışır, hiçbir dosya asla bir sunucuya yüklenmez."
+      },
+      "learning": {
+        "title": "Öğrenme",
+        "body": "Yapılandırılmış dil öğrenimi, araçlarla birlikte aynı hesap altında geliştiriliyor — gerçekten gelişmenize yardımcı olacak şekilde tasarlanmış dersler, ilerleme takibi ve alıştırmalar."
+      },
+      "marketplace": {
+        "title": "Pazar Yeri",
+        "body": "Zaten kullandığınız araçların yanında keşfedebileceğiniz kullanışlı dijital ve fiziksel ürünler için bir pazar yeri planlanıyor."
+      },
+      "premium": {
+        "title": "Premium",
+        "body": "İsteğe bağlı bir premium katman, platform büyüdükçe daha yüksek kullanım limitleri ve ek özellikler açar; ücretsiz olarak sunulanları değiştirmez."
+      }
+    },
+    "visionTitle": "Bu nereye gidiyor",
+    "visionBody": "MugoX büyümek için inşa edildi — bugünün araçlarını çalıştıran aynı hesap, tasarım sistemi ve altyapı, yol boyunca yeniden inşa edilmeye gerek kalmadan yüzlerce araç daha, ayrıca öğrenme ve pazar yeri özelliklerini destekleyecek şekilde tasarlandı. Bugün gerçekten canlı olandan daha fazlasını vaat etmek yerine, bunu bilinçli ve dürüst bir şekilde büyütmeyi tercih ediyoruz."
+  },
+  "disclaimer": {
+    "eyebrow": "Feragatname",
+    "title": "Feragatname",
+    "lastUpdated": "Son güncelleme: Ağustos 2026",
+    "intro": "MugoX çeşitli araçlar, hesaplayıcılar ve yapay zeka destekli özellikler sunar. Bu sayfa, bu içerikleri uygun şekilde kullanabilmeniz için sınırlamalarını açıklar. Bu feragatname, Hizmet Şartlarımızla birlikte okunmalıdır.",
+    "categories": {
+      "financial": {
+        "title": "Finansal hesaplayıcılar",
+        "body": "Kredi Taksiti (EMI), Konut Kredisi, Maaş, GST/KDV, İndirim ve Yüzde hesaplayıcıları gibi araçlar yalnızca genel bilgilendirme amaçlı tahminler sunar. Bunlar finansal, vergi veya yatırım tavsiyesi değildir. Finansal kararlar almadan önce rakamları her zaman nitelikli bir finans uzmanı veya borç vereninizle doğrulayın."
+      },
+      "health": {
+        "title": "Sağlıkla ilgili araçlar",
+        "body": "VKİ Hesaplayıcı ve benzeri araçlar yalnızca genel tahminler sunar ve tıbbi tavsiye değildir. Kas kütlesi, kemik yoğunluğu veya tıbbi geçmiş gibi bireysel faktörleri hesaba katmazlar. Size özel rehberlik için bir sağlık uzmanına danışın."
+      },
+      "ai": {
+        "title": "Yapay zeka tarafından üretilen sonuçlar",
+        "body": "Arka Plan Kaldırıcı ve PDF OCR gibi araçlar, dosyalarınızı işlemek için yapay zeka modelleri kullanır. Sonuçların doğruluğu girdiye bağlı olarak değişebilir ve özellikle net olmayan taramalardan OCR metin çıkarımında, bunlara güvenmeden önce gözden geçirilmelidir."
+      },
+      "educational": {
+        "title": "Eğitim hesaplayıcıları",
+        "body": "GPA ve CGPA hesaplayıcıları, yaygın not ölçeklerine dayanan genel amaçlı araçlardır. Kurumsal hesaplama yöntemleri farklılık gösterebileceğinden, resmi GPA/CGPA'nızı her zaman okulunuz veya üniversitenizle doğrulayın."
+      },
+      "general": {
+        "title": "Genel",
+        "body": "MugoX'taki tüm araçlar genel bilgilendirme ve üretkenlik amaçlarıyla sunulur. Herhangi bir alanda profesyonel tavsiyenin yerini tutmazlar. Garantilerin tam feragatnamesi için Hizmet Şartlarımıza bakın."
+      }
+    }
+  }
+}

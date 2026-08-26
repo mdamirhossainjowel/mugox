@@ -1,0 +1,349 @@
+// MugoX v2 — Database Layer
+// Neon Postgres via the driver-adapter preview feature (Prisma 6,
+// prisma-client-js generator with driverAdapters — avoids needing a
+// classic connection-pooled Postgres URL, works with Neon's HTTP/WebSocket
+// driver instead).
+
+generator client {
+  provider        = "prisma-client-js"
+  previewFeatures = ["driverAdapters"]
+  output          = "../src/generated/prisma"
+  binaryTargets   = ["native", "debian-openssl-3.0.x", "linux-musl-openssl-3.0.x"]
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ---------------------------------------------------------------------------
+// Auth — shaped to match the Auth.js Prisma adapter's expected models
+// ---------------------------------------------------------------------------
+
+enum Role {
+  guest
+  user
+  premium
+  admin
+  super_admin
+}
+
+model User {
+  id            String    @id @default(cuid())
+  name          String?
+  email         String    @unique
+  emailVerified DateTime?
+  image         String?
+  passwordHash  String? // set only for email/password accounts
+  role          Role      @default(user)
+
+  accounts      Account[]
+  sessions      Session[]
+  profile       Profile?
+  subscription  Subscription?
+  settings      Settings?
+  notifications Notification[]
+  activityLogs  ActivityLog[]
+  toolUsageEvents ToolUsageEvent[]
+  toolHistory     ToolHistory[]
+  contactMessages ContactMessage[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("users")
+}
+
+model Account {
+  id                String  @id @default(cuid())
+  userId            String
+  type              String
+  provider          String
+  providerAccountId String
+  refresh_token     String? @db.Text
+  access_token      String? @db.Text
+  expires_at        Int?
+  token_type        String?
+  scope             String?
+  id_token          String? @db.Text
+  session_state     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([provider, providerAccountId])
+  @@index([userId])
+  @@map("accounts")
+}
+
+model Session {
+  id           String   @id @default(cuid())
+  sessionToken String   @unique
+  userId       String
+  expires      DateTime
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+model VerificationToken {
+  identifier String
+  token      String   @unique
+  expires    DateTime
+
+  @@unique([identifier, token])
+  @@map("verification_tokens")
+}
+
+// ---------------------------------------------------------------------------
+// Profile
+// ---------------------------------------------------------------------------
+
+model Profile {
+  id       String  @id @default(cuid())
+  userId   String  @unique
+  bio      String? @db.Text
+  location String?
+  website  String?
+  locale   String  @default("en")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("profiles")
+}
+
+// ---------------------------------------------------------------------------
+// Premium Layer
+// ---------------------------------------------------------------------------
+
+enum Plan {
+  free
+  pro
+  team
+  enterprise
+}
+
+enum SubscriptionStatus {
+  active
+  trialing
+  past_due
+  canceled
+}
+
+model Subscription {
+  id                   String             @id @default(cuid())
+  userId               String             @unique
+  plan                 Plan               @default(free)
+  status               SubscriptionStatus @default(active)
+  stripeCustomerId     String?            @unique
+  stripeSubscriptionId String?            @unique
+  currentPeriodEnd     DateTime?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("subscriptions")
+}
+
+// ---------------------------------------------------------------------------
+// Settings
+// ---------------------------------------------------------------------------
+
+model Settings {
+  id                  String  @id @default(cuid())
+  userId              String  @unique
+  theme               String  @default("system")
+  emailNotifications  Boolean @default(true)
+  productUpdates      Boolean @default(true)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("settings")
+}
+
+// ---------------------------------------------------------------------------
+// Notifications
+// ---------------------------------------------------------------------------
+
+enum NotificationKind {
+  info
+  success
+  warning
+  error
+}
+
+model Notification {
+  id          String           @id @default(cuid())
+  userId      String
+  kind        NotificationKind @default(info)
+  title       String
+  description String?          @db.Text
+  read        Boolean          @default(false)
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  createdAt DateTime @default(now())
+
+  @@index([userId, read])
+  @@map("notifications")
+}
+
+// ---------------------------------------------------------------------------
+// Activity Logs
+// ---------------------------------------------------------------------------
+
+model ActivityLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  action    String
+  metadata  Json?
+  ipAddress String?
+  userAgent String?
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  createdAt DateTime @default(now())
+
+  @@index([userId])
+  @@index([action])
+  @@map("activity_logs")
+}
+
+// ---------------------------------------------------------------------------
+// Languages — static reference table for admin-managed locale metadata
+// ---------------------------------------------------------------------------
+
+model Language {
+  code      String  @id // e.g. "en", "bn", "ar"
+  name      String
+  nativeName String
+  rtl       Boolean @default(false)
+  enabled   Boolean @default(true)
+
+  @@map("languages")
+}
+
+// ---------------------------------------------------------------------------
+// Tools — one row per tool (Image Compressor, and every tool added after
+// it). `slug` drives the /tools/[slug] route; `category` drives grouping
+// on the tools index and "related tools" sections.
+// ---------------------------------------------------------------------------
+
+enum ToolCategory {
+  image
+  pdf
+  text
+  developer
+  converter
+  calculator
+  business
+  ai
+  other
+}
+
+model Tool {
+  id          String       @id @default(cuid())
+  slug        String       @unique
+  name        String
+  category    ToolCategory
+  description String       @db.Text
+  icon        String // lucide-react icon name — matches the pattern used elsewhere (category icon lookups)
+  isPremium   Boolean      @default(false) // true = the tool itself is premium-only, independent of per-use limits
+  isActive    Boolean      @default(true)
+
+  usageEvents ToolUsageEvent[]
+  history     ToolHistory[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("tools")
+}
+
+enum ToolAction {
+  page_view
+  started
+  completed
+  failed
+  download_clicked
+  copy_clicked
+  share_clicked
+  premium_clicked
+  upgrade_clicked
+}
+
+// One row per tracked interaction — this is the analytics/usage-limit
+// backbone for every tool, not image-compressor-specific. `userId` null
+// means an anonymous visitor (rate-limited by IP instead — see
+// lib/tools/limits.ts).
+model ToolUsageEvent {
+  id        String     @id @default(cuid())
+  toolId    String
+  userId    String?
+  action    ToolAction
+  metadata  Json?
+  createdAt DateTime   @default(now())
+
+  tool Tool  @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([toolId, action, createdAt])
+  @@index([userId])
+  @@map("tool_usage_events")
+}
+
+// A lightweight record of what a run produced — deliberately stores
+// metadata (sizes, format, ratio), never the file itself. Powers a future
+// "history" panel in the dashboard; optional today (no UI reads it yet).
+model ToolHistory {
+  id        String   @id @default(cuid())
+  toolId    String
+  userId    String?
+  input     Json?
+  output    Json?
+  createdAt DateTime @default(now())
+
+  tool Tool  @relation(fields: [toolId], references: [id], onDelete: Cascade)
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([toolId, userId])
+  @@map("tool_history")
+}
+
+// ---------------------------------------------------------------------------
+// Contact
+// ---------------------------------------------------------------------------
+
+// Submissions from the public /contact form. No outbound email service is
+// wired up yet (no Resend/SendGrid/etc. in the stack), so messages are
+// captured here rather than the form silently pretending to "send an
+// email" it has no way to send. `userId` is set when a logged-in user
+// submits while signed in, null for anonymous visitors.
+model ContactMessage {
+  id        String   @id @default(cuid())
+  userId    String?
+  name      String
+  email     String
+  subject   String
+  message   String   @db.Text
+  status    String   @default("new") // "new" | "read" — simple enough not to warrant an enum yet
+  createdAt DateTime @default(now())
+
+  user User? @relation(fields: [userId], references: [id], onDelete: SetNull)
+
+  @@index([status, createdAt])
+  @@map("contact_messages")
+}
+
+// ---------------------------------------------------------------------------
+// Future Blog Data / Marketplace Data
+// Intentionally left undefined — no blog or marketplace content ships yet.
+// Adding those models later is a pure addition; nothing above needs to
+// change shape to support them. The tools system above was deliberately
+// built so a future "related articles" section just needs a Blog model
+// with a many-to-many to Tool (or a shared `tags`/`category` join) —
+// no rework of the Tool model itself.
+// ---------------------------------------------------------------------------

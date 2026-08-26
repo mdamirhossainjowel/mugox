@@ -1,0 +1,2277 @@
+{
+  "nav": {
+    "product": "Product",
+    "pricing": "Pricing",
+    "docs": "Docs",
+    "about": "About",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "login": "Log in",
+    "signup": "Get started",
+    "tools": "Tools",
+    "learn": "Learn",
+    "marketplace": "Marketplace",
+    "blog": "Blog",
+    "dashboard": "Dashboard",
+    "signOut": "Sign out",
+    "disclaimer": "Disclaimer"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "premium": "Premium",
+    "glass": "Glass",
+    "ocean": "Ocean",
+    "cyber": "Cyber",
+    "system": "System",
+    "toggleLabel": "Change theme"
+  },
+  "dashboard": {
+    "overview": "Overview",
+    "profile": "Profile",
+    "settings": "Settings",
+    "search": "Search MugoX",
+    "emptyTitle": "Nothing here yet",
+    "emptyBody": "Your first tool runs will show up in this space."
+  },
+  "admin": {
+    "users": "Users",
+    "activity": "Activity",
+    "languages": "Languages",
+    "backToDashboard": "Back to dashboard"
+  },
+  "home": {
+    "eyebrow": "MugoX Platform",
+    "heroTitleLine1": "Everything you need.",
+    "heroTitleLine2": "One platform.",
+    "heroBody": "MugoX brings fast online tools, AI utilities, language learning, a growing marketplace, and future digital services together in one place.",
+    "ctaPrimary": "Explore Tools",
+    "ctaSecondary": "Start Learning",
+    "statToolsLabel": "Free tools",
+    "statToolsValue": "5,000+",
+    "statSpeedLabel": "Runs in your browser",
+    "statSpeedValue": "0ms server round-trip",
+    "statUptimeLabel": "Built for",
+    "statUptimeValue": "Scale from day one",
+    "featuresEyebrow": "Foundation",
+    "featuresTitle": "Built like infrastructure, not a landing page",
+    "footerCta": "Explore MugoX and discover tools, learning and more — all in one place.",
+    "statCategoriesLabel": "Tool categories",
+    "statLanguagesLabel": "Languages supported",
+    "finalCtaTitle": "Your everyday digital toolkit is growing.",
+    "finalCtaButton": "Explore MugoX",
+    "platform": {
+      "eyebrow": "Ecosystem",
+      "title": "One account. A growing platform.",
+      "tools": {
+        "title": "Tools",
+        "description": "Fast browser-based tools for everyday tasks."
+      },
+      "ai": {
+        "title": "AI",
+        "description": "Useful AI-powered utilities."
+      },
+      "learning": {
+        "title": "Learning",
+        "description": "Language learning and structured education."
+      },
+      "marketplace": {
+        "title": "Marketplace",
+        "description": "Products and useful digital and physical resources."
+      },
+      "premium": {
+        "title": "Premium",
+        "description": "Advanced features and higher usage limits."
+      },
+      "services": {
+        "title": "Services",
+        "description": "Future MugoX services and solutions."
+      },
+      "comingSoon": "Coming soon"
+    },
+    "categoriesPreview": {
+      "eyebrow": "Tools",
+      "title": "Find the right tool, fast",
+      "viewAll": "View all tools"
+    },
+    "featured": {
+      "eyebrow": "Popular",
+      "title": "Featured tools"
+    },
+    "learning": {
+      "eyebrow": "Learning",
+      "title": "Learn languages, structured and tracked",
+      "body": "Structured lessons, progress tracking, and practice built to help you actually improve.",
+      "cta": "Start Learning"
+    },
+    "marketplace": {
+      "eyebrow": "Marketplace",
+      "title": "Discover useful products",
+      "body": "MugoX is building a marketplace where you'll be able to discover useful digital and physical products, curated alongside the tools you already use.",
+      "cta": "Preview the marketplace",
+      "comingSoonNote": "Marketplace listings are coming soon."
+    },
+    "premium": {
+      "eyebrow": "Premium",
+      "title": "MugoX Premium",
+      "body": "Unlock more from every part of the platform as it grows.",
+      "bullet1": "Higher daily usage limits on every tool",
+      "bullet2": "Early access to premium-only tools",
+      "bullet3": "Advanced features across the platform",
+      "bullet4": "Priority access to future premium learning content",
+      "cta": "See premium plans"
+    },
+    "why": {
+      "eyebrow": "Why MugoX",
+      "title": "Built to scale, made to last",
+      "point1Title": "One platform",
+      "point1Body": "Tools, AI, learning, and more — one account, one place they all live.",
+      "point2Title": "Many tools",
+      "point2Body": "A growing catalog of fast, focused, browser-based tools.",
+      "point3Title": "Multiple languages",
+      "point3Body": "Built for a global audience from the ground up, not bolted on later.",
+      "point4Title": "Fast experience",
+      "point4Body": "Most tools run right in your browser — no server round-trip.",
+      "point5Title": "Growing ecosystem",
+      "point5Body": "New tools, categories, and services ship continuously."
+    }
+  },
+  "footer": {
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "rights": "All rights reserved."
+  },
+  "auth": {
+    "loginTitle": "Welcome back",
+    "loginBody": "Log in to your MugoX account.",
+    "registerTitle": "Create your account",
+    "registerBody": "Start free — upgrade any time.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "rememberMe": "Remember me",
+    "forgotPassword": "Forgot password?",
+    "continueWithGoogle": "Continue with Google",
+    "orDivider": "or"
+  },
+  "pages": {
+    "aboutTitle": "About MugoX",
+    "aboutBody": "MugoX is being built as the foundation for a large-scale tools platform — this page will carry the full story soon.",
+    "contactTitle": "Contact us",
+    "contactBody": "Reach the MugoX team — this page is a placeholder in the foundation phase.",
+    "pricingTitle": "Simple, transparent pricing",
+    "pricingBody": "Plans are being finalized. Free tier and premium infrastructure are already wired into the platform.",
+    "docsTitle": "Documentation",
+    "docsBody": "Developer and product docs will live here as the platform grows.",
+    "privacyTitle": "Privacy Policy",
+    "privacyBody": "Placeholder — the full privacy policy will be published before launch.",
+    "termsTitle": "Terms of Service",
+    "termsBody": "Placeholder — the full terms will be published before launch.",
+    "learnTitle": "Learn a language",
+    "learnBody": "MugoX's language learning service is being built — bite-sized lessons, real progress tracking, and a premium tier with deeper courses. Tools and account access are already live; this service is next.",
+    "marketplaceTitle": "Marketplace",
+    "marketplaceBody": "A marketplace for digital products and affiliate picks is on the way — curated tools, templates, and partner products, integrated with the same account and premium system as the rest of MugoX."
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you're looking for doesn't exist or has moved.",
+    "notFoundCta": "Back home",
+    "serverErrorTitle": "Something went wrong",
+    "serverErrorBody": "An unexpected error occurred on our end. Try again in a moment.",
+    "serverErrorCta": "Try again"
+  },
+  "tools": {
+    "common": {
+      "premium": "Premium",
+      "download": "Download",
+      "share": "Share",
+      "startOver": "Start over",
+      "removeFile": "Remove file",
+      "compressionFailed": "Compression failed. Try a different file or format.",
+      "howToUse": "How to use",
+      "features": "Features",
+      "faqTitle": "Frequently asked questions",
+      "relatedTools": "Related tools",
+      "breadcrumbTools": "Tools",
+      "limitReached": "You've used all {limit} free runs today. Upgrade for unlimited access.",
+      "limitRemaining": "{remaining} of {limit} free runs left today.",
+      "upgradeCta": "Upgrade",
+      "categories": {
+        "image": "Image",
+        "pdf": "PDF",
+        "text": "Text",
+        "developer": "Developer",
+        "converter": "Converter",
+        "ai": "AI",
+        "other": "Other",
+        "calculator": "Calculator",
+        "business": "Business"
+      },
+      "copyText": "Copy text",
+      "copied": "Copied!",
+      "clear": "Clear",
+      "downloadTxt": "Download .txt",
+      "downloadResult": "Download result",
+      "copyResult": "Copy result",
+      "reset": "Reset",
+      "toolCount": "{count, plural, one {# tool} other {# tools}}",
+      "fromTheBlog": "From the blog"
+    },
+    "index": {
+      "title": "Free online tools",
+      "description": "Fast, focused tools that run right in your browser — no signup required to start.",
+      "categoriesTitle": "Browse by category",
+      "allToolsTitle": "All tools"
+    },
+    "image_compressor": {
+      "title": "Image Compressor",
+      "description": "Compress JPG, PNG, and WebP images right in your browser — no upload, no waiting, nothing leaves your device.",
+      "dropzoneTitle": "Drop an image here, or click to choose one",
+      "dropzoneHint": "JPG, PNG, or WebP — up to 25MB",
+      "formatLabel": "Output format",
+      "qualityLabel": "Quality",
+      "compressButton": "Compress image",
+      "resultTitle": "Done",
+      "savedPercent": "{percent}% smaller",
+      "originalSize": "Original size",
+      "compressedSize": "Compressed size",
+      "howTo": [
+        "Drop or select a JPG, PNG, or WebP image.",
+        "Choose an output format and, for JPG/WebP, a quality level.",
+        "Click Compress image — processing happens entirely in your browser.",
+        "Download the result or share it directly from your device."
+      ],
+      "features": [
+        "Runs entirely in your browser — your image is never uploaded anywhere",
+        "Supports JPG, PNG, and WebP, in and out",
+        "Adjustable quality for JPG and WebP output",
+        "See the exact size reduction before you download"
+      ],
+      "faq": [
+        {
+          "question": "Does compressing lose quality?",
+          "answer": "JPG and WebP use high-quality lossy compression — visually lossless at the default setting, with a slider if you want to trade quality for a smaller file. PNG output is always lossless."
+        },
+        {
+          "question": "Is my image uploaded to a server?",
+          "answer": "No. Compression runs entirely in your browser using the Canvas API — the file never leaves your device."
+        },
+        {
+          "question": "What's the best format to choose?",
+          "answer": "WebP gives the smallest files for most photos while keeping good quality. Use JPG for the widest compatibility, or PNG when you need transparency or lossless output."
+        },
+        {
+          "question": "Is there a limit on how many images I can compress?",
+          "answer": "Free accounts get a daily limit; MugoX Pro removes the limit entirely."
+        }
+      ]
+    },
+    "word_counter": {
+      "title": "Word Counter",
+      "description": "Count words, characters, sentences, and paragraphs in your text, plus an estimated reading time — instantly, right in your browser.",
+      "placeholder": "Paste or type your text here…",
+      "words": "Words",
+      "characters": "Characters",
+      "noSpaces": "No spaces",
+      "sentences": "Sentences",
+      "paragraphs": "Paragraphs",
+      "readTime": "Read time",
+      "min": "min",
+      "howTo": [
+        "Paste or type your text into the box.",
+        "Watch the word, character, sentence, and paragraph counts update live.",
+        "Check the estimated reading time based on an average reading speed.",
+        "Copy your text or clear the box to start over."
+      ],
+      "features": [
+        "Live counts as you type — no button to click",
+        "Counts words, characters, sentences, and paragraphs",
+        "Estimated reading time at 200 words per minute",
+        "Nothing is uploaded — your text stays in your browser"
+      ],
+      "faq": [
+        {
+          "question": "How is reading time calculated?",
+          "answer": "We use an average adult reading speed of 200 words per minute and round up to the nearest minute."
+        },
+        {
+          "question": "Does this count spaces as characters?",
+          "answer": "The \"Characters\" stat includes spaces; use \"No spaces\" for a count without them."
+        },
+        {
+          "question": "Is there a limit to how much text I can paste?",
+          "answer": "No hard limit — very large documents may just take a moment longer to update."
+        },
+        {
+          "question": "Is my text sent to a server?",
+          "answer": "No. Counting happens entirely in your browser; nothing you type is uploaded."
+        }
+      ]
+    },
+    "character_counter": {
+      "title": "Character Counter",
+      "description": "Count characters, words, and lines in your text as you type — free, instant, and entirely in your browser.",
+      "placeholder": "Type or paste your text here…",
+      "characters": "Characters",
+      "noSpaces": "No spaces",
+      "words": "Words",
+      "lines": "Lines",
+      "howTo": [
+        "Type or paste your text into the box.",
+        "Character, word, and line counts update as you type.",
+        "Use the \"No spaces\" count to check character limits that ignore whitespace.",
+        "Clear the box and start again whenever you like."
+      ],
+      "features": [
+        "Live character, word, and line counts",
+        "Separate count for characters excluding spaces",
+        "No sign-up or file upload required",
+        "Works entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Does this include punctuation in the character count?",
+          "answer": "Yes — every character, including punctuation and spaces, is counted unless you look at the \"No spaces\" figure."
+        },
+        {
+          "question": "Is there a character limit for platforms like Twitter/X?",
+          "answer": "This tool shows a plain total; check the specific platform's current limit separately, as limits change over time."
+        },
+        {
+          "question": "Is my text saved anywhere?",
+          "answer": "No — nothing is uploaded or stored. The count is calculated locally in your browser."
+        },
+        {
+          "question": "Can I count characters in a different language or script?",
+          "answer": "Yes, the counter works with any Unicode text, including non-Latin scripts."
+        }
+      ]
+    },
+    "case_converter": {
+      "title": "Case Converter",
+      "description": "Convert text between UPPERCASE, lowercase, Title Case, camelCase, snake_case, kebab-case, and more.",
+      "inputLabel": "Input text",
+      "placeholder": "Type or paste your text here…",
+      "resultLabel": "Result",
+      "kinds": {
+        "upper": "UPPER CASE",
+        "lower": "lower case",
+        "title": "Title Case",
+        "sentence": "Sentence case",
+        "camel": "camelCase",
+        "snake": "snake_case",
+        "kebab": "kebab-case"
+      },
+      "howTo": [
+        "Type or paste the text you want to convert.",
+        "Click any case style — UPPERCASE, Title Case, camelCase, and more.",
+        "Review the converted result below.",
+        "Copy the result to your clipboard with one click."
+      ],
+      "features": [
+        "Seven case styles in one tool",
+        "Instant conversion, no page reload",
+        "Handy for coding conventions like camelCase and snake_case",
+        "Runs entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "What's the difference between camelCase and snake_case?",
+          "answer": "camelCase joins words with no separator and capitalizes each word after the first (myVariableName); snake_case joins words with underscores in lowercase (my_variable_name)."
+        },
+        {
+          "question": "Does Title Case handle small words like \"a\" or \"the\" correctly?",
+          "answer": "This tool capitalizes the first letter of every word for simplicity; for strict editorial title-case rules you may want to adjust small words manually."
+        },
+        {
+          "question": "Can I convert code identifiers?",
+          "answer": "Yes — camelCase, snake_case, and kebab-case are commonly used for variable, function, and file naming conventions."
+        },
+        {
+          "question": "Is my text uploaded anywhere?",
+          "answer": "No, all conversion happens locally in your browser."
+        }
+      ]
+    },
+    "remove_duplicate_lines": {
+      "title": "Remove Duplicate Lines",
+      "description": "Paste a list or block of text and instantly remove duplicate lines, with options for case sensitivity and empty lines.",
+      "placeholder": "apple\nbanana\napple\ncherry\nBanana",
+      "caseSensitive": "Case sensitive",
+      "trimWhitespace": "Trim whitespace",
+      "removeEmpty": "Remove empty lines",
+      "totalLines": "Total lines",
+      "uniqueLines": "Unique lines",
+      "removedLines": "Removed",
+      "resultLabel": "Result",
+      "howTo": [
+        "Paste your list or block of text into the box.",
+        "Toggle case sensitivity, whitespace trimming, or empty-line removal as needed.",
+        "Review the de-duplicated result and the removed-line count.",
+        "Copy the result or download it as a .txt file."
+      ],
+      "features": [
+        "Removes exact duplicate lines instantly",
+        "Optional case-insensitive matching",
+        "Optional trimming of leading/trailing whitespace",
+        "Download the cleaned list as a text file"
+      ],
+      "faq": [
+        {
+          "question": "Does order matter?",
+          "answer": "The first occurrence of each line is kept and later duplicates are removed, so the original order is preserved."
+        },
+        {
+          "question": "What does \"case sensitive\" mean here?",
+          "answer": "When enabled, \"Apple\" and \"apple\" are treated as different lines; disable it to treat them as duplicates."
+        },
+        {
+          "question": "Can I use this to clean up an email list?",
+          "answer": "Yes — paste one entry per line and it works well for de-duplicating lists like emails, URLs, or keywords."
+        },
+        {
+          "question": "Is my data uploaded to a server?",
+          "answer": "No, everything runs locally in your browser."
+        }
+      ]
+    },
+    "base64_encoder": {
+      "title": "Base64 Encoder / Decoder",
+      "description": "Encode text to Base64 or decode a Base64 string back to plain text, instantly and entirely in your browser.",
+      "encodeMode": "Encode to Base64",
+      "decodeMode": "Decode from Base64",
+      "textToEncode": "Text to encode",
+      "base64ToDecode": "Base64 to decode",
+      "encodePlaceholder": "Enter plain text…",
+      "decodePlaceholder": "Enter Base64 string…",
+      "swap": "Swap",
+      "resultLabel": "Result",
+      "invalidBase64": "Invalid Base64 string.",
+      "encodingFailed": "Encoding failed.",
+      "howTo": [
+        "Choose Encode or Decode mode.",
+        "Paste your text or Base64 string into the box.",
+        "Click the action button to run the conversion.",
+        "Copy the result, or use Swap to convert it back."
+      ],
+      "features": [
+        "Encode and decode in the same tool",
+        "Supports full Unicode text, not just ASCII",
+        "One-click swap between encode and decode",
+        "Nothing leaves your browser"
+      ],
+      "faq": [
+        {
+          "question": "What is Base64 used for?",
+          "answer": "Base64 encodes binary or text data into ASCII characters, commonly used for embedding data in URLs, JSON, or email attachments."
+        },
+        {
+          "question": "Why did decoding fail?",
+          "answer": "The input isn't a valid Base64 string — check for missing characters or extra whitespace and try again."
+        },
+        {
+          "question": "Does this work with emoji or non-English text?",
+          "answer": "Yes, the encoder handles full Unicode text correctly."
+        },
+        {
+          "question": "Is Base64 encryption?",
+          "answer": "No — Base64 is just an encoding format, not encryption. Anyone can decode it back to the original text."
+        }
+      ]
+    },
+    "json_formatter": {
+      "title": "JSON Formatter",
+      "description": "Prettify or minify JSON with instant validation and clear error messages — right in your browser.",
+      "inputLabel": "Input JSON",
+      "inputPlaceholder": "{\"example\": \"paste your JSON here\"}",
+      "outputLabel": "Output",
+      "outputPlaceholder": "Formatted JSON will appear here…",
+      "prettify": "Prettify",
+      "minify": "Minify",
+      "howTo": [
+        "Paste your JSON into the input box.",
+        "Click Prettify for readable, indented output, or Minify to compress it.",
+        "Check the error message if your JSON is invalid.",
+        "Copy the formatted result to your clipboard."
+      ],
+      "features": [
+        "Prettify with 2-space indentation or minify to one line",
+        "Clear, specific error messages for invalid JSON",
+        "Handles deeply nested objects and arrays",
+        "Runs entirely client-side — your data isn't uploaded"
+      ],
+      "faq": [
+        {
+          "question": "Why does it say my JSON is invalid?",
+          "answer": "Common causes are trailing commas, single quotes instead of double quotes, or missing brackets — the error message points to what the parser found."
+        },
+        {
+          "question": "What's the difference between prettify and minify?",
+          "answer": "Prettify adds indentation and line breaks for readability; minify removes all unnecessary whitespace to produce the smallest possible output."
+        },
+        {
+          "question": "Is there a size limit?",
+          "answer": "No hard limit, though very large JSON files may take a moment longer to process."
+        },
+        {
+          "question": "Is my JSON data sent to a server?",
+          "answer": "No — formatting happens entirely in your browser."
+        }
+      ]
+    },
+    "bmi_calculator": {
+      "title": "BMI Calculator",
+      "description": "Calculate your Body Mass Index (BMI) from your height and weight, in metric or imperial units.",
+      "metric": "Metric",
+      "imperial": "Imperial",
+      "weightKg": "Weight (kg)",
+      "weightLbs": "Weight (lbs)",
+      "heightCm": "Height (cm)",
+      "heightIn": "Height (in)",
+      "calculate": "Calculate BMI",
+      "categories": {
+        "underweight": "Underweight",
+        "normal": "Normal weight",
+        "overweight": "Overweight",
+        "obese": "Obese"
+      },
+      "howTo": [
+        "Choose metric or imperial units.",
+        "Enter your weight and height.",
+        "Click Calculate BMI.",
+        "See your BMI value and weight category."
+      ],
+      "features": [
+        "Supports both metric and imperial units",
+        "Instant result with weight category",
+        "Visual scale showing where your BMI falls",
+        "No data leaves your browser"
+      ],
+      "faq": [
+        {
+          "question": "What is a healthy BMI range?",
+          "answer": "A BMI between 18.5 and 24.9 is generally considered a normal, healthy weight range for most adults."
+        },
+        {
+          "question": "Is BMI accurate for everyone?",
+          "answer": "BMI doesn't account for muscle mass, bone density, or body composition, so it can be less accurate for athletes, older adults, and some other groups."
+        },
+        {
+          "question": "How is BMI calculated?",
+          "answer": "BMI is weight in kilograms divided by height in meters squared (or weight in pounds times 703, divided by height in inches squared)."
+        },
+        {
+          "question": "Should I use this for medical decisions?",
+          "answer": "This tool is for general informational purposes only — talk to a healthcare provider for personalized medical advice."
+        }
+      ]
+    },
+    "age_calculator": {
+      "title": "Age Calculator",
+      "description": "Calculate exact age in years, months, and days between two dates, plus total days, weeks, and months.",
+      "dobLabel": "Date of birth",
+      "atLabel": "Age at date",
+      "invalidDate": "Please enter a valid date of birth that isn't after the target date.",
+      "calculate": "Calculate age",
+      "years": "years",
+      "months": "months",
+      "days": "days",
+      "totalDays": "Total days",
+      "totalWeeks": "Total weeks",
+      "totalMonths": "Total months",
+      "howTo": [
+        "Enter your date of birth.",
+        "Optionally change the \"age at\" date — it defaults to today.",
+        "Click Calculate age.",
+        "See your exact age plus total days, weeks, and months lived."
+      ],
+      "features": [
+        "Exact age in years, months, and days",
+        "Calculate age as of any date, not just today",
+        "Also shows total days, weeks, and months",
+        "Runs entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Can I calculate age as of a future or past date?",
+          "answer": "Yes — change the \"age at\" date to any date; it defaults to today's date."
+        },
+        {
+          "question": "How are leap years handled?",
+          "answer": "The calculation accounts for actual calendar days, so leap years are handled correctly."
+        },
+        {
+          "question": "Why do total days and total months look different from the years/months/days figure?",
+          "answer": "Total days/weeks/months are simple totals since birth, while the years/months/days figure breaks that same span into calendar units."
+        },
+        {
+          "question": "Is my birth date stored anywhere?",
+          "answer": "No — the calculation happens locally in your browser and nothing is saved or uploaded."
+        }
+      ]
+    },
+    "percentage_calculator": {
+      "title": "Percentage Calculator",
+      "description": "Three common percentage calculations in one tool: percentage of a number, what percentage one number is of another, and percentage change.",
+      "section1Title": "What is X% of Y?",
+      "percentX": "X (%)",
+      "of": "of",
+      "numberY": "Y",
+      "section2Title": "X is what % of Y?",
+      "partX": "X (part)",
+      "isWhatPercentOf": "is what % of",
+      "totalY": "Y (total)",
+      "section3Title": "Percentage change from A to B",
+      "fromA": "From (A)",
+      "to": "to",
+      "toB": "To (B)",
+      "increase": "Increase",
+      "decrease": "Decrease",
+      "howTo": [
+        "Pick the calculation you need — percentage of a number, part-to-whole percentage, or percentage change.",
+        "Enter the two numbers for that calculation.",
+        "See the result update instantly.",
+        "Use as many of the three calculators as you need — they work independently."
+      ],
+      "features": [
+        "Three percentage calculations in one place",
+        "Results update instantly as you type",
+        "Clearly labeled increase vs. decrease for percentage change",
+        "No sign-up, entirely client-side"
+      ],
+      "faq": [
+        {
+          "question": "How do I calculate a percentage increase?",
+          "answer": "Use the \"Percentage change from A to B\" section — enter the starting value as A and the new value as B; a positive result is an increase."
+        },
+        {
+          "question": "What if the \"of\" value is zero?",
+          "answer": "Calculations that would divide by zero return 0 instead of an error, since a percentage of/from zero isn't meaningful."
+        },
+        {
+          "question": "Can I use decimals?",
+          "answer": "Yes, all three calculators accept decimal numbers."
+        },
+        {
+          "question": "Is this useful for calculating discounts or tips?",
+          "answer": "Yes — \"What is X% of Y\" works well for tips, and \"percentage change\" is handy for price changes or discounts."
+        }
+      ]
+    },
+    "discount_calculator": {
+      "title": "Discount Calculator",
+      "description": "Enter an original price and discount percentage to instantly see how much you save and the final price.",
+      "originalPrice": "Original Price",
+      "discountPct": "Discount (%)",
+      "youSave": "You Save",
+      "finalPrice": "Final Price",
+      "reset": "Reset",
+      "howTo": [
+        "Enter the original price of the item.",
+        "Enter the discount percentage.",
+        "See the amount you save and the final price instantly.",
+        "Reset to start a new calculation."
+      ],
+      "features": [
+        "Instant savings and final price calculation",
+        "Works with any currency amount",
+        "No sign-up required",
+        "Calculates entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "How is the final price calculated?",
+          "answer": "Final price equals the original price minus the discount amount (original price × discount percentage ÷ 100)."
+        },
+        {
+          "question": "Can I calculate stacked discounts?",
+          "answer": "This tool handles a single discount at a time; for stacked discounts, apply the result of one calculation as the input to the next."
+        },
+        {
+          "question": "Does this include sales tax?",
+          "answer": "No, this calculates the discount only — add tax separately using the GST/VAT calculator if needed."
+        },
+        {
+          "question": "Is there a limit on the price or discount amount?",
+          "answer": "No practical limit — enter any positive price and discount percentage."
+        }
+      ]
+    },
+    "gst_vat_calculator": {
+      "title": "GST / VAT Calculator",
+      "description": "Add or remove GST/VAT from an amount and see the base price, tax amount, and total instantly.",
+      "addTax": "Add GST/VAT",
+      "removeTax": "Remove GST/VAT",
+      "amount": "Amount",
+      "taxRate": "GST/VAT %",
+      "baseAmount": "Base Amount",
+      "taxAmount": "GST / VAT",
+      "total": "Total",
+      "reset": "Reset",
+      "howTo": [
+        "Choose whether to add or remove GST/VAT.",
+        "Enter the amount and the tax rate.",
+        "View the base amount, tax amount, and total.",
+        "Switch modes any time to check the reverse calculation."
+      ],
+      "features": [
+        "Both add-tax and remove-tax (reverse) calculations",
+        "Works with any GST or VAT percentage",
+        "Instant, clearly labeled results",
+        "No data leaves your browser"
+      ],
+      "faq": [
+        {
+          "question": "What's the difference between adding and removing GST/VAT?",
+          "answer": "\"Add\" calculates the tax on a tax-exclusive amount; \"Remove\" extracts the base price and tax from a tax-inclusive total."
+        },
+        {
+          "question": "What GST/VAT rate should I use?",
+          "answer": "Use your local rate — it varies by country and sometimes by product category, so check your local tax authority if unsure."
+        },
+        {
+          "question": "Can I use this for sales tax too?",
+          "answer": "Yes, the math works the same for any percentage-based sales tax."
+        },
+        {
+          "question": "Is the calculation exact?",
+          "answer": "Yes, results are calculated precisely and rounded to two decimal places for display."
+        }
+      ]
+    },
+    "loan_emi_calculator": {
+      "title": "Loan EMI Calculator",
+      "description": "Calculate your monthly loan installment (EMI), total interest, and total repayment based on loan amount, interest rate, and tenure.",
+      "loanAmount": "Loan Amount",
+      "interestRate": "Annual Interest Rate",
+      "tenureYears": "Tenure (Years)",
+      "monthlyEmi": "Monthly EMI",
+      "totalInterest": "Total Interest",
+      "totalRepayment": "Total Repayment",
+      "reset": "Reset",
+      "howTo": [
+        "Enter the loan amount you're borrowing.",
+        "Enter the annual interest rate.",
+        "Enter the loan tenure in years.",
+        "View your monthly EMI, total interest, and total repayment."
+      ],
+      "features": [
+        "Standard reducing-balance EMI formula",
+        "Shows total interest and total repayment, not just monthly EMI",
+        "Works for personal, auto, or any fixed-rate installment loan",
+        "Instant calculation, entirely client-side"
+      ],
+      "faq": [
+        {
+          "question": "How is EMI calculated?",
+          "answer": "EMI uses the standard formula: P × r × (1+r)^n ÷ ((1+r)^n − 1), where P is principal, r is the monthly interest rate, and n is the number of monthly installments."
+        },
+        {
+          "question": "Does this include processing fees or insurance?",
+          "answer": "No, this calculates only principal and interest — add any fees or insurance premiums separately."
+        },
+        {
+          "question": "What if my interest rate changes during the loan?",
+          "answer": "This calculator assumes a fixed interest rate for the full tenure; a variable-rate loan's actual payments may differ over time."
+        },
+        {
+          "question": "Can I use this for a mortgage?",
+          "answer": "Yes, the same formula applies — you may also want the dedicated Mortgage Calculator for a principal/interest breakdown."
+        }
+      ]
+    },
+    "mortgage_calculator": {
+      "title": "Mortgage Calculator",
+      "description": "Estimate your monthly mortgage payment, total interest, and a principal-vs-interest breakdown.",
+      "mortgageAmount": "Mortgage Amount",
+      "interestRate": "Annual Interest Rate",
+      "loanTerm": "Loan Term (Years)",
+      "monthlyPayment": "Monthly Payment",
+      "totalInterest": "Total Interest",
+      "totalRepayment": "Total Repayment",
+      "breakdown": "Principal vs Interest",
+      "principal": "Principal",
+      "interest": "Interest",
+      "reset": "Reset",
+      "howTo": [
+        "Enter the mortgage amount you plan to borrow.",
+        "Enter the annual interest rate.",
+        "Enter the loan term in years.",
+        "Review your estimated monthly payment and the principal-vs-interest breakdown."
+      ],
+      "features": [
+        "Estimated monthly payment based on a fixed interest rate",
+        "Total interest and total repayment over the full term",
+        "Visual principal-vs-interest breakdown",
+        "Entirely client-side — no data is sent anywhere"
+      ],
+      "faq": [
+        {
+          "question": "Does this include property tax or insurance?",
+          "answer": "No, this estimates principal and interest only. Actual monthly payments often also include property tax, homeowner's insurance, and PMI."
+        },
+        {
+          "question": "Is the estimate exact?",
+          "answer": "It's a close estimate based on a fixed rate; your actual lender's terms, fees, and rate type may produce a slightly different figure."
+        },
+        {
+          "question": "What loan term should I use?",
+          "answer": "Common mortgage terms are 15 or 30 years — use whatever term you're considering or have been offered."
+        },
+        {
+          "question": "Can I compare different rates or terms?",
+          "answer": "Yes — just change the interest rate or term and recalculate to compare scenarios side by side."
+        }
+      ]
+    },
+    "salary_calculator": {
+      "title": "Salary Calculator",
+      "description": "Convert a monthly salary into yearly, weekly, daily, and hourly figures instantly.",
+      "monthlySalary": "Monthly Salary",
+      "yearly": "Yearly Salary",
+      "weekly": "Weekly Salary",
+      "daily": "Daily Salary",
+      "hourly": "Hourly Wage",
+      "reset": "Reset",
+      "howTo": [
+        "Enter your monthly salary.",
+        "View the equivalent yearly, weekly, daily, and hourly figures instantly.",
+        "Use these figures to compare job offers quoted in different pay periods.",
+        "Reset to calculate a different salary."
+      ],
+      "features": [
+        "Converts monthly salary to yearly, weekly, daily, and hourly",
+        "Uses standard 52-week, 260-workday, 8-hour-day assumptions",
+        "Handy for comparing job offers with different pay frequencies",
+        "Calculates instantly in your browser"
+      ],
+      "faq": [
+        {
+          "question": "What assumptions does this use?",
+          "answer": "It assumes 52 weeks per year, 260 working days per year (5 days × 52 weeks), and 8-hour workdays for the hourly figure."
+        },
+        {
+          "question": "Does this account for taxes?",
+          "answer": "No, these are gross figures before any tax or deductions."
+        },
+        {
+          "question": "Can I use this for an annual salary instead?",
+          "answer": "Enter your annual salary divided by 12 as the monthly figure, and the yearly result will match your original annual salary."
+        },
+        {
+          "question": "Is this accurate for part-time work?",
+          "answer": "The hourly and daily figures assume a standard full-time schedule; part-time workers should adjust the working days/hours assumption manually."
+        }
+      ]
+    },
+    "gpa_calculator": {
+      "title": "GPA Calculator",
+      "description": "Calculate your Grade Point Average from letter grades and credit hours for each course.",
+      "credits": "Credits",
+      "remove": "Remove",
+      "addCourse": "Add Course",
+      "gpaLabel": "GPA",
+      "reset": "Reset",
+      "howTo": [
+        "Select the letter grade you earned for each course.",
+        "Enter the credit hours for each course.",
+        "Click Add Course to include more courses.",
+        "Your GPA updates automatically as you enter grades."
+      ],
+      "features": [
+        "Standard 4.0 letter-grade scale (A through F, with +/-)",
+        "Add or remove as many courses as you need",
+        "GPA recalculates live as you edit",
+        "No sign-up, works entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "What grading scale does this use?",
+          "answer": "It uses the common US 4.0 scale, where A = 4.0 down to F = 0, including +/- increments."
+        },
+        {
+          "question": "How is GPA calculated?",
+          "answer": "GPA is the sum of each course's grade points times its credit hours, divided by the total credit hours."
+        },
+        {
+          "question": "Can I remove a course I added by mistake?",
+          "answer": "Yes, use the trash icon next to any course row (at least one course must remain)."
+        },
+        {
+          "question": "Does this support other grading scales?",
+          "answer": "This tool uses the 4.0 scale; for other national grading systems, try the CGPA Calculator, which supports multiple countries."
+        }
+      ]
+    },
+    "cgpa_calculator": {
+      "title": "CGPA Calculator",
+      "description": "Calculate your cumulative GPA across multiple semesters, with support for Germany, USA, Bangladesh, India, UK, Canada, Australia, and custom grading scales.",
+      "gradingSystem": "Grading System",
+      "systems": {
+        "germany": "Germany (1.0–5.0)",
+        "usa": "USA (4.0 GPA)",
+        "bangladesh": "Bangladesh (4.0)",
+        "india": "India (10.0)",
+        "uk": "United Kingdom",
+        "canada": "Canada",
+        "australia": "Australia",
+        "custom": "Custom Scale"
+      },
+      "maxGrade": "Maximum Grade",
+      "semester": "Semester",
+      "subject": "Subject",
+      "credits": "Credits",
+      "remove": "Remove",
+      "addSubject": "Add Subject",
+      "addSemester": "Add Semester",
+      "cgpaLabel": "CGPA",
+      "totalCredits": "Total Credits",
+      "lowerIsBetter": "Lower is better — German universities use a reverse scale where 1.0 is the best grade and 5.0 means fail.",
+      "higherIsBetter": "Higher CGPA generally indicates better academic performance.",
+      "reset": "Reset Calculator",
+      "howTo": [
+        "Choose your country's grading system, or a custom scale.",
+        "Enter each subject's grade and credit hours within a semester.",
+        "Add more subjects or semesters as needed.",
+        "Your CGPA and total credits update automatically."
+      ],
+      "features": [
+        "Supports Germany, USA, Bangladesh, India, UK, Canada, Australia, and custom scales",
+        "Multiple semesters, each with any number of subjects",
+        "Credit-weighted average calculated automatically",
+        "All calculations run locally in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Why is a lower CGPA better in the German system?",
+          "answer": "German universities use a reverse scale: 1.0 is the best possible grade and 5.0 means failing, the opposite of most other countries' scales."
+        },
+        {
+          "question": "How is CGPA calculated?",
+          "answer": "CGPA is the sum of (grade × credits) for every subject across all semesters, divided by the total credits — a credit-weighted average."
+        },
+        {
+          "question": "Can I use a grading scale not listed?",
+          "answer": "Yes — choose \"Custom Scale\" and set your own maximum grade value."
+        },
+        {
+          "question": "Does adding more semesters change my result?",
+          "answer": "Yes, CGPA is cumulative across every semester you've added, unlike a single-semester GPA."
+        }
+      ]
+    },
+    "time_calculator": {
+      "title": "Time Calculator",
+      "description": "Calculate time differences, add or subtract hours and minutes, or convert total hours into days and hours.",
+      "modes": {
+        "difference": "Time Difference",
+        "differenceHint": "Find the duration between two times.",
+        "add": "Add / Subtract",
+        "addHint": "Add or subtract hours and minutes.",
+        "convert": "Convert Hours",
+        "convertHint": "Convert hours into days and hours."
+      },
+      "startTime": "Start Time",
+      "endTime": "End Time",
+      "duration": "Duration",
+      "time": "Time",
+      "operation": "Operation",
+      "add": "Add",
+      "subtract": "Subtract",
+      "hours": "Hours",
+      "minutes": "Minutes",
+      "result": "Result",
+      "totalHours": "Total Hours",
+      "convertedTime": "Converted Time",
+      "d": "d",
+      "h": "h",
+      "m": "m",
+      "reset": "Reset",
+      "howTo": [
+        "Pick a mode: time difference, add/subtract, or convert hours.",
+        "Enter the times or hour values needed for that mode.",
+        "View the result, which updates instantly.",
+        "Switch modes any time — your inputs for each mode are kept separate."
+      ],
+      "features": [
+        "Three time calculations in one tool",
+        "Handles times that cross midnight automatically",
+        "Convert large hour totals into days and hours",
+        "No sign-up, entirely client-side"
+      ],
+      "faq": [
+        {
+          "question": "Does the time difference handle overnight spans?",
+          "answer": "Yes — if the end time is earlier than the start time, it's treated as crossing into the next day."
+        },
+        {
+          "question": "Can I subtract time that goes negative?",
+          "answer": "Yes, the Add/Subtract mode wraps around a 24-hour clock, so subtracting past midnight rolls into the previous day's time."
+        },
+        {
+          "question": "What's the Convert Hours mode for?",
+          "answer": "It converts a total number of hours (like 100 hours of work) into a more readable days-and-hours format."
+        },
+        {
+          "question": "Is this useful for payroll or timesheets?",
+          "answer": "Yes — it's commonly used to calculate shift durations or convert logged hours into a summary format."
+        }
+      ]
+    },
+    "resize_image": {
+      "title": "Resize Image",
+      "description": "Resize any image to exact pixel dimensions, with an option to lock the aspect ratio, and export as JPG, PNG, or WebP.",
+      "dropzoneTitle": "Drop an image here or click to browse",
+      "dropzoneHint": "JPG, PNG, or WebP — up to 25MB",
+      "invalidFile": "Please upload a valid JPG, PNG, or WebP image.",
+      "width": "Width (px)",
+      "height": "Height (px)",
+      "lockAspectRatio": "Lock aspect ratio",
+      "formatLabel": "Output format",
+      "qualityLabel": "Quality",
+      "resizing": "Resizing…",
+      "resizeButton": "Resize image",
+      "resizeFailed": "Couldn't resize this image. Try a different file.",
+      "resultInfo": "Resized to {width}×{height}px — {size}",
+      "howTo": [
+        "Drop or select an image to resize.",
+        "Enter a new width or height — the other dimension adjusts automatically if the lock is on.",
+        "Choose an output format and quality.",
+        "Click Resize image, then download the result."
+      ],
+      "features": [
+        "Resize to exact pixel dimensions",
+        "Optional aspect-ratio lock",
+        "Export as JPG, PNG, or WebP",
+        "Processed entirely in your browser — nothing is uploaded"
+      ],
+      "faq": [
+        {
+          "question": "Will resizing reduce image quality?",
+          "answer": "Enlarging an image beyond its original size can make it look softer, since no new detail is created; shrinking generally preserves quality well."
+        },
+        {
+          "question": "What's the aspect-ratio lock for?",
+          "answer": "When enabled, changing the width automatically adjusts the height (and vice versa) to keep the image from looking stretched."
+        },
+        {
+          "question": "Which format should I choose?",
+          "answer": "WebP usually gives the smallest file size at a given quality; use PNG for images that need transparency, and JPG for broad compatibility."
+        },
+        {
+          "question": "Is there a file size limit?",
+          "answer": "Yes, files up to 25MB are supported."
+        }
+      ]
+    },
+    "convert_to_webp": {
+      "title": "Convert to WebP",
+      "description": "Convert JPG or PNG images to the modern WebP format for smaller file sizes with adjustable quality.",
+      "dropzoneTitle": "Drop a JPG or PNG here or click to browse",
+      "dropzoneHint": "JPG or PNG — up to 25MB",
+      "invalidFile": "Please upload a valid JPG or PNG image.",
+      "qualityLabel": "Quality",
+      "converting": "Converting…",
+      "convertButton": "Convert to WebP",
+      "conversionFailed": "Couldn't convert this image. Try a different file.",
+      "resultInfo": "{originalSize} → {newSize}",
+      "howTo": [
+        "Drop or select a JPG or PNG image.",
+        "Adjust the quality slider if needed.",
+        "Click Convert to WebP.",
+        "Download the converted file."
+      ],
+      "features": [
+        "Convert JPG or PNG to WebP",
+        "Adjustable quality for size vs. fidelity trade-off",
+        "Typically produces significantly smaller files than JPG/PNG",
+        "Runs locally in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Why convert to WebP?",
+          "answer": "WebP typically produces smaller file sizes than JPG or PNG at similar visual quality, which helps web pages load faster."
+        },
+        {
+          "question": "Is WebP supported by all browsers?",
+          "answer": "All modern browsers support WebP; very old browsers may not, so keep a fallback format if you need maximum compatibility."
+        },
+        {
+          "question": "What quality setting should I use?",
+          "answer": "80–90% quality is a good balance for photos; drop lower if file size matters more than fine detail."
+        },
+        {
+          "question": "Does this preserve transparency?",
+          "answer": "Yes — if your PNG has transparency, it's preserved in the WebP output."
+        }
+      ]
+    },
+    "jpg_to_png": {
+      "title": "JPG to PNG Converter",
+      "description": "Convert JPG or JPEG images to lossless PNG format, right in your browser.",
+      "dropzoneTitle": "Drop a JPG here or click to browse",
+      "dropzoneHint": "JPG or JPEG — up to 25MB",
+      "invalidFile": "Please upload a JPG/JPEG image.",
+      "converting": "Converting…",
+      "convertButton": "Convert to PNG",
+      "conversionFailed": "Couldn't convert this image. Try a different file.",
+      "howTo": [
+        "Drop or select a JPG image.",
+        "Click Convert to PNG.",
+        "Download the converted PNG file."
+      ],
+      "features": [
+        "Lossless JPG to PNG conversion",
+        "No quality loss during conversion",
+        "Simple, one-click workflow",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Will converting JPG to PNG improve quality?",
+          "answer": "No — PNG is lossless going forward, but any quality already lost to JPG compression can't be recovered by converting."
+        },
+        {
+          "question": "Why convert to PNG?",
+          "answer": "PNG supports transparency and lossless compression, which is useful for logos, graphics, and images you'll edit further."
+        },
+        {
+          "question": "Will the file size increase?",
+          "answer": "Often yes — PNG files are typically larger than JPGs of the same image since JPG uses lossy compression."
+        },
+        {
+          "question": "Is there a file size limit?",
+          "answer": "Yes, up to 25MB per image."
+        }
+      ]
+    },
+    "background_remover": {
+      "title": "Background Remover",
+      "description": "Remove the background from any photo automatically using an on-device AI model — no uploads, fully private.",
+      "dropzoneTitle": "Drop a photo to remove its background",
+      "dropzoneHint": "JPG, PNG, or WebP — up to 15MB",
+      "removing": "Removing background…",
+      "removeButton": "Remove background",
+      "processingFailed": "Couldn't process this image. Try a smaller file or a different photo.",
+      "downloadingModel": "Downloading model…",
+      "processingImage": "Processing image…",
+      "original": "Original",
+      "result": "Background removed",
+      "showResult": "Show result",
+      "showOriginal": "Show original",
+      "output": "Output",
+      "howTo": [
+        "Drop or select a photo.",
+        "Click Remove background — the first run downloads a small on-device model.",
+        "Toggle between original and result to compare.",
+        "Download the result as a transparent PNG."
+      ],
+      "features": [
+        "AI background removal runs entirely on your device",
+        "No photos are ever uploaded to a server",
+        "Works well on people, products, and animals",
+        "Transparent PNG output"
+      ],
+      "faq": [
+        {
+          "question": "Is my photo uploaded anywhere?",
+          "answer": "No — the AI model runs entirely in your browser, so your photo never leaves your device."
+        },
+        {
+          "question": "Why does the first run take longer?",
+          "answer": "The first use downloads a small on-device AI model, which is then cached by your browser for faster processing next time."
+        },
+        {
+          "question": "What kinds of photos work best?",
+          "answer": "Clear photos with a distinct subject — people, products, animals — tend to give the cleanest results; busy or low-contrast backgrounds can be harder."
+        },
+        {
+          "question": "What format is the output?",
+          "answer": "The result is a PNG with a transparent background, ready to use in other designs."
+        }
+      ]
+    },
+    "merge_pdf": {
+      "title": "Merge PDF",
+      "description": "Combine multiple PDF files into one, in whatever order you choose — drag to reorder before merging.",
+      "dropzoneTitle": "Add PDF files",
+      "dropzoneHint": "Click or drag — up to 20 files",
+      "someFilesSkipped": "Some files were skipped — only PDF files are accepted.",
+      "fileListSummary": "{count} files · {size} total · Drag to reorder",
+      "removeFile": "Remove {name}",
+      "mergeFailed": "Merge failed. Please try again.",
+      "doneMessage": "Merged PDF downloaded!",
+      "mergeButton": "Merge {count} PDFs & download",
+      "needOneMore": "Add at least one more PDF to merge.",
+      "howTo": [
+        "Add two or more PDF files by clicking or dragging them in.",
+        "Drag files up or down to set the order they'll be merged in.",
+        "Remove any file you don't want with the X button.",
+        "Click Merge & download to get your combined PDF."
+      ],
+      "features": [
+        "Merge up to 20 PDFs at once",
+        "Drag-and-drop reordering before merging",
+        "Preserves text, fonts, and image quality from every source file",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Is there a limit on the number of files?",
+          "answer": "You can merge up to 20 PDF files in a single operation."
+        },
+        {
+          "question": "Can I change the order of the pages?",
+          "answer": "Yes — drag and drop files in the list to reorder them before merging; pages appear in the merged PDF in that order."
+        },
+        {
+          "question": "Will merging affect quality?",
+          "answer": "No, pages are copied structurally rather than flattened to images, so text, fonts, and image quality are preserved."
+        },
+        {
+          "question": "Are my PDFs uploaded anywhere?",
+          "answer": "No — merging happens entirely in your browser; your files are never sent to a server."
+        }
+      ]
+    },
+    "split_pdf": {
+      "title": "Split PDF",
+      "description": "Extract a page range from a PDF, or split every page into its own file, downloaded individually or as a zip.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "readFailed": "Couldn't read this PDF — it may be corrupted or password-protected.",
+      "customRange": "Custom range",
+      "splitEveryPage": "Split every page",
+      "pagesToExtract": "Pages to extract",
+      "rangePlaceholder": "e.g. 1-3, 5, 8-10",
+      "pageCountHint": "This document has {count} pages.",
+      "disclosure": "Extracted pages keep full original quality — text stays selectable.",
+      "splitFailed": "Split failed. Please check your page ranges.",
+      "doneMessage": "Split PDF downloaded successfully.",
+      "splitButton": "Split PDF",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to split.",
+        "Choose a custom page range, or split every page into its own file.",
+        "For a custom range, enter pages like \"1-3, 5, 8-10\".",
+        "Click Split PDF — you'll get a single file, or a zip if there are multiple outputs."
+      ],
+      "features": [
+        "Extract a specific page range, or split every page individually",
+        "Multiple outputs are automatically bundled into a zip",
+        "Keeps full original quality — text remains selectable",
+        "No upload — processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "How do I enter a page range?",
+          "answer": "Use commas to separate pages or ranges, like \"1-3, 5, 8-10\" — this extracts pages 1 through 3, page 5, and pages 8 through 10."
+        },
+        {
+          "question": "What happens if I choose \"split every page\"?",
+          "answer": "Each page becomes its own PDF file, and since that's multiple files, they're bundled into a single zip download."
+        },
+        {
+          "question": "Does splitting reduce quality?",
+          "answer": "No — pages are copied structurally, not re-rendered as images, so text and image quality are fully preserved."
+        },
+        {
+          "question": "Is my PDF uploaded to a server?",
+          "answer": "No, all processing happens locally in your browser."
+        }
+      ]
+    },
+    "compress_pdf": {
+      "title": "Compress PDF",
+      "description": "Shrink a PDF's file size by re-rendering pages at a chosen quality level — great for PDFs you just need to view or share.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "levelLabel": "Compression level",
+      "levels": {
+        "low": "Low (best quality)",
+        "medium": "Medium (balanced)",
+        "high": "High (smallest file)"
+      },
+      "disclosure": "Compression re-renders each page as an image, so file size drops a lot but text becomes non-selectable in the output. Best for PDFs you just need to view or share.",
+      "renderingPage": "Rendering page {page} of {total}…",
+      "compressionFailed": "Something went wrong compressing this PDF. Please try another file.",
+      "doneSmaller": "Compressed PDF downloaded — {size} ({percent}% smaller)",
+      "doneNotSmaller": "Compressed PDF downloaded — {size} (already highly optimized — try a higher compression level)",
+      "compressButton": "Compress PDF",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to compress.",
+        "Choose a compression level — low, medium, or high.",
+        "Click Compress PDF to download the smaller file.",
+        "Check the reported size reduction; try a higher level if you need it smaller."
+      ],
+      "features": [
+        "Three compression levels to balance size vs. quality",
+        "Often shrinks large PDFs significantly",
+        "Clear disclosure that output text won't be selectable",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Why isn't the text selectable in my compressed PDF?",
+          "answer": "Compression works by re-rendering each page as a JPEG image to reduce size, which means the output has no selectable text layer — it's best for viewing or sharing, not editing."
+        },
+        {
+          "question": "What compression level should I choose?",
+          "answer": "\"Low\" keeps the best visual quality with modest size savings; \"High\" gives the smallest file but noticeably softer images — \"Medium\" is a good default."
+        },
+        {
+          "question": "What if the compressed file isn't smaller?",
+          "answer": "Some PDFs are already efficiently encoded; try a higher compression level, or the original may already be near-optimal."
+        },
+        {
+          "question": "Is my PDF uploaded anywhere?",
+          "answer": "No, compression happens entirely in your browser."
+        }
+      ]
+    },
+    "rotate_pdf": {
+      "title": "Rotate PDF",
+      "description": "Rotate every page in a PDF by 90°, 180°, or 270° — fix sideways or upside-down scans in seconds.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "rotateAllPages": "Rotate all pages",
+      "angles": {
+        "90": "90° clockwise",
+        "180": "180°",
+        "270": "90° counter-clockwise"
+      },
+      "rotationFailed": "Couldn't rotate this PDF — it may be corrupted or password-protected.",
+      "doneMessage": "Rotated PDF downloaded successfully.",
+      "rotateButton": "Rotate PDF",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to rotate.",
+        "Choose a rotation angle: 90°, 180°, or 270°.",
+        "Click Rotate PDF to download the corrected file.",
+        "All pages in the document are rotated the same way."
+      ],
+      "features": [
+        "Rotate all pages by 90°, 180°, or 270°",
+        "Fixes sideways or upside-down scanned documents",
+        "Preserves original text and image quality",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Can I rotate only some pages?",
+          "answer": "This tool rotates every page in the document by the same angle; for page-specific rotation, split the PDF first and rotate the relevant file."
+        },
+        {
+          "question": "Does rotating affect quality?",
+          "answer": "No — rotation just changes the page orientation metadata, so text and image quality are fully preserved."
+        },
+        {
+          "question": "What if my scan is upside down?",
+          "answer": "Use the 180° option to flip it right-side up."
+        },
+        {
+          "question": "Is my file uploaded anywhere?",
+          "answer": "No, rotation happens entirely in your browser."
+        }
+      ]
+    },
+    "delete_pdf_pages": {
+      "title": "Delete PDF Pages",
+      "description": "Remove specific pages from a PDF by entering the page numbers or ranges to delete.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "readFailed": "Couldn't read this PDF — it may be corrupted or password-protected.",
+      "pagesToDelete": "Pages to delete",
+      "rangePlaceholder": "e.g. 1-3, 5, 8-10",
+      "pageCountHint": "This document has {count} pages.",
+      "deleteFailed": "Delete failed. Please check your page ranges.",
+      "doneMessage": "Edited PDF downloaded successfully.",
+      "deleteButton": "Delete pages",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to edit.",
+        "Enter the page numbers or ranges you want to remove, like \"1-3, 5, 8-10\".",
+        "Click Delete pages to download the edited PDF.",
+        "At least one page must remain in the document."
+      ],
+      "features": [
+        "Delete individual pages or ranges in one step",
+        "Preserves quality of the remaining pages",
+        "Simple comma-separated range syntax",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Can I delete all the pages?",
+          "answer": "No — at least one page must remain in the output document."
+        },
+        {
+          "question": "How do I specify which pages to delete?",
+          "answer": "Use commas to separate pages or ranges, like \"1-3, 5, 8-10\" to remove pages 1 through 3, page 5, and pages 8 through 10."
+        },
+        {
+          "question": "Does this affect the quality of remaining pages?",
+          "answer": "No, the remaining pages are copied without any re-rendering, so quality and selectable text are preserved."
+        },
+        {
+          "question": "Is my PDF uploaded to a server?",
+          "answer": "No, everything happens locally in your browser."
+        }
+      ]
+    },
+    "extract_pdf_pages": {
+      "title": "Extract PDF Pages",
+      "description": "Pull out specific pages from a PDF into a new, smaller document.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "readFailed": "Couldn't read this PDF — it may be corrupted or password-protected.",
+      "pagesToExtract": "Pages to extract",
+      "rangePlaceholder": "e.g. 1-3, 5, 8-10",
+      "pageCountHint": "This document has {count} pages.",
+      "extractFailed": "Extraction failed. Please check your page ranges.",
+      "doneMessage": "Extracted PDF downloaded successfully.",
+      "extractButton": "Extract pages",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to extract pages from.",
+        "Enter the page numbers or ranges you want to keep, like \"1-3, 5, 8-10\".",
+        "Click Extract pages to download a new PDF with just those pages.",
+        "The original file is left untouched."
+      ],
+      "features": [
+        "Extract specific pages or ranges into a new PDF",
+        "Preserves full quality and selectable text",
+        "Simple comma-separated range syntax",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "What's the difference between this and Delete PDF Pages?",
+          "answer": "This tool keeps only the pages you specify (everything else is discarded); Delete PDF Pages does the opposite — it removes the pages you specify and keeps the rest."
+        },
+        {
+          "question": "How do I specify which pages to keep?",
+          "answer": "Use commas to separate pages or ranges, like \"1-3, 5, 8-10\"."
+        },
+        {
+          "question": "Does extraction affect quality?",
+          "answer": "No, pages are copied structurally, preserving original quality and selectable text."
+        },
+        {
+          "question": "Is my file uploaded anywhere?",
+          "answer": "No, extraction happens entirely in your browser."
+        }
+      ]
+    },
+    "images_to_pdf": {
+      "title": "Images to PDF",
+      "description": "Combine multiple JPG or PNG images into a single PDF document, with drag-to-reorder before converting.",
+      "dropzoneTitle": "Add images",
+      "dropzoneHint": "Click or drag JPG/PNG — up to 40 files",
+      "someFilesSkipped": "Some files were skipped — only JPG/PNG images up to 20MB are accepted.",
+      "fileListSummary": "{count} images · {size} total · Drag to reorder",
+      "removeFile": "Remove {name}",
+      "convertFailed": "Couldn't build the PDF — try removing any unusual or corrupted images.",
+      "doneMessage": "PDF downloaded successfully!",
+      "convertButton": "Convert {count} images to PDF",
+      "howTo": [
+        "Add two or more JPG or PNG images by clicking or dragging them in.",
+        "Drag images up or down to set the page order.",
+        "Remove any image you don't want with the X button.",
+        "Click Convert to PDF to download the combined document."
+      ],
+      "features": [
+        "Combine up to 40 images into one PDF",
+        "Drag-and-drop reordering before converting",
+        "Each image becomes its own full-size page",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "What image formats are supported?",
+          "answer": "JPG and PNG images, up to 20MB each and up to 40 images total."
+        },
+        {
+          "question": "Can I change the page order?",
+          "answer": "Yes — drag and drop images in the list to reorder them before converting; the PDF pages follow that order."
+        },
+        {
+          "question": "What size will each PDF page be?",
+          "answer": "Each page matches the pixel dimensions of its source image."
+        },
+        {
+          "question": "Are my images uploaded anywhere?",
+          "answer": "No, the PDF is built entirely in your browser."
+        }
+      ]
+    },
+    "pdf_page_numbers": {
+      "title": "Add Page Numbers to PDF",
+      "description": "Add page numbers to every page of a PDF, with control over position, starting number, and font size.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "positionLabel": "Position",
+      "positions": {
+        "top_left": "Top Left",
+        "top_center": "Top Center",
+        "top_right": "Top Right",
+        "bottom_left": "Bottom Left",
+        "bottom_center": "Bottom Center",
+        "bottom_right": "Bottom Right"
+      },
+      "startNumber": "Start number",
+      "fontSize": "Font size",
+      "skipFirstPage": "Skip first page (e.g. for a cover page)",
+      "addFailed": "Couldn't add page numbers — the file may be corrupted or password-protected.",
+      "doneMessage": "Numbered PDF downloaded successfully.",
+      "addButton": "Add page numbers",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to number.",
+        "Choose a position on the page for the numbers.",
+        "Set a starting number and font size, and optionally skip the first page.",
+        "Click Add page numbers to download the result."
+      ],
+      "features": [
+        "Six position options — any corner or center, top or bottom",
+        "Custom starting number and font size",
+        "Option to skip a cover page",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Can I skip numbering the cover page?",
+          "answer": "Yes — enable \"Skip first page\" and numbering will start from the second page while keeping your chosen start number."
+        },
+        {
+          "question": "Can I start numbering from something other than 1?",
+          "answer": "Yes, set any starting number — useful for documents that continue from a previous section."
+        },
+        {
+          "question": "Will this affect existing content on the page?",
+          "answer": "No, the page number is added as new text; it doesn't remove or alter any existing content."
+        },
+        {
+          "question": "Is my PDF uploaded anywhere?",
+          "answer": "No, numbers are added entirely in your browser."
+        }
+      ]
+    },
+    "pdf_to_jpg": {
+      "title": "PDF to JPG",
+      "description": "Convert every page of a PDF into a JPG or PNG image, with adjustable resolution.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 50MB",
+      "formatLabel": "Output format",
+      "qualityLabel": "Resolution",
+      "scales": {
+        "1": "Standard",
+        "2": "High",
+        "3": "Very high"
+      },
+      "renderingPage": "Rendering page {page} of {total}…",
+      "convertFailed": "Couldn't convert this PDF. Try another file.",
+      "doneSingle": "Image downloaded successfully.",
+      "doneZip": "{count} images downloaded as a zip.",
+      "convertButton": "Convert to images",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select the PDF you want to convert.",
+        "Choose JPG or PNG, and a resolution.",
+        "Click Convert to images.",
+        "A single-page PDF downloads as one image; multi-page PDFs download as a zip."
+      ],
+      "features": [
+        "Convert every page to JPG or PNG",
+        "Three resolution levels for quality vs. file size",
+        "Multi-page PDFs are bundled into a convenient zip",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "What resolution should I choose?",
+          "answer": "\"Standard\" is fine for quick viewing; choose \"High\" or \"Very high\" if you need to zoom in or print the images."
+        },
+        {
+          "question": "Should I choose JPG or PNG?",
+          "answer": "JPG produces smaller files and works well for most documents; PNG is lossless and better if the page has fine text or line art you want to preserve exactly."
+        },
+        {
+          "question": "Why did I get a zip file?",
+          "answer": "When your PDF has more than one page, each page becomes a separate image, so they're bundled into a zip for a single download."
+        },
+        {
+          "question": "Is my PDF uploaded anywhere?",
+          "answer": "No, conversion happens entirely in your browser."
+        }
+      ]
+    },
+    "pdf_to_word": {
+      "title": "PDF to Word",
+      "description": "Convert a text-based PDF into an editable Word (.docx) document, preserving headings, paragraphs, and lists.",
+      "disclosure": "Best for text-based PDFs — headings, paragraphs, and lists convert into an editable Word document. Scanned pages, images, and complex tables aren't extracted.",
+      "dropzoneTitle": "Drop your PDF here",
+      "dropzoneHint": "PDF only · up to 20MB",
+      "convertFailed": "Couldn't convert this PDF. Please try another file.",
+      "doneMessage": "Word document downloaded successfully.",
+      "convertButton": "Convert to Word",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select a text-based PDF.",
+        "Click Convert to Word.",
+        "Download the resulting .docx file.",
+        "Open it in Word or any compatible editor to continue editing."
+      ],
+      "features": [
+        "Detects headings, paragraphs, and lists automatically",
+        "Produces a fully editable, selectable Word document",
+        "Works entirely client-side — no upload required",
+        "Best for text-heavy documents like reports and letters"
+      ],
+      "faq": [
+        {
+          "question": "Will this work on a scanned PDF?",
+          "answer": "No — this tool extracts existing text layers; for scanned or image-only PDFs, use the PDF OCR tool first."
+        },
+        {
+          "question": "Are tables and images preserved?",
+          "answer": "Complex tables and images generally aren't extracted; the tool focuses on headings, paragraphs, and lists for reliable text conversion."
+        },
+        {
+          "question": "How does it decide what's a heading?",
+          "answer": "It analyzes relative font sizes across the document — text noticeably larger than the body text is treated as a heading."
+        },
+        {
+          "question": "Is my PDF uploaded to a server?",
+          "answer": "No, the entire conversion happens locally in your browser."
+        }
+      ]
+    },
+    "word_to_pdf": {
+      "title": "Word to PDF",
+      "description": "Convert a Word (.docx) document into a PDF, preserving text, headings, lists, and simple tables.",
+      "disclosure": "Best for text, headings, lists, and simple tables. Text is generated natively, so it stays selectable and searchable in the output PDF. Complex layouts, exact fonts, and column layouts from the original Word file aren't preserved pixel-for-pixel.",
+      "dropzoneTitle": "Drop your Word document here",
+      "dropzoneHint": ".docx only · up to 20MB",
+      "invalidFile": "Please upload a .docx file (older .doc files aren't supported).",
+      "convertFailed": "Couldn't convert this document. Please try another file.",
+      "doneMessage": "PDF downloaded successfully.",
+      "convertButton": "Convert to PDF",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select a .docx Word document.",
+        "Click Convert to PDF.",
+        "Download the resulting PDF file.",
+        "Text stays selectable and searchable in the output."
+      ],
+      "features": [
+        "Selectable, searchable text in the output PDF",
+        "Preserves headings, paragraphs, lists, and simple tables",
+        "Supports embedded images",
+        "Processed entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Does this support older .doc files?",
+          "answer": "No, only the modern .docx format is supported — older .doc files aren't."
+        },
+        {
+          "question": "Will complex layouts and fonts match exactly?",
+          "answer": "No — the PDF is generated natively with a standard font rather than rendering a pixel-perfect copy, so exact fonts, columns, and complex layouts aren't preserved 1:1."
+        },
+        {
+          "question": "Are images included?",
+          "answer": "Yes, embedded images are placed in the output PDF, scaled to fit the page width."
+        },
+        {
+          "question": "Is my document uploaded anywhere?",
+          "answer": "No, the entire conversion happens locally in your browser."
+        }
+      ]
+    },
+    "pdf_ocr": {
+      "title": "PDF OCR",
+      "description": "Extract text from scanned or image-only PDFs using on-device OCR, then download as a text file or Word document.",
+      "disclosure": "For scanned/image-only PDFs. The first run downloads a language model (a few MB), then each page takes a few seconds — larger PDFs take longer.",
+      "dropzoneTitle": "Drop your scanned PDF here",
+      "dropzoneHint": "PDF only · up to 30MB",
+      "loadingEngine": "Loading OCR engine…",
+      "renderingPage": "Rendering page {page} of {total}…",
+      "readingText": "Reading text… {percent}%",
+      "ocrFailed": "OCR failed. Try a smaller file, or a PDF with clearer scanned pages.",
+      "runOcrButton": "Run OCR",
+      "downloadTxt": "Download .txt",
+      "downloadDocx": "Download .docx",
+      "newFile": "New file",
+      "page": "Page",
+      "howTo": [
+        "Drop or select a scanned PDF.",
+        "Click Run OCR — the first run downloads a small language model.",
+        "Review the extracted text once processing finishes.",
+        "Download as a plain text file or an editable Word document."
+      ],
+      "features": [
+        "On-device OCR — no server upload required",
+        "Works on scanned pages and image-only PDFs",
+        "Export as .txt or .docx",
+        "Page-by-page text preview before downloading"
+      ],
+      "faq": [
+        {
+          "question": "Why does the first run take longer?",
+          "answer": "The first use downloads a small OCR language model, which your browser then caches for faster processing on future runs."
+        },
+        {
+          "question": "How accurate is the text extraction?",
+          "answer": "Accuracy depends heavily on scan quality — clear, high-resolution scans with standard fonts give the best results; blurry or low-contrast scans may have more errors."
+        },
+        {
+          "question": "What languages are supported?",
+          "answer": "This tool currently uses the English OCR model."
+        },
+        {
+          "question": "Is my scanned PDF uploaded anywhere?",
+          "answer": "No — OCR runs entirely on your device using an in-browser engine; nothing is sent to a server."
+        }
+      ]
+    },
+    "invoice_generator": {
+      "title": "Invoice Generator",
+      "description": "Create a professional invoice with your company and client details, line items, tax, and discounts — export as a PDF.",
+      "fromLabel": "From",
+      "billToLabel": "Bill To",
+      "companyName": "Company name",
+      "companyNamePlaceholder": "Your company",
+      "clientName": "Client name",
+      "clientNamePlaceholder": "Client company",
+      "address": "Address",
+      "email": "Email",
+      "invoiceNumber": "Invoice number",
+      "issueDate": "Issue date",
+      "dueDate": "Due date",
+      "itemsLabel": "Items",
+      "itemNamePlaceholder": "Item or service description",
+      "qty": "Qty",
+      "unitPrice": "Unit price",
+      "removeItem": "Remove item",
+      "addItem": "Add item",
+      "taxPercent": "Tax (%)",
+      "discountPercent": "Discount (%)",
+      "shipping": "Shipping",
+      "notes": "Notes",
+      "notesPlaceholder": "Payment terms, thank-you note, etc.",
+      "subtotal": "Subtotal",
+      "discount": "Discount",
+      "tax": "Tax",
+      "total": "Total",
+      "downloadButton": "Download PDF",
+      "reset": "Start over",
+      "howTo": [
+        "Fill in your company details and your client's details.",
+        "Add line items with quantity and unit price.",
+        "Set tax, discount, and shipping if applicable.",
+        "Click Download PDF to get your finished invoice."
+      ],
+      "features": [
+        "Automatic subtotal, tax, discount, and total calculations",
+        "Add as many line items as you need",
+        "Clean, professional PDF layout",
+        "No sign-up — generated entirely in your browser"
+      ],
+      "faq": [
+        {
+          "question": "Can I customize the currency symbol?",
+          "answer": "The invoice uses a $ symbol by default; you can adjust totals manually if you need a different currency notation for now."
+        },
+        {
+          "question": "Is my invoice data saved anywhere?",
+          "answer": "No — everything is generated locally in your browser and nothing is uploaded or stored."
+        },
+        {
+          "question": "Can I add a company logo?",
+          "answer": "Logo upload isn't currently supported; the invoice focuses on clean, text-based details."
+        },
+        {
+          "question": "How is the total calculated?",
+          "answer": "Total = (sum of line items − discount) + tax + shipping, where discount and tax are both percentages applied to the subtotal."
+        }
+      ]
+    },
+    "word_formatter": {
+      "title": "Word Document Formatter",
+      "description": "Re-format a Word document with a new font, heading sizes, spacing, alignment, margins, and optional header/footer.",
+      "dropzoneTitle": "Drop your Word document here",
+      "dropzoneHint": ".docx only",
+      "invalidFile": "Please upload a .docx file (older .doc files aren't supported).",
+      "readFailed": "Couldn't read this document — it may be corrupted or empty.",
+      "formatFailed": "Formatting failed. Please try another file.",
+      "doneMessage": "Formatted document downloaded successfully.",
+      "fontFamily": "Font family",
+      "bodySize": "Body text size",
+      "alignment": "Text alignment",
+      "alignments": {
+        "left": "Left",
+        "center": "Center",
+        "right": "Right",
+        "justify": "Justify"
+      },
+      "heading1Size": "Heading 1 size",
+      "heading2Size": "Heading 2 size",
+      "heading3Size": "Heading 3 size",
+      "lineSpacing": "Line spacing",
+      "headerText": "Header text",
+      "footerText": "Footer text",
+      "optional": "Optional",
+      "boldHeadings": "Bold headings",
+      "showPageNumbers": "Show page numbers",
+      "formatButton": "Apply formatting & download",
+      "newFile": "New file",
+      "howTo": [
+        "Drop or select a .docx Word document.",
+        "Choose a font, text sizes, alignment, and spacing.",
+        "Optionally add a header, footer, and page numbers.",
+        "Click Apply formatting & download to get your reformatted document."
+      ],
+      "features": [
+        "Change font, heading sizes, and line spacing document-wide",
+        "Set text alignment: left, center, right, or justify",
+        "Add an optional header, footer, and page numbers",
+        "Preserves headings, paragraphs, lists, and tables"
+      ],
+      "faq": [
+        {
+          "question": "Will my original formatting be lost?",
+          "answer": "Yes — this tool re-applies consistent formatting across the whole document based on your chosen settings, replacing the original styling."
+        },
+        {
+          "question": "Are images preserved?",
+          "answer": "This tool focuses on text structure and typography; embedded images from the original document aren't carried over to the reformatted output."
+        },
+        {
+          "question": "Can I use a custom font not in the list?",
+          "answer": "The dropdown covers common fonts; if you need a specific font, it must be installed on the device opening the resulting document to display correctly."
+        },
+        {
+          "question": "Is my document uploaded anywhere?",
+          "answer": "No, all formatting happens locally in your browser."
+        }
+      ]
+    },
+    "categoryPage": {
+      "titleTemplate": "{category} Tools",
+      "descriptionTemplate": "Free, browser-based {category} tools — fast, private, no signup required.",
+      "emptyState": "More {category} tools are on the way.",
+      "otherCategories": "Browse other categories"
+    }
+  },
+  "blog": {
+    "index": {
+      "title": "Blog",
+      "description": "Guides, product updates, and deep dives from the MugoX team.",
+      "emptyTitle": "No posts yet",
+      "emptyBody": "The blog is being set up — check back soon for guides and updates.",
+      "readMore": "Read article"
+    },
+    "posts": {
+      "how-to-compress-images-without-losing-quality": {
+        "title": "How to Compress Images Without Losing Quality",
+        "excerpt": "A practical guide to shrinking image file sizes for web and email while keeping them sharp — what actually affects quality, and when lossy compression is safe to use.",
+        "intro": "A photo straight off a phone or camera is often 3–8MB — far more than a web page, email attachment, or upload form actually needs. Compressing it can cut that down by 80–90% with no visible difference to the eye, but it's easy to overdo it and end up with visible blockiness or blur. Here's what actually matters.",
+        "sections": {
+          "0": {
+            "heading": "Lossy vs. lossless compression",
+            "body": "JPEG compression is lossy — it discards image detail the human eye is less sensitive to, which is why it achieves such small file sizes. PNG is lossless — it preserves every pixel exactly, which is why PNG files are usually much larger for photographic images. For photos, JPEG (or WebP, its modern successor) is almost always the right choice; save PNG for screenshots, logos, and images with sharp edges or transparency."
+          },
+          "1": {
+            "heading": "Quality settings that actually matter",
+            "body": "Most compressors let you pick a quality level, often as a percentage or a low/medium/high scale. The difference between 100% and 90% quality is usually invisible but can cut file size by half. Going below about 60–70% is where compression artifacts — blotchy colors, fuzzy edges around text or high-contrast lines — start to show up. If you're not sure, start around 80% and compare the result side-by-side with the original before going lower."
+          },
+          "2": {
+            "heading": "Resolution matters more than most people think",
+            "body": "A 4000×3000 pixel photo is overkill for almost any web use — most screens display images far smaller than that, and a page that will show an image at 800px wide gains nothing from shipping a 4000px original except a bigger download. Resizing down to the dimensions you'll actually display, before compressing, often shrinks a file far more than adjusting the quality slider alone."
+          },
+          "3": {
+            "heading": "A simple workflow",
+            "body": "Resize to the dimensions you'll actually use, then compress at a moderate quality setting, then compare against the original at full size to check for visible artifacts. This is exactly the two-step process MugoX's Image Compressor and Resize Image tools are built for — both run entirely in your browser, so the original file never leaves your device."
+          }
+        },
+        "conclusion": "Most of the time, a sensible resize plus a moderate quality setting gets you a file that's a fraction of the original size with no visible difference. The only way to know for sure is to compare the compressed version side-by-side with the original — if you can't tell the difference at the size you'll actually display it, it's compressed enough."
+      },
+      "how-to-merge-pdf-files-online": {
+        "title": "How to Merge PDF Files Online",
+        "excerpt": "Combining scanned pages, reports, or contracts into a single PDF — what order matters, when to worry about file size, and how to do it without installing anything.",
+        "intro": "Merging PDFs comes up constantly — combining scanned receipts for an expense report, stitching together chapters of a document, or putting a cover page in front of a contract. It sounds simple, but a few details are worth knowing before you do it.",
+        "sections": {
+          "0": {
+            "heading": "Order matters — and it's easy to get wrong",
+            "body": "Once merged, pages appear in the order you added the files (or set manually), and reordering after the fact usually means starting over unless your tool supports drag-to-reorder. Before merging, lay out the files in the order you actually want, and double-check especially when combining scans, where sheet-feed scanners occasionally output pages in the wrong sequence."
+          },
+          "1": {
+            "heading": "Does merging affect quality?",
+            "body": "A well-built merge tool copies each page's content directly rather than converting it to an image and back, which means text stays selectable and searchable, and image quality is unaffected. If a merged PDF looks noticeably worse than its sources, the tool is likely rasterizing pages rather than combining them structurally."
+          },
+          "2": {
+            "heading": "Watch file size with many scanned pages",
+            "body": "Text-based PDFs merge with almost no size increase, but scanned pages are essentially large images, and merging a lot of them adds up fast. If the result is too big to email, running it through a PDF compressor afterward — accepting some quality loss on the scanned pages — is usually the fix."
+          },
+          "3": {
+            "heading": "Splitting back apart",
+            "body": "If you need to undo a merge, or pull a handful of pages out of a longer document, a PDF splitter does the reverse: extract a page range or break every page into its own file. It's worth knowing both tools exist, since which one you need depends on whether you're consolidating or extracting."
+          }
+        },
+        "conclusion": "For most day-to-day merging — combining a few documents, reordering scanned pages, assembling a report — a browser-based merge tool that processes files locally is faster than opening a PDF editor. MugoX's Merge PDF and Split PDF tools cover both directions, entirely in your browser."
+      },
+      "json-formatter-what-it-is-and-how-to-use-it": {
+        "title": "JSON Formatter: What It Is and How to Use It",
+        "excerpt": "Why minified JSON is unreadable, what \"pretty-printing\" actually does, and how to quickly spot the syntax errors that break a JSON parser.",
+        "intro": "JSON is everywhere in web development — API responses, configuration files, data exports — but it's usually stored or transmitted in a compact, single-line form that's nearly impossible to read by eye. A JSON formatter's job is simple: take that compact text and either make it readable (pretty-print) or make it as small as possible (minify).",
+        "sections": {
+          "0": {
+            "heading": "Pretty-printing vs. minifying",
+            "body": "Pretty-printing adds indentation and line breaks so nested objects and arrays are visually structured — this is what you want when you're reading or debugging JSON by hand. Minifying strips out every character that isn't required for the data itself — whitespace, line breaks — which is what you want before shipping JSON over a network, since every byte counts at scale."
+          },
+          "1": {
+            "heading": "The most common JSON syntax errors",
+            "body": "A few mistakes account for most \"invalid JSON\" errors: a trailing comma after the last item in an object or array (JSON doesn't allow it, unlike JavaScript objects), single quotes instead of double quotes around strings and keys, and unescaped double quotes inside a string value. A good formatter's error message points to roughly where parsing failed, which narrows down the search a lot faster than reading line by line."
+          },
+          "2": {
+            "heading": "Why formatting alone won't fix broken JSON",
+            "body": "A formatter can reformat valid JSON, and it can validate JSON by attempting to parse it — but it can't guess what you meant if the JSON is actually malformed. If formatting fails, the error message is the useful part: it tells you validation failed and roughly where, which is the starting point for fixing the source."
+          },
+          "3": {
+            "heading": "When you'd reach for this",
+            "body": "Common cases: debugging an API response that arrived as one long unreadable line, cleaning up a config file before committing it, or double-checking that a JSON payload you're about to send is actually valid before it hits a strict parser in production."
+          }
+        },
+        "conclusion": "A JSON formatter is a small tool, but it removes a specific kind of friction — squinting at a wall of unformatted text trying to find a missing bracket. MugoX's JSON Formatter runs entirely in your browser, so nothing you paste in is ever sent anywhere."
+      },
+      "base64-encoding-explained": {
+        "title": "Base64 Encoding Explained",
+        "excerpt": "What Base64 actually does, why it's not encryption, and the everyday situations — from email attachments to embedded images — where it quietly shows up.",
+        "intro": "Base64 is one of those technologies that's everywhere but rarely explained. It's a way of representing binary data — or any text — using only 64 printable ASCII characters (A–Z, a–z, 0–9, plus two symbols). That makes it safe to put inside systems that were only ever designed to handle plain text.",
+        "sections": {
+          "0": {
+            "heading": "What problem it actually solves",
+            "body": "Many older systems and text-based formats — email (which was designed for plain text), URLs, JSON, XML — can't safely carry arbitrary binary data or certain special characters. Base64 sidesteps that by converting anything into a restricted set of safe characters. The tradeoff: Base64-encoded data is about 33% larger than the original, since it's trading compactness for compatibility."
+          },
+          "1": {
+            "heading": "Base64 is not encryption",
+            "body": "This is the most common misunderstanding. Base64 is an encoding, not a cipher — it has no secret key, and anyone can decode it back to the original data using nothing but a Base64 decoder, including the one built into most browsers. If you see a Base64 string and want to know what it says, decoding it takes seconds; if you need actual confidentiality, that requires real encryption, not Base64."
+          },
+          "2": {
+            "heading": "Where you've probably already encountered it",
+            "body": "Email attachments are Base64-encoded internally, since raw binary can't travel reliably through the plain-text SMTP protocol. Images are sometimes embedded directly into HTML or CSS as Base64 data URIs, avoiding a separate file request at the cost of a larger page. API authentication headers occasionally Base64-encode credentials — not for security, but because the header format only permits safe text characters."
+          },
+          "3": {
+            "heading": "Encoding and decoding in practice",
+            "body": "Encoding turns readable text or binary into a Base64 string; decoding reverses it. Both directions are lossless — nothing is lost or approximated in either direction, unlike compression. Any modern encoder handles Unicode text correctly, not just plain ASCII, which matters if you're encoding text that includes accented characters, emoji, or non-Latin scripts."
+          }
+        },
+        "conclusion": "Base64 is plumbing, not a security feature — but understanding what it does (and doesn't do) makes it much less mysterious the next time you spot a long string of letters and numbers ending in one or two equals signs. MugoX's Base64 Encoder / Decoder handles both directions instantly, entirely in your browser."
+      },
+      "jpg-vs-png-vs-webp-which-image-format-to-use": {
+        "title": "JPG vs. PNG vs. WebP: Which Image Format Should You Use?",
+        "excerpt": "The practical differences between the three most common image formats, and a simple rule of thumb for picking the right one.",
+        "intro": "Three formats cover almost every image you'll encounter online: JPG, PNG, and the newer WebP. Each makes a different tradeoff between file size, quality, and features like transparency — picking the wrong one is a common, easily avoidable source of bloated pages and blurry graphics.",
+        "sections": {
+          "0": {
+            "heading": "JPG: best for photos",
+            "body": "JPG uses lossy compression tuned for photographic images — smooth gradients, natural color variation — and achieves small file sizes with minimal visible quality loss at moderate settings. It doesn't support transparency, and it handles sharp edges or flat colors (like text or logos) poorly, often introducing visible blur or blocky artifacts around them."
+          },
+          "1": {
+            "heading": "PNG: best for graphics and transparency",
+            "body": "PNG is lossless — every pixel is preserved exactly — and supports transparency, which makes it the right choice for logos, icons, screenshots, and any image with sharp edges or text. The tradeoff is file size: a PNG of a detailed photograph is often several times larger than an equivalent JPG, since lossless compression can't shrink photographic detail nearly as much as JPG's lossy approach."
+          },
+          "2": {
+            "heading": "WebP: usually the best of both",
+            "body": "WebP is a newer format that supports both lossy and lossless compression, plus transparency, generally producing smaller files than JPG or PNG at equivalent visual quality. Browser support is now effectively universal on modern browsers. The main reason to still use JPG or PNG directly is compatibility with older tools, email clients, or systems that don't recognize WebP."
+          },
+          "3": {
+            "heading": "A simple rule of thumb",
+            "body": "Photographs and photo-like images: JPG or WebP. Logos, icons, screenshots, anything needing transparency: PNG or WebP. If you're not constrained by an older system that requires JPG or PNG specifically, WebP is usually the better default today."
+          }
+        },
+        "conclusion": "Converting between formats takes seconds once you know which one actually fits the image. MugoX's JPG to PNG and Convert to WebP tools handle the conversion in your browser, so you can switch formats without installing anything or uploading the original file anywhere."
+      },
+      "simple-ways-to-reduce-pdf-file-size": {
+        "title": "Simple Ways to Reduce PDF File Size",
+        "excerpt": "Why some PDFs balloon to tens of megabytes, and the practical steps that actually shrink them — without an expensive PDF editor.",
+        "intro": "A text-only PDF report is often just a few hundred kilobytes. A PDF full of scanned pages or high-resolution images can easily hit tens of megabytes — too big to email, slow to upload, and often much larger than it needs to be for how it'll actually be viewed.",
+        "sections": {
+          "0": {
+            "heading": "Where the size actually comes from",
+            "body": "In most oversized PDFs, images are the culprit, not text. Scanned documents are essentially a sequence of full-resolution photos; a PDF full of embedded, uncompressed, or poorly compressed images can be ten times the size of the same content compressed sensibly."
+          },
+          "1": {
+            "heading": "What compression actually trades away",
+            "body": "PDF compression typically works by re-encoding embedded images at a lower quality — similar to JPG compression. This shrinks file size substantially, but for scanned pages, it also means the result is no longer text you can select or search (since it's still just an image of text), and very aggressive compression can make small text or fine details noticeably blurrier. For a PDF you just need to view or share, moderate compression is usually invisible; for one you need to keep pristine, compress a copy and keep the original."
+          },
+          "2": {
+            "heading": "When compression isn't the right tool",
+            "body": "If your PDF needs to stay text-searchable and image compression would just make already-scanned pages blurrier without solving the real problem, running the document through OCR (to extract real, searchable text) or reducing the number of pages might matter more than compression settings."
+          },
+          "3": {
+            "heading": "A quick before-and-after check",
+            "body": "After compressing, compare the new file size against the original, and skim a few pages at the zoom level you'd actually use to check for visible quality loss. If the size didn't drop much, the PDF may already be efficiently encoded, or you may need a higher compression level; if quality looks visibly worse, back off to a lower compression level."
+          }
+        },
+        "conclusion": "Most everyday PDFs — reports, forms, scanned paperwork — compress down significantly with almost no visible difference at normal viewing sizes. MugoX's Compress PDF tool handles this with three quality levels to balance size against clarity, entirely in your browser."
+      },
+      "how-browser-based-tools-protect-your-privacy": {
+        "title": "How Browser-Based Tools Protect Your Privacy",
+        "excerpt": "What it actually means when a tool says it \"runs in your browser\" — and why that's a meaningfully different privacy model than uploading a file to a server.",
+        "intro": "A lot of online tools work the same way: you upload a file, a server somewhere processes it, and you download the result. That's a reasonable model, but it means your file — a contract, a personal photo, a scanned ID — travels to and sits on someone else's server, even briefly. Browser-based tools work differently, and the difference is worth understanding.",
+        "sections": {
+          "0": {
+            "heading": "What \"runs in your browser\" actually means",
+            "body": "When a tool is genuinely browser-based, the processing — compressing an image, merging PDFs, removing a background — happens using your device's own processing power, through code that already downloaded to your browser. The file you're working with never gets transmitted anywhere; it's read from your device, processed locally, and the result is offered back to you as a download, all without a network request carrying the file's contents."
+          },
+          "1": {
+            "heading": "Why this matters for sensitive files",
+            "body": "For most casual uses, server-side processing is fine. But for anything sensitive — a scanned ID, a signed contract, a private photo — where the file goes matters. A tool that never uploads the file removes an entire category of risk: there's no server storage to worry about, no transmission to intercept, and no separate privacy question about how long a company keeps a copy of what you uploaded, because there never was a copy."
+          },
+          "2": {
+            "heading": "AI-powered tools are a partial exception",
+            "body": "Some browser-based AI features — background removal is a good example — still work entirely on-device, but they do it by downloading a small AI model to your browser the first time you use the tool, then running that model locally on every file afterward. The model downloads once and gets cached for future use; your actual files still never leave your device, even though the tool is using AI to process them."
+          },
+          "3": {
+            "heading": "How to tell the difference",
+            "body": "A reasonable rule of thumb: if a tool processes instantly with no visible \"uploading...\" step, or if it explicitly states that processing happens in your browser, it's very likely doing what it claims. If you're unsure, a quick way to check is to disconnect from the internet after the page has loaded and try using the tool — a genuinely browser-based tool will keep working, since it never needed the network in the first place."
+          }
+        },
+        "conclusion": "Not every online tool needs to work this way, and server-side processing isn't inherently unsafe. But for anything you'd rather not hand to a stranger's server, knowing the difference — and knowing what to look for — is worth a minute of attention. Every tool on MugoX, including Image Compressor, Background Remover, and Merge PDF, processes your files locally in your browser."
+      },
+      "free-online-tools-worth-bookmarking-for-everyday-productivity": {
+        "title": "Free Online Tools Worth Bookmarking for Everyday Productivity",
+        "excerpt": "A short, practical roundup of the kind of small tools that save real time — the ones worth having bookmarked before you need them.",
+        "intro": "Most productivity gains don't come from a single big tool — they come from not having to think about small, repetitive tasks. Here are a handful of the kind of small, single-purpose tools that are genuinely worth having bookmarked, so you're not searching for one the moment you actually need it.",
+        "sections": {
+          "0": {
+            "heading": "Text tools for writing and editing",
+            "body": "A word counter that updates as you type is useful for anything with a length limit — an essay, a cover letter, a social post — without needing to open a separate document just to check a count. A case converter (switching text between UPPERCASE, Title Case, camelCase, and similar) saves the tedious retyping that comes up more often than expected, from formatting headlines to renaming variables in code."
+          },
+          "1": {
+            "heading": "Document conversion, on demand",
+            "body": "Converting a PDF back into an editable Word document is one of those tasks that's rare enough that it's not worth installing dedicated software for, but common enough that it's genuinely useful to have available in a browser tab when it comes up — pulling text out of a locked-down PDF report to actually edit it, for example."
+          },
+          "2": {
+            "heading": "Quick calculations without opening a spreadsheet",
+            "body": "A percentage calculator handles the small, specific calculations that a general calculator app makes unnecessarily fiddly — what's 15% of this, what percentage increase is this, working out a discount. It's a small thing, but avoiding the mental math (or a spreadsheet just for one number) adds up over a week."
+          },
+          "3": {
+            "heading": "The common thread",
+            "body": "None of these are complicated tools, and that's the point — they solve one specific, recurring annoyance quickly, without an account, an install, or a learning curve. The best productivity tools are usually the boring, reliable ones you don't have to think about."
+          }
+        },
+        "conclusion": "Worth bookmarking: Word Counter and Case Converter for text, PDF to Word for document conversion, and Percentage Calculator for quick math — all free, and all running directly in your browser."
+      }
+    },
+    "post": {
+      "backToBlog": "Back to blog",
+      "relatedToolsTitle": "Tools mentioned in this article",
+      "publishedLabel": "Published"
+    }
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Get in touch",
+    "description": "Questions, feedback, or something not working right? We'd like to hear about it.",
+    "form": {
+      "nameLabel": "Name",
+      "nameError": "Please enter your name.",
+      "emailLabel": "Email",
+      "emailError": "Please enter a valid email address.",
+      "subjectLabel": "Subject",
+      "subjectError": "Please enter a subject.",
+      "messageLabel": "Message",
+      "messageError": "Please enter at least 10 characters.",
+      "submitButton": "Send message",
+      "successTitle": "Message sent",
+      "successBody": "Thanks for reaching out — we'll get back to you at the email address you provided.",
+      "sendAnother": "Send another message",
+      "errorGeneric": "Something went wrong sending your message. Please try again, or email us directly."
+    }
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "About MugoX",
+    "intro": "MugoX is a single platform for fast, browser-based tools, useful AI features, and structured language learning — built to keep growing without ever feeling scattered.",
+    "whyTitle": "Why MugoX exists",
+    "whyBody": "Most online tools live scattered across dozens of different sites, each with its own ads, accounts, and quality bar. MugoX exists to bring that into one consistent, trustworthy place: tools that actually work, that respect your files by processing them in your own browser wherever possible, and that live alongside other useful things — like language learning — under one account.",
+    "ecosystemTitle": "What's part of MugoX",
+    "pillars": {
+      "tools": {
+        "title": "Tools",
+        "body": "A growing library of fast tools for images, PDFs, documents, calculations, and everyday text tasks — most of them running entirely in your browser, with no file ever uploaded to a server."
+      },
+      "learning": {
+        "title": "Learning",
+        "body": "Structured language learning is being built alongside the tools, under the same account — lessons, progress tracking, and practice designed to help you actually improve."
+      },
+      "marketplace": {
+        "title": "Marketplace",
+        "body": "A marketplace for useful digital and physical products is planned, so you can discover things worth using alongside the tools you already rely on."
+      },
+      "premium": {
+        "title": "Premium",
+        "body": "An optional premium tier unlocks higher usage limits and additional features as the platform grows, without changing what's available for free."
+      }
+    },
+    "visionTitle": "Where this is going",
+    "visionBody": "MugoX is built to scale — the same account, design system, and infrastructure that power today's tools are meant to support hundreds more, plus learning and marketplace features, without needing to be rebuilt along the way. We'd rather grow this deliberately and honestly than promise more than what's actually live today."
+  },
+  "disclaimer": {
+    "eyebrow": "Disclaimer",
+    "title": "Disclaimer",
+    "lastUpdated": "Last updated: August 2026",
+    "intro": "MugoX provides a range of tools, calculators, and AI-powered features. This page explains the limitations of that content so you can use it appropriately. This disclaimer should be read alongside our Terms of Service.",
+    "categories": {
+      "financial": {
+        "title": "Financial calculators",
+        "body": "Tools such as the Loan EMI, Mortgage, Salary, GST/VAT, Discount, and Percentage calculators provide estimates for general informational purposes only. They are not financial, tax, or investment advice. Always confirm figures with a qualified financial professional or your lender before making financial decisions."
+      },
+      "health": {
+        "title": "Health-related tools",
+        "body": "The BMI Calculator and similar tools provide general estimates only and are not medical advice. They don't account for individual factors like muscle mass, bone density, or medical history. Consult a healthcare provider for guidance specific to you."
+      },
+      "ai": {
+        "title": "AI-generated results",
+        "body": "Tools such as Background Remover and PDF OCR use AI models to process your files. Results can vary in accuracy depending on the input, and should be reviewed before you rely on them, especially for OCR text extraction from unclear scans."
+      },
+      "educational": {
+        "title": "Educational calculators",
+        "body": "The GPA and CGPA calculators are general-purpose tools based on common grading scales. Always confirm your official GPA/CGPA with your school or university, as institutional calculation methods can differ."
+      },
+      "general": {
+        "title": "General",
+        "body": "All tools on MugoX are provided for general informational and productivity purposes. They are not a substitute for professional advice in any field. See our Terms of Service for the full disclaimer of warranties."
+      }
+    }
+  },
+  "privacy": {
+    "eyebrow": "Legal",
+    "title": "Privacy Policy",
+    "lastUpdated": "Last updated: August 2026",
+    "intro": "This Privacy Policy explains what information MugoX collects, how it's used, and the choices you have. If you have questions, contact us at mymugox@gmail.com.",
+    "sections": {
+      "0": {
+        "heading": "Information We Collect",
+        "body": "Account information. If you create an account, we collect the information you provide or that your sign-in provider shares with us — your name, email address, and profile image. You can sign in with Google, or with an email and password if you register directly; in the latter case we store a securely hashed version of your password, never the password itself.\n\nUsage data. When you use a tool, we record lightweight usage events — which tool was used, its category, and the type of event (viewed, started, completed) — tied to your account if you're signed in, or anonymously if you're not. We do not record the content of files you process.\n\nContact form submissions. If you use the contact form, we store the name, email address, subject, and message you submit so we can respond to you.\n\nPayment information. If you subscribe to a premium plan, payment is handled entirely by Stripe, our payment processor. We never see or store your full card number — Stripe shares with us only what's needed to manage your subscription, such as your plan and billing status."
+      },
+      "1": {
+        "heading": "Files You Process With Our Tools",
+        "body": "MugoX's tools — including image, PDF, calculator, and text tools — are built to run entirely in your browser. When you use one of these tools, the files you upload or paste are processed on your own device and are never transmitted to our servers. This applies to every tool currently on MugoX. If that ever changes for a specific tool, we will update this policy and clearly disclose it on that tool's page before the change takes effect."
+      },
+      "2": {
+        "heading": "Cookies and Similar Technologies",
+        "body": "We use a small number of cookies to keep the site working and to understand how it's used:\n\nEssential cookies. Used to keep you signed in and to remember basic preferences like your selected language and theme. These are required for the site to function and can't be disabled without breaking sign-in.\n\nAnalytics. Where configured, we use Google Analytics, Google Tag Manager, and/or Microsoft Clarity to understand aggregate usage patterns — which pages and tools are used, and how. These may set their own cookies.\n\nAdvertising. Where configured, we use Google AdSense to show ads. Google and its partners may use cookies to serve ads based on your visits to this and other sites. You can review or opt out of personalized advertising through Google's Ads Settings (adssettings.google.com)."
+      },
+      "3": {
+        "heading": "Google Services",
+        "body": "MugoX uses several Google services: Google Sign-In for authentication, Google Analytics for usage measurement, and Google AdSense for advertising, where each is configured. Your use of these services is also subject to Google's own Privacy Policy (policies.google.com/privacy)."
+      },
+      "4": {
+        "heading": "How We Use Information",
+        "body": "We use the information described above to: operate and maintain your account; provide and improve MugoX's tools and features; respond to messages sent through the contact form; understand aggregate usage so we can prioritize what to build next; detect and prevent abuse, such as automated or excessive use of free tools; and process payments for premium subscriptions. We do not sell your personal information."
+      },
+      "5": {
+        "heading": "Third-Party Service Providers",
+        "body": "We rely on a small number of service providers to operate MugoX: Google, for authentication, analytics, and advertising; Stripe, for payment processing; and Neon, for database hosting. Each provider only receives the information necessary to perform its function, and each has its own privacy practices governing that information."
+      },
+      "6": {
+        "heading": "Data Retention",
+        "body": "We retain account information for as long as your account is active. Usage events and activity logs are kept for as long as reasonably useful for the purposes described above, after which they may be deleted or aggregated. Contact form submissions are retained long enough to respond to and resolve your inquiry. If you delete your account, we delete or anonymize the personal information associated with it, except where we're required to keep it for legal or security reasons."
+      },
+      "7": {
+        "heading": "Your Rights and Choices",
+        "body": "Depending on where you live, you may have rights to access, correct, export, or delete your personal information. You can update your name and profile details from your account settings at any time. To request deletion of your account and associated data, or to exercise any other privacy right, contact us at mymugox@gmail.com and we will respond as required by applicable law."
+      },
+      "8": {
+        "heading": "Children's Privacy",
+        "body": "MugoX is not directed at children, and we do not knowingly collect personal information from children under 13 (or the minimum age required by your local law). If you believe a child has provided us with personal information, contact us and we will delete it."
+      },
+      "9": {
+        "heading": "International Data Transfers",
+        "body": "MugoX and the service providers we use may process and store information in countries other than your own. Where this happens, we rely on the safeguards those providers offer to protect your information in line with applicable data protection law."
+      },
+      "10": {
+        "heading": "Security",
+        "body": "We use reasonable technical and organizational measures to protect your information, including encrypted connections (HTTPS), hashed passwords, and access controls on our database and administrative tools. No method of transmission or storage is perfectly secure, and we can't guarantee absolute security."
+      },
+      "11": {
+        "heading": "Changes to This Policy",
+        "body": "We may update this Privacy Policy from time to time. If we make material changes, we'll update the \"last updated\" date at the top of this page. Continued use of MugoX after changes take effect means you accept the updated policy."
+      },
+      "12": {
+        "heading": "Contact Us",
+        "body": "If you have questions about this Privacy Policy or how your information is handled, contact us at mymugox@gmail.com."
+      }
+    }
+  },
+  "terms": {
+    "eyebrow": "Legal",
+    "title": "Terms of Service",
+    "lastUpdated": "Last updated: August 2026",
+    "intro": "These Terms of Service (\"Terms\") govern your use of MugoX. By using MugoX, you agree to these Terms. If you don't agree, please don't use the site.",
+    "sections": {
+      "0": {
+        "heading": "Using MugoX",
+        "body": "You may use MugoX's tools, learning features, and other services for personal or commercial purposes, subject to these Terms. You must be at least 13 years old, or the minimum age of consent in your country, to create an account. You're responsible for the accuracy of the information you provide and for keeping your account credentials secure."
+      },
+      "1": {
+        "heading": "Accounts",
+        "body": "Some features require an account, which you can create with Google Sign-In or an email and password. You're responsible for all activity under your account. Notify us promptly at mymugox@gmail.com if you believe your account has been compromised."
+      },
+      "2": {
+        "heading": "Acceptable Use",
+        "body": "You agree not to: use MugoX to violate any law; upload, generate, or process content that is illegal, infringing, or harmful; attempt to gain unauthorized access to our systems or other users' accounts; interfere with or disrupt the service, including through excessive automated requests; reverse-engineer or scrape the site beyond what's permitted by robots.txt; or use our tools to build a competing product by systematically extracting our content or code."
+      },
+      "3": {
+        "heading": "Tool Usage and Free Limits",
+        "body": "MugoX offers free tools with usage limits, which may apply per day, per account, or per IP address depending on the tool and your sign-in status. We may adjust these limits at any time. Tools are provided \"as is\" — see the Disclaimer for tool-specific limitations, especially for calculators and AI-generated results."
+      },
+      "4": {
+        "heading": "Premium Subscriptions",
+        "body": "MugoX offers optional premium subscriptions with additional features and higher usage limits, billed through Stripe. Subscriptions renew automatically until cancelled. You can cancel at any time from your account settings; cancellation takes effect at the end of the current billing period. Fees are non-refundable except where required by law."
+      },
+      "5": {
+        "heading": "Marketplace",
+        "body": "MugoX's marketplace, where available, may feature MugoX's own products and/or third-party and affiliate products. Where we link to or feature third-party products, we do not control and are not responsible for those products, their pricing, or the sellers behind them. Marketplace features are still being built out and may change or expand over time."
+      },
+      "6": {
+        "heading": "Intellectual Property",
+        "body": "MugoX's design, code, branding, and original content are owned by MugoX or its licensors and protected by intellectual property law. Files you process through our tools remain yours — we don't claim any ownership over them, and as described in the Privacy Policy, we don't receive or store them since processing happens in your browser. You retain ownership of any content you submit to us, such as contact form messages, while granting us the right to use it to respond to you."
+      },
+      "7": {
+        "heading": "Third-Party Links and Services",
+        "body": "MugoX may link to or integrate with third-party websites and services, including Google, Stripe, and others described in the Privacy Policy. We aren't responsible for the content, policies, or practices of any third party."
+      },
+      "8": {
+        "heading": "Service Availability",
+        "body": "We aim to keep MugoX available and reliable, but we don't guarantee uninterrupted access. We may modify, suspend, or discontinue any part of the service, including individual tools, at any time, with or without notice."
+      },
+      "9": {
+        "heading": "Disclaimers",
+        "body": "MugoX is provided \"as is\" and \"as available,\" without warranties of any kind, express or implied. We don't warrant that tools will be error-free, that calculations or AI-generated results will be accurate or complete, or that the service will meet your specific requirements. See our Disclaimer page for details specific to calculators, AI tools, and other results."
+      },
+      "10": {
+        "heading": "Limitation of Liability",
+        "body": "To the maximum extent permitted by law, MugoX and its operators won't be liable for any indirect, incidental, special, or consequential damages, or for any loss of data, profits, or business, arising from your use of or inability to use the service, even if we've been advised of the possibility of such damages. Our total liability for any claim relating to MugoX won't exceed the amount you paid us, if any, in the twelve months before the claim arose."
+      },
+      "11": {
+        "heading": "Termination",
+        "body": "You may stop using MugoX and delete your account at any time. We may suspend or terminate your access if you violate these Terms, misuse the service, or where we're required to do so by law. Sections of these Terms that by their nature should survive termination — including intellectual property, disclaimers, and limitation of liability — will continue to apply."
+      },
+      "12": {
+        "heading": "Changes to These Terms",
+        "body": "We may update these Terms from time to time. If we make material changes, we'll update the \"last updated\" date at the top of this page. Continued use of MugoX after changes take effect means you accept the updated Terms."
+      },
+      "13": {
+        "heading": "Contact Us",
+        "body": "Questions about these Terms? Contact us at mymugox@gmail.com."
+      }
+    }
+  }
+}

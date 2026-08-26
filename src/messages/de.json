@@ -1,0 +1,1953 @@
+{
+  "nav": {
+    "product": "Produkt",
+    "pricing": "Preise",
+    "docs": "Dokumentation",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "login": "Anmelden",
+    "signup": "Loslegen",
+    "tools": "Werkzeuge",
+    "learn": "Lernen",
+    "marketplace": "Marktplatz",
+    "blog": "Blog",
+    "dashboard": "Dashboard",
+    "signOut": "Abmelden",
+    "disclaimer": "Haftungsausschluss"
+  },
+  "theme": {
+    "light": "Hell",
+    "dark": "Dunkel",
+    "premium": "Premium",
+    "glass": "Glas",
+    "ocean": "Ozean",
+    "cyber": "Cyber",
+    "system": "System",
+    "toggleLabel": "Design ändern"
+  },
+  "dashboard": {
+    "overview": "Übersicht",
+    "profile": "Profil",
+    "settings": "Einstellungen",
+    "search": "MugoX durchsuchen",
+    "emptyTitle": "Hier ist noch nichts",
+    "emptyBody": "Ihre ersten Tool-Nutzungen erscheinen an dieser Stelle."
+  },
+  "admin": {
+    "users": "Benutzer",
+    "activity": "Aktivität",
+    "languages": "Sprachen",
+    "backToDashboard": "Zurück zum Dashboard"
+  },
+  "home": {
+    "eyebrow": "MugoX-Plattform",
+    "heroTitleLine1": "Alles, was du brauchst.",
+    "heroTitleLine2": "Eine Plattform.",
+    "heroBody": "MugoX vereint schnelle Online-Tools, KI-Funktionen, Sprachenlernen, einen wachsenden Marktplatz und zukünftige digitale Dienste an einem Ort.",
+    "ctaPrimary": "Tools entdecken",
+    "ctaSecondary": "Lernen starten",
+    "statToolsLabel": "Kostenlose Tools",
+    "statToolsValue": "5.000+",
+    "statSpeedLabel": "Läuft in Ihrem Browser",
+    "statSpeedValue": "0 ms Server-Umlaufzeit",
+    "statUptimeLabel": "Gebaut für",
+    "statUptimeValue": "Skalierung ab Tag eins",
+    "featuresEyebrow": "Grundlage",
+    "featuresTitle": "Gebaut wie Infrastruktur, nicht wie eine Landingpage",
+    "footerCta": "Entdecke MugoX und finde Tools, Lernangebote und mehr — alles an einem Ort.",
+    "statCategoriesLabel": "Tool-Kategorien",
+    "statLanguagesLabel": "Unterstützte Sprachen",
+    "finalCtaTitle": "Dein tägliches digitales Toolkit wächst.",
+    "finalCtaButton": "MugoX entdecken",
+    "platform": {
+      "eyebrow": "Ökosystem",
+      "title": "Ein Konto. Eine wachsende Plattform.",
+      "tools": {
+        "title": "Tools",
+        "description": "Schnelle browserbasierte Tools für den Alltag."
+      },
+      "ai": {
+        "title": "KI",
+        "description": "Nützliche KI-gestützte Funktionen."
+      },
+      "learning": {
+        "title": "Lernen",
+        "description": "Sprachenlernen und strukturierte Bildung."
+      },
+      "marketplace": {
+        "title": "Marktplatz",
+        "description": "Nützliche digitale und physische Produkte."
+      },
+      "premium": {
+        "title": "Premium",
+        "description": "Erweiterte Funktionen und höhere Nutzungslimits."
+      },
+      "services": {
+        "title": "Dienste",
+        "description": "Zukünftige MugoX-Dienste und -Lösungen."
+      },
+      "comingSoon": "Demnächst"
+    },
+    "categoriesPreview": {
+      "eyebrow": "Tools",
+      "title": "Schnell das richtige Tool finden",
+      "viewAll": "Alle Tools ansehen"
+    },
+    "featured": {
+      "eyebrow": "Beliebt",
+      "title": "Empfohlene Tools"
+    },
+    "learning": {
+      "eyebrow": "Lernen",
+      "title": "Sprachen strukturiert lernen und Fortschritt verfolgen",
+      "body": "Strukturierte Lektionen, Fortschrittsverfolgung und Übungen, die dir wirklich weiterhelfen.",
+      "cta": "Lernen starten"
+    },
+    "marketplace": {
+      "eyebrow": "Marktplatz",
+      "title": "Nützliche Produkte entdecken",
+      "body": "MugoX baut einen Marktplatz auf, auf dem du nützliche digitale und physische Produkte entdecken kannst — neben den Tools, die du bereits nutzt.",
+      "cta": "Marktplatz-Vorschau ansehen",
+      "comingSoonNote": "Marktplatz-Angebote folgen in Kürze."
+    },
+    "premium": {
+      "eyebrow": "Premium",
+      "title": "MugoX Premium",
+      "body": "Hol mehr aus jedem Teil der Plattform heraus, während sie wächst.",
+      "bullet1": "Höhere tägliche Nutzungslimits für jedes Tool",
+      "bullet2": "Früher Zugriff auf Premium-Tools",
+      "bullet3": "Erweiterte Funktionen auf der gesamten Plattform",
+      "bullet4": "Bevorzugter Zugriff auf zukünftige Premium-Lerninhalte",
+      "cta": "Premium-Pläne ansehen"
+    },
+    "why": {
+      "eyebrow": "Warum MugoX",
+      "title": "Gebaut, um zu wachsen und zu bestehen",
+      "point1Title": "Eine Plattform",
+      "point1Body": "Tools, KI, Lernen und mehr — ein Konto, ein Ort, an dem alles zusammenkommt.",
+      "point2Title": "Viele Tools",
+      "point2Body": "Ein wachsender Katalog schneller, fokussierter, browserbasierter Tools.",
+      "point3Title": "Mehrere Sprachen",
+      "point3Body": "Von Grund auf für ein globales Publikum gebaut, nicht nachträglich hinzugefügt.",
+      "point4Title": "Schnelle Erfahrung",
+      "point4Body": "Die meisten Tools laufen direkt in deinem Browser — ohne Server-Roundtrip.",
+      "point5Title": "Wachsendes Ökosystem",
+      "point5Body": "Neue Tools, Kategorien und Dienste erscheinen fortlaufend."
+    }
+  },
+  "footer": {
+    "product": "Produkt",
+    "company": "Unternehmen",
+    "legal": "Rechtliches",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "auth": {
+    "loginTitle": "Willkommen zurück",
+    "loginBody": "Melden Sie sich bei Ihrem MugoX-Konto an.",
+    "registerTitle": "Konto erstellen",
+    "registerBody": "Kostenlos starten — jederzeit upgraden.",
+    "emailLabel": "E-Mail",
+    "passwordLabel": "Passwort",
+    "rememberMe": "Angemeldet bleiben",
+    "forgotPassword": "Passwort vergessen?",
+    "continueWithGoogle": "Mit Google fortfahren",
+    "orDivider": "oder"
+  },
+  "pages": {
+    "aboutTitle": "Über MugoX",
+    "aboutBody": "MugoX wird als Grundlage für eine großangelegte Tools-Plattform aufgebaut — diese Seite wird bald die vollständige Geschichte enthalten.",
+    "contactTitle": "Kontaktieren Sie uns",
+    "contactBody": "Erreichen Sie das MugoX-Team — diese Seite ist ein Platzhalter in der Grundlagenphase.",
+    "pricingTitle": "Einfache, transparente Preise",
+    "pricingBody": "Die Pläne werden finalisiert. Die kostenlose Stufe und die Premium-Infrastruktur sind bereits in die Plattform integriert.",
+    "docsTitle": "Dokumentation",
+    "docsBody": "Entwickler- und Produktdokumentation wird hier verfügbar sein, während die Plattform wächst.",
+    "privacyTitle": "Datenschutzrichtlinie",
+    "privacyBody": "Platzhalter — die vollständige Datenschutzrichtlinie wird vor dem Start veröffentlicht.",
+    "termsTitle": "Nutzungsbedingungen",
+    "termsBody": "Platzhalter — die vollständigen Bedingungen werden vor dem Start veröffentlicht.",
+    "learnTitle": "Eine Sprache lernen",
+    "learnBody": "Der Sprachlerndienst von MugoX befindet sich im Aufbau — kompakte Lektionen, echte Fortschrittsverfolgung und eine Premium-Stufe mit tiefergehenden Kursen. Tools und Kontozugang sind bereits live; dieser Dienst folgt als Nächstes.",
+    "marketplaceTitle": "Marktplatz",
+    "marketplaceBody": "Ein Marktplatz für digitale Produkte und Affiliate-Auswahlen ist unterwegs — kuratierte Tools, Vorlagen und Partnerprodukte, integriert in dasselbe Konto- und Premium-System wie der Rest von MugoX."
+  },
+  "errors": {
+    "notFoundTitle": "Seite nicht gefunden",
+    "notFoundBody": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "notFoundCta": "Zurück zur Startseite",
+    "serverErrorTitle": "Etwas ist schiefgelaufen",
+    "serverErrorBody": "Auf unserer Seite ist ein unerwarteter Fehler aufgetreten. Versuchen Sie es gleich noch einmal.",
+    "serverErrorCta": "Erneut versuchen"
+  },
+  "tools": {
+    "common": {
+      "premium": "Premium",
+      "download": "Herunterladen",
+      "share": "Teilen",
+      "startOver": "Neu starten",
+      "removeFile": "Datei entfernen",
+      "compressionFailed": "Komprimierung fehlgeschlagen. Versuchen Sie eine andere Datei oder ein anderes Format.",
+      "howToUse": "Anwendung",
+      "features": "Funktionen",
+      "faqTitle": "Häufig gestellte Fragen",
+      "relatedTools": "Ähnliche Tools",
+      "breadcrumbTools": "Werkzeuge",
+      "limitReached": "Sie haben Ihre {limit} kostenlosen Durchläufe für heute aufgebraucht. Upgraden Sie für unbegrenzten Zugriff.",
+      "limitRemaining": "{remaining} von {limit} kostenlosen Durchläufen heute übrig.",
+      "upgradeCta": "Upgraden",
+      "categories": {
+        "image": "Bild",
+        "pdf": "PDF",
+        "text": "Text",
+        "developer": "Entwickler",
+        "converter": "Konverter",
+        "ai": "KI",
+        "other": "Sonstiges",
+        "calculator": "Rechner",
+        "business": "Geschäft"
+      },
+      "copyText": "Text kopieren",
+      "copied": "Kopiert!",
+      "clear": "Löschen",
+      "downloadTxt": ".txt herunterladen",
+      "downloadResult": "Ergebnis herunterladen",
+      "copyResult": "Ergebnis kopieren",
+      "reset": "Zurücksetzen",
+      "toolCount": "{count, plural, one {# Tool} other {# Tools}}",
+      "fromTheBlog": "Aus dem Blog"
+    },
+    "index": {
+      "title": "Kostenlose Online-Tools",
+      "description": "Schnelle, fokussierte Tools, die direkt in Ihrem Browser laufen — keine Anmeldung nötig, um zu starten.",
+      "categoriesTitle": "Nach Kategorie durchsuchen",
+      "allToolsTitle": "Alle Tools"
+    },
+    "image_compressor": {
+      "title": "Bildkompressor",
+      "description": "Komprimieren Sie JPG-, PNG- und WebP-Bilder direkt in Ihrem Browser — kein Upload, kein Warten, nichts verlässt Ihr Gerät.",
+      "dropzoneTitle": "Bild hier ablegen oder klicken, um eines auszuwählen",
+      "dropzoneHint": "JPG, PNG oder WebP — bis zu 25 MB",
+      "formatLabel": "Ausgabeformat",
+      "qualityLabel": "Qualität",
+      "compressButton": "Bild komprimieren",
+      "resultTitle": "Fertig",
+      "savedPercent": "{percent}% kleiner",
+      "originalSize": "Originalgröße",
+      "compressedSize": "Komprimierte Größe",
+      "howTo": [
+        "Ziehen oder wählen Sie ein JPG-, PNG- oder WebP-Bild aus.",
+        "Wählen Sie ein Ausgabeformat und für JPG/WebP eine Qualitätsstufe.",
+        "Klicken Sie auf Bild komprimieren — die Verarbeitung erfolgt vollständig in Ihrem Browser.",
+        "Laden Sie das Ergebnis herunter oder teilen Sie es direkt von Ihrem Gerät."
+      ],
+      "features": [
+        "Läuft vollständig in Ihrem Browser — Ihr Bild wird niemals irgendwohin hochgeladen",
+        "Unterstützt JPG, PNG und WebP, sowohl ein- als auch ausgehend",
+        "Anpassbare Qualität für JPG- und WebP-Ausgabe",
+        "Sehen Sie die genaue Größenreduzierung vor dem Herunterladen"
+      ],
+      "faq": [
+        {
+          "question": "Verliert die Komprimierung an Qualität?",
+          "answer": "JPG und WebP verwenden verlustbehaftete Kompression hoher Qualität — bei der Standardeinstellung visuell verlustfrei, mit einem Regler, wenn Sie Qualität gegen eine kleinere Datei tauschen möchten. Die PNG-Ausgabe ist immer verlustfrei."
+        },
+        {
+          "question": "Wird mein Bild auf einen Server hochgeladen?",
+          "answer": "Nein. Die Komprimierung erfolgt vollständig in Ihrem Browser mithilfe der Canvas-API — die Datei verlässt niemals Ihr Gerät."
+        },
+        {
+          "question": "Welches Format ist am besten geeignet?",
+          "answer": "WebP liefert bei den meisten Fotos die kleinsten Dateien bei guter Qualität. Verwenden Sie JPG für die breiteste Kompatibilität oder PNG, wenn Sie Transparenz oder verlustfreie Ausgabe benötigen."
+        },
+        {
+          "question": "Gibt es ein Limit, wie viele Bilder ich komprimieren kann?",
+          "answer": "Kostenlose Konten haben ein Tageslimit; MugoX Pro entfernt das Limit vollständig."
+        }
+      ]
+    },
+    "word_counter": {
+      "title": "Wortzähler",
+      "description": "Zähle Wörter, Zeichen, Sätze und Absätze in deinem Text, plus eine geschätzte Lesezeit — sofort in deinem Browser.",
+      "placeholder": "Text hier einfügen oder eingeben…",
+      "words": "Wörter",
+      "characters": "Zeichen",
+      "noSpaces": "Ohne Leerzeichen",
+      "sentences": "Sätze",
+      "paragraphs": "Absätze",
+      "readTime": "Lesezeit",
+      "min": "Min",
+      "howTo": [
+        "Füge deinen Text in das Feld ein oder tippe ihn.",
+        "Beobachte, wie sich Wort-, Zeichen-, Satz- und Absatzzahlen live aktualisieren.",
+        "Sieh dir die geschätzte Lesezeit basierend auf durchschnittlicher Lesegeschwindigkeit an.",
+        "Kopiere deinen Text oder leere das Feld, um neu zu beginnen."
+      ],
+      "features": [
+        "Live-Zählung während der Eingabe — kein Button nötig",
+        "Zählt Wörter, Zeichen, Sätze und Absätze",
+        "Geschätzte Lesezeit bei 200 Wörtern pro Minute",
+        "Nichts wird hochgeladen — dein Text bleibt in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Wie wird die Lesezeit berechnet?",
+          "answer": "Wir verwenden eine durchschnittliche Lesegeschwindigkeit von 200 Wörtern pro Minute und runden auf die nächste Minute auf."
+        },
+        {
+          "question": "Werden Leerzeichen als Zeichen gezählt?",
+          "answer": "Die Statistik \"Zeichen\" schließt Leerzeichen ein; nutze \"Ohne Leerzeichen\" für eine Zählung ohne sie."
+        },
+        {
+          "question": "Gibt es ein Limit für einfügbaren Text?",
+          "answer": "Kein hartes Limit — sehr große Dokumente können etwas länger zur Aktualisierung brauchen."
+        },
+        {
+          "question": "Wird mein Text an einen Server gesendet?",
+          "answer": "Nein. Die Zählung erfolgt komplett in deinem Browser; nichts von dem, was du eingibst, wird hochgeladen."
+        }
+      ]
+    },
+    "character_counter": {
+      "title": "Zeichenzähler",
+      "description": "Zähle Zeichen, Wörter und Zeilen in deinem Text während der Eingabe — kostenlos, sofort und komplett in deinem Browser.",
+      "placeholder": "Text hier eingeben oder einfügen…",
+      "characters": "Zeichen",
+      "noSpaces": "Ohne Leerzeichen",
+      "words": "Wörter",
+      "lines": "Zeilen",
+      "howTo": [
+        "Tippe oder füge deinen Text in das Feld ein.",
+        "Zeichen-, Wort- und Zeilenzahlen aktualisieren sich während der Eingabe.",
+        "Nutze die \"Ohne Leerzeichen\"-Zählung für Zeichenlimits, die Leerraum ignorieren.",
+        "Leere das Feld und beginne jederzeit neu."
+      ],
+      "features": [
+        "Live-Zählung von Zeichen, Wörtern und Zeilen",
+        "Separate Zählung für Zeichen ohne Leerzeichen",
+        "Keine Anmeldung oder Datei-Upload erforderlich",
+        "Funktioniert komplett in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Wird Interpunktion in die Zeichenzählung einbezogen?",
+          "answer": "Ja — jedes Zeichen, einschließlich Interpunktion und Leerzeichen, wird gezählt, außer du schaust auf die \"Ohne Leerzeichen\"-Zahl."
+        },
+        {
+          "question": "Gibt es ein Zeichenlimit für Plattformen wie Twitter/X?",
+          "answer": "Dieses Tool zeigt eine einfache Gesamtzahl; prüfe das aktuelle Limit der jeweiligen Plattform separat, da sich Limits im Laufe der Zeit ändern."
+        },
+        {
+          "question": "Wird mein Text irgendwo gespeichert?",
+          "answer": "Nein — nichts wird hochgeladen oder gespeichert. Die Zählung wird lokal in deinem Browser berechnet."
+        },
+        {
+          "question": "Kann ich Zeichen in einer anderen Sprache oder Schrift zählen?",
+          "answer": "Ja, der Zähler funktioniert mit jedem Unicode-Text, einschließlich nicht-lateinischer Schriften."
+        }
+      ]
+    },
+    "case_converter": {
+      "title": "Groß-/Kleinschreibung Konverter",
+      "description": "Konvertiere Text zwischen GROSSBUCHSTABEN, Kleinbuchstaben, Titelform, camelCase, snake_case, kebab-case und mehr.",
+      "inputLabel": "Eingabetext",
+      "placeholder": "Text hier eingeben oder einfügen…",
+      "resultLabel": "Ergebnis",
+      "kinds": {
+        "upper": "GROSSBUCHSTABEN",
+        "lower": "kleinbuchstaben",
+        "title": "Titelform",
+        "sentence": "Satzform",
+        "camel": "camelCase",
+        "snake": "snake_case",
+        "kebab": "kebab-case"
+      },
+      "howTo": [
+        "Tippe oder füge den zu konvertierenden Text ein.",
+        "Klicke auf einen beliebigen Stil — GROSSBUCHSTABEN, Titelform, camelCase und mehr.",
+        "Sieh dir das konvertierte Ergebnis unten an.",
+        "Kopiere das Ergebnis mit einem Klick in die Zwischenablage."
+      ],
+      "features": [
+        "Sieben Konvertierungsstile in einem Tool",
+        "Sofortige Konvertierung, kein Neuladen der Seite",
+        "Nützlich für Code-Konventionen wie camelCase und snake_case",
+        "Funktioniert komplett in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Was ist der Unterschied zwischen camelCase und snake_case?",
+          "answer": "camelCase verbindet Wörter ohne Trennzeichen und schreibt jedes Wort nach dem ersten groß (meineVariable); snake_case verbindet Wörter mit Unterstrichen in Kleinbuchstaben (meine_variable)."
+        },
+        {
+          "question": "Behandelt Titelform kleine Wörter wie \"ein\" oder \"der\" korrekt?",
+          "answer": "Dieses Tool schreibt den ersten Buchstaben jedes Wortes zur Vereinfachung groß; für strikte redaktionelle Titelregeln musst du kleine Wörter eventuell manuell anpassen."
+        },
+        {
+          "question": "Kann ich Code-Bezeichner konvertieren?",
+          "answer": "Ja — camelCase, snake_case und kebab-case werden häufig für Namenskonventionen von Variablen, Funktionen und Dateien verwendet."
+        },
+        {
+          "question": "Wird mein Text irgendwohin hochgeladen?",
+          "answer": "Nein, die gesamte Konvertierung erfolgt lokal in deinem Browser."
+        }
+      ]
+    },
+    "remove_duplicate_lines": {
+      "title": "Doppelte Zeilen Entfernen",
+      "description": "Füge eine Liste oder einen Textblock ein und entferne sofort doppelte Zeilen, mit Optionen für Groß-/Kleinschreibung und leere Zeilen.",
+      "placeholder": "Apfel\nBanane\nApfel\nKirsche\nbanane",
+      "caseSensitive": "Groß-/Kleinschreibung beachten",
+      "trimWhitespace": "Leerzeichen entfernen",
+      "removeEmpty": "Leere Zeilen entfernen",
+      "totalLines": "Zeilen gesamt",
+      "uniqueLines": "Eindeutige Zeilen",
+      "removedLines": "Entfernt",
+      "resultLabel": "Ergebnis",
+      "howTo": [
+        "Füge deine Liste oder deinen Textblock in das Feld ein.",
+        "Aktiviere Groß-/Kleinschreibung, Leerzeichen entfernen oder leere Zeilen entfernen nach Bedarf.",
+        "Sieh dir das Ergebnis ohne Duplikate und die Anzahl entfernter Zeilen an.",
+        "Kopiere das Ergebnis oder lade es als .txt-Datei herunter."
+      ],
+      "features": [
+        "Entfernt exakte doppelte Zeilen sofort",
+        "Optionale Groß-/Kleinschreibung-unabhängige Übereinstimmung",
+        "Optionales Entfernen von führenden/nachfolgenden Leerzeichen",
+        "Lade die bereinigte Liste als Textdatei herunter"
+      ],
+      "faq": [
+        {
+          "question": "Spielt die Reihenfolge eine Rolle?",
+          "answer": "Das erste Vorkommen jeder Zeile wird beibehalten und spätere Duplikate werden entfernt, sodass die ursprüngliche Reihenfolge erhalten bleibt."
+        },
+        {
+          "question": "Was bedeutet \"Groß-/Kleinschreibung beachten\" hier?",
+          "answer": "Wenn aktiviert, werden \"Apfel\" und \"apfel\" als unterschiedliche Zeilen behandelt; deaktiviere es, um sie als Duplikate zu behandeln."
+        },
+        {
+          "question": "Kann ich das zum Bereinigen einer E-Mail-Liste nutzen?",
+          "answer": "Ja — füge einen Eintrag pro Zeile ein, es funktioniert gut zum Entdoppeln von Listen wie E-Mails, URLs oder Schlüsselwörtern."
+        },
+        {
+          "question": "Werden meine Daten an einen Server gesendet?",
+          "answer": "Nein, alles geschieht lokal in deinem Browser."
+        }
+      ]
+    },
+    "base64_encoder": {
+      "title": "Base64 Encoder/Decoder",
+      "description": "Kodiere Text zu Base64 oder dekodiere eine Base64-Zeichenfolge zu Klartext — sofort und komplett in deinem Browser.",
+      "encodeMode": "Zu Base64 kodieren",
+      "decodeMode": "Von Base64 dekodieren",
+      "textToEncode": "Zu kodierender Text",
+      "base64ToDecode": "Zu dekodierendes Base64",
+      "encodePlaceholder": "Klartext eingeben…",
+      "decodePlaceholder": "Base64-Zeichenfolge eingeben…",
+      "swap": "Tauschen",
+      "resultLabel": "Ergebnis",
+      "invalidBase64": "Ungültige Base64-Zeichenfolge.",
+      "encodingFailed": "Kodierung fehlgeschlagen.",
+      "howTo": [
+        "Wähle den Modus Kodieren oder Dekodieren.",
+        "Füge deinen Text oder deine Base64-Zeichenfolge in das Feld ein.",
+        "Klicke auf den Aktionsbutton, um die Konvertierung durchzuführen.",
+        "Kopiere das Ergebnis oder nutze Tauschen, um es zurückzukonvertieren."
+      ],
+      "features": [
+        "Kodieren und Dekodieren im selben Tool",
+        "Unterstützt vollständigen Unicode-Text, nicht nur ASCII",
+        "Ein-Klick-Tausch zwischen Kodieren und Dekodieren",
+        "Nichts verlässt deinen Browser"
+      ],
+      "faq": [
+        {
+          "question": "Wofür wird Base64 verwendet?",
+          "answer": "Base64 kodiert Binär- oder Textdaten in ASCII-Zeichen, häufig verwendet zum Einbetten von Daten in URLs, JSON oder E-Mail-Anhänge."
+        },
+        {
+          "question": "Warum ist die Dekodierung fehlgeschlagen?",
+          "answer": "Die Eingabe ist keine gültige Base64-Zeichenfolge — prüfe auf fehlende Zeichen oder zusätzliche Leerzeichen und versuche es erneut."
+        },
+        {
+          "question": "Funktioniert das mit Emojis oder nicht-englischem Text?",
+          "answer": "Ja, der Encoder verarbeitet vollständigen Unicode-Text korrekt."
+        },
+        {
+          "question": "Ist Base64 Verschlüsselung?",
+          "answer": "Nein — Base64 ist nur ein Kodierungsformat, keine Verschlüsselung. Jeder kann es zurück in den Originaltext dekodieren."
+        }
+      ]
+    },
+    "json_formatter": {
+      "title": "JSON-Formatierer",
+      "description": "Formatiere oder minifiziere JSON mit sofortiger Validierung und klaren Fehlermeldungen — direkt in deinem Browser.",
+      "inputLabel": "JSON-Eingabe",
+      "inputPlaceholder": "{\"beispiel\": \"füge dein JSON hier ein\"}",
+      "outputLabel": "Ausgabe",
+      "outputPlaceholder": "Formatiertes JSON erscheint hier…",
+      "prettify": "Formatieren",
+      "minify": "Minifizieren",
+      "howTo": [
+        "Füge dein JSON in das Eingabefeld ein.",
+        "Klicke auf Formatieren für lesbare, eingerückte Ausgabe, oder Minifizieren zum Komprimieren.",
+        "Prüfe die Fehlermeldung, falls dein JSON ungültig ist.",
+        "Kopiere das formatierte Ergebnis in deine Zwischenablage."
+      ],
+      "features": [
+        "Formatieren mit 2-Leerzeichen-Einrückung oder Minifizieren auf eine Zeile",
+        "Klare, spezifische Fehlermeldungen für ungültiges JSON",
+        "Verarbeitet tief verschachtelte Objekte und Arrays",
+        "Läuft komplett clientseitig — deine Daten werden nicht hochgeladen"
+      ],
+      "faq": [
+        {
+          "question": "Warum heißt es, mein JSON sei ungültig?",
+          "answer": "Häufige Ursachen sind abschließende Kommas, einfache statt doppelte Anführungszeichen oder fehlende Klammern — die Fehlermeldung zeigt, was der Parser gefunden hat."
+        },
+        {
+          "question": "Was ist der Unterschied zwischen Formatieren und Minifizieren?",
+          "answer": "Formatieren fügt Einrückung und Zeilenumbrüche zur Lesbarkeit hinzu; Minifizieren entfernt allen unnötigen Leerraum, um die kleinstmögliche Ausgabe zu erzeugen."
+        },
+        {
+          "question": "Gibt es eine Größenbeschränkung?",
+          "answer": "Kein hartes Limit, obwohl sehr große JSON-Dateien etwas länger zur Verarbeitung brauchen können."
+        },
+        {
+          "question": "Werden meine JSON-Daten an einen Server gesendet?",
+          "answer": "Nein — die Formatierung erfolgt komplett in deinem Browser."
+        }
+      ]
+    },
+    "bmi_calculator": {
+      "title": "BMI-Rechner",
+      "description": "Berechne deinen Body-Mass-Index (BMI) aus Größe und Gewicht, in metrischen oder imperialen Einheiten.",
+      "metric": "Metrisch",
+      "imperial": "Imperial",
+      "weightKg": "Gewicht (kg)",
+      "weightLbs": "Gewicht (lbs)",
+      "heightCm": "Größe (cm)",
+      "heightIn": "Größe (in)",
+      "calculate": "BMI berechnen",
+      "categories": {
+        "underweight": "Untergewicht",
+        "normal": "Normalgewicht",
+        "overweight": "Übergewicht",
+        "obese": "Adipositas"
+      },
+      "howTo": [
+        "Wähle metrische oder imperiale Einheiten.",
+        "Gib dein Gewicht und deine Größe ein.",
+        "Klicke auf BMI berechnen.",
+        "Sieh deinen BMI-Wert und deine Gewichtskategorie."
+      ],
+      "features": [
+        "Unterstützt metrische und imperiale Einheiten",
+        "Sofortiges Ergebnis mit Gewichtskategorie",
+        "Visuelle Skala zeigt, wo dein BMI liegt",
+        "Keine Daten verlassen deinen Browser"
+      ],
+      "faq": [
+        {
+          "question": "Was ist ein gesunder BMI-Bereich?",
+          "answer": "Ein BMI zwischen 18,5 und 24,9 gilt für die meisten Erwachsenen allgemein als normaler, gesunder Gewichtsbereich."
+        },
+        {
+          "question": "Ist der BMI für jeden genau?",
+          "answer": "Der BMI berücksichtigt keine Muskelmasse, Knochendichte oder Körperzusammensetzung, daher kann er für Athleten, ältere Erwachsene und andere Gruppen weniger genau sein."
+        },
+        {
+          "question": "Wie wird der BMI berechnet?",
+          "answer": "BMI ist das Gewicht in Kilogramm geteilt durch die Größe in Metern zum Quadrat (oder Gewicht in Pfund mal 703, geteilt durch Größe in Zoll zum Quadrat)."
+        },
+        {
+          "question": "Sollte ich das für medizinische Entscheidungen nutzen?",
+          "answer": "Dieses Tool dient nur allgemeinen Informationszwecken — sprich mit einem Arzt für persönliche medizinische Beratung."
+        }
+      ]
+    },
+    "age_calculator": {
+      "title": "Altersrechner",
+      "description": "Berechne das genaue Alter in Jahren, Monaten und Tagen zwischen zwei Daten, plus Gesamttage, -wochen und -monate.",
+      "dobLabel": "Geburtsdatum",
+      "atLabel": "Alter am",
+      "invalidDate": "Bitte gib ein gültiges Geburtsdatum ein, das nicht nach dem Zieldatum liegt.",
+      "calculate": "Alter berechnen",
+      "years": "Jahre",
+      "months": "Monate",
+      "days": "Tage",
+      "totalDays": "Tage gesamt",
+      "totalWeeks": "Wochen gesamt",
+      "totalMonths": "Monate gesamt",
+      "howTo": [
+        "Gib dein Geburtsdatum ein.",
+        "Ändere optional das \"Alter am\"-Datum — Standard ist heute.",
+        "Klicke auf Alter berechnen.",
+        "Sieh dein genaues Alter plus die insgesamt gelebten Tage, Wochen und Monate."
+      ],
+      "features": [
+        "Genaues Alter in Jahren, Monaten und Tagen",
+        "Berechne das Alter an jedem beliebigen Datum, nicht nur heute",
+        "Zeigt auch Gesamttage, -wochen und -monate",
+        "Funktioniert komplett in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Kann ich das Alter an einem zukünftigen oder vergangenen Datum berechnen?",
+          "answer": "Ja — ändere das \"Alter am\"-Datum auf ein beliebiges Datum; Standard ist das heutige Datum."
+        },
+        {
+          "question": "Wie werden Schaltjahre gehandhabt?",
+          "answer": "Die Berechnung berücksichtigt tatsächliche Kalendertage, sodass Schaltjahre korrekt behandelt werden."
+        },
+        {
+          "question": "Warum sehen Gesamttage und -monate anders aus als die Jahre/Monate/Tage-Zahl?",
+          "answer": "Gesamttage/-wochen/-monate sind einfache Summen seit der Geburt, während die Jahre/Monate/Tage-Zahl denselben Zeitraum in Kalendereinheiten aufteilt."
+        },
+        {
+          "question": "Wird mein Geburtsdatum irgendwo gespeichert?",
+          "answer": "Nein — die Berechnung erfolgt lokal in deinem Browser und nichts wird gespeichert oder hochgeladen."
+        }
+      ]
+    },
+    "percentage_calculator": {
+      "title": "Prozentrechner",
+      "description": "Drei gängige Prozentberechnungen in einem Tool: Prozentsatz einer Zahl, welcher Prozentsatz eine Zahl von einer anderen ist, und prozentuale Veränderung.",
+      "section1Title": "Was ist X% von Y?",
+      "percentX": "X (%)",
+      "of": "von",
+      "numberY": "Y",
+      "section2Title": "X ist wie viel % von Y?",
+      "partX": "X (Teil)",
+      "isWhatPercentOf": "ist wie viel % von",
+      "totalY": "Y (Gesamt)",
+      "section3Title": "Prozentuale Veränderung von A zu B",
+      "fromA": "Von (A)",
+      "to": "zu",
+      "toB": "Zu (B)",
+      "increase": "Anstieg",
+      "decrease": "Rückgang",
+      "howTo": [
+        "Wähle die benötigte Berechnung — Prozentsatz einer Zahl, Teil-Ganzes-Prozentsatz oder prozentuale Veränderung.",
+        "Gib die beiden Zahlen für diese Berechnung ein.",
+        "Sieh das Ergebnis sofort aktualisiert.",
+        "Nutze so viele der drei Rechner wie nötig — sie funktionieren unabhängig."
+      ],
+      "features": [
+        "Drei Prozentberechnungen an einem Ort",
+        "Ergebnisse aktualisieren sich sofort während der Eingabe",
+        "Klar gekennzeichneter Anstieg vs. Rückgang bei prozentualer Veränderung",
+        "Keine Anmeldung, komplett clientseitig"
+      ],
+      "faq": [
+        {
+          "question": "Wie berechne ich einen prozentualen Anstieg?",
+          "answer": "Nutze den Abschnitt \"Prozentuale Veränderung von A zu B\" — gib den Startwert als A und den neuen Wert als B ein; ein positives Ergebnis ist ein Anstieg."
+        },
+        {
+          "question": "Was, wenn der \"von\"-Wert null ist?",
+          "answer": "Berechnungen, die durch null teilen würden, geben 0 statt eines Fehlers zurück, da ein Prozentsatz von/aus null keinen Sinn ergibt."
+        },
+        {
+          "question": "Kann ich Dezimalzahlen verwenden?",
+          "answer": "Ja, alle drei Rechner akzeptieren Dezimalzahlen."
+        },
+        {
+          "question": "Ist das nützlich zur Berechnung von Rabatten oder Trinkgeldern?",
+          "answer": "Ja — \"Was ist X% von Y\" funktioniert gut für Trinkgelder, und \"prozentuale Veränderung\" ist nützlich für Preisänderungen oder Rabatte."
+        }
+      ]
+    },
+    "discount_calculator": {
+      "title": "Rabattrechner",
+      "description": "Gib einen Originalpreis und Rabattprozentsatz ein, um sofort zu sehen, wie viel du sparst und den Endpreis.",
+      "originalPrice": "Originalpreis",
+      "discountPct": "Rabatt (%)",
+      "youSave": "Du sparst",
+      "finalPrice": "Endpreis",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Gib den Originalpreis des Artikels ein.",
+        "Gib den Rabattprozentsatz ein.",
+        "Sieh den gesparten Betrag und den Endpreis sofort.",
+        "Setze zurück, um eine neue Berechnung zu starten."
+      ],
+      "features": [
+        "Sofortige Berechnung von Ersparnis und Endpreis",
+        "Funktioniert mit jedem Währungsbetrag",
+        "Keine Anmeldung erforderlich",
+        "Berechnet komplett in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Wie wird der Endpreis berechnet?",
+          "answer": "Der Endpreis entspricht dem Originalpreis abzüglich des Rabattbetrags (Originalpreis × Rabattprozentsatz ÷ 100)."
+        },
+        {
+          "question": "Kann ich gestaffelte Rabatte berechnen?",
+          "answer": "Dieses Tool verarbeitet jeweils einen Rabatt; für gestaffelte Rabatte wende das Ergebnis einer Berechnung als Eingabe für die nächste an."
+        },
+        {
+          "question": "Ist die Mehrwertsteuer enthalten?",
+          "answer": "Nein, dies berechnet nur den Rabatt — füge bei Bedarf die Steuer separat mit dem MwSt./USt.-Rechner hinzu."
+        },
+        {
+          "question": "Gibt es ein Limit für Preis oder Rabattbetrag?",
+          "answer": "Kein praktisches Limit — gib jeden positiven Preis und Rabattprozentsatz ein."
+        }
+      ]
+    },
+    "gst_vat_calculator": {
+      "title": "MwSt./USt.-Rechner",
+      "description": "Füge MwSt./USt. zu einem Betrag hinzu oder ziehe sie ab und sieh sofort den Grundpreis, Steuerbetrag und Gesamtbetrag.",
+      "addTax": "MwSt./USt. hinzufügen",
+      "removeTax": "MwSt./USt. entfernen",
+      "amount": "Betrag",
+      "taxRate": "MwSt./USt. %",
+      "baseAmount": "Grundbetrag",
+      "taxAmount": "MwSt. / USt.",
+      "total": "Gesamt",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Wähle, ob MwSt./USt. hinzugefügt oder entfernt werden soll.",
+        "Gib den Betrag und den Steuersatz ein.",
+        "Sieh den Grundbetrag, Steuerbetrag und Gesamtbetrag.",
+        "Wechsle jederzeit den Modus, um die umgekehrte Berechnung zu prüfen."
+      ],
+      "features": [
+        "Sowohl Steuer-hinzufügen als auch Steuer-entfernen (umgekehrt) Berechnungen",
+        "Funktioniert mit jedem MwSt.- oder USt.-Prozentsatz",
+        "Sofortige, klar gekennzeichnete Ergebnisse",
+        "Keine Daten verlassen deinen Browser"
+      ],
+      "faq": [
+        {
+          "question": "Was ist der Unterschied zwischen Hinzufügen und Entfernen von MwSt./USt.?",
+          "answer": "\"Hinzufügen\" berechnet die Steuer auf einen Nettobetrag; \"Entfernen\" extrahiert Grundpreis und Steuer aus einem Bruttogesamtbetrag."
+        },
+        {
+          "question": "Welchen MwSt./USt.-Satz sollte ich verwenden?",
+          "answer": "Nutze deinen lokalen Satz — er variiert je nach Land und manchmal je nach Produktkategorie, prüfe daher im Zweifel deine lokale Steuerbehörde."
+        },
+        {
+          "question": "Kann ich das auch für Umsatzsteuer nutzen?",
+          "answer": "Ja, die Berechnung funktioniert genauso für jede prozentbasierte Umsatzsteuer."
+        },
+        {
+          "question": "Ist die Berechnung exakt?",
+          "answer": "Ja, Ergebnisse werden präzise berechnet und für die Anzeige auf zwei Dezimalstellen gerundet."
+        }
+      ]
+    },
+    "loan_emi_calculator": {
+      "title": "Kreditraten-Rechner (EMI)",
+      "description": "Berechne deine monatliche Kreditrate (EMI), Gesamtzinsen und Gesamtrückzahlung basierend auf Kreditbetrag, Zinssatz und Laufzeit.",
+      "loanAmount": "Kreditbetrag",
+      "interestRate": "Jährlicher Zinssatz",
+      "tenureYears": "Laufzeit (Jahre)",
+      "monthlyEmi": "Monatliche Rate",
+      "totalInterest": "Gesamtzinsen",
+      "totalRepayment": "Gesamtrückzahlung",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Gib den Kreditbetrag ein, den du aufnimmst.",
+        "Gib den jährlichen Zinssatz ein.",
+        "Gib die Kreditlaufzeit in Jahren ein.",
+        "Sieh deine monatliche Rate, Gesamtzinsen und Gesamtrückzahlung."
+      ],
+      "features": [
+        "Standard-Formel für Ratenzahlung mit abnehmendem Saldo",
+        "Zeigt Gesamtzinsen und Gesamtrückzahlung, nicht nur die monatliche Rate",
+        "Funktioniert für Privat-, Autokredite oder jeden Festzinskredit",
+        "Sofortige Berechnung, komplett clientseitig"
+      ],
+      "faq": [
+        {
+          "question": "Wie wird die Rate berechnet?",
+          "answer": "Die Rate nutzt die Standardformel: P × r × (1+r)^n ÷ ((1+r)^n − 1), wobei P das Kapital, r der monatliche Zinssatz und n die Anzahl der monatlichen Raten ist."
+        },
+        {
+          "question": "Sind Bearbeitungsgebühren oder Versicherungen enthalten?",
+          "answer": "Nein, dies berechnet nur Kapital und Zinsen — füge Gebühren oder Versicherungsprämien separat hinzu."
+        },
+        {
+          "question": "Was, wenn sich mein Zinssatz während der Laufzeit ändert?",
+          "answer": "Dieser Rechner geht von einem festen Zinssatz für die gesamte Laufzeit aus; ein variabler Kredit kann im Laufe der Zeit unterschiedliche tatsächliche Zahlungen haben."
+        },
+        {
+          "question": "Kann ich das für eine Hypothek nutzen?",
+          "answer": "Ja, dieselbe Formel gilt — du kannst auch den speziellen Hypothekenrechner für eine Aufschlüsselung von Kapital/Zinsen nutzen."
+        }
+      ]
+    },
+    "mortgage_calculator": {
+      "title": "Hypothekenrechner",
+      "description": "Schätze deine monatliche Hypothekenzahlung, Gesamtzinsen und eine Aufschlüsselung von Kapital vs. Zinsen.",
+      "mortgageAmount": "Hypothekenbetrag",
+      "interestRate": "Jährlicher Zinssatz",
+      "loanTerm": "Kreditlaufzeit (Jahre)",
+      "monthlyPayment": "Monatliche Zahlung",
+      "totalInterest": "Gesamtzinsen",
+      "totalRepayment": "Gesamtrückzahlung",
+      "breakdown": "Kapital vs. Zinsen",
+      "principal": "Kapital",
+      "interest": "Zinsen",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Gib den Hypothekenbetrag ein, den du aufnehmen möchtest.",
+        "Gib den jährlichen Zinssatz ein.",
+        "Gib die Kreditlaufzeit in Jahren ein.",
+        "Überprüfe deine geschätzte monatliche Zahlung und die Kapital-vs.-Zinsen-Aufschlüsselung."
+      ],
+      "features": [
+        "Geschätzte monatliche Zahlung basierend auf festem Zinssatz",
+        "Gesamtzinsen und Gesamtrückzahlung über die gesamte Laufzeit",
+        "Visuelle Kapital-vs.-Zinsen-Aufschlüsselung",
+        "Komplett clientseitig — keine Daten werden irgendwohin gesendet"
+      ],
+      "faq": [
+        {
+          "question": "Sind Grundsteuer oder Versicherung enthalten?",
+          "answer": "Nein, dies schätzt nur Kapital und Zinsen. Tatsächliche monatliche Zahlungen umfassen oft auch Grundsteuer, Wohngebäudeversicherung und PMI."
+        },
+        {
+          "question": "Ist die Schätzung genau?",
+          "answer": "Es ist eine nahe Schätzung basierend auf einem festen Satz; die tatsächlichen Konditionen, Gebühren und Zinsart deines Kreditgebers können eine leicht andere Zahl ergeben."
+        },
+        {
+          "question": "Welche Kreditlaufzeit sollte ich verwenden?",
+          "answer": "Übliche Hypothekenlaufzeiten sind 15 oder 30 Jahre — nutze die Laufzeit, die du in Betracht ziehst oder die dir angeboten wurde."
+        },
+        {
+          "question": "Kann ich verschiedene Sätze oder Laufzeiten vergleichen?",
+          "answer": "Ja — ändere einfach den Zinssatz oder die Laufzeit und berechne neu, um Szenarien nebeneinander zu vergleichen."
+        }
+      ]
+    },
+    "salary_calculator": {
+      "title": "Gehaltsrechner",
+      "description": "Konvertiere ein Monatsgehalt sofort in Jahres-, Wochen-, Tages- und Stundenzahlen.",
+      "monthlySalary": "Monatsgehalt",
+      "yearly": "Jahresgehalt",
+      "weekly": "Wochengehalt",
+      "daily": "Tagesgehalt",
+      "hourly": "Stundenlohn",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Gib dein Monatsgehalt ein.",
+        "Sieh die entsprechenden Jahres-, Wochen-, Tages- und Stundenzahlen sofort.",
+        "Nutze diese Zahlen, um Jobangebote mit unterschiedlichen Zahlungszeiträumen zu vergleichen.",
+        "Setze zurück, um ein anderes Gehalt zu berechnen."
+      ],
+      "features": [
+        "Konvertiert Monatsgehalt in Jahres-, Wochen-, Tages- und Stundenlohn",
+        "Nutzt Standardannahmen von 52 Wochen, 260 Arbeitstagen, 8-Stunden-Tagen",
+        "Praktisch zum Vergleich von Jobangeboten mit unterschiedlichen Zahlungsfrequenzen",
+        "Berechnet sofort in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Welche Annahmen nutzt das?",
+          "answer": "Es geht von 52 Wochen pro Jahr, 260 Arbeitstagen pro Jahr (5 Tage × 52 Wochen) und 8-Stunden-Arbeitstagen für die Stundenzahl aus."
+        },
+        {
+          "question": "Berücksichtigt das Steuern?",
+          "answer": "Nein, dies sind Bruttozahlen vor Steuern oder Abzügen."
+        },
+        {
+          "question": "Kann ich das stattdessen für ein Jahresgehalt nutzen?",
+          "answer": "Gib dein Jahresgehalt geteilt durch 12 als Monatszahl ein, und das Jahresergebnis entspricht deinem ursprünglichen Jahresgehalt."
+        },
+        {
+          "question": "Ist das genau für Teilzeitarbeit?",
+          "answer": "Die Stunden- und Tageszahlen gehen von einem Standard-Vollzeitplan aus; Teilzeitkräfte sollten die Annahme der Arbeitstage/-stunden manuell anpassen."
+        }
+      ]
+    },
+    "gpa_calculator": {
+      "title": "Notendurchschnitt-Rechner (GPA)",
+      "description": "Berechne deinen Notendurchschnitt aus Buchstabennoten und Kreditstunden für jeden Kurs.",
+      "credits": "Kreditpunkte",
+      "remove": "Entfernen",
+      "addCourse": "Kurs hinzufügen",
+      "gpaLabel": "GPA",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Wähle die Buchstabennote, die du für jeden Kurs erhalten hast.",
+        "Gib die Kreditstunden für jeden Kurs ein.",
+        "Klicke auf Kurs hinzufügen, um weitere Kurse einzubeziehen.",
+        "Dein GPA aktualisiert sich automatisch, während du Noten eingibst."
+      ],
+      "features": [
+        "Standard 4,0-Buchstabennoten-Skala (A bis F, mit +/-)",
+        "Füge so viele Kurse hinzu oder entferne sie wie nötig",
+        "GPA berechnet sich live während der Bearbeitung neu",
+        "Keine Anmeldung, funktioniert komplett in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Welche Notenskala nutzt das?",
+          "answer": "Es nutzt die übliche US-4,0-Skala, wo A = 4,0 bis F = 0, einschließlich +/- Abstufungen."
+        },
+        {
+          "question": "Wie wird der GPA berechnet?",
+          "answer": "Der GPA ist die Summe der Notenpunkte jedes Kurses multipliziert mit seinen Kreditstunden, geteilt durch die gesamten Kreditstunden."
+        },
+        {
+          "question": "Kann ich einen versehentlich hinzugefügten Kurs entfernen?",
+          "answer": "Ja, nutze das Papierkorb-Symbol neben jeder Kurszeile (mindestens ein Kurs muss bleiben)."
+        },
+        {
+          "question": "Unterstützt das andere Notenskalen?",
+          "answer": "Dieses Tool nutzt die 4,0-Skala; für andere nationale Notensysteme probiere den CGPA-Rechner, der mehrere Länder unterstützt."
+        }
+      ]
+    },
+    "cgpa_calculator": {
+      "title": "CGPA-Rechner",
+      "description": "Berechne deinen kumulativen Notendurchschnitt über mehrere Semester, mit Unterstützung für Deutschland, USA, Bangladesch, Indien, Großbritannien, Kanada, Australien und benutzerdefinierte Skalen.",
+      "gradingSystem": "Notensystem",
+      "systems": {
+        "germany": "Deutschland (1,0–5,0)",
+        "usa": "USA (4,0 GPA)",
+        "bangladesh": "Bangladesch (4,0)",
+        "india": "Indien (10,0)",
+        "uk": "Großbritannien",
+        "canada": "Kanada",
+        "australia": "Australien",
+        "custom": "Benutzerdefinierte Skala"
+      },
+      "maxGrade": "Höchstnote",
+      "semester": "Semester",
+      "subject": "Fach",
+      "credits": "Kreditpunkte",
+      "remove": "Entfernen",
+      "addSubject": "Fach hinzufügen",
+      "addSemester": "Semester hinzufügen",
+      "cgpaLabel": "CGPA",
+      "totalCredits": "Kreditpunkte gesamt",
+      "lowerIsBetter": "Niedriger ist besser — deutsche Universitäten nutzen eine umgekehrte Skala, bei der 1,0 die beste Note und 5,0 Durchfallen bedeutet.",
+      "higherIsBetter": "Ein höherer CGPA zeigt allgemein bessere akademische Leistung an.",
+      "reset": "Rechner zurücksetzen",
+      "howTo": [
+        "Wähle das Notensystem deines Landes oder eine benutzerdefinierte Skala.",
+        "Gib die Note und Kreditstunden jedes Fachs innerhalb eines Semesters ein.",
+        "Füge bei Bedarf weitere Fächer oder Semester hinzu.",
+        "Dein CGPA und die gesamten Kreditpunkte aktualisieren sich automatisch."
+      ],
+      "features": [
+        "Unterstützt Deutschland, USA, Bangladesch, Indien, Großbritannien, Kanada, Australien und benutzerdefinierte Skalen",
+        "Mehrere Semester, jeweils mit beliebig vielen Fächern",
+        "Kreditgewichteter Durchschnitt automatisch berechnet",
+        "Alle Berechnungen laufen lokal in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Warum ist ein niedrigerer CGPA im deutschen System besser?",
+          "answer": "Deutsche Universitäten nutzen eine umgekehrte Skala: 1,0 ist die bestmögliche Note und 5,0 bedeutet Durchfallen — das Gegenteil der Skalen der meisten anderen Länder."
+        },
+        {
+          "question": "Wie wird der CGPA berechnet?",
+          "answer": "Der CGPA ist die Summe von (Note × Kreditpunkte) für jedes Fach über alle Semester, geteilt durch die gesamten Kreditpunkte — ein kreditgewichteter Durchschnitt."
+        },
+        {
+          "question": "Kann ich eine nicht aufgeführte Notenskala nutzen?",
+          "answer": "Ja — wähle \"Benutzerdefinierte Skala\" und lege deinen eigenen Höchstnotenwert fest."
+        },
+        {
+          "question": "Ändert das Hinzufügen weiterer Semester mein Ergebnis?",
+          "answer": "Ja, der CGPA ist kumulativ über alle hinzugefügten Semester, anders als ein Einzelsemester-GPA."
+        }
+      ]
+    },
+    "time_calculator": {
+      "title": "Zeitrechner",
+      "description": "Berechne Zeitdifferenzen, addiere oder subtrahiere Stunden und Minuten, oder konvertiere Gesamtstunden in Tage und Stunden.",
+      "modes": {
+        "difference": "Zeitdifferenz",
+        "differenceHint": "Finde die Dauer zwischen zwei Zeiten.",
+        "add": "Addieren / Subtrahieren",
+        "addHint": "Addiere oder subtrahiere Stunden und Minuten.",
+        "convert": "Stunden umrechnen",
+        "convertHint": "Konvertiere Stunden in Tage und Stunden."
+      },
+      "startTime": "Startzeit",
+      "endTime": "Endzeit",
+      "duration": "Dauer",
+      "time": "Zeit",
+      "operation": "Operation",
+      "add": "Addieren",
+      "subtract": "Subtrahieren",
+      "hours": "Stunden",
+      "minutes": "Minuten",
+      "result": "Ergebnis",
+      "totalHours": "Stunden gesamt",
+      "convertedTime": "Umgerechnete Zeit",
+      "d": "T",
+      "h": "Std",
+      "m": "Min",
+      "reset": "Zurücksetzen",
+      "howTo": [
+        "Wähle einen Modus: Zeitdifferenz, Addieren/Subtrahieren oder Stunden umrechnen.",
+        "Gib die für diesen Modus benötigten Zeiten oder Stundenwerte ein.",
+        "Sieh das Ergebnis, das sich sofort aktualisiert.",
+        "Wechsle jederzeit den Modus — deine Eingaben für jeden Modus bleiben getrennt."
+      ],
+      "features": [
+        "Drei Zeitberechnungen in einem Tool",
+        "Behandelt automatisch Zeiten, die Mitternacht überschreiten",
+        "Konvertiere große Stundensummen in Tage und Stunden",
+        "Keine Anmeldung, komplett clientseitig"
+      ],
+      "faq": [
+        {
+          "question": "Behandelt die Zeitdifferenz Nachtspannen?",
+          "answer": "Ja — wenn die Endzeit vor der Startzeit liegt, wird angenommen, dass sie in den nächsten Tag übergeht."
+        },
+        {
+          "question": "Kann ich Zeit subtrahieren, die negativ wird?",
+          "answer": "Ja, der Addieren/Subtrahieren-Modus wickelt sich um eine 24-Stunden-Uhr, sodass Subtrahieren über Mitternacht hinaus in die Zeit des Vortages übergeht."
+        },
+        {
+          "question": "Wofür ist der Stunden-umrechnen-Modus?",
+          "answer": "Er konvertiert eine Gesamtzahl von Stunden (wie 100 Arbeitsstunden) in ein besser lesbares Tage-und-Stunden-Format."
+        },
+        {
+          "question": "Ist das nützlich für Lohnabrechnung oder Zeiterfassung?",
+          "answer": "Ja — es wird häufig genutzt, um Schichtdauern zu berechnen oder erfasste Stunden in ein Zusammenfassungsformat umzurechnen."
+        }
+      ]
+    },
+    "resize_image": {
+      "title": "Bild Größe Ändern",
+      "description": "Ändere die Größe jedes Bildes auf exakte Pixelmaße, mit Option zum Sperren des Seitenverhältnisses, und exportiere als JPG, PNG oder WebP.",
+      "dropzoneTitle": "Bild hier ablegen oder klicken zum Durchsuchen",
+      "dropzoneHint": "JPG, PNG oder WebP — bis zu 25MB",
+      "invalidFile": "Bitte lade ein gültiges JPG-, PNG- oder WebP-Bild hoch.",
+      "width": "Breite (px)",
+      "height": "Höhe (px)",
+      "lockAspectRatio": "Seitenverhältnis sperren",
+      "formatLabel": "Ausgabeformat",
+      "qualityLabel": "Qualität",
+      "resizing": "Größe wird geändert…",
+      "resizeButton": "Bildgröße ändern",
+      "resizeFailed": "Größe des Bildes konnte nicht geändert werden. Versuche eine andere Datei.",
+      "resultInfo": "Auf {width}×{height}px geändert — {size}",
+      "howTo": [
+        "Lege ein Bild ab oder wähle es zur Größenänderung aus.",
+        "Gib eine neue Breite oder Höhe ein — die andere Dimension passt sich automatisch an, wenn die Sperre aktiviert ist.",
+        "Wähle ein Ausgabeformat und Qualität.",
+        "Klicke auf Bildgröße ändern und lade das Ergebnis herunter."
+      ],
+      "features": [
+        "Ändert Größe auf exakte Pixelmaße",
+        "Optionale Seitenverhältnis-Sperre",
+        "Exportiere als JPG, PNG oder WebP",
+        "Komplett in deinem Browser verarbeitet — nichts wird hochgeladen"
+      ],
+      "faq": [
+        {
+          "question": "Verringert eine Größenänderung die Bildqualität?",
+          "answer": "Ein Bild über seine Originalgröße hinaus zu vergrößern kann es weicher aussehen lassen, da kein neues Detail erzeugt wird; Verkleinern erhält die Qualität meist gut."
+        },
+        {
+          "question": "Wofür ist die Seitenverhältnis-Sperre?",
+          "answer": "Wenn aktiviert, passt eine Änderung der Breite automatisch die Höhe an (und umgekehrt), damit das Bild nicht verzerrt aussieht."
+        },
+        {
+          "question": "Welches Format sollte ich wählen?",
+          "answer": "WebP ergibt meist die kleinste Dateigröße bei gegebener Qualität; nutze PNG für Bilder, die Transparenz benötigen, und JPG für breite Kompatibilität."
+        },
+        {
+          "question": "Gibt es ein Dateigrößenlimit?",
+          "answer": "Ja, Dateien bis zu 25MB werden unterstützt."
+        }
+      ]
+    },
+    "convert_to_webp": {
+      "title": "Zu WebP Konvertieren",
+      "description": "Konvertiere JPG- oder PNG-Bilder in das moderne WebP-Format für kleinere Dateigrößen mit anpassbarer Qualität.",
+      "dropzoneTitle": "JPG oder PNG hier ablegen oder klicken zum Durchsuchen",
+      "dropzoneHint": "JPG oder PNG — bis zu 25MB",
+      "invalidFile": "Bitte lade ein gültiges JPG- oder PNG-Bild hoch.",
+      "qualityLabel": "Qualität",
+      "converting": "Wird konvertiert…",
+      "convertButton": "Zu WebP konvertieren",
+      "conversionFailed": "Konvertierung des Bildes fehlgeschlagen. Versuche eine andere Datei.",
+      "resultInfo": "{originalSize} → {newSize}",
+      "howTo": [
+        "Lege ein JPG- oder PNG-Bild ab oder wähle es aus.",
+        "Passe bei Bedarf den Qualitätsregler an.",
+        "Klicke auf Zu WebP konvertieren.",
+        "Lade die konvertierte Datei herunter."
+      ],
+      "features": [
+        "Konvertiert JPG oder PNG zu WebP",
+        "Anpassbare Qualität für Größe-vs.-Genauigkeit-Abwägung",
+        "Erzeugt meist deutlich kleinere Dateien als JPG/PNG",
+        "Läuft lokal in deinem Browser"
+      ],
+      "faq": [
+        {
+          "question": "Warum zu WebP konvertieren?",
+          "answer": "WebP erzeugt bei ähnlicher visueller Qualität meist kleinere Dateigrößen als JPG oder PNG, was Webseiten schneller lädt."
+        },
+        {
+          "question": "Wird WebP von allen Browsern unterstützt?",
+          "answer": "Alle modernen Browser unterstützen WebP; sehr alte Browser eventuell nicht — behalte daher ein Ausweichformat, falls maximale Kompatibilität nötig ist."
+        },
+        {
+          "question": "Welche Qualitätseinstellung sollte ich nutzen?",
+          "answer": "80–90% Qualität ist ein guter Kompromiss für Fotos; senke sie weiter, wenn Dateigröße wichtiger ist als feines Detail."
+        },
+        {
+          "question": "Bleibt Transparenz erhalten?",
+          "answer": "Ja — falls dein PNG Transparenz hat, bleibt sie in der WebP-Ausgabe erhalten."
+        }
+      ]
+    },
+    "jpg_to_png": {
+      "title": "JPG-zu-PNG-Konverter",
+      "description": "Konvertiere JPG- oder JPEG-Bilder verlustfrei in das PNG-Format, direkt in deinem Browser.",
+      "dropzoneTitle": "JPG hier ablegen oder klicken zum Durchsuchen",
+      "dropzoneHint": "JPG oder JPEG — bis zu 25MB",
+      "invalidFile": "Bitte lade ein JPG-/JPEG-Bild hoch.",
+      "converting": "Wird konvertiert…",
+      "convertButton": "Zu PNG konvertieren",
+      "conversionFailed": "Konvertierung des Bildes fehlgeschlagen. Versuche eine andere Datei.",
+      "howTo": [
+        "Lege ein JPG-Bild ab oder wähle es aus.",
+        "Klicke auf Zu PNG konvertieren.",
+        "Lade die konvertierte PNG-Datei herunter."
+      ],
+      "features": [
+        "Verlustfreie JPG-zu-PNG-Konvertierung",
+        "Kein Qualitätsverlust während der Konvertierung",
+        "Einfacher Ein-Klick-Workflow",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Verbessert die Konvertierung von JPG zu PNG die Qualität?",
+          "answer": "Nein — PNG ist ab jetzt verlustfrei, aber bereits durch JPG-Kompression verlorene Qualität kann durch Konvertieren nicht wiederhergestellt werden."
+        },
+        {
+          "question": "Warum zu PNG konvertieren?",
+          "answer": "PNG unterstützt Transparenz und verlustfreie Kompression, nützlich für Logos, Grafiken und Bilder, die du weiter bearbeitest."
+        },
+        {
+          "question": "Wird die Dateigröße zunehmen?",
+          "answer": "Oft ja — PNG-Dateien sind meist größer als JPGs desselben Bildes, da JPG verlustbehaftete Kompression nutzt."
+        },
+        {
+          "question": "Gibt es ein Dateigrößenlimit?",
+          "answer": "Ja, bis zu 25MB pro Bild."
+        }
+      ]
+    },
+    "background_remover": {
+      "title": "Hintergrund-Entferner",
+      "description": "Entferne automatisch den Hintergrund jedes Fotos mit einem KI-Modell auf dem Gerät — keine Uploads, komplett privat.",
+      "dropzoneTitle": "Foto ablegen, um seinen Hintergrund zu entfernen",
+      "dropzoneHint": "JPG, PNG oder WebP — bis zu 15MB",
+      "removing": "Hintergrund wird entfernt…",
+      "removeButton": "Hintergrund entfernen",
+      "processingFailed": "Bild konnte nicht verarbeitet werden. Versuche eine kleinere Datei oder ein anderes Foto.",
+      "downloadingModel": "Modell wird heruntergeladen…",
+      "processingImage": "Bild wird verarbeitet…",
+      "original": "Original",
+      "result": "Hintergrund entfernt",
+      "showResult": "Ergebnis anzeigen",
+      "showOriginal": "Original anzeigen",
+      "output": "Ausgabe",
+      "howTo": [
+        "Lege ein Foto ab oder wähle es aus.",
+        "Klicke auf Hintergrund entfernen — beim ersten Mal wird ein kleines Modell auf das Gerät heruntergeladen.",
+        "Wechsle zwischen Original und Ergebnis zum Vergleichen.",
+        "Lade das Ergebnis als transparentes PNG herunter."
+      ],
+      "features": [
+        "KI-Hintergrundentfernung läuft komplett auf deinem Gerät",
+        "Kein Foto wird jemals auf einen Server hochgeladen",
+        "Funktioniert gut bei Personen, Produkten und Tieren",
+        "Transparente PNG-Ausgabe"
+      ],
+      "faq": [
+        {
+          "question": "Wird mein Foto irgendwohin hochgeladen?",
+          "answer": "Nein — das KI-Modell läuft komplett in deinem Browser, sodass dein Foto niemals dein Gerät verlässt."
+        },
+        {
+          "question": "Warum dauert der erste Durchlauf länger?",
+          "answer": "Die erste Nutzung lädt ein kleines KI-Modell auf das Gerät herunter, das dein Browser dann für schnellere Verarbeitung beim nächsten Mal zwischenspeichert."
+        },
+        {
+          "question": "Welche Art von Fotos funktioniert am besten?",
+          "answer": "Klare Fotos mit einem eindeutigen Motiv — Personen, Produkte, Tiere — liefern tendenziell die saubersten Ergebnisse; unruhige oder kontrastarme Hintergründe können schwieriger sein."
+        },
+        {
+          "question": "In welchem Format ist die Ausgabe?",
+          "answer": "Das Ergebnis ist ein PNG mit transparentem Hintergrund, bereit zur Nutzung in anderen Designs."
+        }
+      ]
+    },
+    "merge_pdf": {
+      "title": "PDF Zusammenführen",
+      "description": "Kombiniere mehrere PDF-Dateien zu einer, in der Reihenfolge deiner Wahl — ziehe zum Neuanordnen vor dem Zusammenführen.",
+      "dropzoneTitle": "PDF-Dateien hinzufügen",
+      "dropzoneHint": "Klicken oder ziehen — bis zu 20 Dateien",
+      "someFilesSkipped": "Einige Dateien wurden übersprungen — nur PDF-Dateien werden akzeptiert.",
+      "fileListSummary": "{count} Dateien · {size} gesamt · Zum Neuanordnen ziehen",
+      "removeFile": "{name} entfernen",
+      "mergeFailed": "Zusammenführen fehlgeschlagen. Bitte erneut versuchen.",
+      "doneMessage": "Zusammengeführtes PDF heruntergeladen!",
+      "mergeButton": "{count} PDFs zusammenführen & herunterladen",
+      "needOneMore": "Füge mindestens ein weiteres PDF zum Zusammenführen hinzu.",
+      "howTo": [
+        "Füge zwei oder mehr PDF-Dateien durch Klicken oder Ziehen hinzu.",
+        "Ziehe Dateien nach oben oder unten, um die Zusammenführungsreihenfolge festzulegen.",
+        "Entferne jede unerwünschte Datei mit dem X-Button.",
+        "Klicke auf Zusammenführen & herunterladen, um dein kombiniertes PDF zu erhalten."
+      ],
+      "features": [
+        "Führe bis zu 20 PDFs gleichzeitig zusammen",
+        "Drag-and-Drop-Neuanordnung vor dem Zusammenführen",
+        "Erhält Text, Schriftarten und Bildqualität jeder Quelldatei",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Gibt es ein Limit für die Anzahl der Dateien?",
+          "answer": "Du kannst bis zu 20 PDF-Dateien in einem Vorgang zusammenführen."
+        },
+        {
+          "question": "Kann ich die Reihenfolge der Seiten ändern?",
+          "answer": "Ja — ziehe Dateien in der Liste, um sie vor dem Zusammenführen neu anzuordnen; die Seiten erscheinen im zusammengeführten PDF in dieser Reihenfolge."
+        },
+        {
+          "question": "Beeinflusst das Zusammenführen die Qualität?",
+          "answer": "Nein, Seiten werden strukturell kopiert statt zu Bildern abgeflacht, sodass Text, Schriftarten und Bildqualität erhalten bleiben."
+        },
+        {
+          "question": "Werden meine PDFs irgendwohin hochgeladen?",
+          "answer": "Nein — das Zusammenführen erfolgt komplett in deinem Browser; deine Dateien werden niemals an einen Server gesendet."
+        }
+      ]
+    },
+    "split_pdf": {
+      "title": "PDF Teilen",
+      "description": "Extrahiere einen Seitenbereich aus einem PDF oder teile jede Seite in eine eigene Datei, einzeln oder als Zip heruntergeladen.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "readFailed": "PDF konnte nicht gelesen werden — es könnte beschädigt oder passwortgeschützt sein.",
+      "customRange": "Benutzerdefinierter Bereich",
+      "splitEveryPage": "Jede Seite teilen",
+      "pagesToExtract": "Zu extrahierende Seiten",
+      "rangePlaceholder": "z.B. 1-3, 5, 8-10",
+      "pageCountHint": "Dieses Dokument hat {count} Seiten.",
+      "disclosure": "Extrahierte Seiten behalten die volle Originalqualität — Text bleibt auswählbar.",
+      "splitFailed": "Teilen fehlgeschlagen. Bitte überprüfe deine Seitenbereiche.",
+      "doneMessage": "Geteiltes PDF erfolgreich heruntergeladen.",
+      "splitButton": "PDF teilen",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das zu teilende PDF ab oder wähle es aus.",
+        "Wähle einen benutzerdefinierten Seitenbereich oder teile jede Seite in eine eigene Datei.",
+        "Für einen benutzerdefinierten Bereich gib Seiten wie \"1-3, 5, 8-10\" ein.",
+        "Klicke auf PDF teilen — du erhältst eine einzelne Datei oder ein Zip bei mehreren Ausgaben."
+      ],
+      "features": [
+        "Extrahiere einen bestimmten Seitenbereich oder teile jede Seite einzeln",
+        "Mehrere Ausgaben werden automatisch in einem Zip gebündelt",
+        "Behält die volle Originalqualität — Text bleibt auswählbar",
+        "Kein Upload — komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Wie gebe ich einen Seitenbereich ein?",
+          "answer": "Nutze Kommas zum Trennen von Seiten oder Bereichen, wie \"1-3, 5, 8-10\" — dies extrahiert die Seiten 1 bis 3, Seite 5 und die Seiten 8 bis 10."
+        },
+        {
+          "question": "Was passiert, wenn ich \"jede Seite teilen\" wähle?",
+          "answer": "Jede Seite wird zu einer eigenen PDF-Datei, und da das mehrere Dateien sind, werden sie in einem einzigen Zip zum Herunterladen gebündelt."
+        },
+        {
+          "question": "Verringert das Teilen die Qualität?",
+          "answer": "Nein — Seiten werden strukturell kopiert, nicht als Bilder neu gerendert, sodass Text und Bildqualität vollständig erhalten bleiben."
+        },
+        {
+          "question": "Wird mein PDF an einen Server hochgeladen?",
+          "answer": "Nein, die gesamte Verarbeitung erfolgt lokal in deinem Browser."
+        }
+      ]
+    },
+    "compress_pdf": {
+      "title": "PDF Komprimieren",
+      "description": "Verringere die Dateigröße eines PDFs durch Neurendern der Seiten auf ein gewähltes Qualitätsniveau — ideal für PDFs, die du nur ansehen oder teilen musst.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "levelLabel": "Komprimierungsstufe",
+      "levels": {
+        "low": "Niedrig (beste Qualität)",
+        "medium": "Mittel (ausgewogen)",
+        "high": "Hoch (kleinste Datei)"
+      },
+      "disclosure": "Komprimierung rendert jede Seite als Bild neu, sodass die Dateigröße stark sinkt, aber der Text in der Ausgabe nicht mehr auswählbar ist. Am besten für PDFs, die du nur ansehen oder teilen musst.",
+      "renderingPage": "Seite {page} von {total} wird gerendert…",
+      "compressionFailed": "Beim Komprimieren dieses PDFs ist etwas schiefgelaufen. Bitte versuche eine andere Datei.",
+      "doneSmaller": "Komprimiertes PDF heruntergeladen — {size} ({percent}% kleiner)",
+      "doneNotSmaller": "Komprimiertes PDF heruntergeladen — {size} (bereits stark optimiert — versuche eine höhere Komprimierungsstufe)",
+      "compressButton": "PDF komprimieren",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das zu komprimierende PDF ab oder wähle es aus.",
+        "Wähle eine Komprimierungsstufe — niedrig, mittel oder hoch.",
+        "Klicke auf PDF komprimieren, um die kleinere Datei herunterzuladen.",
+        "Überprüfe die gemeldete Größenreduzierung; versuche eine höhere Stufe, falls nötig."
+      ],
+      "features": [
+        "Drei Komprimierungsstufen zur Balance von Größe vs. Qualität",
+        "Reduziert oft große PDFs erheblich",
+        "Klarer Hinweis, dass der Ausgabetext nicht auswählbar ist",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Warum ist der Text in meinem komprimierten PDF nicht auswählbar?",
+          "answer": "Komprimierung funktioniert durch Neurendern jeder Seite als JPEG-Bild zur Größenreduzierung, was bedeutet, dass die Ausgabe keine auswählbare Textebene hat — am besten zum Ansehen oder Teilen, nicht zum Bearbeiten."
+        },
+        {
+          "question": "Welche Komprimierungsstufe sollte ich wählen?",
+          "answer": "\"Niedrig\" behält die beste visuelle Qualität mit moderaten Größeneinsparungen; \"Hoch\" ergibt die kleinste Datei, aber merklich weichere Bilder — \"Mittel\" ist eine gute Standardwahl."
+        },
+        {
+          "question": "Was, wenn die komprimierte Datei nicht kleiner ist?",
+          "answer": "Einige PDFs sind bereits effizient kodiert; versuche eine höhere Komprimierungsstufe, oder das Original ist bereits nahezu optimal."
+        },
+        {
+          "question": "Wird mein PDF irgendwohin hochgeladen?",
+          "answer": "Nein, die Komprimierung erfolgt komplett in deinem Browser."
+        }
+      ]
+    },
+    "rotate_pdf": {
+      "title": "PDF Drehen",
+      "description": "Drehe jede Seite eines PDFs um 90°, 180° oder 270° — behebe seitenverkehrte oder auf dem Kopf stehende Scans in Sekunden.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "rotateAllPages": "Alle Seiten drehen",
+      "angles": {
+        "90": "90° im Uhrzeigersinn",
+        "180": "180°",
+        "270": "90° gegen den Uhrzeigersinn"
+      },
+      "rotationFailed": "PDF konnte nicht gedreht werden — es könnte beschädigt oder passwortgeschützt sein.",
+      "doneMessage": "Gedrehtes PDF erfolgreich heruntergeladen.",
+      "rotateButton": "PDF drehen",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das zu drehende PDF ab oder wähle es aus.",
+        "Wähle einen Drehwinkel: 90°, 180° oder 270°.",
+        "Klicke auf PDF drehen, um die korrigierte Datei herunterzuladen.",
+        "Alle Seiten des Dokuments werden auf die gleiche Weise gedreht."
+      ],
+      "features": [
+        "Dreht alle Seiten um 90°, 180° oder 270°",
+        "Behebt seitenverkehrte oder umgedrehte gescannte Dokumente",
+        "Erhält Original-Text- und Bildqualität",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Kann ich nur einige Seiten drehen?",
+          "answer": "Dieses Tool dreht jede Seite des Dokuments um denselben Winkel; für seitenspezifische Drehung teile das PDF zuerst und drehe die relevante Datei."
+        },
+        {
+          "question": "Beeinflusst das Drehen die Qualität?",
+          "answer": "Nein — Drehen ändert nur die Seitenausrichtungs-Metadaten, sodass Text- und Bildqualität vollständig erhalten bleiben."
+        },
+        {
+          "question": "Was, wenn mein Scan auf dem Kopf steht?",
+          "answer": "Nutze die 180°-Option, um ihn richtig herum zu drehen."
+        },
+        {
+          "question": "Wird meine Datei irgendwohin hochgeladen?",
+          "answer": "Nein, die Drehung erfolgt komplett in deinem Browser."
+        }
+      ]
+    },
+    "delete_pdf_pages": {
+      "title": "PDF-Seiten Löschen",
+      "description": "Entferne bestimmte Seiten aus einem PDF, indem du die zu löschenden Seitenzahlen oder -bereiche eingibst.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "readFailed": "PDF konnte nicht gelesen werden — es könnte beschädigt oder passwortgeschützt sein.",
+      "pagesToDelete": "Zu löschende Seiten",
+      "rangePlaceholder": "z.B. 1-3, 5, 8-10",
+      "pageCountHint": "Dieses Dokument hat {count} Seiten.",
+      "deleteFailed": "Löschen fehlgeschlagen. Bitte überprüfe deine Seitenbereiche.",
+      "doneMessage": "Bearbeitetes PDF erfolgreich heruntergeladen.",
+      "deleteButton": "Seiten löschen",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das zu bearbeitende PDF ab oder wähle es aus.",
+        "Gib die zu entfernenden Seitenzahlen oder -bereiche ein, wie \"1-3, 5, 8-10\".",
+        "Klicke auf Seiten löschen, um das bearbeitete PDF herunterzuladen.",
+        "Mindestens eine Seite muss im Dokument verbleiben."
+      ],
+      "features": [
+        "Löscht einzelne Seiten oder Bereiche in einem Schritt",
+        "Erhält die Qualität der verbleibenden Seiten",
+        "Einfache durch Kommas getrennte Bereichssyntax",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Kann ich alle Seiten löschen?",
+          "answer": "Nein — mindestens eine Seite muss im Ausgabedokument verbleiben."
+        },
+        {
+          "question": "Wie gebe ich an, welche Seiten gelöscht werden sollen?",
+          "answer": "Nutze Kommas zum Trennen von Seiten oder Bereichen, wie \"1-3, 5, 8-10\", um die Seiten 1 bis 3, Seite 5 und die Seiten 8 bis 10 zu entfernen."
+        },
+        {
+          "question": "Beeinflusst das die Qualität der verbleibenden Seiten?",
+          "answer": "Nein, die verbleibenden Seiten werden ohne Neurendern kopiert, sodass Qualität und auswählbarer Text erhalten bleiben."
+        },
+        {
+          "question": "Wird mein PDF an einen Server hochgeladen?",
+          "answer": "Nein, alles geschieht lokal in deinem Browser."
+        }
+      ]
+    },
+    "extract_pdf_pages": {
+      "title": "PDF-Seiten Extrahieren",
+      "description": "Extrahiere bestimmte Seiten aus einem PDF in ein neues, kleineres Dokument.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "readFailed": "PDF konnte nicht gelesen werden — es könnte beschädigt oder passwortgeschützt sein.",
+      "pagesToExtract": "Zu extrahierende Seiten",
+      "rangePlaceholder": "z.B. 1-3, 5, 8-10",
+      "pageCountHint": "Dieses Dokument hat {count} Seiten.",
+      "extractFailed": "Extraktion fehlgeschlagen. Bitte überprüfe deine Seitenbereiche.",
+      "doneMessage": "Extrahiertes PDF erfolgreich heruntergeladen.",
+      "extractButton": "Seiten extrahieren",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das PDF ab, aus dem du Seiten extrahieren möchtest, oder wähle es aus.",
+        "Gib die zu behaltenden Seitenzahlen oder -bereiche ein, wie \"1-3, 5, 8-10\".",
+        "Klicke auf Seiten extrahieren, um ein neues PDF mit nur diesen Seiten herunterzuladen.",
+        "Die Originaldatei bleibt unverändert."
+      ],
+      "features": [
+        "Extrahiert bestimmte Seiten oder Bereiche in ein neues PDF",
+        "Erhält volle Qualität und auswählbaren Text",
+        "Einfache durch Kommas getrennte Bereichssyntax",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Was ist der Unterschied zu PDF-Seiten löschen?",
+          "answer": "Dieses Tool behält nur die von dir angegebenen Seiten (alles andere wird verworfen); PDF-Seiten löschen macht das Gegenteil — es entfernt die angegebenen Seiten und behält den Rest."
+        },
+        {
+          "question": "Wie gebe ich an, welche Seiten behalten werden sollen?",
+          "answer": "Nutze Kommas zum Trennen von Seiten oder Bereichen, wie \"1-3, 5, 8-10\"."
+        },
+        {
+          "question": "Beeinflusst die Extraktion die Qualität?",
+          "answer": "Nein, Seiten werden strukturell kopiert, wodurch Originalqualität und auswählbarer Text erhalten bleiben."
+        },
+        {
+          "question": "Wird meine Datei irgendwohin hochgeladen?",
+          "answer": "Nein, die Extraktion erfolgt komplett in deinem Browser."
+        }
+      ]
+    },
+    "images_to_pdf": {
+      "title": "Bilder zu PDF",
+      "description": "Kombiniere mehrere JPG- oder PNG-Bilder zu einem einzigen PDF-Dokument, mit Drag-and-Drop-Neuanordnung vor der Konvertierung.",
+      "dropzoneTitle": "Bilder hinzufügen",
+      "dropzoneHint": "Klicken oder JPG/PNG ziehen — bis zu 40 Dateien",
+      "someFilesSkipped": "Einige Dateien wurden übersprungen — nur JPG/PNG-Bilder bis 20MB werden akzeptiert.",
+      "fileListSummary": "{count} Bilder · {size} gesamt · Zum Neuanordnen ziehen",
+      "removeFile": "{name} entfernen",
+      "convertFailed": "PDF konnte nicht erstellt werden — versuche, ungewöhnliche oder beschädigte Bilder zu entfernen.",
+      "doneMessage": "PDF erfolgreich heruntergeladen!",
+      "convertButton": "{count} Bilder zu PDF konvertieren",
+      "howTo": [
+        "Füge zwei oder mehr JPG- oder PNG-Bilder durch Klicken oder Ziehen hinzu.",
+        "Ziehe Bilder nach oben oder unten, um die Seitenreihenfolge festzulegen.",
+        "Entferne jedes unerwünschte Bild mit dem X-Button.",
+        "Klicke auf Zu PDF konvertieren, um das kombinierte Dokument herunterzuladen."
+      ],
+      "features": [
+        "Kombiniert bis zu 40 Bilder in einem PDF",
+        "Drag-and-Drop-Neuanordnung vor der Konvertierung",
+        "Jedes Bild wird zu einer eigenen Vollformat-Seite",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Welche Bildformate werden unterstützt?",
+          "answer": "JPG- und PNG-Bilder, jeweils bis zu 20MB und insgesamt bis zu 40 Bilder."
+        },
+        {
+          "question": "Kann ich die Seitenreihenfolge ändern?",
+          "answer": "Ja — ziehe Bilder in der Liste, um sie vor der Konvertierung neu anzuordnen; die PDF-Seiten folgen dieser Reihenfolge."
+        },
+        {
+          "question": "Welche Größe hat jede PDF-Seite?",
+          "answer": "Jede Seite entspricht den Pixelmaßen ihres Quellbilds."
+        },
+        {
+          "question": "Werden meine Bilder irgendwohin hochgeladen?",
+          "answer": "Nein, das PDF wird komplett in deinem Browser erstellt."
+        }
+      ]
+    },
+    "pdf_page_numbers": {
+      "title": "Seitenzahlen zu PDF Hinzufügen",
+      "description": "Füge jeder Seite eines PDFs Seitenzahlen hinzu, mit Kontrolle über Position, Startnummer und Schriftgröße.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "positionLabel": "Position",
+      "positions": {
+        "top_left": "Oben Links",
+        "top_center": "Oben Mitte",
+        "top_right": "Oben Rechts",
+        "bottom_left": "Unten Links",
+        "bottom_center": "Unten Mitte",
+        "bottom_right": "Unten Rechts"
+      },
+      "startNumber": "Startnummer",
+      "fontSize": "Schriftgröße",
+      "skipFirstPage": "Erste Seite überspringen (z.B. für ein Deckblatt)",
+      "addFailed": "Seitenzahlen konnten nicht hinzugefügt werden — die Datei könnte beschädigt oder passwortgeschützt sein.",
+      "doneMessage": "Nummeriertes PDF erfolgreich heruntergeladen.",
+      "addButton": "Seitenzahlen hinzufügen",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das zu nummerierende PDF ab oder wähle es aus.",
+        "Wähle eine Position auf der Seite für die Zahlen.",
+        "Lege eine Startnummer und Schriftgröße fest und überspringe optional die erste Seite.",
+        "Klicke auf Seitenzahlen hinzufügen, um das Ergebnis herunterzuladen."
+      ],
+      "features": [
+        "Sechs Positionsoptionen — jede Ecke oder Mitte, oben oder unten",
+        "Benutzerdefinierte Startnummer und Schriftgröße",
+        "Option zum Überspringen eines Deckblatts",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Kann ich die Nummerierung des Deckblatts überspringen?",
+          "answer": "Ja — aktiviere \"Erste Seite überspringen\" und die Nummerierung beginnt ab der zweiten Seite, während deine gewählte Startnummer beibehalten wird."
+        },
+        {
+          "question": "Kann ich die Nummerierung ab einer anderen Zahl als 1 starten?",
+          "answer": "Ja, lege jede beliebige Startnummer fest — nützlich für Dokumente, die von einem vorherigen Abschnitt fortgesetzt werden."
+        },
+        {
+          "question": "Beeinflusst das den bestehenden Inhalt auf der Seite?",
+          "answer": "Nein, die Seitenzahl wird als neuer Text hinzugefügt; sie entfernt oder verändert keinen bestehenden Inhalt."
+        },
+        {
+          "question": "Wird mein PDF irgendwohin hochgeladen?",
+          "answer": "Nein, Zahlen werden komplett in deinem Browser hinzugefügt."
+        }
+      ]
+    },
+    "pdf_to_jpg": {
+      "title": "PDF zu JPG",
+      "description": "Konvertiere jede Seite eines PDFs in ein JPG- oder PNG-Bild, mit anpassbarer Auflösung.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 50MB",
+      "formatLabel": "Ausgabeformat",
+      "qualityLabel": "Auflösung",
+      "scales": {
+        "1": "Standard",
+        "2": "Hoch",
+        "3": "Sehr hoch"
+      },
+      "renderingPage": "Seite {page} von {total} wird gerendert…",
+      "convertFailed": "PDF konnte nicht konvertiert werden. Versuche eine andere Datei.",
+      "doneSingle": "Bild erfolgreich heruntergeladen.",
+      "doneZip": "{count} Bilder als Zip heruntergeladen.",
+      "convertButton": "Zu Bildern konvertieren",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege das zu konvertierende PDF ab oder wähle es aus.",
+        "Wähle JPG oder PNG und eine Auflösung.",
+        "Klicke auf Zu Bildern konvertieren.",
+        "Ein PDF mit einer Seite wird als einzelnes Bild heruntergeladen; mehrseitige PDFs als Zip."
+      ],
+      "features": [
+        "Konvertiert jede Seite zu JPG oder PNG",
+        "Drei Auflösungsstufen zur Balance von Qualität und Größe",
+        "Mehrseitige PDFs werden in einem praktischen Zip gebündelt",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Welche Auflösung sollte ich wählen?",
+          "answer": "\"Standard\" reicht für schnelles Ansehen; wähle \"Hoch\" oder \"Sehr hoch\", wenn du hineinzoomen oder die Bilder drucken musst."
+        },
+        {
+          "question": "Sollte ich JPG oder PNG wählen?",
+          "answer": "JPG erzeugt kleinere Dateien und funktioniert gut für die meisten Dokumente; PNG ist verlustfrei und besser, wenn die Seite feinen Text oder Strichzeichnungen enthält, die du exakt erhalten möchtest."
+        },
+        {
+          "question": "Warum habe ich eine Zip-Datei erhalten?",
+          "answer": "Wenn dein PDF mehr als eine Seite hat, wird jede Seite zu einem eigenen Bild, daher werden sie für einen einzigen Download in einem Zip gebündelt."
+        },
+        {
+          "question": "Wird mein PDF irgendwohin hochgeladen?",
+          "answer": "Nein, die Konvertierung erfolgt komplett in deinem Browser."
+        }
+      ]
+    },
+    "pdf_to_word": {
+      "title": "PDF zu Word",
+      "description": "Konvertiere ein textbasiertes PDF in ein bearbeitbares Word-Dokument (.docx), wobei Überschriften, Absätze und Listen erhalten bleiben.",
+      "disclosure": "Am besten für textbasierte PDFs — Überschriften, Absätze und Listen werden in ein bearbeitbares Word-Dokument konvertiert. Gescannte Seiten, Bilder und komplexe Tabellen werden nicht extrahiert.",
+      "dropzoneTitle": "PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 20MB",
+      "convertFailed": "PDF konnte nicht konvertiert werden. Bitte versuche eine andere Datei.",
+      "doneMessage": "Word-Dokument erfolgreich heruntergeladen.",
+      "convertButton": "Zu Word konvertieren",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege ein textbasiertes PDF ab oder wähle es aus.",
+        "Klicke auf Zu Word konvertieren.",
+        "Lade die resultierende .docx-Datei herunter.",
+        "Öffne sie in Word oder einem kompatiblen Editor, um weiter zu bearbeiten."
+      ],
+      "features": [
+        "Erkennt Überschriften, Absätze und Listen automatisch",
+        "Erzeugt ein vollständig bearbeitbares, auswählbares Word-Dokument",
+        "Läuft komplett clientseitig — kein Upload erforderlich",
+        "Am besten für textlastige Dokumente wie Berichte und Briefe"
+      ],
+      "faq": [
+        {
+          "question": "Funktioniert das bei einem gescannten PDF?",
+          "answer": "Nein — dieses Tool extrahiert vorhandene Textebenen; für gescannte oder reine Bild-PDFs nutze zuerst das PDF-OCR-Tool."
+        },
+        {
+          "question": "Bleiben Tabellen und Bilder erhalten?",
+          "answer": "Komplexe Tabellen und Bilder werden im Allgemeinen nicht extrahiert; das Tool konzentriert sich auf Überschriften, Absätze und Listen für zuverlässige Textkonvertierung."
+        },
+        {
+          "question": "Wie entscheidet es, was eine Überschrift ist?",
+          "answer": "Es analysiert relative Schriftgrößen im gesamten Dokument — Text, der deutlich größer als der Fließtext ist, wird als Überschrift behandelt."
+        },
+        {
+          "question": "Wird mein PDF an einen Server hochgeladen?",
+          "answer": "Nein, die gesamte Konvertierung erfolgt lokal in deinem Browser."
+        }
+      ]
+    },
+    "word_to_pdf": {
+      "title": "Word zu PDF",
+      "description": "Konvertiere ein Word-Dokument (.docx) in ein PDF, wobei Text, Überschriften, Listen und einfache Tabellen erhalten bleiben.",
+      "disclosure": "Am besten für Text, Überschriften, Listen und einfache Tabellen. Text wird nativ erzeugt, sodass er im Ausgabe-PDF auswählbar und durchsuchbar bleibt. Komplexe Layouts, exakte Schriftarten und Spaltenlayouts der Original-Word-Datei werden nicht pixelgenau erhalten.",
+      "dropzoneTitle": "Word-Dokument hier ablegen",
+      "dropzoneHint": "Nur .docx · bis zu 20MB",
+      "invalidFile": "Bitte lade eine .docx-Datei hoch (ältere .doc-Dateien werden nicht unterstützt).",
+      "convertFailed": "Dokument konnte nicht konvertiert werden. Bitte versuche eine andere Datei.",
+      "doneMessage": "PDF erfolgreich heruntergeladen.",
+      "convertButton": "Zu PDF konvertieren",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege ein Word-.docx-Dokument ab oder wähle es aus.",
+        "Klicke auf Zu PDF konvertieren.",
+        "Lade die resultierende PDF-Datei herunter.",
+        "Text bleibt in der Ausgabe auswählbar und durchsuchbar."
+      ],
+      "features": [
+        "Auswählbarer, durchsuchbarer Text im Ausgabe-PDF",
+        "Erhält Überschriften, Absätze, Listen und einfache Tabellen",
+        "Unterstützt eingebettete Bilder",
+        "Komplett in deinem Browser verarbeitet"
+      ],
+      "faq": [
+        {
+          "question": "Unterstützt das ältere .doc-Dateien?",
+          "answer": "Nein, nur das moderne .docx-Format wird unterstützt — ältere .doc-Dateien nicht."
+        },
+        {
+          "question": "Stimmen komplexe Layouts und Schriftarten exakt überein?",
+          "answer": "Nein — das PDF wird nativ mit einer Standardschrift erzeugt statt eine pixelgenaue Kopie zu rendern, daher werden exakte Schriftarten, Spalten und komplexe Layouts nicht 1:1 erhalten."
+        },
+        {
+          "question": "Sind Bilder enthalten?",
+          "answer": "Ja, eingebettete Bilder werden im Ausgabe-PDF platziert, skaliert auf die Seitenbreite."
+        },
+        {
+          "question": "Wird mein Dokument irgendwohin hochgeladen?",
+          "answer": "Nein, die gesamte Konvertierung erfolgt lokal in deinem Browser."
+        }
+      ]
+    },
+    "pdf_ocr": {
+      "title": "PDF OCR",
+      "description": "Extrahiere Text aus gescannten oder reinen Bild-PDFs mit OCR auf dem Gerät und lade ihn als Textdatei oder Word-Dokument herunter.",
+      "disclosure": "Für gescannte/reine Bild-PDFs. Der erste Durchlauf lädt ein Sprachmodell herunter (einige MB), danach dauert jede Seite einige Sekunden — größere PDFs dauern länger.",
+      "dropzoneTitle": "Gescanntes PDF hier ablegen",
+      "dropzoneHint": "Nur PDF · bis zu 30MB",
+      "loadingEngine": "OCR-Engine wird geladen…",
+      "renderingPage": "Seite {page} von {total} wird gerendert…",
+      "readingText": "Text wird gelesen… {percent}%",
+      "ocrFailed": "OCR fehlgeschlagen. Versuche eine kleinere Datei oder ein PDF mit klareren gescannten Seiten.",
+      "runOcrButton": "OCR ausführen",
+      "downloadTxt": ".txt herunterladen",
+      "downloadDocx": ".docx herunterladen",
+      "newFile": "Neue Datei",
+      "page": "Seite",
+      "howTo": [
+        "Lege ein gescanntes PDF ab oder wähle es aus.",
+        "Klicke auf OCR ausführen — beim ersten Mal wird ein kleines Sprachmodell heruntergeladen.",
+        "Überprüfe den extrahierten Text nach Abschluss der Verarbeitung.",
+        "Lade als reine Textdatei oder bearbeitbares Word-Dokument herunter."
+      ],
+      "features": [
+        "OCR auf dem Gerät — kein Server-Upload erforderlich",
+        "Funktioniert bei gescannten Seiten und reinen Bild-PDFs",
+        "Exportiere als .txt oder .docx",
+        "Seitenweise Textvorschau vor dem Herunterladen"
+      ],
+      "faq": [
+        {
+          "question": "Warum dauert der erste Durchlauf länger?",
+          "answer": "Die erste Nutzung lädt ein kleines OCR-Sprachmodell herunter, das dein Browser dann für schnellere Verarbeitung bei zukünftigen Durchläufen zwischenspeichert."
+        },
+        {
+          "question": "Wie genau ist die Textextraktion?",
+          "answer": "Die Genauigkeit hängt stark von der Scanqualität ab — klare, hochauflösende Scans mit Standardschriften liefern die besten Ergebnisse; unscharfe oder kontrastarme Scans können mehr Fehler haben."
+        },
+        {
+          "question": "Welche Sprachen werden unterstützt?",
+          "answer": "Dieses Tool nutzt derzeit das englische OCR-Modell."
+        },
+        {
+          "question": "Wird mein gescanntes PDF irgendwohin hochgeladen?",
+          "answer": "Nein — OCR läuft komplett auf deinem Gerät mit einer Browser-Engine; nichts wird an einen Server gesendet."
+        }
+      ]
+    },
+    "invoice_generator": {
+      "title": "Rechnungsgenerator",
+      "description": "Erstelle eine professionelle Rechnung mit deinen Firmen- und Kundendaten, Positionen, Steuern und Rabatten — exportiere als PDF.",
+      "fromLabel": "Von",
+      "billToLabel": "Rechnung An",
+      "companyName": "Firmenname",
+      "companyNamePlaceholder": "Deine Firma",
+      "clientName": "Kundenname",
+      "clientNamePlaceholder": "Kundenfirma",
+      "address": "Adresse",
+      "email": "E-Mail",
+      "invoiceNumber": "Rechnungsnummer",
+      "issueDate": "Ausstellungsdatum",
+      "dueDate": "Fälligkeitsdatum",
+      "itemsLabel": "Positionen",
+      "itemNamePlaceholder": "Artikel- oder Dienstleistungsbeschreibung",
+      "qty": "Menge",
+      "unitPrice": "Einzelpreis",
+      "removeItem": "Position entfernen",
+      "addItem": "Position hinzufügen",
+      "taxPercent": "Steuer (%)",
+      "discountPercent": "Rabatt (%)",
+      "shipping": "Versand",
+      "notes": "Notizen",
+      "notesPlaceholder": "Zahlungsbedingungen, Dankeschön-Notiz usw.",
+      "subtotal": "Zwischensumme",
+      "discount": "Rabatt",
+      "tax": "Steuer",
+      "total": "Gesamt",
+      "downloadButton": "PDF herunterladen",
+      "reset": "Neu starten",
+      "howTo": [
+        "Fülle deine Firmendaten und die deines Kunden aus.",
+        "Füge Positionen mit Menge und Einzelpreis hinzu.",
+        "Lege Steuer, Rabatt und Versand fest, falls zutreffend.",
+        "Klicke auf PDF herunterladen, um deine fertige Rechnung zu erhalten."
+      ],
+      "features": [
+        "Automatische Berechnung von Zwischensumme, Steuer, Rabatt und Gesamt",
+        "Füge so viele Positionen hinzu wie nötig",
+        "Sauberes, professionelles PDF-Layout",
+        "Keine Anmeldung — komplett in deinem Browser erstellt"
+      ],
+      "faq": [
+        {
+          "question": "Kann ich das Währungssymbol anpassen?",
+          "answer": "Die Rechnung nutzt standardmäßig das $-Symbol; du kannst Summen manuell anpassen, falls du vorerst eine andere Währungsnotation benötigst."
+        },
+        {
+          "question": "Werden meine Rechnungsdaten irgendwo gespeichert?",
+          "answer": "Nein — alles wird lokal in deinem Browser erzeugt und nichts wird hochgeladen oder gespeichert."
+        },
+        {
+          "question": "Kann ich ein Firmenlogo hinzufügen?",
+          "answer": "Logo-Upload wird derzeit nicht unterstützt; die Rechnung konzentriert sich auf saubere, textbasierte Details."
+        },
+        {
+          "question": "Wie wird die Summe berechnet?",
+          "answer": "Summe = (Summe der Positionen − Rabatt) + Steuer + Versand, wobei Rabatt und Steuer beide Prozentsätze der Zwischensumme sind."
+        }
+      ]
+    },
+    "word_formatter": {
+      "title": "Word-Dokument-Formatierer",
+      "description": "Formatiere ein Word-Dokument neu mit neuer Schriftart, Überschriftgrößen, Abstand, Ausrichtung, Rändern und optionaler Kopf-/Fußzeile.",
+      "dropzoneTitle": "Word-Dokument hier ablegen",
+      "dropzoneHint": "Nur .docx",
+      "invalidFile": "Bitte lade eine .docx-Datei hoch (ältere .doc-Dateien werden nicht unterstützt).",
+      "readFailed": "Dokument konnte nicht gelesen werden — es könnte beschädigt oder leer sein.",
+      "formatFailed": "Formatierung fehlgeschlagen. Bitte versuche eine andere Datei.",
+      "doneMessage": "Formatiertes Dokument erfolgreich heruntergeladen.",
+      "fontFamily": "Schriftfamilie",
+      "bodySize": "Fließtextgröße",
+      "alignment": "Textausrichtung",
+      "alignments": {
+        "left": "Links",
+        "center": "Zentriert",
+        "right": "Rechts",
+        "justify": "Blocksatz"
+      },
+      "heading1Size": "Überschrift-1-Größe",
+      "heading2Size": "Überschrift-2-Größe",
+      "heading3Size": "Überschrift-3-Größe",
+      "lineSpacing": "Zeilenabstand",
+      "headerText": "Kopfzeilentext",
+      "footerText": "Fußzeilentext",
+      "optional": "Optional",
+      "boldHeadings": "Überschriften fett",
+      "showPageNumbers": "Seitenzahlen anzeigen",
+      "formatButton": "Formatierung anwenden & herunterladen",
+      "newFile": "Neue Datei",
+      "howTo": [
+        "Lege ein Word-.docx-Dokument ab oder wähle es aus.",
+        "Wähle eine Schriftart, Textgrößen, Ausrichtung und Abstand.",
+        "Füge optional eine Kopfzeile, Fußzeile und Seitenzahlen hinzu.",
+        "Klicke auf Formatierung anwenden & herunterladen, um dein neu formatiertes Dokument zu erhalten."
+      ],
+      "features": [
+        "Ändere Schriftart, Überschriftgrößen und Zeilenabstand im gesamten Dokument",
+        "Lege Textausrichtung fest: links, zentriert, rechts oder Blocksatz",
+        "Füge optionale Kopfzeile, Fußzeile und Seitenzahlen hinzu",
+        "Erhält Überschriften, Absätze, Listen und Tabellen"
+      ],
+      "faq": [
+        {
+          "question": "Geht meine ursprüngliche Formatierung verloren?",
+          "answer": "Ja — dieses Tool wendet eine konsistente Formatierung auf das gesamte Dokument gemäß deinen gewählten Einstellungen an und ersetzt dabei den Originalstil."
+        },
+        {
+          "question": "Bleiben Bilder erhalten?",
+          "answer": "Dieses Tool konzentriert sich auf Textstruktur und Typografie; eingebettete Bilder aus dem Originaldokument werden nicht in die neu formatierte Ausgabe übernommen."
+        },
+        {
+          "question": "Kann ich eine benutzerdefinierte Schriftart nutzen, die nicht in der Liste ist?",
+          "answer": "Das Dropdown deckt gängige Schriftarten ab; falls du eine bestimmte Schriftart benötigst, muss sie auf dem Gerät installiert sein, das das resultierende Dokument öffnet, um korrekt angezeigt zu werden."
+        },
+        {
+          "question": "Wird mein Dokument irgendwohin hochgeladen?",
+          "answer": "Nein, die gesamte Formatierung erfolgt lokal in deinem Browser."
+        }
+      ]
+    },
+    "categoryPage": {
+      "titleTemplate": "{category}-Tools",
+      "descriptionTemplate": "Kostenlose, browserbasierte {category}-Tools — schnell, privat, keine Anmeldung nötig.",
+      "emptyState": "Weitere {category}-Tools sind bald verfügbar.",
+      "otherCategories": "Weitere Kategorien durchsuchen"
+    }
+  },
+  "blog": {
+    "index": {
+      "title": "Blog",
+      "description": "Anleitungen, Produktupdates und tiefgehende Einblicke vom MugoX-Team.",
+      "emptyTitle": "Noch keine Beiträge",
+      "emptyBody": "Der Blog wird gerade eingerichtet — schauen Sie bald wieder vorbei für Anleitungen und Updates."
+    }
+  },
+  "contact": {
+    "eyebrow": "Kontakt",
+    "title": "Kontaktiere uns",
+    "description": "Fragen, Feedback oder funktioniert etwas nicht richtig? Wir hören gerne davon.",
+    "form": {
+      "nameLabel": "Name",
+      "nameError": "Bitte gib deinen Namen ein.",
+      "emailLabel": "E-Mail",
+      "emailError": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "subjectLabel": "Betreff",
+      "subjectError": "Bitte gib einen Betreff ein.",
+      "messageLabel": "Nachricht",
+      "messageError": "Bitte gib mindestens 10 Zeichen ein.",
+      "submitButton": "Nachricht senden",
+      "successTitle": "Nachricht gesendet",
+      "successBody": "Danke für deine Nachricht — wir melden uns unter der angegebenen E-Mail-Adresse bei dir.",
+      "sendAnother": "Weitere Nachricht senden",
+      "errorGeneric": "Beim Senden deiner Nachricht ist etwas schiefgelaufen. Bitte versuche es erneut oder schreibe uns direkt eine E-Mail."
+    }
+  },
+  "about": {
+    "eyebrow": "Über uns",
+    "title": "Über MugoX",
+    "intro": "MugoX ist eine einzige Plattform für schnelle, browserbasierte Tools, nützliche KI-Funktionen und strukturiertes Sprachenlernen — gebaut, um immer weiter zu wachsen, ohne je unübersichtlich zu werden.",
+    "whyTitle": "Warum es MugoX gibt",
+    "whyBody": "Die meisten Online-Tools sind über Dutzende verschiedene Seiten verstreut, jede mit eigener Werbung, eigenen Konten und eigenem Qualitätsniveau. MugoX bringt das an einen einzigen, konsistenten, vertrauenswürdigen Ort: Tools, die wirklich funktionieren, die deine Dateien respektieren, indem sie sie wo möglich direkt in deinem Browser verarbeiten, und die neben anderen nützlichen Dingen — wie Sprachenlernen — unter einem Konto existieren.",
+    "ecosystemTitle": "Was zu MugoX gehört",
+    "pillars": {
+      "tools": {
+        "title": "Tools",
+        "body": "Eine wachsende Bibliothek schneller Tools für Bilder, PDFs, Dokumente, Berechnungen und alltägliche Textaufgaben — die meisten laufen vollständig in deinem Browser, ohne dass je eine Datei auf einen Server hochgeladen wird."
+      },
+      "learning": {
+        "title": "Lernen",
+        "body": "Strukturiertes Sprachenlernen wird parallel zu den Tools aufgebaut, unter demselben Konto — Lektionen, Fortschrittsverfolgung und Übungen, die dir wirklich beim Vorankommen helfen sollen."
+      },
+      "marketplace": {
+        "title": "Marktplatz",
+        "body": "Ein Marktplatz für nützliche digitale und physische Produkte ist geplant, damit du neben den Tools, die du bereits nutzt, weitere sinnvolle Dinge entdecken kannst."
+      },
+      "premium": {
+        "title": "Premium",
+        "body": "Eine optionale Premium-Stufe schaltet höhere Nutzungslimits und zusätzliche Funktionen frei, während die Plattform wächst, ohne das kostenlose Angebot zu verändern."
+      }
+    },
+    "visionTitle": "Wohin sich das entwickelt",
+    "visionBody": "MugoX ist für Wachstum gebaut — dasselbe Konto, Designsystem und dieselbe Infrastruktur, die die heutigen Tools antreiben, sollen Hunderte weitere tragen, plus Lern- und Marktplatzfunktionen, ohne unterwegs neu gebaut werden zu müssen. Wir wachsen lieber bedacht und ehrlich, als mehr zu versprechen, als heute tatsächlich live ist."
+  },
+  "disclaimer": {
+    "eyebrow": "Haftungsausschluss",
+    "title": "Haftungsausschluss",
+    "lastUpdated": "Zuletzt aktualisiert: August 2026",
+    "intro": "MugoX bietet eine Reihe von Tools, Rechnern und KI-gestützten Funktionen. Diese Seite erklärt die Grenzen dieser Inhalte, damit du sie angemessen nutzen kannst. Dieser Haftungsausschluss sollte zusammen mit unseren Nutzungsbedingungen gelesen werden.",
+    "categories": {
+      "financial": {
+        "title": "Finanzrechner",
+        "body": "Tools wie der Kreditraten-, Hypotheken-, Gehalts-, GST/VAT-, Rabatt- und Prozentrechner liefern Schätzungen nur zu allgemeinen Informationszwecken. Sie sind keine Finanz-, Steuer- oder Anlageberatung. Bestätige Zahlen immer mit einem qualifizierten Finanzfachmann oder deinem Kreditgeber, bevor du finanzielle Entscheidungen triffst."
+      },
+      "health": {
+        "title": "Gesundheitsbezogene Tools",
+        "body": "Der BMI-Rechner und ähnliche Tools liefern nur allgemeine Schätzungen und sind keine medizinische Beratung. Sie berücksichtigen keine individuellen Faktoren wie Muskelmasse, Knochendichte oder Krankengeschichte. Wende dich für eine persönliche Einschätzung an eine medizinische Fachkraft."
+      },
+      "ai": {
+        "title": "KI-generierte Ergebnisse",
+        "body": "Tools wie der Hintergrundentferner und PDF-OCR verwenden KI-Modelle zur Verarbeitung deiner Dateien. Die Ergebnisgenauigkeit kann je nach Eingabe variieren und sollte vor der Nutzung überprüft werden, besonders bei der OCR-Texterkennung aus unklaren Scans."
+      },
+      "educational": {
+        "title": "Bildungsrechner",
+        "body": "Der GPA- und CGPA-Rechner sind universelle Tools auf Basis gängiger Notenskalen. Bestätige deinen offiziellen GPA/CGPA immer mit deiner Schule oder Universität, da institutionelle Berechnungsmethoden abweichen können."
+      },
+      "general": {
+        "title": "Allgemein",
+        "body": "Alle Tools auf MugoX dienen allgemeinen Informations- und Produktivitätszwecken. Sie ersetzen keine professionelle Beratung in irgendeinem Bereich. Den vollständigen Gewährleistungsausschluss findest du in unseren Nutzungsbedingungen."
+      }
+    }
+  }
+}
