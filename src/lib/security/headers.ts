@@ -36,7 +36,7 @@ export function buildSecurityHeaders() {
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https:",
     "font-src 'self' data:",
-    `connect-src 'self' ${isProd ? "" : "ws: wss: "}https://www.google-analytics.com https://www.clarity.ms https://api.stripe.com`,
+    `connect-src 'self' ${isProd ? "" : "ws: wss: "}https://www.google-analytics.com https://*.google-analytics.com https://www.clarity.ms https://api.stripe.com`,
     "frame-src 'self' https://js.stripe.com https://checkout.stripe.com",
     "object-src 'none'",
     "base-uri 'self'",
