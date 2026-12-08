@@ -1,5 +1,5 @@
 import { useTranslations } from "next-intl";
-import { CheckCircle2, ArrowRight } from "lucide-react";
+import { CheckCircle2, ArrowRight, Lightbulb } from "lucide-react";
 import { Reveal } from "@/components/marketing/reveal";
 import { ToolCard } from "@/components/tools/tool-card";
 import { ToolPageViewTracker } from "@/components/tools/tool-page-view-tracker";
@@ -28,27 +28,33 @@ function BlogPostLink({ slug, category }: { slug: string; category: string }) {
   );
 }
 
+interface UseCase {
+  title: string;
+  text: string;
+}
+
+interface FaqItem {
+  question: string;
+  answer: string;
+}
+
 /**
- * Shared SEO content shell every tool page renders around its interactive
- * component: breadcrumb, hero, the tool itself (passed as children), how-
- * to-use steps, features, FAQ, and related tools. New tools get all of
- * this for free — they only supply the translation namespace and the
- * interactive component.
+ * Shared content shell every tool page renders around its interactive
+ * component: breadcrumb, hero, the tool itself (passed as children), then
+ * the written guide — about, how-to, features, use cases, tips, FAQ — and
+ * related tools. Every section is driven by the tool's own translation
+ * namespace and its length is whatever the messages contain, so a tool can
+ * carry as much real guidance as it needs; sections a tool doesn't define
+ * simply don't render. Only `title` and `description` are required.
  */
 export function ToolPageShell({
   tool,
   locale,
-  howToStepCount,
-  featureCount,
-  faqCount,
   relatedTools,
   children,
 }: {
   tool: ToolDefinition;
   locale: string;
-  howToStepCount: number;
-  featureCount: number;
-  faqCount: number;
   relatedTools: ToolDefinition[];
   children: React.ReactNode;
 }) {
@@ -56,15 +62,26 @@ export function ToolPageShell({
   const tCommon = useTranslations("tools.common");
   const url = `${siteConfig.url}${locale === "en" ? "" : `/${locale}`}/tools/${tool.category}/${tool.slug}`;
 
-  const faq = Array.from({ length: faqCount }, (_, i) => ({
-    question: t(`faq.${i}.question`),
-    answer: t(`faq.${i}.answer`),
-  }));
+  const list = <T,>(key: string): T[] => (t.has(key) ? (t.raw(key) as T[]) : []);
+  const about = list<string>("about");
+  const howTo = list<string>("howTo");
+  const features = list<string>("features");
+  const useCases = list<UseCase>("useCases");
+  const tips = list<string>("tips");
+  const faq = list<FaqItem>("faq");
 
   return (
     <>
       <ToolPageViewTracker slug={tool.slug} />
-      <ToolJsonLd name={t("title")} description={t("description")} url={url} isPremium={tool.isPremium} faq={faq} />
+      <ToolJsonLd
+        name={t("title")}
+        description={t("description")}
+        url={url}
+        isPremium={tool.isPremium}
+        faq={faq}
+        features={features}
+        locale={locale}
+      />
       <BreadcrumbJsonLd
         items={[
           { name: "MugoX", url: siteConfig.url },
@@ -94,53 +111,86 @@ export function ToolPageShell({
 
       <section className="mx-auto max-w-3xl px-4 pb-20">{children}</section>
 
-      <section className="mx-auto max-w-3xl px-4 py-16">
-        <Reveal>
+      {about.length > 0 && (
+        <section className="mx-auto max-w-3xl px-4 py-12">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">
+            {t.has("aboutTitle") ? t("aboutTitle") : tCommon("aboutTitle")}
+          </h2>
+          <div className="mt-5 space-y-4 leading-relaxed text-ink-muted">
+            {about.map((paragraph, i) => (
+              <p key={i}>{paragraph}</p>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {howTo.length > 0 && (
+        <section className="mx-auto max-w-3xl px-4 py-12">
           <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">{tCommon("howToUse")}</h2>
-        </Reveal>
-        <ol className="mt-6 space-y-4">
-          {Array.from({ length: howToStepCount }, (_, i) => (
-            <Reveal key={i} delay={i * 0.06}>
-              <li className="flex gap-4">
+          <ol className="mt-6 space-y-4">
+            {howTo.map((step, i) => (
+              <li key={i} className="flex gap-4">
                 <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-surface-raised text-sm font-medium text-accent">
                   {i + 1}
                 </span>
-                <p className="pt-0.5 text-ink-muted">{t(`howTo.${i}`)}</p>
+                <p className="pt-0.5 text-ink-muted">{step}</p>
               </li>
-            </Reveal>
-          ))}
-        </ol>
-      </section>
+            ))}
+          </ol>
+        </section>
+      )}
 
-      <section className="mx-auto max-w-3xl px-4 py-16">
-        <Reveal>
+      {features.length > 0 && (
+        <section className="mx-auto max-w-3xl px-4 py-12">
           <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">{tCommon("features")}</h2>
-        </Reveal>
-        <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
-          {Array.from({ length: featureCount }, (_, i) => (
-            <Reveal key={i} delay={i * 0.06}>
-              <li className="flex items-start gap-2.5 text-sm text-ink-muted">
+          <ul className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+            {features.map((feature, i) => (
+              <li key={i} className="flex items-start gap-2.5 text-sm text-ink-muted">
                 <CheckCircle2 className="mt-0.5 size-4 shrink-0 text-success" />
-                {t(`features.${i}`)}
+                {feature}
               </li>
-            </Reveal>
-          ))}
-        </ul>
-      </section>
+            ))}
+          </ul>
+        </section>
+      )}
 
-      {faqCount > 0 && (
-        <section className="mx-auto max-w-3xl px-4 py-16">
-          <Reveal>
-            <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">{tCommon("faqTitle")}</h2>
-          </Reveal>
+      {useCases.length > 0 && (
+        <section className="mx-auto max-w-3xl px-4 py-12">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">{tCommon("useCasesTitle")}</h2>
+          <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
+            {useCases.map((useCase, i) => (
+              <div key={i} className="rounded-xl border border-border bg-surface p-5">
+                <h3 className="font-medium text-ink">{useCase.title}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">{useCase.text}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {tips.length > 0 && (
+        <section className="mx-auto max-w-3xl px-4 py-12">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">{tCommon("tipsTitle")}</h2>
+          <ul className="mt-6 space-y-3">
+            {tips.map((tip, i) => (
+              <li key={i} className="flex items-start gap-2.5 text-ink-muted">
+                <Lightbulb className="mt-0.5 size-4 shrink-0 text-accent" />
+                {tip}
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {faq.length > 0 && (
+        <section className="mx-auto max-w-3xl px-4 py-12">
+          <h2 className="font-display text-2xl font-semibold tracking-tight text-ink">{tCommon("faqTitle")}</h2>
           <div className="mt-6 space-y-6">
             {faq.map((item, i) => (
-              <Reveal key={i} delay={i * 0.06}>
-                <div>
-                  <h3 className="font-medium text-ink">{item.question}</h3>
-                  <p className="mt-1.5 text-sm text-ink-muted">{item.answer}</p>
-                </div>
-              </Reveal>
+              <div key={i}>
+                <h3 className="font-medium text-ink">{item.question}</h3>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-muted">{item.answer}</p>
+              </div>
             ))}
           </div>
         </section>

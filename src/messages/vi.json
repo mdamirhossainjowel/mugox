@@ -108,9 +108,8 @@
     "marketplace": {
       "eyebrow": "Chợ sản phẩm",
       "title": "Khám phá các sản phẩm hữu ích",
-      "body": "MugoX đang xây dựng một chợ sản phẩm nơi bạn có thể khám phá các sản phẩm số và vật lý hữu ích, bên cạnh những công cụ bạn đã sử dụng.",
-      "cta": "Xem trước chợ sản phẩm",
-      "comingSoonNote": "Các sản phẩm trên chợ sẽ sớm ra mắt."
+      "body": "Khám phá các sản phẩm số và sản phẩm vật lý hữu ích, được tuyển chọn cùng những công cụ bạn đang dùng.",
+      "cta": "Truy cập marketplace"
     },
     "premium": {
       "eyebrow": "Premium",
@@ -216,7 +215,10 @@
       "copyResult": "Sao chép kết quả",
       "reset": "Đặt lại",
       "toolCount": "{count, plural, other {# công cụ}}",
-      "fromTheBlog": "Từ blog"
+      "fromTheBlog": "Từ blog",
+      "aboutTitle": "Giới thiệu về công cụ này",
+      "useCasesTitle": "Công dụng phổ biến",
+      "tipsTitle": "Mẹo để có kết quả tốt nhất"
     },
     "index": {
       "title": "Công cụ trực tuyến miễn phí",
@@ -226,7 +228,7 @@
     },
     "image_compressor": {
       "title": "Công cụ nén ảnh",
-      "description": "Nén ảnh JPG, PNG và WebP trực tiếp trên trình duyệt của bạn — không tải lên, không chờ đợi, không có gì rời khỏi thiết bị của bạn.",
+      "description": "Nén ảnh JPG, PNG và WebP miễn phí ngay trong trình duyệt. Giảm dung lượng với chất lượng tùy chỉnh, không cần tải lên, không cần đăng ký.",
       "dropzoneTitle": "Thả ảnh vào đây, hoặc nhấp để chọn một ảnh",
       "dropzoneHint": "JPG, PNG hoặc WebP — tối đa 25MB",
       "formatLabel": "Định dạng đầu ra",
@@ -237,35 +239,89 @@
       "originalSize": "Kích thước gốc",
       "compressedSize": "Kích thước đã nén",
       "howTo": [
-        "Thả hoặc chọn một ảnh JPG, PNG hoặc WebP.",
-        "Chọn định dạng đầu ra và, đối với JPG/WebP, một mức chất lượng.",
-        "Nhấp vào Nén ảnh — quá trình xử lý diễn ra hoàn toàn trên trình duyệt của bạn.",
-        "Tải xuống kết quả hoặc chia sẻ trực tiếp từ thiết bị của bạn."
+        "Thả ảnh JPG, PNG hoặc WebP vào khung tải lên, hoặc nhấp vào đó để chọn tệp từ thiết bị (tối đa 25 MB).",
+        "Chọn định dạng đầu ra. WebP cho tệp nhỏ nhất với hầu hết ảnh, JPG dùng được ở mọi nơi, còn PNG giữ được độ trong suốt.",
+        "Với JPG và WebP, kéo thanh chất lượng. Mặc định 82% là mức cân bằng tốt; giá trị thấp hơn cho tệp nhỏ hơn nhưng ảnh mờ mịn rõ hơn.",
+        "Nhấp Nén ảnh và đợi giây lát trong khi trình duyệt xử lý.",
+        "So sánh dung lượng gốc với dung lượng sau nén, rồi tải kết quả xuống hoặc chia sẻ trực tiếp từ thiết bị."
       ],
       "features": [
-        "Chạy hoàn toàn trên trình duyệt của bạn — ảnh của bạn không bao giờ được tải lên bất kỳ đâu",
-        "Hỗ trợ JPG, PNG và WebP, cả đầu vào và đầu ra",
-        "Chất lượng có thể điều chỉnh cho đầu ra JPG và WebP",
-        "Xem mức giảm kích thước chính xác trước khi tải xuống"
+        "Chạy trong trình duyệt nên ảnh của bạn không bao giờ bị tải lên máy chủ",
+        "Đọc và xuất JPG, PNG và WebP",
+        "Chất lượng tùy chỉnh cho JPG và WebP, với mức mặc định hợp lý",
+        "Hiển thị chính xác dung lượng gốc và dung lượng sau nén trước khi tải xuống",
+        "Giữ nguyên kích thước điểm ảnh, chỉ dung lượng tệp thay đổi",
+        "Dùng được trên điện thoại, máy tính bảng và máy tính, không cần cài đặt hay đăng ký"
       ],
       "faq": [
         {
-          "question": "Nén có làm giảm chất lượng không?",
-          "answer": "JPG và WebP sử dụng nén có tổn hao chất lượng cao — về mặt hình ảnh không tổn hao ở cài đặt mặc định, với thanh trượt nếu bạn muốn đánh đổi chất lượng lấy tệp nhỏ hơn. Đầu ra PNG luôn không tổn hao."
+          "question": "Nén ảnh có làm giảm chất lượng không?",
+          "answer": "JPG và WebP dùng kiểu nén có mất dữ liệu, loại bỏ những chi tiết mắt khó nhận ra nhất. Ở mức mặc định 82%, sự khác biệt thường khó thấy; nếu kéo thanh xuống thấp hơn, tệp nhỏ hơn nhưng ảnh mềm hơn. Đầu ra PNG không mất dữ liệu nên không mất chi tiết nào."
         },
         {
-          "question": "Ảnh của tôi có được tải lên máy chủ không?",
-          "answer": "Không. Việc nén diễn ra hoàn toàn trên trình duyệt của bạn bằng Canvas API — tệp không bao giờ rời khỏi thiết bị của bạn."
+          "question": "Ảnh của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Trình duyệt xử lý ảnh ngay trên thiết bị của bạn và bản thân tệp không bao giờ rời khỏi máy tính hay điện thoại. MugoX chỉ ghi lại thống kê sử dụng ẩn danh như dung lượng tệp và định dạng đã chọn, không bao giờ ghi lại hình ảnh."
         },
         {
-          "question": "Định dạng nào tốt nhất để chọn?",
-          "answer": "WebP cho ra tệp nhỏ nhất đối với hầu hết ảnh trong khi vẫn giữ chất lượng tốt. Dùng JPG để có khả năng tương thích rộng nhất, hoặc PNG khi bạn cần độ trong suốt hoặc đầu ra không tổn hao."
+          "question": "Tôi nên chọn định dạng nào?",
+          "answer": "Chọn WebP để có tệp nhỏ nhất trên website và ứng dụng hiện đại. Chọn JPG khi cần khả năng tương thích rộng nhất, ví dụ cho email hoặc phần mềm cũ. Chọn PNG khi cần độ trong suốt hoặc phải giữ nguyên từng điểm ảnh."
         },
         {
-          "question": "Có giới hạn số lượng ảnh tôi có thể nén không?",
-          "answer": "Tài khoản miễn phí có giới hạn hàng ngày; MugoX Pro loại bỏ hoàn toàn giới hạn này."
+          "question": "Vì sao tệp đã nén lại lớn hơn tệp gốc?",
+          "answer": "Ảnh vốn đã được tối ưu tốt có thể phình ra khi mã hóa lại, đặc biệt là tệp PNG và JPG lưu ở chất lượng thấp. Hãy thử WebP, giảm chất lượng hoặc giữ nguyên bản gốc. Công cụ sẽ báo cho bạn khi kết quả không nhỏ hơn."
+        },
+        {
+          "question": "Nền trong suốt sẽ ra sao?",
+          "answer": "PNG và WebP giữ được độ trong suốt. JPG không lưu được, nên khi chọn JPG, vùng trong suốt sẽ được tô màu trắng."
+        },
+        {
+          "question": "Siêu dữ liệu như vị trí GPS có được giữ lại không?",
+          "answer": "Không. Việc mã hóa lại trong trình duyệt loại bỏ siêu dữ liệu EXIF, gồm thông tin máy ảnh và vị trí GPS, rất hữu ích trước khi bạn chia sẻ ảnh công khai."
+        },
+        {
+          "question": "Giới hạn dung lượng tệp là bao nhiêu và hỗ trợ những định dạng nào?",
+          "answer": "Bạn có thể nén ảnh JPG, PNG và WebP với dung lượng tối đa 25 MB mỗi tệp. GIF, HEIC, SVG và các định dạng khác không được công cụ này hỗ trợ."
+        },
+        {
+          "question": "Tôi có thể nén nhiều ảnh cùng lúc không?",
+          "answer": "Công cụ xử lý từng ảnh một để kết quả luôn nhanh và dễ đoán, kể cả trên điện thoại. Bản miễn phí có giới hạn số lần dùng mỗi ngày; MugoX Pro gỡ bỏ giới hạn này."
         }
-      ]
+      ],
+      "aboutTitle": "Công cụ nén ảnh là gì?",
+      "about": [
+        "Công cụ nén ảnh mã hóa lại bức ảnh để tệp chiếm ít dung lượng hơn mà trông gần như không đổi. Ảnh nhẹ hơn tải nhanh hơn trên website, nằm trong giới hạn tệp đính kèm email, tải lên nhanh hơn khi mạng chậm và tốn ít bộ nhớ hơn trên điện thoại hoặc đám mây.",
+        "Công cụ nén này chạy hoàn toàn trong trình duyệt của bạn. Khi bạn chọn một tệp, chính thiết bị của bạn giải mã rồi mã hóa lại nó bằng bộ xử lý ảnh tích hợp của trình duyệt, nên ảnh không bao giờ được tải lên máy chủ của MugoX. Nhờ vậy công cụ rất nhanh, còn ảnh riêng tư, bản quét giấy tờ hay thiết kế chưa công bố vẫn nằm trong tay bạn.",
+        "Bạn chọn định dạng đầu ra và, với JPG và WebP, mức độ nén. Công cụ hiển thị dung lượng gốc và dung lượng mới cạnh nhau để bạn biết chính xác mình tiết kiệm được bao nhiêu trước khi tải xuống."
+      ],
+      "useCases": [
+        {
+          "title": "Website nhanh hơn",
+          "text": "Ảnh lớn là một trong những nguyên nhân phổ biến nhất khiến trang tải chậm. Hãy nén ảnh chính và ảnh sản phẩm trước khi đăng lên website hoặc CMS của bạn."
+        },
+        {
+          "title": "Email và nhắn tin",
+          "text": "Giúp ảnh nằm trong giới hạn tệp đính kèm, hoặc gửi nhanh qua kết nối di động yếu."
+        },
+        {
+          "title": "Biểu mẫu và hồ sơ",
+          "text": "Nhiều cổng thông tin giới hạn tệp tải lên ở mức 200 KB hoặc 1 MB. Hãy giảm dung lượng ảnh hoặc bản quét cho vừa, rồi kiểm tra xem ảnh còn rõ không."
+        },
+        {
+          "title": "Tiết kiệm bộ nhớ",
+          "text": "Thu nhỏ thư mục ảnh chụp màn hình hoặc ảnh điện thoại trước khi lưu trữ để giải phóng dung lượng trên thiết bị hoặc đám mây."
+        }
+      ],
+      "tips": [
+        "Ảnh chụp nén tốt hơn nhiều so với ảnh chụp màn hình hay đồ họa phẳng. Nếu ảnh chụp màn hình PNG hầu như không nhỏ đi, hãy thử WebP.",
+        "Bắt đầu với chất lượng mặc định rồi giảm dần từng chút. Dừng lại ngay khi bạn thấy chữ hoặc các nét mảnh bị mờ.",
+        "Hãy giữ lại tệp gốc. Các định dạng nén có mất dữ liệu sẽ mất thêm chút chi tiết mỗi lần lưu lại, vì vậy hãy luôn nén từ bản gốc chứ không phải từ bản đã nén.",
+        "Để giảm dung lượng hơn nữa, hãy giảm kích thước ảnh trước bằng công cụ Thay Đổi Kích Thước Ảnh rồi mới nén. Một bức ảnh rộng 4.000 điểm ảnh lớn hơn nhiều so với nhu cầu của hầu hết màn hình."
+      ],
+      "error_unsupported": "Loại tệp không được hỗ trợ. Hãy chọn ảnh JPG, PNG hoặc WebP.",
+      "error_tooLarge": "Tệp quá lớn. Dung lượng tối đa là 25 MB.",
+      "error_empty": "Tệp trống. Hãy chọn một ảnh khác.",
+      "notSmallerBadge": "Không nhỏ hơn",
+      "notSmallerHint": "Kết quả không nhỏ hơn bản gốc. Hãy thử WebP, giảm chất lượng hoặc giữ nguyên tệp gốc."
     },
     "word_counter": {
       "title": "Đếm Từ",
@@ -1194,7 +1250,7 @@
     },
     "merge_pdf": {
       "title": "Ghép PDF",
-      "description": "Kết hợp nhiều tệp PDF thành một, theo bất kỳ thứ tự nào bạn chọn — kéo để sắp xếp lại trước khi ghép.",
+      "description": "Ghép các tệp PDF thành một tài liệu miễn phí ngay trong trình duyệt. Sắp xếp thứ tự, ghép tối đa 20 PDF rồi tải xuống — không cần tải lên, không cần đăng ký.",
       "dropzoneTitle": "Thêm tệp PDF",
       "dropzoneHint": "Nhấp hoặc kéo — tối đa 20 tệp",
       "someFilesSkipped": "Một số tệp đã bị bỏ qua — chỉ chấp nhận tệp PDF.",
@@ -1205,35 +1261,92 @@
       "mergeButton": "Ghép {count} PDF & tải xuống",
       "needOneMore": "Thêm ít nhất một PDF nữa để ghép.",
       "howTo": [
-        "Thêm hai tệp PDF trở lên bằng cách nhấp hoặc kéo chúng vào.",
-        "Kéo các tệp lên hoặc xuống để đặt thứ tự chúng sẽ được ghép.",
-        "Xóa bất kỳ tệp nào bạn không muốn bằng nút X.",
-        "Nhấp vào Ghép & tải xuống để nhận tệp PDF đã kết hợp."
+        "Thêm hai tệp PDF trở lên bằng cách nhấp vào khung tải lên hoặc kéo chúng vào. Bạn có thể thêm tệp làm nhiều lần.",
+        "Kiểm tra danh sách. Số bên cạnh mỗi tệp cho biết vị trí của nó trong tài liệu đã ghép.",
+        "Đổi thứ tự bằng mũi tên lên và xuống, hoặc trên máy tính thì kéo một tệp sang vị trí mới.",
+        "Xóa bằng nút X bất kỳ tệp nào bạn thêm nhầm.",
+        "Nhấp nút ghép. PDF đã ghép được tải xuống tự động, và công cụ hiển thị số trang cùng dung lượng."
       ],
       "features": [
-        "Ghép tối đa 20 tệp PDF cùng lúc",
-        "Sắp xếp lại bằng kéo-thả trước khi ghép",
-        "Giữ nguyên văn bản, phông chữ và chất lượng hình ảnh từ mọi tệp gốc",
-        "Xử lý hoàn toàn trên trình duyệt của bạn"
+        "Ghép tối đa 20 PDF cùng lúc, tổng cộng đến 250 MB",
+        "Sắp xếp lại bằng nút mũi tên (dùng được trên điện thoại) hoặc bằng cách kéo",
+        "Các trang được sao chép chứ không bị làm phẳng, nên văn bản, phông chữ và chất lượng ảnh được giữ nguyên",
+        "Xử lý ngay trong trình duyệt — tệp không bao giờ bị tải lên",
+        "Thông báo rõ ràng nêu tên tệp nếu tệp bị hỏng hoặc có mật khẩu",
+        "Hiển thị số trang và dung lượng của PDF hoàn chỉnh"
       ],
       "faq": [
         {
           "question": "Có giới hạn số lượng tệp không?",
-          "answer": "Bạn có thể ghép tối đa 20 tệp PDF trong một lần thao tác."
+          "answer": "Bạn có thể ghép tối đa 20 tệp PDF mỗi lần, với tổng dung lượng đến 250 MB. Để ghép nhiều hơn, hãy ghép làm hai đợt rồi ghép hai kết quả lại."
         },
         {
-          "question": "Tôi có thể thay đổi thứ tự các trang không?",
-          "answer": "Có — kéo và thả các tệp trong danh sách để sắp xếp lại trước khi ghép; các trang sẽ xuất hiện trong PDF đã ghép theo thứ tự đó."
+          "question": "Tôi có thể đổi thứ tự các tệp không?",
+          "answer": "Có. Dùng mũi tên lên và xuống bên cạnh mỗi tệp, hoặc kéo tệp trên máy tính. Các trang xuất hiện trong PDF đã ghép theo đúng thứ tự trong danh sách."
         },
         {
-          "question": "Việc ghép có ảnh hưởng đến chất lượng không?",
-          "answer": "Không, các trang được sao chép theo cấu trúc thay vì làm phẳng thành hình ảnh, vì vậy văn bản, phông chữ và chất lượng hình ảnh được giữ nguyên."
+          "question": "Ghép PDF có làm giảm chất lượng không?",
+          "answer": "Không. Các trang được sao chép nguyên trạng thay vì chuyển thành ảnh, nên văn bản vẫn sắc nét và tìm kiếm được, còn hình ảnh giữ nguyên chất lượng gốc."
         },
         {
-          "question": "Tệp PDF của tôi có được tải lên đâu không?",
-          "answer": "Không — việc ghép diễn ra hoàn toàn trên trình duyệt của bạn; tệp của bạn không bao giờ được gửi đến máy chủ."
+          "question": "PDF của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Việc ghép chạy trong trình duyệt và tệp không bao giờ rời khỏi thiết bị của bạn. MugoX chỉ ghi lại thống kê sử dụng ẩn danh như số lượng tệp, không bao giờ ghi nội dung."
+        },
+        {
+          "question": "Vì sao công cụ báo PDF của tôi có mật khẩu?",
+          "answer": "Công cụ không thể đọc PDF đã mã hóa, và việc ghép chúng sẽ tạo ra các trang trống hoặc hỏng. Hãy gỡ mật khẩu trong chương trình bạn đã dùng tạo tệp, lưu một bản sao rồi thêm bản sao đó."
+        },
+        {
+          "question": "Dấu trang, liên kết và trường biểu mẫu có được giữ lại không?",
+          "answer": "Các trang và nội dung hiển thị được giữ lại. Những thành phần ở cấp tài liệu như cấu trúc dấu trang của từng tệp nguồn và các trường biểu mẫu tương tác có thể không được chuyển sang PDF đã ghép."
+        },
+        {
+          "question": "Tôi có thể ghép PDF trên điện thoại không?",
+          "answer": "Có. Công cụ chạy được trên trình duyệt di động, và các nút mũi tên cho phép đổi thứ tự mà không cần kéo. Tệp rất lớn có thể chậm trên điện thoại cũ, nên tổng dung lượng được giới hạn ở 250 MB."
+        },
+        {
+          "question": "Tôi có thể chỉ ghép một số trang của PDF không?",
+          "answer": "Công cụ này ghép nguyên cả tệp. Để chỉ dùng một số trang, hãy dùng Trích Xuất Trang PDF hoặc Tách PDF trước, rồi ghép kết quả."
         }
-      ]
+      ],
+      "aboutTitle": "Ghép PDF để làm gì?",
+      "about": [
+        "Ghép PDF là gộp nhiều tệp PDF riêng lẻ thành một tài liệu duy nhất, theo thứ tự bạn chọn. Đây là cách nhanh nhất để biến thư xin việc, CV và các chứng chỉ thành một bộ hồ sơ, nối các trang đã quét thành một tệp, hoặc gom hóa đơn và biên lai cho báo cáo chi phí.",
+        "Công cụ này ghép tệp của bạn ngay trong trình duyệt. Các trang được sao chép nguyên trạng, nên văn bản vẫn chọn và tìm kiếm được, phông chữ và hình ảnh giữ nguyên chất lượng gốc, và không có gì bị chuyển thành ảnh. PDF của bạn không bao giờ được tải lên máy chủ của MugoX, điều quan trọng với hợp đồng, sao kê và giấy tờ tùy thân.",
+        "Thêm tối đa 20 tệp, sắp xếp thứ tự bằng các mũi tên hoặc bằng cách kéo, rồi tải xuống một PDF đã ghép. Khi xong, công cụ cho bạn biết kết quả có bao nhiêu trang và dung lượng bao nhiêu."
+      ],
+      "useCases": [
+        {
+          "title": "Bộ hồ sơ xin việc",
+          "text": "Ghép thư xin việc, CV, bản sao giấy tờ tùy thân và chứng chỉ thành một tệp đáp ứng quy định chỉ được tải lên một tệp của cổng thông tin."
+        },
+        {
+          "title": "Tài liệu đã quét",
+          "text": "Gộp các bản quét của từng trang, hoặc của mặt trước và mặt sau, thành một tài liệu theo đúng thứ tự đọc."
+        },
+        {
+          "title": "Hóa đơn và báo cáo",
+          "text": "Gom hóa đơn, biên lai hoặc báo cáo hằng tháng vào một PDF để gửi kế toán, thanh toán chi phí hoặc gửi khách hàng."
+        },
+        {
+          "title": "Học tập và tra cứu",
+          "text": "Tập hợp ghi chép bài giảng, bài viết và tài liệu phát tay cùng một chủ đề vào một tệp dễ lưu trữ và tìm kiếm."
+        }
+      ],
+      "tips": [
+        "Đặt tên tệp theo thứ tự mong muốn (01-bìa, 02-cv) trước khi thêm, để danh sách bắt đầu đã đúng thứ tự.",
+        "Chỉ ghép những tệp bạn có quyền kết hợp, và xem lại kết quả một lần trước khi gửi đi.",
+        "Nếu tệp có mật khẩu, hãy gỡ bảo vệ trước trong chương trình đã tạo ra nó. Công cụ này không thể ghép tệp bị khóa.",
+        "Nếu tệp đã ghép quá lớn để gửi email, hãy cho nó qua công cụ Nén PDF sau đó."
+      ],
+      "error_unreadable": "Không thể đọc “{name}”. Hãy thử thêm lại.",
+      "error_invalid": "“{name}” bị hỏng hoặc không phải PDF hợp lệ.",
+      "error_encrypted": "“{name}” có mật khẩu. Hãy gỡ mật khẩu rồi thêm lại.",
+      "tooMany": "Bạn có thể ghép tối đa {max} tệp. Các tệp thừa chưa được thêm.",
+      "tooLarge": "Tổng dung lượng các tệp tối đa là {max} MB. Một số tệp chưa được thêm.",
+      "moveUp": "Chuyển {name} lên",
+      "moveDown": "Chuyển {name} xuống",
+      "doneDetail": "{files} tệp, {pages} trang, {size}."
     },
     "split_pdf": {
       "title": "Tách PDF",

@@ -108,9 +108,8 @@
     "marketplace": {
       "eyebrow": "Marketplace",
       "title": "Temukan produk yang berguna",
-      "body": "MugoX sedang membangun marketplace tempat Anda dapat menemukan produk digital dan fisik yang berguna, berdampingan dengan alat yang sudah Anda gunakan.",
-      "cta": "Lihat pratinjau marketplace",
-      "comingSoonNote": "Daftar produk marketplace akan segera hadir."
+      "body": "Temukan produk digital dan fisik yang berguna, dikurasi bersama alat yang sudah Anda gunakan.",
+      "cta": "Kunjungi marketplace"
     },
     "premium": {
       "eyebrow": "Premium",
@@ -216,7 +215,10 @@
       "copyResult": "Salin hasil",
       "reset": "Atur ulang",
       "toolCount": "{count, plural, other {# alat}}",
-      "fromTheBlog": "Dari blog"
+      "fromTheBlog": "Dari blog",
+      "aboutTitle": "Tentang alat ini",
+      "useCasesTitle": "Kegunaan umum",
+      "tipsTitle": "Tips untuk hasil terbaik"
     },
     "index": {
       "title": "Alat online gratis",
@@ -226,7 +228,7 @@
     },
     "image_compressor": {
       "title": "Kompresor Gambar",
-      "description": "Kompres gambar JPG, PNG, dan WebP langsung di browser Anda — tanpa unggah, tanpa menunggu, tidak ada yang meninggalkan perangkat Anda.",
+      "description": "Kompres gambar JPG, PNG, dan WebP gratis di browser. Kecilkan ukuran file dengan kualitas yang bisa diatur, tanpa unggah dan tanpa daftar.",
       "dropzoneTitle": "Jatuhkan gambar di sini, atau klik untuk memilih satu",
       "dropzoneHint": "JPG, PNG, atau WebP — hingga 25MB",
       "formatLabel": "Format keluaran",
@@ -237,35 +239,89 @@
       "originalSize": "Ukuran asli",
       "compressedSize": "Ukuran terkompresi",
       "howTo": [
-        "Jatuhkan atau pilih gambar JPG, PNG, atau WebP.",
-        "Pilih format keluaran dan, untuk JPG/WebP, tingkat kualitas.",
-        "Klik Kompres gambar — pemrosesan terjadi sepenuhnya di browser Anda.",
-        "Unduh hasilnya atau bagikan langsung dari perangkat Anda."
+        "Jatuhkan gambar JPG, PNG, atau WebP ke kotak unggah, atau klik untuk memilih file dari perangkat Anda (hingga 25 MB).",
+        "Pilih format keluaran. WebP menghasilkan file terkecil untuk kebanyakan foto, JPG berfungsi di mana saja, dan PNG mempertahankan transparansi.",
+        "Untuk JPG dan WebP, geser penggeser kualitas. Bawaan 82% adalah keseimbangan yang baik; nilai lebih rendah menghasilkan file lebih kecil dengan gambar yang tampak lebih lembut.",
+        "Klik Kompres gambar dan tunggu sebentar selagi browser bekerja.",
+        "Bandingkan ukuran asli dan ukuran hasil kompres, lalu unduh hasilnya atau bagikan langsung dari perangkat Anda."
       ],
       "features": [
-        "Berjalan sepenuhnya di browser Anda — gambar Anda tidak pernah diunggah ke mana pun",
-        "Mendukung JPG, PNG, dan WebP, baik masuk maupun keluar",
-        "Kualitas yang dapat disesuaikan untuk keluaran JPG dan WebP",
-        "Lihat pengurangan ukuran yang tepat sebelum mengunduh"
+        "Berjalan di browser, sehingga gambar Anda tidak pernah diunggah ke server",
+        "Membaca dan menghasilkan JPG, PNG, dan WebP",
+        "Kualitas dapat diatur untuk JPG dan WebP, dengan nilai bawaan yang wajar",
+        "Menampilkan ukuran asli dan hasil kompres yang tepat sebelum diunduh",
+        "Mempertahankan dimensi piksel, hanya ukuran file yang berubah",
+        "Berfungsi di ponsel, tablet, dan komputer tanpa instalasi atau pendaftaran"
       ],
       "faq": [
         {
-          "question": "Apakah kompresi mengurangi kualitas?",
-          "answer": "JPG dan WebP menggunakan kompresi lossy berkualitas tinggi — secara visual lossless pada pengaturan default, dengan penggeser jika Anda ingin menukar kualitas dengan berkas yang lebih kecil. Keluaran PNG selalu lossless."
+          "question": "Apakah mengompres gambar menurunkan kualitasnya?",
+          "answer": "JPG dan WebP memakai kompresi lossy yang membuang detail yang paling sulit dilihat mata. Pada pengaturan bawaan 82%, perbedaannya biasanya sulit terlihat; jika penggeser diturunkan, file jadi lebih kecil tetapi lebih lembut. Keluaran PNG bersifat lossless, jadi tidak ada detail yang hilang."
         },
         {
           "question": "Apakah gambar saya diunggah ke server?",
-          "answer": "Tidak. Kompresi terjadi sepenuhnya di browser Anda menggunakan Canvas API — berkas tidak pernah meninggalkan perangkat Anda."
+          "answer": "Tidak. Gambar diproses di perangkat Anda oleh browser, dan file itu sendiri tidak pernah keluar dari komputer atau ponsel Anda. MugoX hanya mencatat statistik penggunaan anonim seperti ukuran file dan format yang dipilih, tidak pernah gambarnya."
         },
         {
-          "question": "Format apa yang terbaik untuk dipilih?",
-          "answer": "WebP memberikan berkas terkecil untuk sebagian besar foto sambil mempertahankan kualitas yang baik. Gunakan JPG untuk kompatibilitas terluas, atau PNG saat Anda memerlukan transparansi atau keluaran lossless."
+          "question": "Format mana yang sebaiknya dipilih?",
+          "answer": "Pilih WebP untuk file terkecil di situs web dan aplikasi modern. Pilih JPG jika butuh kompatibilitas terluas, misalnya untuk email atau perangkat lunak lama. Pilih PNG jika butuh transparansi atau harus menjaga setiap piksel apa adanya."
         },
         {
-          "question": "Apakah ada batas jumlah gambar yang bisa saya kompres?",
-          "answer": "Akun gratis memiliki batas harian; MugoX Pro menghapus batas sepenuhnya."
+          "question": "Mengapa file hasil kompres lebih besar dari aslinya?",
+          "answer": "Gambar yang sudah dioptimalkan dengan baik bisa membesar saat dikodekan ulang, terutama file PNG dan JPG yang disimpan dengan kualitas rendah. Coba WebP, turunkan kualitas, atau simpan file asli. Alat ini memberi tahu Anda ketika hasilnya tidak lebih kecil."
+        },
+        {
+          "question": "Bagaimana dengan latar belakang transparan?",
+          "answer": "PNG dan WebP mempertahankan transparansi. JPG tidak dapat menyimpannya, sehingga area transparan diisi putih saat Anda memilih JPG."
+        },
+        {
+          "question": "Apakah metadata seperti lokasi GPS tetap ada?",
+          "answer": "Tidak. Pengodean ulang di browser membuang metadata EXIF, termasuk data kamera dan lokasi GPS, yang berguna sebelum Anda membagikan foto secara publik."
+        },
+        {
+          "question": "Berapa batas ukuran file dan format apa yang didukung?",
+          "answer": "Anda dapat mengompres gambar JPG, PNG, dan WebP hingga 25 MB per file. GIF, HEIC, SVG, dan format lain tidak didukung oleh alat ini."
+        },
+        {
+          "question": "Bisakah saya mengompres banyak gambar sekaligus?",
+          "answer": "Alat ini memproses satu gambar setiap kali agar hasilnya tetap cepat dan dapat diprediksi, bahkan di ponsel. Penggunaan gratis memiliki batas proses harian; MugoX Pro menghapus batas tersebut."
         }
-      ]
+      ],
+      "aboutTitle": "Apa itu kompresor gambar?",
+      "about": [
+        "Kompresor gambar mengodekan ulang sebuah gambar agar ukuran file lebih kecil dengan tampilan yang hampir sama. Gambar yang lebih kecil dimuat lebih cepat di situs web, muat dalam batas lampiran email, lebih cepat diunggah di koneksi lambat, dan memakai lebih sedikit penyimpanan di ponsel atau cloud.",
+        "Kompresor ini berjalan sepenuhnya di browser Anda. Saat Anda memilih file, perangkat Anda sendiri mendekode dan mengodekannya ulang dengan mesin gambar bawaan browser, sehingga gambar tidak pernah diunggah ke server MugoX. Hasilnya cepat, dan foto pribadi, pindaian KTP, atau desain yang belum dirilis tetap ada pada Anda.",
+        "Anda memilih format keluaran dan, untuk JPG dan WebP, seberapa kuat kompresinya. Alat ini menampilkan ukuran asli dan ukuran baru berdampingan, jadi Anda bisa melihat persis berapa yang dihemat sebelum mengunduh apa pun."
+      ],
+      "useCases": [
+        {
+          "title": "Situs web lebih cepat",
+          "text": "Foto berukuran besar adalah salah satu penyebab paling umum halaman lambat dimuat. Kompres gambar utama dan foto produk sebelum mengunggahnya ke situs atau CMS Anda."
+        },
+        {
+          "title": "Email dan pesan",
+          "text": "Buat foto muat dalam batas lampiran, atau kirim dengan cepat lewat koneksi seluler yang lemah."
+        },
+        {
+          "title": "Formulir dan pendaftaran",
+          "text": "Banyak portal membatasi unggahan hingga 200 KB atau 1 MB. Kecilkan foto atau pindaian sampai cukup, lalu pastikan masih terlihat jelas."
+        },
+        {
+          "title": "Menghemat penyimpanan",
+          "text": "Kecilkan folder tangkapan layar atau foto ponsel sebelum diarsipkan untuk melapangkan ruang di perangkat atau cloud."
+        }
+      ],
+      "tips": [
+        "Foto jauh lebih mudah dikompres daripada tangkapan layar atau grafik datar. Jika tangkapan layar PNG nyaris tidak mengecil, coba WebP.",
+        "Mulailah dari kualitas bawaan, lalu turunkan sedikit demi sedikit. Berhenti begitu Anda melihat gambar melembut di sekitar teks atau tepi halus.",
+        "Simpan file asli Anda. Format lossy kehilangan sedikit detail setiap kali disimpan ulang, jadi selalu kompres dari file asli, bukan dari salinan yang sudah dikompres.",
+        "Untuk memperkecil file lebih jauh, kurangi dulu dimensinya dengan alat Ubah Ukuran Gambar, lalu kompres. Foto selebar 4.000 piksel jauh lebih besar daripada yang dibutuhkan kebanyakan layar."
+      ],
+      "error_unsupported": "Jenis file tidak didukung. Pilih gambar JPG, PNG, atau WebP.",
+      "error_tooLarge": "File ini terlalu besar. Ukuran maksimum adalah 25 MB.",
+      "error_empty": "File ini kosong. Pilih gambar lain.",
+      "notSmallerBadge": "Tidak lebih kecil",
+      "notSmallerHint": "Hasilnya tidak lebih kecil dari aslinya. Coba WebP, turunkan kualitas, atau simpan file asli Anda."
     },
     "word_counter": {
       "title": "Penghitung Kata",
@@ -1194,7 +1250,7 @@
     },
     "merge_pdf": {
       "title": "Gabungkan PDF",
-      "description": "Gabungkan beberapa file PDF menjadi satu, dengan urutan sesuai pilihan Anda — seret untuk mengatur ulang urutan sebelum digabungkan.",
+      "description": "Gabungkan file PDF menjadi satu dokumen gratis di browser. Atur urutan, gabungkan hingga 20 PDF, lalu unduh — tanpa unggah dan tanpa daftar.",
       "dropzoneTitle": "Tambahkan file PDF",
       "dropzoneHint": "Klik atau seret — hingga 20 file",
       "someFilesSkipped": "Beberapa file dilewati — hanya file PDF yang diterima.",
@@ -1205,35 +1261,92 @@
       "mergeButton": "Gabungkan {count} PDF & unduh",
       "needOneMore": "Tambahkan minimal satu PDF lagi untuk digabungkan.",
       "howTo": [
-        "Tambahkan dua atau lebih file PDF dengan mengklik atau menyeretnya.",
-        "Seret file ke atas atau bawah untuk mengatur urutan penggabungan.",
-        "Hapus file yang tidak diinginkan dengan tombol X.",
-        "Klik Gabungkan & unduh untuk mendapatkan PDF gabungan Anda."
+        "Tambahkan dua file PDF atau lebih dengan mengeklik kotak unggah atau menyeretnya ke sana. Anda bisa menambah file dalam beberapa kali.",
+        "Periksa daftarnya. Angka di samping setiap file menunjukkan posisinya dalam dokumen gabungan.",
+        "Ubah urutan dengan panah atas dan bawah, atau di komputer seret file ke posisi baru.",
+        "Hapus file yang tidak sengaja ditambahkan dengan tombol X.",
+        "Klik tombol gabungkan. PDF gabungan terunduh otomatis, dan alat ini menampilkan jumlah halaman serta ukurannya."
       ],
       "features": [
-        "Gabungkan hingga 20 PDF sekaligus",
-        "Atur ulang urutan dengan seret-dan-lepas sebelum digabungkan",
-        "Mempertahankan teks, font, dan kualitas gambar dari setiap file sumber",
-        "Diproses sepenuhnya di browser Anda"
+        "Menggabungkan hingga 20 PDF sekaligus, total hingga 250 MB",
+        "Atur ulang dengan tombol panah (berfungsi di ponsel) atau dengan menyeret",
+        "Halaman disalin, bukan diratakan, sehingga teks, font, dan kualitas gambar terjaga",
+        "Diproses di browser — file tidak pernah diunggah",
+        "Pesan yang jelas menyebut nama file jika rusak atau dilindungi kata sandi",
+        "Menampilkan jumlah halaman dan ukuran PDF hasil"
       ],
       "faq": [
         {
           "question": "Apakah ada batas jumlah file?",
-          "answer": "Anda dapat menggabungkan hingga 20 file PDF dalam satu operasi."
+          "answer": "Anda dapat menggabungkan hingga 20 file PDF sekaligus, dengan ukuran total hingga 250 MB. Untuk menggabungkan lebih banyak, gabungkan dalam dua putaran lalu gabungkan kedua hasilnya."
         },
         {
-          "question": "Bisakah saya mengubah urutan halaman?",
-          "answer": "Ya — seret dan lepas file dalam daftar untuk mengatur ulang urutannya sebelum digabungkan; halaman akan muncul dalam PDF gabungan sesuai urutan tersebut."
+          "question": "Bisakah saya mengubah urutan file?",
+          "answer": "Bisa. Gunakan panah atas dan bawah di samping setiap file, atau seret file di komputer. Halaman muncul di PDF gabungan sesuai urutan dalam daftar."
         },
         {
-          "question": "Apakah penggabungan memengaruhi kualitas?",
-          "answer": "Tidak, halaman disalin secara struktural, bukan diratakan menjadi gambar, sehingga teks, font, dan kualitas gambar tetap terjaga."
+          "question": "Apakah menggabungkan menurunkan kualitas?",
+          "answer": "Tidak. Halaman disalin apa adanya, bukan diubah menjadi gambar, sehingga teks tetap tajam dan bisa dicari, dan gambar mempertahankan kualitas aslinya."
         },
         {
-          "question": "Apakah PDF saya diunggah ke suatu tempat?",
-          "answer": "Tidak — penggabungan sepenuhnya terjadi di browser Anda; file Anda tidak pernah dikirim ke server."
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak. Penggabungan berjalan di browser Anda dan file tidak pernah keluar dari perangkat. MugoX hanya mencatat statistik penggunaan anonim seperti jumlah file, tidak pernah isinya."
+        },
+        {
+          "question": "Mengapa PDF saya disebut dilindungi kata sandi?",
+          "answer": "Alat ini tidak dapat membaca PDF terenkripsi, dan menggabungkannya akan menghasilkan halaman kosong atau rusak. Hapus kata sandi di program tempat Anda membuat file, simpan salinannya, lalu tambahkan salinan itu."
+        },
+        {
+          "question": "Apakah bookmark, tautan, dan kolom formulir tetap ada?",
+          "answer": "Halaman beserta isi yang terlihat tetap ada. Elemen tingkat dokumen seperti struktur bookmark dari tiap file sumber dan kolom formulir interaktif mungkin tidak ikut terbawa ke PDF gabungan."
+        },
+        {
+          "question": "Bisakah saya menggabungkan PDF di ponsel?",
+          "answer": "Bisa. Alat ini berfungsi di browser seluler, dan tombol panah memungkinkan mengubah urutan tanpa menyeret. File yang sangat besar bisa lambat di ponsel lama, karena itu totalnya dibatasi 250 MB."
+        },
+        {
+          "question": "Bisakah saya menggabungkan hanya sebagian halaman PDF?",
+          "answer": "Alat ini menggabungkan file utuh. Untuk memakai hanya sebagian halaman, gunakan dulu Ekstrak Halaman PDF atau Pisahkan PDF, lalu gabungkan hasilnya."
         }
-      ]
+      ],
+      "aboutTitle": "Apa fungsi menggabungkan PDF?",
+      "about": [
+        "Menggabungkan PDF berarti menyatukan beberapa file PDF terpisah menjadi satu dokumen, dengan urutan yang Anda pilih. Ini cara tercepat untuk mengubah surat lamaran, CV, dan sertifikat menjadi satu berkas lamaran, menyatukan halaman hasil pindaian dalam satu file, atau mengumpulkan faktur dan kuitansi untuk laporan pengeluaran.",
+        "Alat ini menggabungkan file Anda langsung di browser. Halaman disalin apa adanya, sehingga teks tetap bisa dipilih dan dicari, font dan gambar mempertahankan kualitas aslinya, dan tidak ada yang diubah menjadi gambar. PDF Anda tidak pernah diunggah ke server MugoX, yang penting untuk kontrak, rekening koran, dan dokumen identitas.",
+        "Tambahkan hingga 20 file, urutkan dengan tombol panah atau dengan menyeret, lalu unduh satu PDF gabungan. Setelah selesai, alat ini menampilkan jumlah halaman dan ukuran hasilnya."
+      ],
+      "useCases": [
+        {
+          "title": "Berkas lamaran",
+          "text": "Gabungkan surat lamaran, CV, salinan KTP, dan sertifikat menjadi satu file yang memenuhi aturan unggah tunggal di sebuah portal."
+        },
+        {
+          "title": "Dokumen hasil pindaian",
+          "text": "Gabungkan pindaian halaman terpisah, atau sisi depan dan belakang, menjadi satu dokumen dengan urutan baca yang benar."
+        },
+        {
+          "title": "Faktur dan laporan",
+          "text": "Kumpulkan faktur, kuitansi, atau laporan bulanan dalam satu PDF untuk akuntansi, klaim biaya, atau klien."
+        },
+        {
+          "title": "Belajar dan referensi",
+          "text": "Satukan catatan kuliah, artikel, dan handout satu topik dalam satu file yang mudah disimpan dan dicari."
+        }
+      ],
+      "tips": [
+        "Beri nama file sesuai urutan yang diinginkan (01-sampul, 02-cv) sebelum menambahkannya, sehingga daftar langsung dimulai dengan urutan yang benar.",
+        "Gabungkan hanya file yang Anda berhak menggabungkannya, dan periksa hasilnya sekali sebelum dikirim.",
+        "Jika file dilindungi kata sandi, hapus dulu perlindungannya di program yang membuatnya. Alat ini tidak dapat menggabungkan file yang terkunci.",
+        "Jika file gabungan terlalu besar untuk email, jalankan setelahnya lewat alat Kompres PDF."
+      ],
+      "error_unreadable": "“{name}” tidak dapat dibaca. Coba tambahkan lagi.",
+      "error_invalid": "“{name}” rusak atau bukan PDF yang valid.",
+      "error_encrypted": "“{name}” dilindungi kata sandi. Hapus kata sandinya, lalu tambahkan lagi.",
+      "tooMany": "Anda dapat menggabungkan hingga {max} file. File selebihnya tidak ditambahkan.",
+      "tooLarge": "Total ukuran file maksimal {max} MB. Beberapa file tidak ditambahkan.",
+      "moveUp": "Naikkan {name}",
+      "moveDown": "Turunkan {name}",
+      "doneDetail": "{files} file, {pages} halaman, {size}."
     },
     "split_pdf": {
       "title": "Pisahkan PDF",

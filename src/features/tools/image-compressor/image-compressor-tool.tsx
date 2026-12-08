@@ -60,7 +60,8 @@ export default function ImageCompressorTool() {
     try {
       validateImageFile(selected);
     } catch (error) {
-      const message = error instanceof ImageValidationError ? error.message : "Invalid file.";
+      const message =
+        error instanceof ImageValidationError ? t(`error_${error.code}`) : t("error_unsupported");
       setErrorMessage(message);
       trackEvent("tool_failed", { tool: TOOL_SLUG, reason: "validation" });
       return;
@@ -255,9 +256,13 @@ export default function ImageCompressorTool() {
         <Card className="p-6">
           <div className="flex items-center justify-between">
             <h3 className="font-display text-base font-semibold text-ink">{t("resultTitle")}</h3>
-            <Badge variant="success">
-              {t("savedPercent", { percent: Math.max(0, Math.round(result.savedPercent)) })}
-            </Badge>
+            {result.compressedBytes < result.originalBytes ? (
+              <Badge variant="success">
+                {t("savedPercent", { percent: Math.max(0, Math.round(result.savedPercent)) })}
+              </Badge>
+            ) : (
+              <Badge variant="outline">{t("notSmallerBadge")}</Badge>
+            )}
           </div>
           <div className="mt-4 grid grid-cols-2 gap-4 text-sm">
             <div>
@@ -269,6 +274,9 @@ export default function ImageCompressorTool() {
               <p className="font-medium text-ink">{formatBytes(result.compressedBytes)}</p>
             </div>
           </div>
+          {result.compressedBytes >= result.originalBytes && (
+            <p className="mt-4 text-sm text-ink-muted">{t("notSmallerHint")}</p>
+          )}
           <div className="mt-6 flex flex-col gap-2 sm:flex-row">
             <Button onClick={handleDownload} className="flex-1">
               <Download className="size-4" />

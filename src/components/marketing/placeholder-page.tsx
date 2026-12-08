@@ -10,10 +10,13 @@ export async function buildPlaceholderMetadata({
   eyebrow,
   titleKey,
   bodyKey,
+  noIndex = false,
 }: {
   locale: string;
   path: string;
   eyebrow: string;
+  /** Pages with no real content yet stay out of the index. */
+  noIndex?: boolean;
   titleKey:
     | "aboutTitle"
     | "contactTitle"
@@ -34,7 +37,7 @@ export async function buildPlaceholderMetadata({
     | "marketplaceBody";
 }) {
   const t = await getTranslations({ locale, namespace: "pages" });
-  return buildMetadata({ title: `${eyebrow} — ${t(titleKey)}`, description: t(bodyKey), path, locale });
+  return buildMetadata({ title: `${eyebrow} — ${t(titleKey)}`, description: t(bodyKey), path, locale, noIndex });
 }
 
 /** Shared shell for the marketing pages that intentionally carry no real

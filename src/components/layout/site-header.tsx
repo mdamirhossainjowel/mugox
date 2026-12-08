@@ -2,6 +2,7 @@ import { useTranslations } from "next-intl";
 import type { Session } from "next-auth";
 import { marketingNav } from "@/config/nav.config";
 import { Link } from "@/i18n/navigation";
+import { NavLink } from "@/components/shared/nav-link";
 import { LogoHover } from "@/components/brand/logo-hover";
 import { ThemeToggle } from "@/components/shared/theme-toggle";
 import { LocaleSwitcher } from "@/components/shared/locale-switcher";
@@ -21,13 +22,14 @@ export function SiteHeader({ user }: { user?: Session["user"] }) {
 
           <nav className="hidden items-center gap-1 md:flex">
             {marketingNav.map((item) => (
-              <Link
+              <NavLink
                 key={item.href}
                 href={item.href}
+                external={"external" in item ? item.external : false}
                 className="rounded-lg px-3.5 py-2 text-sm font-medium text-ink-muted transition-colors hover:text-ink"
               >
                 {t(item.labelKey)}
-              </Link>
+              </NavLink>
             ))}
           </nav>
 

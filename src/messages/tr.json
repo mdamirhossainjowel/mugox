@@ -108,9 +108,8 @@
     "marketplace": {
       "eyebrow": "Pazar Yeri",
       "title": "Kullanışlı ürünleri keşfedin",
-      "body": "MugoX, zaten kullandığınız araçların yanında, kullanışlı dijital ve fiziksel ürünleri keşfedebileceğiniz bir pazar yeri oluşturuyor.",
-      "cta": "Pazar yerini önizle",
-      "comingSoonNote": "Pazar yeri ürünleri yakında geliyor."
+      "body": "Zaten kullandığınız araçların yanında seçilmiş, işe yarar dijital ve fiziksel ürünleri keşfedin.",
+      "cta": "Pazaryerini ziyaret et"
     },
     "premium": {
       "eyebrow": "Premium",
@@ -216,7 +215,10 @@
       "copyResult": "Sonucu kopyala",
       "reset": "Sıfırla",
       "toolCount": "{count, plural, one {# araç} other {# araç}}",
-      "fromTheBlog": "Blogdan"
+      "fromTheBlog": "Blogdan",
+      "aboutTitle": "Bu araç hakkında",
+      "useCasesTitle": "Yaygın kullanım alanları",
+      "tipsTitle": "En iyi sonuç için ipuçları"
     },
     "index": {
       "title": "Ücretsiz çevrimiçi araçlar",
@@ -226,7 +228,7 @@
     },
     "image_compressor": {
       "title": "Görsel Sıkıştırıcı",
-      "description": "JPG, PNG ve WebP görsellerini doğrudan tarayıcınızda sıkıştırın — yükleme yok, bekleme yok, hiçbir şey cihazınızdan ayrılmaz.",
+      "description": "JPG, PNG ve WebP görselleri tarayıcınızda ücretsiz sıkıştırın. Ayarlanabilir kaliteyle boyutu küçültün; yükleme ve kayıt yok.",
       "dropzoneTitle": "Buraya bir görsel bırakın veya seçmek için tıklayın",
       "dropzoneHint": "JPG, PNG veya WebP — 25MB'a kadar",
       "formatLabel": "Çıktı formatı",
@@ -237,35 +239,89 @@
       "originalSize": "Orijinal boyut",
       "compressedSize": "Sıkıştırılmış boyut",
       "howTo": [
-        "Bir JPG, PNG veya WebP görseli bırakın veya seçin.",
-        "Bir çıktı formatı ve JPG/WebP için bir kalite düzeyi seçin.",
-        "Görseli sıkıştır'a tıklayın — işlem tamamen tarayıcınızda gerçekleşir.",
-        "Sonucu indirin veya doğrudan cihazınızdan paylaşın."
+        "Bir JPG, PNG veya WebP görselini yükleme alanına bırakın ya da tıklayarak cihazınızdan bir dosya seçin (en fazla 25 MB).",
+        "Bir çıktı biçimi seçin. WebP çoğu fotoğraf için en küçük dosyaları verir, JPG her yerde çalışır, PNG ise saydamlığı korur.",
+        "JPG ve WebP için kalite çubuğunu hareket ettirin. %82 varsayılan değeri iyi bir dengedir; düşük değerler daha küçük ama daha belirgin yumuşamış dosyalar üretir.",
+        "“Görseli sıkıştır”a tıklayın ve tarayıcınız işi yaparken kısa bir süre bekleyin.",
+        "Orijinal ve sıkıştırılmış boyutları karşılaştırın, ardından sonucu indirin ya da doğrudan cihazınızdan paylaşın."
       ],
       "features": [
-        "Tamamen tarayıcınızda çalışır — görseliniz asla hiçbir yere yüklenmez",
-        "JPG, PNG ve WebP'yi hem girişte hem çıkışta destekler",
-        "JPG ve WebP çıktısı için ayarlanabilir kalite",
-        "İndirmeden önce tam boyut azalmasını görün"
+        "Tarayıcınızda çalışır; görseliniz hiçbir sunucuya yüklenmez",
+        "JPG, PNG ve WebP okur ve yazar",
+        "JPG ve WebP için ayarlanabilir kalite ve makul bir varsayılan değer",
+        "İndirmeden önce orijinal ve sıkıştırılmış boyutu tam olarak gösterir",
+        "Piksel boyutlarını korur; yalnızca dosya boyutu değişir",
+        "Telefon, tablet ve bilgisayarda kurulum veya kayıt olmadan çalışır"
       ],
       "faq": [
         {
-          "question": "Sıkıştırma kalite kaybına neden olur mu?",
-          "answer": "JPG ve WebP yüksek kaliteli kayıplı sıkıştırma kullanır — varsayılan ayarda görsel olarak kayıpsızdır, daha küçük bir dosya için kaliteyi değiştirmek isterseniz bir kaydırıcı vardır. PNG çıktısı her zaman kayıpsızdır."
+          "question": "Bir görseli sıkıştırmak kalitesini düşürür mü?",
+          "answer": "JPG ve WebP, gözün en az fark ettiği ayrıntıları atan kayıplı sıkıştırma kullanır. Varsayılan %82 ayarında fark çoğunlukla zor görülür; çubuğu düşürürseniz dosya küçülür ama yumuşar. PNG çıktısı kayıpsızdır, yani hiçbir ayrıntı kaybolmaz."
         },
         {
           "question": "Görselim bir sunucuya yükleniyor mu?",
-          "answer": "Hayır. Sıkıştırma, Canvas API kullanılarak tamamen tarayıcınızda gerçekleşir — dosya asla cihazınızdan ayrılmaz."
+          "answer": "Hayır. Görsel, tarayıcınız tarafından cihazınızda işlenir ve dosyanın kendisi bilgisayarınızdan ya da telefonunuzdan asla çıkmaz. MugoX yalnızca dosya boyutu ve seçilen biçim gibi anonim kullanım istatistiklerini kaydeder, görseli asla."
         },
         {
-          "question": "Hangi format en iyisi?",
-          "answer": "WebP, iyi kaliteyi korurken çoğu fotoğraf için en küçük dosyaları verir. En geniş uyumluluk için JPG, şeffaflık veya kayıpsız çıktı gerektiğinde PNG kullanın."
+          "question": "Hangi biçimi seçmeliyim?",
+          "answer": "Web sitelerinde ve modern uygulamalarda en küçük dosyalar için WebP’yi seçin. E-posta veya eski yazılımlar gibi en geniş uyumluluğa ihtiyaç duyduğunuzda JPG’yi seçin. Saydamlığa ihtiyaç duyduğunuzda ya da her pikseli olduğu gibi korumanız gerektiğinde PNG’yi seçin."
         },
         {
-          "question": "Kaç görsel sıkıştırabileceğime dair bir sınır var mı?",
-          "answer": "Ücretsiz hesapların günlük bir sınırı vardır; MugoX Pro sınırı tamamen kaldırır."
+          "question": "Sıkıştırılmış dosya neden orijinalden büyük çıktı?",
+          "answer": "Zaten iyi optimize edilmiş görseller yeniden kodlandığında büyüyebilir; özellikle PNG dosyaları ve düşük kalitede kaydedilmiş JPG’ler. WebP’yi deneyin, kaliteyi düşürün ya da orijinali saklayın. Sonuç daha küçük olmadığında araç sizi uyarır."
+        },
+        {
+          "question": "Saydam arka plana ne olur?",
+          "answer": "PNG ve WebP saydamlığı korur. JPG saydamlığı saklayamaz, bu yüzden JPG seçtiğinizde saydam alanlar beyazla doldurulur."
+        },
+        {
+          "question": "GPS konumu gibi meta veriler korunuyor mu?",
+          "answer": "Hayır. Tarayıcıda yeniden kodlama, kamera bilgileri ve GPS konumu dahil EXIF meta verilerini siler; bu, bir fotoğrafı herkese açık paylaşmadan önce işinize yarar."
+        },
+        {
+          "question": "Dosya boyutu sınırı nedir ve hangi biçimler destekleniyor?",
+          "answer": "Her biri en fazla 25 MB olan JPG, PNG ve WebP görselleri sıkıştırabilirsiniz. GIF, HEIC, SVG ve diğer biçimler bu araç tarafından desteklenmez."
+        },
+        {
+          "question": "Birçok görseli aynı anda sıkıştırabilir miyim?",
+          "answer": "Araç, telefonlarda bile sonuçların hızlı ve öngörülebilir kalması için bir seferde tek görsel işler. Ücretsiz kullanımda günlük işlem sınırı vardır; MugoX Pro bu sınırı kaldırır."
         }
-      ]
+      ],
+      "aboutTitle": "Görsel sıkıştırıcı nedir?",
+      "about": [
+        "Görsel sıkıştırıcı, bir resmi yeniden kodlayarak dosyanın daha az yer kaplamasını sağlar ve görünümü neredeyse aynı kalır. Küçük görseller web sitelerinde daha hızlı yüklenir, e-posta eki sınırlarına sığar, yavaş bağlantılarda daha çabuk yüklenir ve telefonunuzda ya da bulutta daha az yer kaplar.",
+        "Bu sıkıştırıcı tamamen tarayıcınızda çalışır. Bir dosya seçtiğinizde kendi cihazınız onu tarayıcının yerleşik görsel motoruyla çözüp yeniden kodlar; yani görsel hiçbir zaman bir MugoX sunucusuna yüklenmez. Bu onu hızlı tutar ve özel fotoğraflarınızın, kimlik taramalarınızın ve yayımlanmamış tasarımlarınızın sizde kalmasını sağlar.",
+        "Çıktı biçimini, JPG ve WebP için de sıkıştırmanın ne kadar güçlü olacağını siz seçersiniz. Araç, orijinal ve yeni boyutu yan yana gösterir; böylece indirmeden önce ne kadar kazandığınızı tam olarak görürsünüz."
+      ],
+      "useCases": [
+        {
+          "title": "Daha hızlı web siteleri",
+          "text": "Büyük fotoğraflar, bir sayfanın yavaş yüklenmesinin en yaygın nedenlerinden biridir. Ana görselleri ve ürün fotoğraflarını sitenize veya CMS’inize yüklemeden önce sıkıştırın."
+        },
+        {
+          "title": "E-posta ve mesajlaşma",
+          "text": "Bir fotoğrafı ek sınırının altına sığdırın ya da zayıf mobil bağlantıda hızlıca gönderin."
+        },
+        {
+          "title": "Formlar ve başvurular",
+          "text": "Birçok portal yüklemeyi 200 KB veya 1 MB ile sınırlar. Fotoğrafı ya da taramayı sığana kadar küçültün, sonra hâlâ net görünüp görünmediğini kontrol edin."
+        },
+        {
+          "title": "Depolama alanı kazanma",
+          "text": "Arşivlemeden önce ekran görüntüsü veya telefon fotoğrafı klasörünü küçülterek cihazınızda ya da bulutta yer açın."
+        }
+      ],
+      "tips": [
+        "Fotoğraflar, ekran görüntülerine veya düz grafiklere göre çok daha iyi sıkışır. Bir PNG ekran görüntüsü neredeyse küçülmüyorsa WebP’yi deneyin.",
+        "Varsayılan kaliteyle başlayın, sonra azar azar düşürün. Metin veya ince kenarların çevresinde yumuşama fark eder etmez durun.",
+        "Orijinal dosyanızı saklayın. Kayıplı biçimler her yeniden kaydedildiklerinde biraz ayrıntı kaybeder; bu yüzden her zaman daha önce sıkıştırılmış bir kopyadan değil, orijinalden sıkıştırın.",
+        "Bir dosyayı daha da küçültmek için önce Görsel Boyutlandır aracıyla boyutlarını azaltın, sonra sıkıştırın. 4.000 piksel genişliğindeki bir fotoğraf, çoğu ekranın ihtiyacından çok daha büyüktür."
+      ],
+      "error_unsupported": "Desteklenmeyen dosya türü. Lütfen bir JPG, PNG veya WebP görseli seçin.",
+      "error_tooLarge": "Bu dosya çok büyük. En büyük boyut 25 MB’tır.",
+      "error_empty": "Bu dosya boş. Lütfen başka bir görsel seçin.",
+      "notSmallerBadge": "Daha küçük değil",
+      "notSmallerHint": "Sonuç orijinalden daha küçük değil. WebP’yi deneyin, kaliteyi düşürün ya da orijinal dosyanızı saklayın."
     },
     "word_counter": {
       "title": "Kelime Sayacı",
@@ -1194,7 +1250,7 @@
     },
     "merge_pdf": {
       "title": "PDF Birleştir",
-      "description": "Birden fazla PDF dosyasını istediğiniz sırayla tek bir dosyada birleştirin — birleştirmeden önce sürükleyerek sırayı değiştirin.",
+      "description": "PDF dosyalarını tarayıcınızda ücretsiz tek belgede birleştirin. Sırayı değiştirin, en fazla 20 PDF’yi birleştirin ve indirin; yükleme ve kayıt yok.",
       "dropzoneTitle": "PDF dosyaları ekleyin",
       "dropzoneHint": "Tıklayın veya sürükleyin — en fazla 20 dosya",
       "someFilesSkipped": "Bazı dosyalar atlandı — yalnızca PDF dosyaları kabul edilir.",
@@ -1205,35 +1261,92 @@
       "mergeButton": "{count} PDF'yi birleştir ve indir",
       "needOneMore": "Birleştirmek için en az bir PDF daha ekleyin.",
       "howTo": [
-        "Tıklayarak veya sürükleyerek iki veya daha fazla PDF dosyası ekleyin.",
-        "Birleştirme sırasını belirlemek için dosyaları yukarı veya aşağı sürükleyin.",
-        "İstemediğiniz dosyayı X düğmesiyle kaldırın.",
-        "Birleştirilmiş PDF'nizi almak için Birleştir ve indir'e tıklayın."
+        "Yükleme kutusuna tıklayarak veya dosyaları sürükleyerek iki ya da daha fazla PDF ekleyin. Dosyaları birkaç seferde ekleyebilirsiniz.",
+        "Listeyi kontrol edin. Her dosyanın yanındaki sayı, birleştirilmiş belgedeki sırasını gösterir.",
+        "Sırayı yukarı ve aşağı oklarla değiştirin ya da bilgisayarda bir dosyayı yeni bir yere sürükleyin.",
+        "Yanlışlıkla eklediğiniz dosyayı X düğmesiyle kaldırın.",
+        "Birleştir düğmesine tıklayın. Birleştirilmiş PDF otomatik olarak iner ve araç sayfa sayısını ve boyutunu gösterir."
       ],
       "features": [
-        "Tek seferde 20 adede kadar PDF birleştirin",
-        "Birleştirmeden önce sürükle-bırak ile sıralama",
-        "Her kaynak dosyadaki metin, yazı tipi ve görsel kalitesini korur",
-        "Tamamen tarayıcınızda işlenir"
+        "Tek seferde en fazla 20 PDF, toplamda 250 MB’a kadar birleştirir",
+        "Ok düğmeleriyle (telefonda da çalışır) veya sürükleyerek yeniden sıralama",
+        "Sayfalar düzleştirilmeden kopyalanır; metin, yazı tipleri ve görsel kalitesi korunur",
+        "Tarayıcınızda işlenir; dosyalar hiçbir zaman yüklenmez",
+        "Bir dosya hasarlıysa veya parola korumalıysa açık bir mesaj dosyayı adıyla belirtir",
+        "Bitmiş PDF’nin sayfa sayısını ve boyutunu gösterir"
       ],
       "faq": [
         {
           "question": "Dosya sayısında bir sınır var mı?",
-          "answer": "Tek bir işlemde en fazla 20 PDF dosyasını birleştirebilirsiniz."
+          "answer": "Tek seferde en fazla 20 PDF dosyasını, toplam 250 MB’a kadar birleştirebilirsiniz. Daha fazlasını birleştirmek için iki turda birleştirin, sonra iki sonucu birleştirin."
         },
         {
-          "question": "Sayfaların sırasını değiştirebilir miyim?",
-          "answer": "Evet — birleştirmeden önce sırayı değiştirmek için listedeki dosyaları sürükleyip bırakın; sayfalar birleştirilmiş PDF'de bu sırayla görünür."
+          "question": "Dosyaların sırasını değiştirebilir miyim?",
+          "answer": "Evet. Her dosyanın yanındaki yukarı ve aşağı okları kullanın ya da bilgisayarda dosyaları sürükleyin. Sayfalar, birleştirilmiş PDF’de listede gösterilen sırayla yer alır."
         },
         {
-          "question": "Birleştirme kaliteyi etkiler mi?",
-          "answer": "Hayır, sayfalar görüntüye dönüştürülmek yerine yapısal olarak kopyalanır, böylece metin, yazı tipi ve görsel kalitesi korunur."
+          "question": "Birleştirme kaliteyi düşürür mü?",
+          "answer": "Hayır. Sayfalar resme dönüştürülmek yerine olduğu gibi kopyalanır; bu yüzden metin keskin ve aranabilir kalır, görseller özgün kalitesini korur."
         },
         {
-          "question": "PDF'lerim herhangi bir yere yükleniyor mu?",
-          "answer": "Hayır — birleştirme tamamen tarayıcınızda gerçekleşir; dosyalarınız hiçbir zaman bir sunucuya gönderilmez."
+          "question": "PDF’lerim bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Birleştirme tarayıcınızda çalışır ve dosyalarınız cihazınızdan asla çıkmaz. MugoX yalnızca dosya sayısı gibi anonim kullanım istatistiklerini kaydeder, içeriği asla."
+        },
+        {
+          "question": "PDF’min parola korumalı olduğunu neden söylüyor?",
+          "answer": "Araç şifrelenmiş PDF’leri okuyamaz ve bunları birleştirmek boş veya hasarlı sayfalar üretirdi. Dosyayı oluşturduğunuz programda parolayı kaldırın, bir kopya kaydedin ve o kopyayı ekleyin."
+        },
+        {
+          "question": "Yer imleri, bağlantılar ve form alanları korunur mu?",
+          "answer": "Sayfalar ve görünen içerikleri korunur. Her kaynak dosyanın yer imi yapısı ve etkileşimli form alanları gibi belge düzeyindeki ögeler birleştirilmiş PDF’ye aktarılmayabilir."
+        },
+        {
+          "question": "PDF’leri telefonumda birleştirebilir miyim?",
+          "answer": "Evet. Araç mobil tarayıcılarda çalışır ve ok düğmeleri sürüklemeden sıralamayı değiştirmenizi sağlar. Çok büyük dosyalar eski telefonlarda yavaş olabilir; bu yüzden toplam 250 MB ile sınırlıdır."
+        },
+        {
+          "question": "Bir PDF’nin yalnızca bazı sayfalarını birleştirebilir miyim?",
+          "answer": "Bu araç dosyaları bütün olarak birleştirir. Yalnızca bazı sayfaları kullanmak için önce PDF Sayfalarını Çıkar veya PDF Böl aracını kullanın, sonra sonucu birleştirin."
         }
-      ]
+      ],
+      "aboutTitle": "PDF birleştirmek ne işe yarar?",
+      "about": [
+        "PDF birleştirmek, ayrı ayrı birkaç PDF dosyasını sizin seçtiğiniz sırayla tek bir belgede toplar. Bir ön yazıyı, özgeçmişi ve sertifikaları tek bir başvuru dosyasına çevirmenin, taranmış sayfaları tek dosyada birleştirmenin ya da masraf raporu için faturaları ve fişleri bir araya getirmenin en hızlı yoludur.",
+        "Bu araç dosyalarınızı doğrudan tarayıcınızda birleştirir. Sayfalar olduğu gibi kopyalanır; böylece metin seçilebilir ve aranabilir kalır, yazı tipleri ve görseller özgün kalitesini korur, hiçbir şey resme dönüştürülmez. PDF’leriniz hiçbir zaman bir MugoX sunucusuna yüklenmez; bu, sözleşmeler, ekstreler ve kimlik belgeleri için önemlidir.",
+        "En fazla 20 dosya ekleyin, okları kullanarak ya da sürükleyerek sıraya dizin ve birleştirilmiş tek bir PDF indirin. İşlem bitince araç, sonucun kaç sayfa olduğunu ve boyutunu gösterir."
+      ],
+      "useCases": [
+        {
+          "title": "Başvuru dosyaları",
+          "text": "Ön yazı, özgeçmiş, kimlik fotokopisi ve sertifikaları, bir portalın tek yükleme kuralına uyan tek dosyada birleştirin."
+        },
+        {
+          "title": "Taranmış belgeler",
+          "text": "Ayrı sayfaların ya da ön ve arka yüzlerin taramalarını okuma sırasına göre tek belgede birleştirin."
+        },
+        {
+          "title": "Faturalar ve raporlar",
+          "text": "Faturaları, fişleri veya aylık raporları muhasebe, masraf iadesi ya da bir müşteri için tek PDF’de toplayın."
+        },
+        {
+          "title": "Ders çalışma ve kaynak",
+          "text": "Aynı konudaki ders notlarını, makaleleri ve dağıtım belgelerini saklaması ve aranması kolay tek dosyada toplayın."
+        }
+      ],
+      "tips": [
+        "Dosyaları eklemeden önce istediğiniz sırayla adlandırın (01-kapak, 02-cv); liste baştan doğru sırada başlar.",
+        "Yalnızca birleştirme iznine sahip olduğunuz dosyaları birleştirin ve sonucu göndermeden önce bir kez gözden geçirin.",
+        "Bir dosya parola korumalıysa önce onu oluşturan programda korumayı kaldırın. Bu araç kilitli dosyaları birleştiremez.",
+        "Birleştirilmiş dosya e-postaya sığmayacak kadar büyükse sonra PDF Sıkıştır aracından geçirin."
+      ],
+      "error_unreadable": "“{name}” okunamadı. Dosyayı yeniden eklemeyi deneyin.",
+      "error_invalid": "“{name}” hasarlı veya geçerli bir PDF değil.",
+      "error_encrypted": "“{name}” parola korumalı. Parolayı kaldırın, sonra dosyayı yeniden ekleyin.",
+      "tooMany": "En fazla {max} dosya birleştirebilirsiniz. Fazla dosyalar eklenmedi.",
+      "tooLarge": "Dosyaların toplamı en fazla {max} MB olabilir. Bazı dosyalar eklenmedi.",
+      "moveUp": "{name} dosyasını yukarı taşı",
+      "moveDown": "{name} dosyasını aşağı taşı",
+      "doneDetail": "{files} dosya, {pages} sayfa, {size}."
     },
     "split_pdf": {
       "title": "PDF Böl",

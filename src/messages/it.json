@@ -108,9 +108,8 @@
     "marketplace": {
       "eyebrow": "Marketplace",
       "title": "Scopri prodotti utili",
-      "body": "MugoX sta costruendo un marketplace in cui potrai scoprire prodotti digitali e fisici utili, insieme agli strumenti che già usi.",
-      "cta": "Anteprima del marketplace",
-      "comingSoonNote": "Gli annunci del marketplace arriveranno presto."
+      "body": "Scopri prodotti digitali e fisici utili, selezionati insieme agli strumenti che già usi.",
+      "cta": "Visita il marketplace"
     },
     "premium": {
       "eyebrow": "Premium",
@@ -216,7 +215,10 @@
       "copyResult": "Copia risultato",
       "reset": "Reimposta",
       "toolCount": "{count, plural, one {# strumento} other {# strumenti}}",
-      "fromTheBlog": "Dal blog"
+      "fromTheBlog": "Dal blog",
+      "aboutTitle": "Informazioni su questo strumento",
+      "useCasesTitle": "Usi comuni",
+      "tipsTitle": "Consigli per risultati migliori"
     },
     "index": {
       "title": "Strumenti online gratuiti",
@@ -226,7 +228,7 @@
     },
     "image_compressor": {
       "title": "Compressore di immagini",
-      "description": "Comprimi immagini JPG, PNG e WebP direttamente nel tuo browser — nessun caricamento, nessuna attesa, niente lascia il tuo dispositivo.",
+      "description": "Comprimi gratis immagini JPG, PNG e WebP nel browser. Riduci le dimensioni con qualità regolabile, senza caricare file e senza registrarti.",
       "dropzoneTitle": "Trascina un'immagine qui, o clicca per sceglierne una",
       "dropzoneHint": "JPG, PNG o WebP — fino a 25MB",
       "formatLabel": "Formato di output",
@@ -237,35 +239,89 @@
       "originalSize": "Dimensione originale",
       "compressedSize": "Dimensione compressa",
       "howTo": [
-        "Trascina o seleziona un'immagine JPG, PNG o WebP.",
-        "Scegli un formato di output e, per JPG/WebP, un livello di qualità.",
-        "Clicca su Comprimi immagine — l'elaborazione avviene interamente nel tuo browser.",
-        "Scarica il risultato o condividilo direttamente dal tuo dispositivo."
+        "Trascina un'immagine JPG, PNG o WebP nell'area di caricamento, oppure clicca per scegliere un file dal tuo dispositivo (fino a 25 MB).",
+        "Scegli il formato di output. WebP dà i file più piccoli per la maggior parte delle foto, JPG funziona ovunque e PNG mantiene la trasparenza.",
+        "Per JPG e WebP, sposta il cursore della qualità. Il valore predefinito, 82%, è un buon equilibrio; valori più bassi danno file più piccoli con un'attenuazione più visibile.",
+        "Clicca su «Comprimi immagine» e attendi un momento mentre il browser lavora.",
+        "Confronta la dimensione originale e quella compressa, poi scarica il risultato o condividilo direttamente dal tuo dispositivo."
       ],
       "features": [
-        "Funziona interamente nel tuo browser — la tua immagine non viene mai caricata da nessuna parte",
-        "Supporta JPG, PNG e WebP, sia in entrata che in uscita",
-        "Qualità regolabile per l'output JPG e WebP",
-        "Vedi la riduzione esatta delle dimensioni prima di scaricare"
+        "Funziona nel browser: la tua immagine non viene mai caricata su un server",
+        "Legge e genera JPG, PNG e WebP",
+        "Qualità regolabile per JPG e WebP, con un valore predefinito sensato",
+        "Mostra la dimensione esatta originale e compressa prima del download",
+        "Mantiene le dimensioni in pixel: cambia solo il peso del file",
+        "Funziona su telefono, tablet e computer senza installare nulla né registrarsi"
       ],
       "faq": [
         {
-          "question": "La compressione fa perdere qualità?",
-          "answer": "JPG e WebP usano una compressione con perdita di alta qualità — visivamente senza perdite con l'impostazione predefinita, con un cursore se vuoi scambiare qualità per un file più piccolo. L'output PNG è sempre senza perdite."
+          "question": "Comprimere un'immagine ne riduce la qualità?",
+          "answer": "JPG e WebP usano una compressione con perdita, che scarta i dettagli che l'occhio nota meno. Con l'impostazione predefinita dell'82% la differenza di solito si vede a fatica; abbassando il cursore il file diventa più piccolo ma più morbido. L'output PNG è senza perdita, quindi nessun dettaglio va perso."
         },
         {
           "question": "La mia immagine viene caricata su un server?",
-          "answer": "No. La compressione avviene interamente nel tuo browser usando l'API Canvas — il file non lascia mai il tuo dispositivo."
+          "answer": "No. L'immagine viene elaborata sul tuo dispositivo dal browser e il file non lascia mai il tuo computer o telefono. MugoX registra solo statistiche d'uso anonime, come la dimensione del file e il formato scelto, mai l'immagine."
         },
         {
-          "question": "Qual è il formato migliore da scegliere?",
-          "answer": "WebP offre i file più piccoli per la maggior parte delle foto mantenendo una buona qualità. Usa JPG per la massima compatibilità, o PNG quando hai bisogno di trasparenza o output senza perdite."
+          "question": "Quale formato devo scegliere?",
+          "answer": "Scegli WebP per i file più piccoli su siti e app moderne. Scegli JPG quando ti serve la massima compatibilità, per esempio per l'e-mail o per software datati. Scegli PNG quando ti serve la trasparenza o devi mantenere ogni pixel invariato."
         },
         {
-          "question": "C'è un limite al numero di immagini che posso comprimere?",
-          "answer": "Gli account gratuiti hanno un limite giornaliero; MugoX Pro rimuove completamente il limite."
+          "question": "Perché il file compresso è più grande dell'originale?",
+          "answer": "Le immagini già ben ottimizzate possono aumentare di peso quando vengono ricodificate, soprattutto i PNG e i JPG salvati a bassa qualità. Prova WebP, abbassa la qualità o tieni l'originale. Lo strumento ti avvisa quando il risultato non è più piccolo."
+        },
+        {
+          "question": "Che cosa succede a uno sfondo trasparente?",
+          "answer": "PNG e WebP mantengono la trasparenza. Il JPG non può memorizzarla, quindi le aree trasparenti vengono riempite di bianco quando scegli JPG."
+        },
+        {
+          "question": "I metadati, come la posizione GPS, vengono conservati?",
+          "answer": "No. La ricodifica nel browser elimina i metadati EXIF, compresi i dati della fotocamera e la posizione GPS, il che è utile prima di condividere una foto pubblicamente."
+        },
+        {
+          "question": "Qual è il limite di dimensione e quali formati sono supportati?",
+          "answer": "Puoi comprimere immagini JPG, PNG e WebP fino a 25 MB ciascuna. GIF, HEIC, SVG e altri formati non sono supportati da questo strumento."
+        },
+        {
+          "question": "Posso comprimere molte immagini insieme?",
+          "answer": "Lo strumento elabora un'immagine alla volta, così i risultati restano rapidi e prevedibili anche sul telefono. L'uso gratuito ha un limite giornaliero di esecuzioni; MugoX Pro lo rimuove."
         }
-      ]
+      ],
+      "aboutTitle": "Che cos'è un compressore di immagini?",
+      "about": [
+        "Un compressore di immagini ricodifica una foto in modo che il file occupi meno spazio e sembri quasi identico. Le immagini più leggere si caricano più in fretta sui siti, rientrano nei limiti degli allegati e-mail, si caricano più velocemente con una connessione lenta e occupano meno memoria sul telefono o nel cloud.",
+        "Questo compressore funziona interamente nel tuo browser. Quando scegli un file, il tuo dispositivo lo decodifica e lo ricodifica con il motore di immagini integrato del browser, quindi l'immagine non viene mai caricata su un server MugoX. Così è veloce e le foto private, le scansioni di documenti o i progetti non ancora pubblicati restano con te.",
+        "Scegli il formato di output e, per JPG e WebP, quanto comprimere. Lo strumento mostra affiancate la dimensione originale e quella nuova, così vedi esattamente quanto hai risparmiato prima di scaricare qualsiasi cosa."
+      ],
+      "useCases": [
+        {
+          "title": "Siti più veloci",
+          "text": "Le foto grandi sono una delle cause più comuni di una pagina lenta. Comprimi le immagini principali e le foto dei prodotti prima di caricarle sul sito o nel CMS."
+        },
+        {
+          "title": "E-mail e messaggi",
+          "text": "Fai rientrare una foto nel limite di un allegato, oppure inviala rapidamente con una connessione mobile debole."
+        },
+        {
+          "title": "Moduli e candidature",
+          "text": "Molti portali limitano i caricamenti a 200 KB o 1 MB. Riduci una foto o una scansione finché ci sta, poi controlla che resti nitida."
+        },
+        {
+          "title": "Risparmiare spazio",
+          "text": "Riduci una cartella di screenshot o di foto del telefono prima di archiviarla, per liberare spazio sul dispositivo o nel cloud."
+        }
+      ],
+      "tips": [
+        "Le foto si comprimono molto meglio di screenshot e grafiche piatte. Se uno screenshot PNG si riduce appena, prova WebP.",
+        "Parti dalla qualità predefinita e abbassala poco alla volta. Fermati appena noti sfocatura attorno al testo o ai bordi sottili.",
+        "Conserva il file originale. I formati con perdita perdono un po' di dettaglio a ogni nuovo salvataggio: comprimi sempre dall'originale, non da una copia già compressa.",
+        "Per ridurre ulteriormente un file, riduci prima le dimensioni con lo strumento Ridimensiona Immagine, poi comprimilo. Una foto larga 4.000 pixel è molto più grande di quanto serva alla maggior parte degli schermi."
+      ],
+      "error_unsupported": "Tipo di file non supportato. Scegli un'immagine JPG, PNG o WebP.",
+      "error_tooLarge": "Il file è troppo grande. La dimensione massima è 25 MB.",
+      "error_empty": "Il file è vuoto. Scegli un'altra immagine.",
+      "notSmallerBadge": "Non più piccolo",
+      "notSmallerHint": "Il risultato non è più piccolo dell'originale. Prova WebP, abbassa la qualità o tieni il file originale."
     },
     "word_counter": {
       "title": "Contatore di Parole",
@@ -1194,7 +1250,7 @@
     },
     "merge_pdf": {
       "title": "Unisci PDF",
-      "description": "Combina più file PDF in uno, nell'ordine che scegli — trascina per riordinare prima di unire.",
+      "description": "Unisci file PDF in un unico documento gratis nel browser. Riordina, combina fino a 20 PDF e scarica, senza caricare file e senza registrarti.",
       "dropzoneTitle": "Aggiungi file PDF",
       "dropzoneHint": "Clicca o trascina — fino a 20 file",
       "someFilesSkipped": "Alcuni file sono stati saltati — sono accettati solo file PDF.",
@@ -1205,35 +1261,92 @@
       "mergeButton": "Unisci {count} PDF e scarica",
       "needOneMore": "Aggiungi almeno un altro PDF da unire.",
       "howTo": [
-        "Aggiungi due o più file PDF cliccando o trascinandoli.",
-        "Trascina i file su o giù per impostare l'ordine di unione.",
-        "Rimuovi qualsiasi file indesiderato con il pulsante X.",
-        "Clicca su Unisci e scarica per ottenere il tuo PDF combinato."
+        "Aggiungi due o più file PDF cliccando sull'area di caricamento o trascinandoli al suo interno. Puoi aggiungerli in più riprese.",
+        "Controlla l'elenco. Il numero accanto a ogni file indica la sua posizione nel documento unito.",
+        "Cambia l'ordine con le frecce su e giù oppure, da computer, trascina un file in un'altra posizione.",
+        "Rimuovi con il pulsante X i file aggiunti per errore.",
+        "Clicca sul pulsante di unione. Il PDF combinato si scarica automaticamente e lo strumento mostra il numero di pagine e le dimensioni."
       ],
       "features": [
-        "Unisci fino a 20 PDF contemporaneamente",
-        "Riordino drag-and-drop prima dell'unione",
-        "Preserva testo, font e qualità immagine di ogni file sorgente",
-        "Elaborato completamente nel tuo browser"
+        "Unisce fino a 20 PDF alla volta, fino a 250 MB in totale",
+        "Riordino con pulsanti freccia (funziona su telefono) o trascinando",
+        "Le pagine vengono copiate, non appiattite: testo, font e qualità delle immagini restano intatti",
+        "Elaborazione nel browser: i file non vengono mai caricati",
+        "Un messaggio chiaro indica il file se è danneggiato o protetto da password",
+        "Mostra il numero di pagine e le dimensioni del PDF finale"
       ],
       "faq": [
         {
           "question": "C'è un limite al numero di file?",
-          "answer": "Puoi unire fino a 20 file PDF in una singola operazione."
+          "answer": "Puoi unire fino a 20 file PDF in una volta, con una dimensione complessiva fino a 250 MB. Per combinarne di più, unisci in due tornate e poi unisci i due risultati."
         },
         {
-          "question": "Posso cambiare l'ordine delle pagine?",
-          "answer": "Sì — trascina i file nell'elenco per riordinarli prima dell'unione; le pagine appaiono nel PDF unito in quell'ordine."
+          "question": "Posso cambiare l'ordine dei file?",
+          "answer": "Sì. Usa le frecce su e giù accanto a ogni file oppure, da computer, trascina i file. Le pagine compaiono nel PDF unito nell'ordine mostrato nell'elenco."
         },
         {
-          "question": "L'unione influisce sulla qualità?",
-          "answer": "No, le pagine vengono copiate strutturalmente invece di essere appiattite in immagini, quindi testo, font e qualità immagine sono preservati."
+          "question": "Unire i PDF riduce la qualità?",
+          "answer": "No. Le pagine vengono copiate così come sono anziché trasformate in immagini, quindi il testo resta nitido e ricercabile e le immagini mantengono la qualità originale."
         },
         {
-          "question": "I miei PDF vengono caricati da qualche parte?",
-          "answer": "No — l'unione avviene completamente nel tuo browser; i tuoi file non vengono mai inviati a un server."
+          "question": "I miei PDF vengono caricati su un server?",
+          "answer": "No. L'unione avviene nel tuo browser e i file non lasciano mai il tuo dispositivo. MugoX registra solo statistiche d'uso anonime, come il numero di file, mai il contenuto."
+        },
+        {
+          "question": "Perché risulta che il mio PDF è protetto da password?",
+          "answer": "Lo strumento non può leggere i PDF cifrati e unirli produrrebbe pagine vuote o danneggiate. Rimuovi la password nel programma con cui hai creato il file, salva una copia e aggiungi quella."
+        },
+        {
+          "question": "Segnalibri, link e campi modulo vengono mantenuti?",
+          "answer": "Le pagine e il loro contenuto visibile vengono mantenuti. Gli elementi a livello di documento, come la struttura dei segnalibri di ogni file di origine e i campi modulo interattivi, potrebbero non passare nel PDF unito."
+        },
+        {
+          "question": "Posso unire PDF dal telefono?",
+          "answer": "Sì. Lo strumento funziona nei browser mobili e i pulsanti freccia permettono di riordinare senza trascinare. I file molto grandi possono essere lenti sui telefoni meno recenti, per questo il totale è limitato a 250 MB."
+        },
+        {
+          "question": "Posso unire solo alcune pagine di un PDF?",
+          "answer": "Questo strumento unisce file interi. Per usare solo alcune pagine, usa prima Estrai Pagine PDF o Dividi PDF e poi unisci il risultato."
         }
-      ]
+      ],
+      "aboutTitle": "A cosa serve unire i PDF?",
+      "about": [
+        "Unire i PDF significa combinare più file PDF separati in un unico documento, nell'ordine che scegli. È il modo più rapido per trasformare una lettera di presentazione, un CV e dei certificati in un solo fascicolo di candidatura, per riunire pagine scansionate in un file o per mettere insieme fatture e ricevute per una nota spese.",
+        "Questo strumento unisce i tuoi file direttamente nel browser. Le pagine vengono copiate così come sono: il testo resta selezionabile e ricercabile, font e immagini mantengono la qualità originale e nulla viene convertito in immagine. I tuoi PDF non vengono mai caricati su un server MugoX, cosa importante per contratti, estratti conto e documenti d'identità.",
+        "Aggiungi fino a 20 file, mettili in ordine con le frecce o trascinandoli e scarica un unico PDF unito. Al termine, lo strumento indica quante pagine ha il risultato e quanto pesa."
+      ],
+      "useCases": [
+        {
+          "title": "Fascicoli di candidatura",
+          "text": "Unisci lettera di presentazione, CV, copia del documento e certificati in un solo file che rispetti la regola del caricamento unico di un portale."
+        },
+        {
+          "title": "Documenti scansionati",
+          "text": "Combina le scansioni di pagine separate, o di fronte e retro, in un documento nell'ordine di lettura."
+        },
+        {
+          "title": "Fatture e report",
+          "text": "Metti fatture, ricevute o report mensili in un unico PDF per la contabilità, un rimborso spese o un cliente."
+        },
+        {
+          "title": "Studio e consultazione",
+          "text": "Raccogli appunti, articoli e dispense su uno stesso argomento in un unico file facile da archiviare e da cercare."
+        }
+      ],
+      "tips": [
+        "Dai ai file un nome nell'ordine voluto (01-copertina, 02-cv) prima di aggiungerli: l'elenco partirà già nell'ordine giusto.",
+        "Unisci solo file che hai il permesso di combinare e controlla il risultato una volta prima di inviarlo.",
+        "Se un file è protetto da password, rimuovi prima la protezione nel programma che l'ha creato. Questo strumento non può unire file bloccati.",
+        "Se il file unito è troppo grande per l'e-mail, passalo poi nello strumento Comprimi PDF."
+      ],
+      "error_unreadable": "Impossibile leggere «{name}». Prova ad aggiungerlo di nuovo.",
+      "error_invalid": "«{name}» è danneggiato o non è un PDF valido.",
+      "error_encrypted": "«{name}» è protetto da password. Rimuovi la password e aggiungilo di nuovo.",
+      "tooMany": "Puoi unire fino a {max} file. I file in eccesso non sono stati aggiunti.",
+      "tooLarge": "I file insieme possono pesare al massimo {max} MB. Alcuni file non sono stati aggiunti.",
+      "moveUp": "Sposta {name} su",
+      "moveDown": "Sposta {name} giù",
+      "doneDetail": "{files} file, {pages} pagine, {size}."
     },
     "split_pdf": {
       "title": "Dividi PDF",

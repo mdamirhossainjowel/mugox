@@ -108,9 +108,8 @@
     "marketplace": {
       "eyebrow": "Marketplace",
       "title": "Discover useful products",
-      "body": "MugoX is building a marketplace where you'll be able to discover useful digital and physical products, curated alongside the tools you already use.",
-      "cta": "Preview the marketplace",
-      "comingSoonNote": "Marketplace listings are coming soon."
+      "body": "Discover useful digital and physical products, curated alongside the tools you already use.",
+      "cta": "Visit the marketplace"
     },
     "premium": {
       "eyebrow": "Premium",
@@ -216,7 +215,10 @@
       "copyResult": "Copy result",
       "reset": "Reset",
       "toolCount": "{count, plural, one {# tool} other {# tools}}",
-      "fromTheBlog": "From the blog"
+      "fromTheBlog": "From the blog",
+      "aboutTitle": "About this tool",
+      "useCasesTitle": "Common uses",
+      "tipsTitle": "Tips for best results"
     },
     "index": {
       "title": "Free online tools",
@@ -226,7 +228,7 @@
     },
     "image_compressor": {
       "title": "Image Compressor",
-      "description": "Compress JPG, PNG, and WebP images right in your browser — no upload, no waiting, nothing leaves your device.",
+      "description": "Compress JPG, PNG and WebP images free in your browser. Reduce file size with adjustable quality — no upload, no sign-up, nothing leaves your device.",
       "dropzoneTitle": "Drop an image here, or click to choose one",
       "dropzoneHint": "JPG, PNG, or WebP — up to 25MB",
       "formatLabel": "Output format",
@@ -237,35 +239,89 @@
       "originalSize": "Original size",
       "compressedSize": "Compressed size",
       "howTo": [
-        "Drop or select a JPG, PNG, or WebP image.",
-        "Choose an output format and, for JPG/WebP, a quality level.",
-        "Click Compress image — processing happens entirely in your browser.",
-        "Download the result or share it directly from your device."
+        "Drop a JPG, PNG or WebP image onto the upload box, or click it to pick a file from your device (up to 25 MB).",
+        "Pick an output format. WebP gives the smallest files for most photos, JPG works everywhere, and PNG keeps transparency.",
+        "For JPG and WebP, move the quality slider. The default of 82% is a good balance; lower values make smaller files with more visible softening.",
+        "Click Compress image and wait a moment while your browser does the work.",
+        "Compare the original and compressed sizes, then download the result or share it straight from your device."
       ],
       "features": [
-        "Runs entirely in your browser — your image is never uploaded anywhere",
-        "Supports JPG, PNG, and WebP, in and out",
-        "Adjustable quality for JPG and WebP output",
-        "See the exact size reduction before you download"
+        "Runs in your browser, so your image is never uploaded to a server",
+        "Reads and writes JPG, PNG and WebP",
+        "Adjustable quality for JPG and WebP, with a sensible default",
+        "Shows the exact original and compressed size before you download",
+        "Keeps the original pixel dimensions — only the file size changes",
+        "Works on phones, tablets and computers with no install or sign-up"
       ],
       "faq": [
         {
-          "question": "Does compressing lose quality?",
-          "answer": "JPG and WebP use high-quality lossy compression — visually lossless at the default setting, with a slider if you want to trade quality for a smaller file. PNG output is always lossless."
+          "question": "Does compressing an image reduce its quality?",
+          "answer": "JPG and WebP use lossy compression, which discards detail the eye is least likely to notice. At the default 82% setting the difference is usually hard to see; lower the slider and the file gets smaller but softer. PNG output is lossless, so no detail is lost."
         },
         {
           "question": "Is my image uploaded to a server?",
-          "answer": "No. Compression runs entirely in your browser using the Canvas API — the file never leaves your device."
+          "answer": "No. The image is processed on your device by your browser, and the file itself never leaves your computer or phone. MugoX only records anonymous usage statistics such as file size and chosen format, never the image."
         },
         {
-          "question": "What's the best format to choose?",
-          "answer": "WebP gives the smallest files for most photos while keeping good quality. Use JPG for the widest compatibility, or PNG when you need transparency or lossless output."
+          "question": "Which format should I choose?",
+          "answer": "Choose WebP for the smallest files on websites and in modern apps. Choose JPG when you need the widest compatibility, for example for email or older software. Choose PNG when you need transparency or must keep every pixel exactly as it is."
         },
         {
-          "question": "Is there a limit on how many images I can compress?",
-          "answer": "Free accounts get a daily limit; MugoX Pro removes the limit entirely."
+          "question": "Why is my compressed file bigger than the original?",
+          "answer": "Images that are already well optimized can grow when they are re-encoded, especially PNG files and JPGs saved at low quality. Try WebP, lower the quality, or keep the original. The tool tells you when the result is not smaller."
+        },
+        {
+          "question": "What happens to a transparent background?",
+          "answer": "PNG and WebP keep transparency. JPG cannot store it, so transparent areas are filled with white when you choose JPG."
+        },
+        {
+          "question": "Is metadata such as GPS location kept?",
+          "answer": "No. Re-encoding in the browser drops EXIF metadata, including camera details and GPS location, which is handy before you share a photo publicly."
+        },
+        {
+          "question": "What are the file size limit and supported formats?",
+          "answer": "You can compress JPG, PNG and WebP images of up to 25 MB each. GIF, HEIC, SVG and other formats are not supported by this tool."
+        },
+        {
+          "question": "Can I compress many images at once?",
+          "answer": "This tool handles one image at a time so results stay fast and predictable, even on phones. Free use has a daily limit on runs; MugoX Pro removes it."
         }
-      ]
+      ],
+      "aboutTitle": "What is an image compressor?",
+      "about": [
+        "An image compressor re-encodes a picture so the file takes up less space while looking almost the same. Smaller images load faster on websites, fit under email attachment limits, upload quicker on slow connections and use less storage on your phone or cloud drive.",
+        "This compressor runs entirely in your browser. When you choose a file, your own device decodes and re-encodes it with the browser's built-in image engine, so the picture is never uploaded to a MugoX server. That keeps it fast, and it means private photos, ID scans and unreleased designs stay with you.",
+        "You choose the output format and, for JPG and WebP, how strong the compression should be. The tool shows the original and the new size side by side, so you can see exactly what you saved before you download anything."
+      ],
+      "useCases": [
+        {
+          "title": "Faster websites",
+          "text": "Large photos are one of the most common reasons a page loads slowly. Compress hero images and product photos before you upload them to your site or CMS."
+        },
+        {
+          "title": "Email and messaging",
+          "text": "Fit a photo under an attachment limit, or send it quickly over a weak mobile connection."
+        },
+        {
+          "title": "Forms and applications",
+          "text": "Many portals cap uploads at 200 KB or 1 MB. Reduce a photo or scan until it fits, then check that it still looks clear."
+        },
+        {
+          "title": "Saving storage",
+          "text": "Shrink a folder of screenshots or phone photos before archiving it, to free up space on a device or cloud drive."
+        }
+      ],
+      "tips": [
+        "Photos compress far better than screenshots or flat graphics. If a PNG screenshot barely shrinks, try WebP.",
+        "Start at the default quality, then lower it a little at a time. Stop as soon as you notice softness around text or fine edges.",
+        "Keep your original file. Lossy formats lose a little detail every time they are re-saved, so always compress from the original rather than from an already-compressed copy.",
+        "To shrink a file further, reduce its dimensions first with the Resize Image tool, then compress it. A photo 4,000 pixels wide is much larger than most screens need."
+      ],
+      "error_unsupported": "Unsupported file type. Please choose a JPG, PNG or WebP image.",
+      "error_tooLarge": "This file is too large. The maximum size is 25 MB.",
+      "error_empty": "This file is empty. Please choose another image.",
+      "notSmallerBadge": "Not smaller",
+      "notSmallerHint": "The result is not smaller than the original. Try WebP, lower the quality, or keep your original file."
     },
     "word_counter": {
       "title": "Word Counter",
@@ -1194,7 +1250,7 @@
     },
     "merge_pdf": {
       "title": "Merge PDF",
-      "description": "Combine multiple PDF files into one, in whatever order you choose — drag to reorder before merging.",
+      "description": "Merge PDF files into one document free in your browser. Reorder files, combine up to 20 PDFs and download — no upload, no sign-up, nothing leaves your device.",
       "dropzoneTitle": "Add PDF files",
       "dropzoneHint": "Click or drag — up to 20 files",
       "someFilesSkipped": "Some files were skipped — only PDF files are accepted.",
@@ -1205,35 +1261,92 @@
       "mergeButton": "Merge {count} PDFs & download",
       "needOneMore": "Add at least one more PDF to merge.",
       "howTo": [
-        "Add two or more PDF files by clicking or dragging them in.",
-        "Drag files up or down to set the order they'll be merged in.",
-        "Remove any file you don't want with the X button.",
-        "Click Merge & download to get your combined PDF."
+        "Add two or more PDF files by clicking the upload box or dragging them in. You can add files in several rounds.",
+        "Check the list. The number beside each file shows its position in the merged document.",
+        "Change the order with the up and down arrows, or drag a file to a new spot on a computer.",
+        "Remove any file you added by mistake with the X button.",
+        "Click the merge button. Your combined PDF downloads automatically, and the tool shows its page count and size."
       ],
       "features": [
-        "Merge up to 20 PDFs at once",
-        "Drag-and-drop reordering before merging",
-        "Preserves text, fonts, and image quality from every source file",
-        "Processed entirely in your browser"
+        "Merge up to 20 PDFs at once, up to 250 MB in total",
+        "Reorder with arrow buttons (works on phones) or by dragging",
+        "Pages are copied, not flattened, so text, fonts and image quality are preserved",
+        "Processed in your browser — files are never uploaded",
+        "A clear message names the file if one is damaged or password-protected",
+        "Shows the page count and size of the finished PDF"
       ],
       "faq": [
         {
           "question": "Is there a limit on the number of files?",
-          "answer": "You can merge up to 20 PDF files in a single operation."
+          "answer": "You can merge up to 20 PDF files in one go, with a combined size of up to 250 MB. To combine more, merge in two rounds and then merge the two results."
         },
         {
-          "question": "Can I change the order of the pages?",
-          "answer": "Yes — drag and drop files in the list to reorder them before merging; pages appear in the merged PDF in that order."
+          "question": "Can I change the order of the files?",
+          "answer": "Yes. Use the up and down arrows beside each file, or drag files on a computer. Pages appear in the merged PDF in the order shown in the list."
         },
         {
-          "question": "Will merging affect quality?",
-          "answer": "No, pages are copied structurally rather than flattened to images, so text, fonts, and image quality are preserved."
+          "question": "Does merging reduce quality?",
+          "answer": "No. Pages are copied as they are rather than turned into images, so text stays sharp and searchable and images keep their original quality."
         },
         {
-          "question": "Are my PDFs uploaded anywhere?",
-          "answer": "No — merging happens entirely in your browser; your files are never sent to a server."
+          "question": "Are my PDFs uploaded to a server?",
+          "answer": "No. Merging runs in your browser and your files never leave your device. MugoX only records anonymous usage statistics such as the number of files, never their content."
+        },
+        {
+          "question": "Why does it say my PDF is password-protected?",
+          "answer": "The tool cannot read encrypted PDFs, and merging them would produce blank or damaged pages. Remove the password in the program you used to create the file, save a copy, and add that copy instead."
+        },
+        {
+          "question": "Will bookmarks, links and form fields be kept?",
+          "answer": "The pages and their visible content are kept. Document-level extras such as the bookmark outline of each source file, and interactive form fields, may not carry over to the merged PDF."
+        },
+        {
+          "question": "Can I merge PDFs on my phone?",
+          "answer": "Yes. The tool works in mobile browsers, and the arrow buttons let you reorder files without dragging. Very large files can be slow on older phones, which is why the total is capped at 250 MB."
+        },
+        {
+          "question": "Can I merge only some pages of a PDF?",
+          "answer": "This tool merges whole files. To use only some pages, first use the Extract PDF Pages or Split PDF tool, then merge the result."
         }
-      ]
+      ],
+      "aboutTitle": "What does merging PDFs do?",
+      "about": [
+        "Merging PDFs combines several separate PDF files into a single document, in the order you choose. It is the quickest way to turn a cover letter, CV and certificates into one application pack, to join scanned pages into one file, or to put invoices and receipts together for an expense report.",
+        "This tool joins your files directly in your browser. Pages are copied as they are, so text stays selectable and searchable, fonts and images keep their original quality, and nothing is converted to a picture. Your PDFs are never uploaded to a MugoX server, which matters for contracts, statements and ID documents.",
+        "Add up to 20 files, put them in order with the arrows or by dragging, and download one merged PDF. When it finishes, the tool tells you how many pages the result has and how large it is."
+      ],
+      "useCases": [
+        {
+          "title": "Application packs",
+          "text": "Join a cover letter, CV, ID copy and certificates into one file that meets a portal's single-upload rule."
+        },
+        {
+          "title": "Scanned documents",
+          "text": "Combine scans of separate pages, or of front and back sides, into one document in reading order."
+        },
+        {
+          "title": "Invoices and reports",
+          "text": "Put invoices, receipts or monthly reports into one PDF for accounting, an expense claim or a client."
+        },
+        {
+          "title": "Study and reference",
+          "text": "Gather lecture notes, articles and handouts on one subject into a single file that is easy to store and search."
+        }
+      ],
+      "tips": [
+        "Name your files in the order you want (01-cover, 02-cv) before adding them, so the list starts in the right order.",
+        "Merge only files you have permission to combine, and look through the result once before sending it on.",
+        "If a file is password-protected, remove the protection in the program that created it first. This tool cannot merge locked files.",
+        "If the merged file is too large to email, run it through the Compress PDF tool afterwards."
+      ],
+      "error_unreadable": "Could not read “{name}”. Try adding it again.",
+      "error_invalid": "“{name}” is damaged or is not a valid PDF.",
+      "error_encrypted": "“{name}” is password-protected. Remove the password, then add it again.",
+      "tooMany": "You can merge up to {max} files. The extra files were not added.",
+      "tooLarge": "The files together can be at most {max} MB. Some files were not added.",
+      "moveUp": "Move {name} up",
+      "moveDown": "Move {name} down",
+      "doneDetail": "{files} files, {pages} pages, {size}."
     },
     "split_pdf": {
       "title": "Split PDF",

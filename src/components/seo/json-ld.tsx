@@ -100,12 +100,16 @@ export function ToolJsonLd({
   url,
   isPremium,
   faq,
+  features,
+  locale,
 }: {
   name: string;
   description: string;
   url: string;
   isPremium: boolean;
   faq?: { question: string; answer: string }[];
+  features?: string[];
+  locale?: string;
 }) {
   const graph: Record<string, unknown>[] = [
     {
@@ -115,6 +119,10 @@ export function ToolJsonLd({
       url,
       applicationCategory: "UtilitiesApplication",
       operatingSystem: "Web",
+      browserRequirements: "Requires JavaScript",
+      isAccessibleForFree: !isPremium,
+      ...(locale ? { inLanguage: locale } : {}),
+      ...(features && features.length > 0 ? { featureList: features } : {}),
       offers: { "@type": "Offer", price: isPremium ? undefined : "0", priceCurrency: "USD" },
     },
   ];

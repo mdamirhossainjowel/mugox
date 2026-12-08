@@ -2,12 +2,12 @@
 
 import { useTranslations } from "next-intl";
 import { ArrowRight, GraduationCap } from "lucide-react";
-import { Link } from "@/i18n/navigation";
+import { LEARN_URL } from "@/config/external-links.config";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "./reveal";
 import { trackEvent } from "@/components/analytics/analytics";
 
-/** Section 5 — links to the existing /learn page. Per the brief, no new
+/** Section 5 — links to the learn.mymugox.com site. Per the brief, no new
  * lesson content is created here; this is a preview/CTA only. */
 export function LearningPreview() {
   const t = useTranslations("home.learning");
@@ -26,10 +26,10 @@ export function LearningPreview() {
           <p className="mx-auto mt-3 max-w-lg text-balance text-ink-muted">{t("body")}</p>
           <div className="mt-7 flex justify-center">
             <Button asChild size="lg" onClick={() => trackEvent("learning_cta_click", { source: "homepage" })}>
-              <Link href="/learn">
+              <a href={LEARN_URL}>
                 {t("cta")}
                 <ArrowRight className="size-4" />
-              </Link>
+              </a>
             </Button>
           </div>
         </div>

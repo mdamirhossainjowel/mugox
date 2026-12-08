@@ -1,7 +1,7 @@
 import { useTranslations } from "next-intl";
 import { footerNav } from "@/config/nav.config";
 import { siteConfig } from "@/config/site.config";
-import { Link } from "@/i18n/navigation";
+import { NavLink } from "@/components/shared/nav-link";
 import { Logo } from "@/components/shared/logo";
 import { Separator } from "@/components/ui/separator";
 
@@ -29,9 +29,9 @@ export function SiteFooter() {
               <ul className="mt-4 space-y-3">
                 {col.items.map((item) => (
                   <li key={item.href}>
-                    <Link href={item.href} className="text-sm text-ink-muted transition-colors hover:text-ink">
+                    <NavLink href={item.href} external={"external" in item ? item.external : false} className="text-sm text-ink-muted transition-colors hover:text-ink">
                       {t(item.labelKey)}
-                    </Link>
+                    </NavLink>
                   </li>
                 ))}
               </ul>

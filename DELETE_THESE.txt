@@ -1,0 +1,3 @@
+এই ফাইল/ফোল্ডারগুলো প্রজেক্ট থেকে মুছে দিন:
+src/app/[locale]/(marketing)/learn/page.tsx
+src/app/[locale]/(marketing)/marketplace/page.tsx

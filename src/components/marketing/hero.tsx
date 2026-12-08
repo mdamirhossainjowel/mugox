@@ -5,6 +5,7 @@ import { motion } from "framer-motion";
 import { ArrowRight, Sparkles } from "lucide-react";
 import * as Icons from "lucide-react";
 import type { LucideIcon } from "lucide-react";
+import { LEARN_URL } from "@/config/external-links.config";
 import { Link } from "@/i18n/navigation";
 import { Button } from "@/components/ui/button";
 import { MagneticButton } from "@/components/shared/magnetic-button";
@@ -87,7 +88,7 @@ export function Hero() {
               </Button>
             </MagneticButton>
             <Button asChild variant="outline" size="lg">
-              <Link href="/learn">{t("ctaSecondary")}</Link>
+              <a href={LEARN_URL}>{t("ctaSecondary")}</a>
             </Button>
           </motion.div>
         </div>

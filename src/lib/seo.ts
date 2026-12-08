@@ -25,18 +25,21 @@ export function buildMetadata({
   path = "/",
   locale = routing.defaultLocale,
   noIndex = false,
+  alternateLocales,
 }: {
   title: string;
   description?: string;
   path?: string;
   locale?: string;
   noIndex?: boolean;
+  /** Locales that get an hreflang entry. Defaults to all; pass fewer when some translations aren't indexable yet. */
+  alternateLocales?: readonly string[];
 }): Metadata {
   const url = new URL(localizedPath(path, locale), siteConfig.url).toString();
   const desc = description ?? siteConfig.description;
 
   const languageAlternates: Record<string, string> = {};
-  for (const l of routing.locales) {
+  for (const l of alternateLocales ?? routing.locales) {
     languageAlternates[l] = new URL(localizedPath(path, l), siteConfig.url).toString();
   }
   languageAlternates["x-default"] = new URL(localizedPath(path, routing.defaultLocale), siteConfig.url).toString();

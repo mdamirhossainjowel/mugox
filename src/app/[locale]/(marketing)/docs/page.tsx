@@ -3,7 +3,7 @@ import { PlaceholderPage, buildPlaceholderMetadata } from "@/components/marketin
 
 export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = await params;
-  return buildPlaceholderMetadata({ locale, path: "/docs", eyebrow: "Documentation", titleKey: "docsTitle", bodyKey: "docsBody" });
+  return buildPlaceholderMetadata({ locale, path: "/docs", eyebrow: "Documentation", titleKey: "docsTitle", bodyKey: "docsBody", noIndex: true });
 }
 
 export default function DocsPage() {

@@ -34,7 +34,8 @@ export function buildSecurityHeaders() {
     "default-src 'self'",
     `script-src 'self' 'unsafe-inline' ${isProd ? "" : "'unsafe-eval' "}https://www.googletagmanager.com https://www.clarity.ms`,
     "style-src 'self' 'unsafe-inline'",
-    "img-src 'self' data: https:",
+    // blob: is required — every image tool previews the visitor's file via URL.createObjectURL().
+    "img-src 'self' data: blob: https:",
     "font-src 'self' data:",
     `connect-src 'self' ${isProd ? "" : "ws: wss: "}https://www.google-analytics.com https://*.google-analytics.com https://www.clarity.ms https://api.stripe.com`,
     "frame-src 'self' https://js.stripe.com https://checkout.stripe.com",

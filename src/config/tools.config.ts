@@ -15,6 +15,7 @@ export const tools: ToolDefinition[] = [
     category: "image",
     icon: "ImageDown",
     isPremium: false,
+    enhanced: true,
     translationKey: "tools.image_compressor",
     loadComponent: () => import("@/features/tools/image-compressor/image-compressor-tool"),
   },
@@ -191,6 +192,7 @@ export const tools: ToolDefinition[] = [
     category: "pdf",
     icon: "FilesIcon",
     isPremium: false,
+    enhanced: true,
     translationKey: "tools.merge_pdf",
     loadComponent: () => import("@/features/tools/merge-pdf/merge-pdf-tool"),
   },
@@ -340,4 +342,9 @@ export function getAllCategorySummaries(): CategorySummary[] {
     category,
     count: tools.filter((tool) => tool.category === category).length,
   }));
+}
+
+/** Locales whose version of this tool's page may be indexed (see ToolDefinition.enhanced). */
+export function getIndexableLocales(tool: ToolDefinition, allLocales: readonly string[], defaultLocale: string): readonly string[] {
+  return tool.enhanced ? allLocales : [defaultLocale];
 }

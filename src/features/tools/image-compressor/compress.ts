@@ -22,18 +22,28 @@ export interface CompressionResult {
   height: number;
 }
 
-export class ImageValidationError extends Error {}
+export type ImageValidationCode = "unsupported" | "tooLarge" | "empty";
+
+/** `code` lets the UI show the message in the visitor's language; `message` stays English for logs. */
+export class ImageValidationError extends Error {
+  constructor(
+    message: string,
+    public readonly code: ImageValidationCode,
+  ) {
+    super(message);
+  }
+}
 
 /** Input validation — runs before any processing touches the file. */
 export function validateImageFile(file: File): void {
   if (!ACCEPTED_MIME_TYPES.includes(file.type as AcceptedMimeType)) {
-    throw new ImageValidationError(`Unsupported file type: ${file.type || "unknown"}`);
+    throw new ImageValidationError(`Unsupported file type: ${file.type || "unknown"}`, "unsupported");
   }
   if (file.size > MAX_FILE_SIZE_BYTES) {
-    throw new ImageValidationError(`File is too large (max ${MAX_FILE_SIZE_BYTES / (1024 * 1024)}MB).`);
+    throw new ImageValidationError(`File is too large (max ${MAX_FILE_SIZE_BYTES / (1024 * 1024)}MB).`, "tooLarge");
   }
   if (file.size === 0) {
-    throw new ImageValidationError("File is empty.");
+    throw new ImageValidationError("File is empty.", "empty");
   }
 }
 
@@ -63,6 +73,13 @@ export async function compressImage(file: File, options: CompressionOptions): Pr
 
     const ctx = canvas.getContext("2d");
     if (!ctx) throw new Error("Canvas 2D context unavailable.");
+    // JPEG has no alpha channel: without a backing fill, transparent PNG/WebP
+    // pixels are encoded as solid black. Paint white first so a logo with a
+    // transparent background comes out on white, as people expect.
+    if (options.format === "jpeg") {
+      ctx.fillStyle = "#ffffff";
+      ctx.fillRect(0, 0, canvas.width, canvas.height);
+    }
     ctx.drawImage(bitmap, 0, 0);
 
     const mimeType = MIME_BY_FORMAT[options.format];

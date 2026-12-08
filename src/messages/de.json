@@ -108,9 +108,8 @@
     "marketplace": {
       "eyebrow": "Marktplatz",
       "title": "Nützliche Produkte entdecken",
-      "body": "MugoX baut einen Marktplatz auf, auf dem du nützliche digitale und physische Produkte entdecken kannst — neben den Tools, die du bereits nutzt.",
-      "cta": "Marktplatz-Vorschau ansehen",
-      "comingSoonNote": "Marktplatz-Angebote folgen in Kürze."
+      "body": "Entdecken Sie nützliche digitale und physische Produkte, passend zu den Tools, die Sie schon nutzen.",
+      "cta": "Zum Marktplatz"
     },
     "premium": {
       "eyebrow": "Premium",
@@ -216,7 +215,10 @@
       "copyResult": "Ergebnis kopieren",
       "reset": "Zurücksetzen",
       "toolCount": "{count, plural, one {# Tool} other {# Tools}}",
-      "fromTheBlog": "Aus dem Blog"
+      "fromTheBlog": "Aus dem Blog",
+      "aboutTitle": "Über dieses Tool",
+      "useCasesTitle": "Typische Einsatzzwecke",
+      "tipsTitle": "Tipps für beste Ergebnisse"
     },
     "index": {
       "title": "Kostenlose Online-Tools",
@@ -226,7 +228,7 @@
     },
     "image_compressor": {
       "title": "Bildkompressor",
-      "description": "Komprimieren Sie JPG-, PNG- und WebP-Bilder direkt in Ihrem Browser — kein Upload, kein Warten, nichts verlässt Ihr Gerät.",
+      "description": "Komprimieren Sie JPG-, PNG- und WebP-Bilder kostenlos im Browser. Dateigröße mit einstellbarer Qualität verringern – ohne Upload, ohne Anmeldung.",
       "dropzoneTitle": "Bild hier ablegen oder klicken, um eines auszuwählen",
       "dropzoneHint": "JPG, PNG oder WebP — bis zu 25 MB",
       "formatLabel": "Ausgabeformat",
@@ -237,35 +239,89 @@
       "originalSize": "Originalgröße",
       "compressedSize": "Komprimierte Größe",
       "howTo": [
-        "Ziehen oder wählen Sie ein JPG-, PNG- oder WebP-Bild aus.",
-        "Wählen Sie ein Ausgabeformat und für JPG/WebP eine Qualitätsstufe.",
-        "Klicken Sie auf Bild komprimieren — die Verarbeitung erfolgt vollständig in Ihrem Browser.",
-        "Laden Sie das Ergebnis herunter oder teilen Sie es direkt von Ihrem Gerät."
+        "Ziehen Sie ein JPG-, PNG- oder WebP-Bild in das Upload-Feld oder klicken Sie darauf, um eine Datei von Ihrem Gerät zu wählen (bis 25 MB).",
+        "Wählen Sie ein Ausgabeformat. WebP liefert für die meisten Fotos die kleinsten Dateien, JPG funktioniert überall und PNG behält die Transparenz.",
+        "Bei JPG und WebP stellen Sie den Qualitätsregler ein. Der Standardwert von 82 % ist ein guter Kompromiss; niedrigere Werte ergeben kleinere Dateien mit sichtbar weicherem Bild.",
+        "Klicken Sie auf „Bild komprimieren“ und warten Sie einen Moment, während Ihr Browser arbeitet.",
+        "Vergleichen Sie die ursprüngliche und die komprimierte Größe und laden Sie das Ergebnis herunter oder teilen Sie es direkt von Ihrem Gerät."
       ],
       "features": [
-        "Läuft vollständig in Ihrem Browser — Ihr Bild wird niemals irgendwohin hochgeladen",
-        "Unterstützt JPG, PNG und WebP, sowohl ein- als auch ausgehend",
-        "Anpassbare Qualität für JPG- und WebP-Ausgabe",
-        "Sehen Sie die genaue Größenreduzierung vor dem Herunterladen"
+        "Läuft im Browser – Ihr Bild wird nie auf einen Server hochgeladen",
+        "Liest und schreibt JPG, PNG und WebP",
+        "Einstellbare Qualität für JPG und WebP mit sinnvollem Standardwert",
+        "Zeigt vor dem Download die genaue Originalgröße und die komprimierte Größe",
+        "Behält die Pixelmaße bei – nur die Dateigröße ändert sich",
+        "Funktioniert auf Smartphone, Tablet und Computer ohne Installation oder Anmeldung"
       ],
       "faq": [
         {
-          "question": "Verliert die Komprimierung an Qualität?",
-          "answer": "JPG und WebP verwenden verlustbehaftete Kompression hoher Qualität — bei der Standardeinstellung visuell verlustfrei, mit einem Regler, wenn Sie Qualität gegen eine kleinere Datei tauschen möchten. Die PNG-Ausgabe ist immer verlustfrei."
+          "question": "Verringert das Komprimieren die Bildqualität?",
+          "answer": "JPG und WebP nutzen verlustbehaftete Komprimierung, die Details entfernt, die das Auge am wenigsten bemerkt. Bei der Standardeinstellung von 82 % ist der Unterschied meist kaum sichtbar; senken Sie den Regler, wird die Datei kleiner, aber weicher. PNG-Ausgabe ist verlustfrei, es geht also kein Detail verloren."
         },
         {
           "question": "Wird mein Bild auf einen Server hochgeladen?",
-          "answer": "Nein. Die Komprimierung erfolgt vollständig in Ihrem Browser mithilfe der Canvas-API — die Datei verlässt niemals Ihr Gerät."
+          "answer": "Nein. Das Bild wird von Ihrem Browser auf Ihrem Gerät verarbeitet und die Datei verlässt Ihren Computer oder Ihr Handy nie. MugoX erfasst nur anonyme Nutzungsstatistiken wie Dateigröße und gewähltes Format, niemals das Bild."
         },
         {
-          "question": "Welches Format ist am besten geeignet?",
-          "answer": "WebP liefert bei den meisten Fotos die kleinsten Dateien bei guter Qualität. Verwenden Sie JPG für die breiteste Kompatibilität oder PNG, wenn Sie Transparenz oder verlustfreie Ausgabe benötigen."
+          "question": "Welches Format soll ich wählen?",
+          "answer": "Wählen Sie WebP für die kleinsten Dateien auf Websites und in modernen Apps. Wählen Sie JPG, wenn Sie die größte Kompatibilität brauchen, etwa für E-Mail oder ältere Software. Wählen Sie PNG, wenn Sie Transparenz benötigen oder jedes Pixel unverändert behalten müssen."
         },
         {
-          "question": "Gibt es ein Limit, wie viele Bilder ich komprimieren kann?",
-          "answer": "Kostenlose Konten haben ein Tageslimit; MugoX Pro entfernt das Limit vollständig."
+          "question": "Warum ist die komprimierte Datei größer als das Original?",
+          "answer": "Bereits gut optimierte Bilder können beim Neukodieren größer werden, besonders PNG-Dateien und JPGs mit niedriger Qualität. Probieren Sie WebP, senken Sie die Qualität oder behalten Sie das Original. Das Tool zeigt an, wenn das Ergebnis nicht kleiner ist."
+        },
+        {
+          "question": "Was passiert mit einem transparenten Hintergrund?",
+          "answer": "PNG und WebP behalten die Transparenz. JPG kann sie nicht speichern, deshalb werden transparente Bereiche bei JPG weiß gefüllt."
+        },
+        {
+          "question": "Bleiben Metadaten wie der GPS-Standort erhalten?",
+          "answer": "Nein. Beim Neukodieren im Browser gehen EXIF-Metadaten verloren, darunter Kameradaten und GPS-Standort – praktisch, bevor Sie ein Foto öffentlich teilen."
+        },
+        {
+          "question": "Wie groß darf die Datei sein, und welche Formate werden unterstützt?",
+          "answer": "Sie können JPG-, PNG- und WebP-Bilder von bis zu 25 MB je Datei komprimieren. GIF, HEIC, SVG und andere Formate werden von diesem Tool nicht unterstützt."
+        },
+        {
+          "question": "Kann ich viele Bilder gleichzeitig komprimieren?",
+          "answer": "Dieses Tool verarbeitet ein Bild nach dem anderen, damit die Ergebnisse auch auf Smartphones schnell und planbar bleiben. Die kostenlose Nutzung hat ein Tageslimit; MugoX Pro hebt es auf."
         }
-      ]
+      ],
+      "aboutTitle": "Was ist ein Bildkomprimierer?",
+      "about": [
+        "Ein Bildkomprimierer kodiert ein Bild neu, sodass die Datei weniger Platz braucht und fast gleich aussieht. Kleinere Bilder laden auf Websites schneller, passen unter das Größenlimit von E-Mail-Anhängen, lassen sich bei langsamer Verbindung schneller hochladen und belegen weniger Speicher auf Handy oder Cloud.",
+        "Dieser Komprimierer läuft vollständig in Ihrem Browser. Wenn Sie eine Datei auswählen, dekodiert und kodiert Ihr eigenes Gerät sie mit der integrierten Bild-Engine des Browsers neu. Das Bild wird also nie auf einen MugoX-Server hochgeladen. So bleibt es schnell, und private Fotos, Ausweiskopien oder unveröffentlichte Entwürfe bleiben bei Ihnen.",
+        "Sie wählen das Ausgabeformat und bei JPG und WebP, wie stark komprimiert wird. Das Tool zeigt die ursprüngliche und die neue Größe nebeneinander, damit Sie vor dem Download genau sehen, was Sie sparen."
+      ],
+      "useCases": [
+        {
+          "title": "Schnellere Websites",
+          "text": "Große Fotos gehören zu den häufigsten Gründen für langsam ladende Seiten. Komprimieren Sie Titelbilder und Produktfotos, bevor Sie sie auf Ihre Website oder ins CMS hochladen."
+        },
+        {
+          "title": "E-Mail und Messenger",
+          "text": "Bringen Sie ein Foto unter das Anhangslimit oder senden Sie es zügig über eine schwache Mobilfunkverbindung."
+        },
+        {
+          "title": "Formulare und Bewerbungen",
+          "text": "Viele Portale begrenzen Uploads auf 200 KB oder 1 MB. Verkleinern Sie ein Foto oder einen Scan, bis es passt, und prüfen Sie, ob es noch klar aussieht."
+        },
+        {
+          "title": "Speicher sparen",
+          "text": "Verkleinern Sie einen Ordner mit Screenshots oder Handyfotos vor dem Archivieren, um Platz auf Gerät oder Cloud zu schaffen."
+        }
+      ],
+      "tips": [
+        "Fotos lassen sich viel besser komprimieren als Screenshots oder flächige Grafiken. Wird ein PNG-Screenshot kaum kleiner, versuchen Sie WebP.",
+        "Beginnen Sie mit der Standardqualität und senken Sie sie Schritt für Schritt. Hören Sie auf, sobald Text oder feine Kanten weich wirken.",
+        "Behalten Sie Ihre Originaldatei. Verlustbehaftete Formate verlieren bei jedem erneuten Speichern etwas Detail – komprimieren Sie deshalb immer vom Original und nicht von einer bereits komprimierten Kopie.",
+        "Um eine Datei weiter zu verkleinern, reduzieren Sie zuerst die Abmessungen mit dem Tool „Bild Größe Ändern“ und komprimieren dann. Ein Foto mit 4.000 Pixeln Breite ist viel größer, als die meisten Bildschirme brauchen."
+      ],
+      "error_unsupported": "Nicht unterstützter Dateityp. Bitte wählen Sie ein JPG-, PNG- oder WebP-Bild.",
+      "error_tooLarge": "Diese Datei ist zu groß. Die maximale Größe beträgt 25 MB.",
+      "error_empty": "Diese Datei ist leer. Bitte wählen Sie ein anderes Bild.",
+      "notSmallerBadge": "Nicht kleiner",
+      "notSmallerHint": "Das Ergebnis ist nicht kleiner als das Original. Probieren Sie WebP, senken Sie die Qualität oder behalten Sie die Originaldatei."
     },
     "word_counter": {
       "title": "Wortzähler",
@@ -1194,7 +1250,7 @@
     },
     "merge_pdf": {
       "title": "PDF Zusammenführen",
-      "description": "Kombiniere mehrere PDF-Dateien zu einer, in der Reihenfolge deiner Wahl — ziehe zum Neuanordnen vor dem Zusammenführen.",
+      "description": "PDF-Dateien kostenlos im Browser zu einem Dokument zusammenführen. Reihenfolge ändern, bis zu 20 PDFs kombinieren und herunterladen – ohne Upload, ohne Anmeldung.",
       "dropzoneTitle": "PDF-Dateien hinzufügen",
       "dropzoneHint": "Klicken oder ziehen — bis zu 20 Dateien",
       "someFilesSkipped": "Einige Dateien wurden übersprungen — nur PDF-Dateien werden akzeptiert.",
@@ -1205,35 +1261,92 @@
       "mergeButton": "{count} PDFs zusammenführen & herunterladen",
       "needOneMore": "Füge mindestens ein weiteres PDF zum Zusammenführen hinzu.",
       "howTo": [
-        "Füge zwei oder mehr PDF-Dateien durch Klicken oder Ziehen hinzu.",
-        "Ziehe Dateien nach oben oder unten, um die Zusammenführungsreihenfolge festzulegen.",
-        "Entferne jede unerwünschte Datei mit dem X-Button.",
-        "Klicke auf Zusammenführen & herunterladen, um dein kombiniertes PDF zu erhalten."
+        "Fügen Sie zwei oder mehr PDF-Dateien hinzu, indem Sie auf das Upload-Feld klicken oder sie hineinziehen. Sie können Dateien in mehreren Durchgängen hinzufügen.",
+        "Prüfen Sie die Liste. Die Zahl neben jeder Datei zeigt ihre Position im zusammengeführten Dokument.",
+        "Ändern Sie die Reihenfolge mit den Pfeilen nach oben und unten oder ziehen Sie am Computer eine Datei an eine neue Stelle.",
+        "Entfernen Sie versehentlich hinzugefügte Dateien mit der X-Schaltfläche.",
+        "Klicken Sie auf die Schaltfläche zum Zusammenführen. Das kombinierte PDF wird automatisch heruntergeladen, und das Tool zeigt Seitenzahl und Größe an."
       ],
       "features": [
-        "Führe bis zu 20 PDFs gleichzeitig zusammen",
-        "Drag-and-Drop-Neuanordnung vor dem Zusammenführen",
-        "Erhält Text, Schriftarten und Bildqualität jeder Quelldatei",
-        "Komplett in deinem Browser verarbeitet"
+        "Bis zu 20 PDFs auf einmal zusammenführen, insgesamt bis zu 250 MB",
+        "Neu anordnen per Pfeiltasten (auch auf dem Smartphone) oder per Ziehen",
+        "Seiten werden kopiert, nicht verflacht – Text, Schriften und Bildqualität bleiben erhalten",
+        "Verarbeitung im Browser – Dateien werden nie hochgeladen",
+        "Eine klare Meldung nennt die Datei, falls sie beschädigt oder passwortgeschützt ist",
+        "Zeigt Seitenzahl und Größe des fertigen PDFs"
       ],
       "faq": [
         {
-          "question": "Gibt es ein Limit für die Anzahl der Dateien?",
-          "answer": "Du kannst bis zu 20 PDF-Dateien in einem Vorgang zusammenführen."
+          "question": "Gibt es eine Begrenzung der Dateianzahl?",
+          "answer": "Sie können bis zu 20 PDF-Dateien auf einmal zusammenführen, insgesamt bis zu 250 MB. Für mehr Dateien führen Sie in zwei Durchgängen zusammen und fügen dann die beiden Ergebnisse zusammen."
         },
         {
-          "question": "Kann ich die Reihenfolge der Seiten ändern?",
-          "answer": "Ja — ziehe Dateien in der Liste, um sie vor dem Zusammenführen neu anzuordnen; die Seiten erscheinen im zusammengeführten PDF in dieser Reihenfolge."
+          "question": "Kann ich die Reihenfolge der Dateien ändern?",
+          "answer": "Ja. Nutzen Sie die Pfeile nach oben und unten neben jeder Datei oder ziehen Sie Dateien am Computer. Die Seiten erscheinen im zusammengeführten PDF in der Reihenfolge der Liste."
         },
         {
-          "question": "Beeinflusst das Zusammenführen die Qualität?",
-          "answer": "Nein, Seiten werden strukturell kopiert statt zu Bildern abgeflacht, sodass Text, Schriftarten und Bildqualität erhalten bleiben."
+          "question": "Verringert das Zusammenführen die Qualität?",
+          "answer": "Nein. Seiten werden unverändert kopiert statt in Bilder umgewandelt, daher bleibt Text scharf und durchsuchbar, und Bilder behalten ihre ursprüngliche Qualität."
         },
         {
-          "question": "Werden meine PDFs irgendwohin hochgeladen?",
-          "answer": "Nein — das Zusammenführen erfolgt komplett in deinem Browser; deine Dateien werden niemals an einen Server gesendet."
+          "question": "Werden meine PDFs auf einen Server hochgeladen?",
+          "answer": "Nein. Das Zusammenführen läuft in Ihrem Browser, Ihre Dateien verlassen Ihr Gerät nie. MugoX erfasst nur anonyme Nutzungsstatistiken wie die Anzahl der Dateien, niemals deren Inhalt."
+        },
+        {
+          "question": "Warum heißt es, mein PDF sei passwortgeschützt?",
+          "answer": "Das Tool kann verschlüsselte PDFs nicht lesen, und beim Zusammenführen entstünden leere oder beschädigte Seiten. Entfernen Sie das Passwort im Programm, mit dem Sie die Datei erstellt haben, speichern Sie eine Kopie und fügen Sie diese hinzu."
+        },
+        {
+          "question": "Bleiben Lesezeichen, Links und Formularfelder erhalten?",
+          "answer": "Die Seiten und ihr sichtbarer Inhalt bleiben erhalten. Dokumentweite Extras wie die Lesezeichenstruktur der Ausgangsdateien und interaktive Formularfelder werden möglicherweise nicht ins zusammengeführte PDF übernommen."
+        },
+        {
+          "question": "Kann ich PDFs auf dem Smartphone zusammenführen?",
+          "answer": "Ja. Das Tool läuft in mobilen Browsern, und mit den Pfeiltasten lässt sich die Reihenfolge ohne Ziehen ändern. Sehr große Dateien können auf älteren Handys langsam sein, daher ist die Gesamtgröße auf 250 MB begrenzt."
+        },
+        {
+          "question": "Kann ich nur einzelne Seiten eines PDFs zusammenführen?",
+          "answer": "Dieses Tool führt ganze Dateien zusammen. Um nur einzelne Seiten zu verwenden, nutzen Sie zuerst „PDF-Seiten Extrahieren“ oder „PDF Teilen“ und führen dann das Ergebnis zusammen."
         }
-      ]
+      ],
+      "aboutTitle": "Was bewirkt das Zusammenführen von PDFs?",
+      "about": [
+        "Beim Zusammenführen werden mehrere einzelne PDF-Dateien in der von Ihnen gewählten Reihenfolge zu einem Dokument vereint. So wird aus Anschreiben, Lebenslauf und Zeugnissen schnell eine Bewerbungsmappe, aus eingescannten Seiten eine Datei oder aus Rechnungen und Belegen ein Paket für die Spesenabrechnung.",
+        "Dieses Tool fügt Ihre Dateien direkt im Browser zusammen. Die Seiten werden unverändert übernommen: Text bleibt markier- und durchsuchbar, Schriften und Bilder behalten ihre ursprüngliche Qualität, und nichts wird in ein Bild umgewandelt. Ihre PDFs werden nie auf einen MugoX-Server hochgeladen – wichtig bei Verträgen, Kontoauszügen und Ausweisdokumenten.",
+        "Fügen Sie bis zu 20 Dateien hinzu, bringen Sie sie per Pfeil oder Ziehen in die richtige Reihenfolge und laden Sie ein zusammengeführtes PDF herunter. Danach zeigt das Tool, wie viele Seiten das Ergebnis hat und wie groß es ist."
+      ],
+      "useCases": [
+        {
+          "title": "Bewerbungsmappen",
+          "text": "Fügen Sie Anschreiben, Lebenslauf, Ausweiskopie und Zeugnisse zu einer Datei zusammen, die die Ein-Upload-Regel eines Portals erfüllt."
+        },
+        {
+          "title": "Gescannte Dokumente",
+          "text": "Kombinieren Sie Scans einzelner Seiten oder von Vorder- und Rückseiten zu einem Dokument in Lesereihenfolge."
+        },
+        {
+          "title": "Rechnungen und Berichte",
+          "text": "Bündeln Sie Rechnungen, Belege oder Monatsberichte in einem PDF für die Buchhaltung, eine Spesenabrechnung oder einen Kunden."
+        },
+        {
+          "title": "Lernen und Nachschlagen",
+          "text": "Sammeln Sie Vorlesungsnotizen, Artikel und Handouts zu einem Thema in einer Datei, die sich leicht ablegen und durchsuchen lässt."
+        }
+      ],
+      "tips": [
+        "Benennen Sie Ihre Dateien vor dem Hinzufügen in der gewünschten Reihenfolge (01-Deckblatt, 02-Lebenslauf), dann beginnt die Liste gleich richtig.",
+        "Führen Sie nur Dateien zusammen, die Sie kombinieren dürfen, und sehen Sie das Ergebnis einmal durch, bevor Sie es weitergeben.",
+        "Ist eine Datei passwortgeschützt, entfernen Sie den Schutz zuerst in dem Programm, mit dem sie erstellt wurde. Dieses Tool kann gesperrte Dateien nicht zusammenführen.",
+        "Ist die zusammengeführte Datei zu groß für eine E-Mail, schicken Sie sie anschließend durch das Tool „PDF Komprimieren“."
+      ],
+      "error_unreadable": "„{name}“ konnte nicht gelesen werden. Versuchen Sie, die Datei erneut hinzuzufügen.",
+      "error_invalid": "„{name}“ ist beschädigt oder kein gültiges PDF.",
+      "error_encrypted": "„{name}“ ist passwortgeschützt. Entfernen Sie das Passwort und fügen Sie die Datei erneut hinzu.",
+      "tooMany": "Sie können bis zu {max} Dateien zusammenführen. Die überzähligen Dateien wurden nicht hinzugefügt.",
+      "tooLarge": "Die Dateien dürfen zusammen höchstens {max} MB groß sein. Einige Dateien wurden nicht hinzugefügt.",
+      "moveUp": "{name} nach oben",
+      "moveDown": "{name} nach unten",
+      "doneDetail": "{files} Dateien, {pages} Seiten, {size}."
     },
     "split_pdf": {
       "title": "PDF Teilen",

@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import dynamic from "next/dynamic";
 import { getTranslations } from "next-intl/server";
-import { tools, getToolBySlug, getToolsByCategory } from "@/config/tools.config";
+import { tools, getToolBySlug, getToolsByCategory, getIndexableLocales } from "@/config/tools.config";
+import { routing } from "@/i18n/routing";
 import { ToolPageShell } from "@/components/tools/tool-page-shell";
 import { buildMetadata } from "@/lib/seo";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -21,11 +22,14 @@ export async function generateMetadata({
   if (!tool || tool.category !== category) return {};
 
   const t = await getTranslations({ locale, namespace: tool.translationKey });
+  const indexable = getIndexableLocales(tool, routing.locales, routing.defaultLocale);
   return buildMetadata({
     title: t("title"),
     description: t("description"),
     path: `/tools/${category}/${toolSlug}`,
     locale,
+    noIndex: !indexable.includes(locale),
+    alternateLocales: indexable,
   });
 }
 
@@ -52,9 +56,6 @@ export default async function ToolPage({
     <ToolPageShell
       tool={tool}
       locale={locale}
-      howToStepCount={4}
-      featureCount={4}
-      faqCount={4}
       relatedTools={getToolsByCategory(tool.category, tool.slug)}
     >
       <ToolComponent />
