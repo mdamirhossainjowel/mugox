@@ -209,6 +209,7 @@ export const tools: ToolDefinition[] = [
     category: "pdf",
     icon: "FileArchive",
     isPremium: false,
+    enhanced: true,
     translationKey: "tools.compress_pdf",
     loadComponent: () => import("@/features/tools/compress-pdf/compress-pdf-tool"),
   },

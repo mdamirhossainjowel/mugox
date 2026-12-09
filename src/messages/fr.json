@@ -218,7 +218,10 @@
       "fromTheBlog": "Depuis le blog",
       "aboutTitle": "À propos de cet outil",
       "useCasesTitle": "Utilisations courantes",
-      "tipsTitle": "Conseils pour de meilleurs résultats"
+      "tipsTitle": "Conseils pour de meilleurs résultats",
+      "notPdfFile": "Ce fichier n'est pas un PDF. Choisissez un fichier qui se termine par .pdf.",
+      "pdfTooLarge": "Ce PDF dépasse {max} Mo. Choisissez un fichier plus petit.",
+      "cancel": "Annuler"
     },
     "index": {
       "title": "Outils gratuits en ligne",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "Compresser un PDF",
-      "description": "Réduisez la taille de fichier d'un PDF en re-rendant les pages à un niveau de qualité choisi — idéal pour les PDF que vous devez seulement consulter ou partager.",
+      "description": "Allégez un PDF pour l'envoyer par e-mail ou le téléverser. Compressez gratuitement des PDF scannés ou riches en photos dans votre navigateur, sans envoi de fichier.",
       "dropzoneTitle": "Déposez votre PDF ici",
       "dropzoneHint": "PDF uniquement · jusqu'à 50 Mo",
       "levelLabel": "Niveau de compression",
@@ -1406,43 +1409,95 @@
         "medium": "Moyen (équilibré)",
         "high": "Élevé (fichier le plus petit)"
       },
-      "disclosure": "La compression re-rend chaque page comme une image, donc la taille du fichier diminue beaucoup mais le texte devient non sélectionnable dans la sortie. Idéal pour les PDF que vous devez seulement consulter ou partager.",
+      "disclosure": "Chaque page est transformée en image pour gagner de la place. Le résultat a le même aspect, mais le texte ne peut plus être sélectionné ni recherché, et les liens ne fonctionnent plus. Idéal pour les scans et les PDF remplis de photos.",
       "renderingPage": "Rendu de la page {page} sur {total}…",
       "compressionFailed": "Un problème est survenu lors de la compression de ce PDF. Veuillez essayer un autre fichier.",
-      "doneSmaller": "PDF compressé téléchargé — {size} ({percent}% plus petit)",
-      "doneNotSmaller": "PDF compressé téléchargé — {size} (déjà fortement optimisé — essayez un niveau de compression plus élevé)",
+      "doneSmaller": "Téléchargé : {original} → {size} ({percent} % plus petit).",
+      "doneNotSmaller": "Rien n'a été téléchargé. Le fichier compressé ({size}) serait plus gros que votre original ({original}). Ce PDF est probablement déjà léger. Gardez votre fichier d'origine.",
       "compressButton": "Compresser le PDF",
       "newFile": "Nouveau fichier",
       "howTo": [
-        "Déposez ou sélectionnez le PDF que vous voulez compresser.",
-        "Choisissez un niveau de compression — faible, moyen ou élevé.",
-        "Cliquez sur Compresser le PDF pour télécharger le fichier plus petit.",
-        "Vérifiez la réduction de taille indiquée ; essayez un niveau plus élevé si nécessaire."
+        "Ajoutez votre PDF en le déposant dans la zone ou en cliquant pour le choisir (jusqu'à 50 Mo).",
+        "Choisissez un niveau de compression. « Faible » garde la meilleure qualité. « Élevé » donne le fichier le plus petit.",
+        "Cliquez sur Compresser le PDF et patientez. Les gros fichiers prennent plus de temps. Vous pouvez suivre le compteur de pages et cliquer sur Annuler à tout moment.",
+        "Si le nouveau fichier est plus petit, il se télécharge automatiquement et l'outil affiche l'ancienne et la nouvelle taille.",
+        "Ouvrez le fichier téléchargé et vérifiez qu'il reste net. S'il est trop flou, essayez un niveau plus faible. S'il est encore trop lourd, essayez un niveau plus élevé."
       ],
       "features": [
-        "Trois niveaux de compression pour équilibrer taille vs. qualité",
-        "Réduit souvent significativement les gros PDF",
-        "Divulgation claire que le texte de sortie ne sera pas sélectionnable",
-        "Traité entièrement dans votre navigateur"
+        "Trois niveaux : compression faible, moyenne et élevée",
+        "Conserve la taille et l'orientation d'origine des pages",
+        "Ne télécharge jamais un fichier plus gros que l'original",
+        "Affiche un compteur de pages et un bouton Annuler pour les longs PDF",
+        "Fonctionne dans votre navigateur : aucun fichier n'est envoyé",
+        "Messages clairs pour les PDF protégés par mot de passe ou endommagés"
       ],
       "faq": [
         {
-          "question": "Pourquoi le texte n'est-il pas sélectionnable dans mon PDF compressé ?",
-          "answer": "La compression fonctionne en re-rendant chaque page comme une image JPEG pour réduire la taille, ce qui signifie que la sortie n'a pas de couche de texte sélectionnable — idéal pour la consultation ou le partage, pas pour l'édition."
+          "question": "Pourquoi ne puis-je pas sélectionner le texte du PDF compressé ?",
+          "answer": "Pour alléger le fichier, chaque page est transformée en image. Une image de texte n'est pas du vrai texte : on ne peut ni la sélectionner, ni la copier, ni la rechercher. Si vous avez besoin du texte, utilisez votre fichier d'origine."
         },
         {
-          "question": "Quel niveau de compression dois-je choisir ?",
-          "answer": "\"Faible\" conserve la meilleure qualité visuelle avec des économies de taille modestes ; \"Élevé\" donne le fichier le plus petit mais des images nettement plus floues — \"Moyen\" est un bon choix par défaut."
+          "question": "Quel niveau de compression choisir ?",
+          "answer": "Commencez par « Moyen ». Choisissez « Faible » si vous voulez le résultat le plus net, par exemple pour de petits caractères. Choisissez « Élevé » pour le fichier le plus petit quand vous n'avez besoin que de lire les pages à l'écran."
         },
         {
-          "question": "Que faire si le fichier compressé n'est pas plus petit ?",
-          "answer": "Certains PDF sont déjà encodés efficacement ; essayez un niveau de compression plus élevé, ou l'original est peut-être déjà quasi optimal."
+          "question": "Pourquoi rien n'a-t-il été téléchargé ?",
+          "answer": "La version compressée aurait été plus lourde que votre original. Cela arrive avec les PDF composés surtout de texte, déjà très légers. L'outil ne télécharge pas un fichier plus gros. Gardez votre original ou essayez le niveau « Élevé »."
         },
         {
-          "question": "Mon PDF est-il téléchargé quelque part ?",
-          "answer": "Non, la compression se fait entièrement dans votre navigateur."
+          "question": "Mon PDF est-il envoyé à un serveur ?",
+          "answer": "Non. La compression se fait dans votre navigateur et votre fichier ne quitte jamais votre appareil. MugoX n'enregistre que des statistiques d'usage anonymes, comme le niveau choisi, jamais votre document."
+        },
+        {
+          "question": "La taille des pages change-t-elle ?",
+          "answer": "Non. Chaque page garde sa taille et son orientation d'origine : le fichier s'imprime donc à la même taille qu'avant. Seule la netteté de l'image de la page change."
+        },
+        {
+          "question": "Pourquoi mon PDF est-il signalé comme protégé par mot de passe ?",
+          "answer": "L'outil ne peut pas ouvrir les PDF verrouillés. Retirez le mot de passe dans le logiciel qui a créé le fichier, enregistrez une copie et compressez cette copie."
+        },
+        {
+          "question": "Quelle est la taille maximale ?",
+          "answer": "Vous pouvez compresser des PDF de 50 Mo maximum. Les PDF très longs fonctionnent aussi, mais demandent plus de temps car chaque page est traitée une par une."
+        },
+        {
+          "question": "Les liens et les signets fonctionneront-ils encore ?",
+          "answer": "Non. Comme les pages deviennent des images, les liens, les signets et les champs de formulaire ne sont pas conservés. Utilisez le fichier d'origine si vous en avez besoin."
         }
-      ]
+      ],
+      "aboutTitle": "Comment fonctionne ce compresseur de PDF ?",
+      "about": [
+        "Les PDF volumineux sont difficiles à envoyer par e-mail et sont souvent refusés par les formulaires qui limitent la taille des fichiers. Cet outil crée une copie plus légère de votre PDF, plus facile à envoyer, à téléverser et à stocker.",
+        "Il transforme chaque page en image, puis enregistre ces images dans un nouveau PDF. Les pages ont le même aspect et gardent leur taille d'origine. Comme les pages deviennent des images, le texte ne peut plus être sélectionné ni recherché, et les liens ne fonctionnent plus. L'outil convient donc surtout aux documents numérisés et aux PDF remplis de photos, qui sont en général les plus lourds.",
+        "Tout se passe dans votre navigateur : votre PDF n'est jamais envoyé. Si le résultat était plus gros que l'original, ce qui peut arriver avec des PDF de texte déjà légers, l'outil vous le dit et ne le télécharge pas : vous n'obtenez jamais un fichier plus lourd."
+      ],
+      "useCases": [
+        {
+          "title": "Pièces jointes d'e-mail",
+          "text": "Faites passer un contrat ou un rapport numérisé sous la limite de taille de votre messagerie, souvent de 20 à 25 Mo."
+        },
+        {
+          "title": "Formulaires en ligne",
+          "text": "Respectez la limite de taille d'un portail de visa, d'emploi ou d'université qui n'accepte que de petits fichiers."
+        },
+        {
+          "title": "Papiers numérisés",
+          "text": "Réduisez un scan fait avec un téléphone ou un scanner de bureau. Ils pèsent souvent plusieurs Mo par page."
+        },
+        {
+          "title": "Messageries",
+          "text": "Envoyez un PDF rapidement avec une connexion mobile lente, ou gagnez de la place sur votre téléphone."
+        }
+      ],
+      "tips": [
+        "Essayez d'abord « Moyen ». Si le texte paraît trop flou, revenez à « Faible ».",
+        "Utilisez cet outil pour les scans et les PDF remplis de photos. Un PDF presque entièrement composé de texte est en général léger, et l'outil risque de ne pas le réduire.",
+        "Gardez votre fichier d'origine. La copie compressée n'a pas de texte sélectionnable : vous aurez peut-être besoin de l'original pour copier, modifier ou rechercher.",
+        "Si vous n'avez besoin que de certaines pages, retirez d'abord les autres avec l'outil Supprimer des Pages PDF, puis compressez. Moins de pages, c'est un fichier plus petit."
+      ],
+      "tryHigher": "Vous pouvez aussi essayer un niveau de compression plus élevé.",
+      "errorPassword": "Ce PDF est protégé par un mot de passe. Retirez le mot de passe, puis réessayez.",
+      "errorInvalid": "Ce fichier n'a pas pu être lu comme un PDF. Il est peut-être endommagé."
     },
     "rotate_pdf": {
       "title": "Faire Pivoter un PDF",

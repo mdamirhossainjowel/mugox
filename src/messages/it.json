@@ -218,7 +218,10 @@
       "fromTheBlog": "Dal blog",
       "aboutTitle": "Informazioni su questo strumento",
       "useCasesTitle": "Usi comuni",
-      "tipsTitle": "Consigli per risultati migliori"
+      "tipsTitle": "Consigli per risultati migliori",
+      "notPdfFile": "Questo file non è un PDF. Scegli un file che termina con .pdf.",
+      "pdfTooLarge": "Questo PDF supera i {max} MB. Scegli un file più piccolo.",
+      "cancel": "Annulla"
     },
     "index": {
       "title": "Strumenti online gratuiti",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "Comprimi PDF",
-      "description": "Riduci la dimensione file di un PDF ri-renderizzando le pagine a un livello di qualità scelto — ottimo per PDF che devi solo visualizzare o condividere.",
+      "description": "Riduci il peso di un PDF per inviarlo via e-mail o caricarlo. Comprimi gratis PDF scansionati e pieni di foto nel browser, senza caricare nulla.",
       "dropzoneTitle": "Rilascia il tuo PDF qui",
       "dropzoneHint": "Solo PDF · fino a 50MB",
       "levelLabel": "Livello di compressione",
@@ -1406,43 +1409,95 @@
         "medium": "Medio (bilanciato)",
         "high": "Alto (file più piccolo)"
       },
-      "disclosure": "La compressione ri-renderizza ogni pagina come immagine, quindi la dimensione del file si riduce molto ma il testo diventa non selezionabile nell'output. Ideale per PDF che devi solo visualizzare o condividere.",
+      "disclosure": "Ogni pagina viene trasformata in un'immagine per risparmiare spazio. Il risultato ha lo stesso aspetto, ma il testo non si può più selezionare né cercare e i link smettono di funzionare. Ideale per scansioni e PDF pieni di foto.",
       "renderingPage": "Rendering pagina {page} di {total}…",
       "compressionFailed": "Qualcosa è andato storto durante la compressione di questo PDF. Prova un altro file.",
-      "doneSmaller": "PDF compresso scaricato — {size} ({percent}% più piccolo)",
-      "doneNotSmaller": "PDF compresso scaricato — {size} (già molto ottimizzato — prova un livello di compressione più alto)",
+      "doneSmaller": "Scaricato: {original} → {size} ({percent}% più piccolo).",
+      "doneNotSmaller": "Non è stato scaricato nulla. Il file compresso ({size}) sarebbe più grande dell'originale ({original}). Questo PDF è probabilmente già piccolo. Tieni il file originale.",
       "compressButton": "Comprimi PDF",
       "newFile": "Nuovo file",
       "howTo": [
-        "Rilascia o seleziona il PDF che vuoi comprimere.",
-        "Scegli un livello di compressione — basso, medio o alto.",
-        "Clicca su Comprimi PDF per scaricare il file più piccolo.",
-        "Controlla la riduzione di dimensione riportata; prova un livello più alto se necessario."
+        "Aggiungi il tuo PDF trascinandolo nell'area o cliccando per sceglierlo (fino a 50 MB).",
+        "Scegli un livello di compressione. Basso mantiene la qualità migliore. Alto dà il file più piccolo.",
+        "Clicca su Comprimi PDF e attendi. I file grandi richiedono più tempo. Puoi seguire il contatore delle pagine e premere Annulla in qualsiasi momento.",
+        "Se il nuovo file è più piccolo, viene scaricato automaticamente e lo strumento mostra la dimensione vecchia e quella nuova.",
+        "Apri il file scaricato e controlla che sia ancora nitido. Se è troppo sfocato, prova un livello più basso. Se è ancora troppo grande, prova uno più alto."
       ],
       "features": [
-        "Tre livelli di compressione per bilanciare dimensione e qualità",
-        "Spesso riduce significativamente PDF di grandi dimensioni",
-        "Chiara indicazione che il testo di output non sarà selezionabile",
-        "Elaborato completamente nel tuo browser"
+        "Tre livelli: compressione bassa, media e alta",
+        "Mantiene dimensione e orientamento originali delle pagine",
+        "Non scarica mai un file più grande dell'originale",
+        "Mostra un contatore di pagine e un pulsante Annulla per i PDF lunghi",
+        "Funziona nel browser: i file non vengono mai caricati",
+        "Messaggi chiari per PDF protetti da password o danneggiati"
       ],
       "faq": [
         {
-          "question": "Perché il testo non è selezionabile nel mio PDF compresso?",
-          "answer": "La compressione funziona ri-renderizzando ogni pagina come immagine JPEG per ridurre la dimensione, il che significa che l'output non ha un livello di testo selezionabile — ideale per visualizzazione o condivisione, non per modifica."
+          "question": "Perché non riesco a selezionare il testo nel PDF compresso?",
+          "answer": "Per ridurre il peso, ogni pagina viene trasformata in un'immagine. L'immagine di un testo non è testo vero, quindi non si può selezionare, copiare né cercare. Se ti serve il testo, usa il file originale."
         },
         {
-          "question": "Quale livello di compressione dovrei scegliere?",
-          "answer": "\"Basso\" mantiene la migliore qualità visiva con un risparmio di dimensione modesto; \"Alto\" dà il file più piccolo ma immagini notevolmente più sfocate — \"Medio\" è una buona scelta predefinita."
+          "question": "Quale livello di compressione devo scegliere?",
+          "answer": "Parti da Medio. Scegli Basso se ti serve il risultato più nitido, per esempio per caratteri piccoli. Scegli Alto per il file più piccolo quando devi solo leggere le pagine a schermo."
         },
         {
-          "question": "Cosa succede se il file compresso non è più piccolo?",
-          "answer": "Alcuni PDF sono già codificati in modo efficiente; prova un livello di compressione più alto, oppure l'originale potrebbe già essere quasi ottimale."
+          "question": "Perché non è stato scaricato nulla?",
+          "answer": "La versione compressa sarebbe stata più grande dell'originale. Succede con i PDF fatti soprattutto di testo, già molto piccoli. Lo strumento non scarica un file più grande. Tieni l'originale o prova il livello Alto."
         },
         {
-          "question": "Il mio PDF viene caricato da qualche parte?",
-          "answer": "No, la compressione avviene completamente nel tuo browser."
+          "question": "Il mio PDF viene caricato su un server?",
+          "answer": "No. La compressione avviene nel tuo browser e il file non lascia mai il tuo dispositivo. MugoX registra solo statistiche d'uso anonime, come il livello scelto, mai il tuo documento."
+        },
+        {
+          "question": "La dimensione delle pagine cambia?",
+          "answer": "No. Ogni pagina mantiene dimensione e orientamento originali, quindi il file si stampa alla stessa misura di prima. Cambia solo la nitidezza dell'immagine della pagina."
+        },
+        {
+          "question": "Perché risulta che il mio PDF è protetto da password?",
+          "answer": "Lo strumento non può aprire PDF bloccati. Rimuovi la password nel programma con cui hai creato il file, salva una copia e comprimi quella."
+        },
+        {
+          "question": "Qual è la dimensione massima del file?",
+          "answer": "Puoi comprimere PDF fino a 50 MB. Anche i PDF molto lunghi funzionano, ma richiedono più tempo perché ogni pagina viene elaborata una alla volta."
+        },
+        {
+          "question": "Link e segnalibri continueranno a funzionare?",
+          "answer": "No. Poiché le pagine diventano immagini, link, segnalibri e campi modulo non vengono mantenuti. Usa il file originale quando ti servono."
         }
-      ]
+      ],
+      "aboutTitle": "Come funziona questo compressore di PDF?",
+      "about": [
+        "I PDF pesanti sono difficili da inviare via e-mail e spesso vengono rifiutati dai moduli di caricamento con limite di dimensione. Questo strumento crea una copia più leggera del tuo PDF, più facile da inviare, caricare e archiviare.",
+        "Funziona trasformando ogni pagina in un'immagine e salvando le immagini come nuovo PDF. Le pagine hanno lo stesso aspetto e mantengono la dimensione originale. Poiché le pagine diventano immagini, il testo non si può più selezionare né cercare e i link smettono di funzionare. Per questo lo strumento è adatto soprattutto a documenti scansionati e PDF pieni di foto, di solito i file più pesanti.",
+        "Tutto avviene nel tuo browser, quindi il PDF non viene mai caricato. Se il risultato fosse più grande dell'originale, cosa che può accadere con PDF di solo testo già piccoli, lo strumento ti avvisa e non lo scarica: non ti ritrovi mai con un file più pesante."
+      ],
+      "useCases": [
+        {
+          "title": "Allegati e-mail",
+          "text": "Fai rientrare un contratto o un report scansionato nel limite del tuo servizio di posta, spesso intorno a 20–25 MB."
+        },
+        {
+          "title": "Moduli online",
+          "text": "Rispetta il limite di dimensione di un portale per visti, lavoro o università che accetta solo file piccoli."
+        },
+        {
+          "title": "Documenti scansionati",
+          "text": "Riduci una scansione fatta con il telefono o con uno scanner d'ufficio. Spesso occupano diversi MB per pagina."
+        },
+        {
+          "title": "App di messaggistica",
+          "text": "Invia un PDF in fretta con una connessione mobile lenta, o libera spazio sul telefono."
+        }
+      ],
+      "tips": [
+        "Prova prima il livello Medio. Se il testo appare troppo sfocato, torna a Basso.",
+        "Usa questo strumento per scansioni e PDF pieni di foto. Un PDF già fatto quasi solo di testo di solito è piccolo e lo strumento potrebbe non ridurlo.",
+        "Conserva il file originale. La copia compressa non ha testo selezionabile, quindi potresti aver bisogno dell'originale per copiare, modificare o cercare.",
+        "Se ti servono solo alcune pagine, rimuovi prima le altre con lo strumento Elimina Pagine PDF, poi comprimi. Meno pagine significano un file più piccolo."
+      ],
+      "tryHigher": "Puoi anche provare un livello di compressione più alto.",
+      "errorPassword": "Questo PDF è protetto da password. Rimuovi la password e riprova.",
+      "errorInvalid": "Impossibile leggere questo file come PDF. Potrebbe essere danneggiato."
     },
     "rotate_pdf": {
       "title": "Ruota PDF",

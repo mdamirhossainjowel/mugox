@@ -218,7 +218,10 @@
       "fromTheBlog": "Aus dem Blog",
       "aboutTitle": "Über dieses Tool",
       "useCasesTitle": "Typische Einsatzzwecke",
-      "tipsTitle": "Tipps für beste Ergebnisse"
+      "tipsTitle": "Tipps für beste Ergebnisse",
+      "notPdfFile": "Das ist keine PDF-Datei. Bitte wählen Sie eine Datei, die auf .pdf endet.",
+      "pdfTooLarge": "Dieses PDF ist größer als {max} MB. Bitte wählen Sie eine kleinere Datei.",
+      "cancel": "Abbrechen"
     },
     "index": {
       "title": "Kostenlose Online-Tools",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "PDF Komprimieren",
-      "description": "Verringere die Dateigröße eines PDFs durch Neurendern der Seiten auf ein gewähltes Qualitätsniveau — ideal für PDFs, die du nur ansehen oder teilen musst.",
+      "description": "PDF für E-Mail oder Upload verkleinern. Gescannte und fotolastige PDFs kostenlos im Browser komprimieren – Stufe wählen, nichts wird hochgeladen.",
       "dropzoneTitle": "PDF hier ablegen",
       "dropzoneHint": "Nur PDF · bis zu 50MB",
       "levelLabel": "Komprimierungsstufe",
@@ -1406,43 +1409,95 @@
         "medium": "Mittel (ausgewogen)",
         "high": "Hoch (kleinste Datei)"
       },
-      "disclosure": "Komprimierung rendert jede Seite als Bild neu, sodass die Dateigröße stark sinkt, aber der Text in der Ausgabe nicht mehr auswählbar ist. Am besten für PDFs, die du nur ansehen oder teilen musst.",
+      "disclosure": "Jede Seite wird zur Platzersparnis in ein Bild umgewandelt. Das Ergebnis sieht gleich aus, aber der Text lässt sich nicht mehr markieren oder durchsuchen, und Links funktionieren nicht mehr. Ideal für Scans und PDFs voller Fotos.",
       "renderingPage": "Seite {page} von {total} wird gerendert…",
       "compressionFailed": "Beim Komprimieren dieses PDFs ist etwas schiefgelaufen. Bitte versuche eine andere Datei.",
-      "doneSmaller": "Komprimiertes PDF heruntergeladen — {size} ({percent}% kleiner)",
-      "doneNotSmaller": "Komprimiertes PDF heruntergeladen — {size} (bereits stark optimiert — versuche eine höhere Komprimierungsstufe)",
+      "doneSmaller": "Heruntergeladen: {original} → {size} ({percent} % kleiner).",
+      "doneNotSmaller": "Es wurde nichts heruntergeladen. Die komprimierte Datei ({size}) wäre größer als Ihr Original ({original}). Dieses PDF ist wahrscheinlich schon klein. Behalten Sie Ihre Originaldatei.",
       "compressButton": "PDF komprimieren",
       "newFile": "Neue Datei",
       "howTo": [
-        "Lege das zu komprimierende PDF ab oder wähle es aus.",
-        "Wähle eine Komprimierungsstufe — niedrig, mittel oder hoch.",
-        "Klicke auf PDF komprimieren, um die kleinere Datei herunterzuladen.",
-        "Überprüfe die gemeldete Größenreduzierung; versuche eine höhere Stufe, falls nötig."
+        "Fügen Sie Ihr PDF hinzu, indem Sie es auf das Feld ziehen oder zum Auswählen klicken (bis 50 MB).",
+        "Wählen Sie eine Komprimierungsstufe. „Niedrig“ behält die beste Qualität. „Hoch“ ergibt die kleinste Datei.",
+        "Klicken Sie auf „PDF komprimieren“ und warten Sie. Große Dateien brauchen länger. Sie sehen den Seitenzähler und können jederzeit „Abbrechen“ drücken.",
+        "Ist die neue Datei kleiner, wird sie automatisch heruntergeladen, und das Tool zeigt die alte und die neue Größe.",
+        "Öffnen Sie die heruntergeladene Datei und prüfen Sie, ob sie noch klar aussieht. Ist sie zu unscharf, probieren Sie eine niedrigere Stufe. Ist sie noch zu groß, eine höhere."
       ],
       "features": [
-        "Drei Komprimierungsstufen zur Balance von Größe vs. Qualität",
-        "Reduziert oft große PDFs erheblich",
-        "Klarer Hinweis, dass der Ausgabetext nicht auswählbar ist",
-        "Komplett in deinem Browser verarbeitet"
+        "Drei Stufen: niedrige, mittlere und hohe Komprimierung",
+        "Behält Seitengröße und Ausrichtung bei",
+        "Lädt nie eine Datei herunter, die größer als das Original ist",
+        "Zeigt einen Seitenzähler und eine Abbrechen-Schaltfläche bei langen PDFs",
+        "Läuft im Browser – Dateien werden nie hochgeladen",
+        "Klare Meldungen bei passwortgeschützten oder beschädigten PDFs"
       ],
       "faq": [
         {
-          "question": "Warum ist der Text in meinem komprimierten PDF nicht auswählbar?",
-          "answer": "Komprimierung funktioniert durch Neurendern jeder Seite als JPEG-Bild zur Größenreduzierung, was bedeutet, dass die Ausgabe keine auswählbare Textebene hat — am besten zum Ansehen oder Teilen, nicht zum Bearbeiten."
+          "question": "Warum kann ich im komprimierten PDF keinen Text markieren?",
+          "answer": "Um die Datei zu verkleinern, wird jede Seite in ein Bild umgewandelt. Ein Bild von Text ist kein echter Text und lässt sich nicht markieren, kopieren oder durchsuchen. Brauchen Sie den Text, nutzen Sie Ihre Originaldatei."
         },
         {
-          "question": "Welche Komprimierungsstufe sollte ich wählen?",
-          "answer": "\"Niedrig\" behält die beste visuelle Qualität mit moderaten Größeneinsparungen; \"Hoch\" ergibt die kleinste Datei, aber merklich weichere Bilder — \"Mittel\" ist eine gute Standardwahl."
+          "question": "Welche Komprimierungsstufe soll ich wählen?",
+          "answer": "Beginnen Sie mit „Mittel“. Wählen Sie „Niedrig“, wenn Sie das schärfste Ergebnis brauchen, etwa bei Kleingedrucktem. Wählen Sie „Hoch“ für die kleinste Datei, wenn Sie die Seiten nur am Bildschirm lesen."
         },
         {
-          "question": "Was, wenn die komprimierte Datei nicht kleiner ist?",
-          "answer": "Einige PDFs sind bereits effizient kodiert; versuche eine höhere Komprimierungsstufe, oder das Original ist bereits nahezu optimal."
+          "question": "Warum wurde nichts heruntergeladen?",
+          "answer": "Die komprimierte Version wäre größer als Ihr Original gewesen. Das passiert bei PDFs, die hauptsächlich aus Text bestehen und schon sehr klein sind. Das Tool lädt keine größere Datei herunter. Behalten Sie Ihr Original oder probieren Sie die Stufe „Hoch“."
         },
         {
-          "question": "Wird mein PDF irgendwohin hochgeladen?",
-          "answer": "Nein, die Komprimierung erfolgt komplett in deinem Browser."
+          "question": "Wird mein PDF auf einen Server hochgeladen?",
+          "answer": "Nein. Die Komprimierung läuft in Ihrem Browser, und Ihre Datei verlässt Ihr Gerät nie. MugoX erfasst nur anonyme Nutzungsstatistiken wie die gewählte Stufe, niemals Ihr Dokument."
+        },
+        {
+          "question": "Ändert sich die Seitengröße?",
+          "answer": "Nein. Jede Seite behält ihre Größe und Ausrichtung, die Datei wird also in derselben Größe gedruckt wie vorher. Nur die Schärfe des Seitenbilds ändert sich."
+        },
+        {
+          "question": "Warum heißt es, mein PDF sei passwortgeschützt?",
+          "answer": "Das Tool kann gesperrte PDFs nicht öffnen. Entfernen Sie das Passwort in dem Programm, mit dem Sie die Datei erstellt haben, speichern Sie eine Kopie und komprimieren Sie diese."
+        },
+        {
+          "question": "Wie groß darf die Datei sein?",
+          "answer": "Sie können PDFs bis 50 MB komprimieren. Auch sehr lange PDFs funktionieren, brauchen aber mehr Zeit, weil jede Seite einzeln verarbeitet wird."
+        },
+        {
+          "question": "Funktionieren Links und Lesezeichen weiterhin?",
+          "answer": "Nein. Da die Seiten zu Bildern werden, bleiben Links, Lesezeichen und Formularfelder nicht erhalten. Nutzen Sie die Originaldatei, wenn Sie sie brauchen."
         }
-      ]
+      ],
+      "aboutTitle": "Wie funktioniert dieser PDF-Komprimierer?",
+      "about": [
+        "Große PDFs lassen sich schlecht per E-Mail verschicken und werden von Upload-Formularen mit Größenlimit oft abgelehnt. Dieses Tool erstellt eine kleinere Kopie Ihres PDFs, die sich leichter senden, hochladen und speichern lässt.",
+        "Dazu wird jede Seite in ein Bild umgewandelt und die Bilder werden als neues PDF gespeichert. Die Seiten sehen gleich aus und behalten ihre ursprüngliche Größe. Weil die Seiten zu Bildern werden, lässt sich der Text nicht mehr markieren oder durchsuchen, und Links funktionieren nicht mehr. Deshalb eignet sich das Tool vor allem für gescannte Dokumente und PDFs voller Fotos, die meist am größten sind.",
+        "Alles geschieht in Ihrem Browser, Ihr PDF wird also nie hochgeladen. Wäre das Ergebnis größer als das Original – das kann bei reinen Text-PDFs passieren, die schon klein sind –, sagt Ihnen das Tool Bescheid und lädt die Datei nicht herunter. So erhalten Sie nie eine größere Datei."
+      ],
+      "useCases": [
+        {
+          "title": "E-Mail-Anhänge",
+          "text": "Bringen Sie einen gescannten Vertrag oder Bericht unter das Größenlimit Ihres E-Mail-Dienstes, oft etwa 20–25 MB."
+        },
+        {
+          "title": "Online-Formulare",
+          "text": "Halten Sie das Größenlimit eines Visa-, Bewerbungs- oder Hochschulportals ein, das nur kleine Dateien annimmt."
+        },
+        {
+          "title": "Gescannte Unterlagen",
+          "text": "Verkleinern Sie einen Scan vom Smartphone oder vom Bürogerät. Solche Scans brauchen oft mehrere MB pro Seite."
+        },
+        {
+          "title": "Messenger",
+          "text": "Senden Sie ein PDF zügig über eine langsame Mobilverbindung oder sparen Sie Speicher auf dem Handy."
+        }
+      ],
+      "tips": [
+        "Probieren Sie zuerst „Mittel“. Wirkt der Text zu unscharf, gehen Sie zurück auf „Niedrig“.",
+        "Nutzen Sie das Tool für Scans und PDFs voller Fotos. Ein PDF, das fast nur aus Text besteht, ist meist schon klein, und das Tool macht es womöglich nicht kleiner.",
+        "Behalten Sie Ihre Originaldatei. Die komprimierte Kopie enthält keinen markierbaren Text, zum Kopieren, Bearbeiten oder Suchen brauchen Sie also eventuell das Original.",
+        "Brauchen Sie nur einige Seiten, entfernen Sie die übrigen zuerst mit dem Tool „PDF-Seiten Löschen“ und komprimieren Sie dann. Weniger Seiten ergeben eine kleinere Datei."
+      ],
+      "tryHigher": "Sie können auch eine höhere Komprimierungsstufe probieren.",
+      "errorPassword": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort und versuchen Sie es erneut.",
+      "errorInvalid": "Diese Datei konnte nicht als PDF gelesen werden. Sie ist möglicherweise beschädigt."
     },
     "rotate_pdf": {
       "title": "PDF Drehen",

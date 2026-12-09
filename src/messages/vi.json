@@ -218,7 +218,10 @@
       "fromTheBlog": "Từ blog",
       "aboutTitle": "Giới thiệu về công cụ này",
       "useCasesTitle": "Công dụng phổ biến",
-      "tipsTitle": "Mẹo để có kết quả tốt nhất"
+      "tipsTitle": "Mẹo để có kết quả tốt nhất",
+      "notPdfFile": "Đây không phải tệp PDF. Hãy chọn tệp có đuôi .pdf.",
+      "pdfTooLarge": "PDF này lớn hơn {max} MB. Hãy chọn tệp nhỏ hơn.",
+      "cancel": "Hủy"
     },
     "index": {
       "title": "Công cụ trực tuyến miễn phí",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "Nén PDF",
-      "description": "Giảm kích thước tệp PDF bằng cách kết xuất lại các trang ở mức chất lượng bạn chọn — rất phù hợp cho các PDF bạn chỉ cần xem hoặc chia sẻ.",
+      "description": "Làm PDF nhẹ hơn để gửi email hoặc tải lên. Nén miễn phí PDF dạng quét và nhiều ảnh ngay trong trình duyệt — chọn mức nén, không cần tải lên.",
       "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
       "dropzoneHint": "Chỉ PDF · tối đa 50MB",
       "levelLabel": "Mức độ nén",
@@ -1406,43 +1409,95 @@
         "medium": "Trung bình (cân bằng)",
         "high": "Cao (tệp nhỏ nhất)"
       },
-      "disclosure": "Nén sẽ kết xuất lại mỗi trang dưới dạng hình ảnh, vì vậy kích thước tệp giảm nhiều nhưng văn bản trong kết quả sẽ không thể chọn được. Phù hợp nhất cho các PDF bạn chỉ cần xem hoặc chia sẻ.",
+      "disclosure": "Mỗi trang được biến thành một bức ảnh để tiết kiệm dung lượng. Kết quả trông giống nhau, nhưng bạn không thể chọn hay tìm kiếm văn bản nữa, và các liên kết sẽ không hoạt động. Phù hợp nhất với bản quét và PDF nhiều ảnh.",
       "renderingPage": "Đang kết xuất trang {page} trong {total}…",
       "compressionFailed": "Đã xảy ra lỗi khi nén tệp PDF này. Vui lòng thử một tệp khác.",
-      "doneSmaller": "Đã tải xuống PDF đã nén — {size} (nhỏ hơn {percent}%)",
-      "doneNotSmaller": "Đã tải xuống PDF đã nén — {size} (đã được tối ưu hóa cao — hãy thử mức nén cao hơn)",
+      "doneSmaller": "Đã tải xuống: {original} → {size} (nhỏ hơn {percent}%).",
+      "doneNotSmaller": "Không có gì được tải xuống. Tệp đã nén ({size}) sẽ lớn hơn tệp gốc của bạn ({original}). Có thể PDF này vốn đã nhỏ. Hãy giữ tệp gốc.",
       "compressButton": "Nén PDF",
       "newFile": "Tệp mới",
       "howTo": [
-        "Thả hoặc chọn PDF bạn muốn nén.",
-        "Chọn mức độ nén — thấp, trung bình hoặc cao.",
-        "Nhấp Nén PDF để tải xuống tệp nhỏ hơn.",
-        "Kiểm tra tỷ lệ giảm kích thước được báo cáo; thử mức cao hơn nếu bạn cần tệp nhỏ hơn nữa."
+        "Thêm PDF của bạn bằng cách thả vào khung hoặc nhấp để chọn (tối đa 50 MB).",
+        "Chọn mức nén. Thấp giữ chất lượng tốt nhất. Cao cho tệp nhỏ nhất.",
+        "Nhấp Nén PDF và đợi. Tệp lớn mất nhiều thời gian hơn. Bạn có thể xem bộ đếm trang và nhấn Hủy bất cứ lúc nào.",
+        "Nếu tệp mới nhỏ hơn, tệp sẽ tự động được tải xuống và công cụ hiển thị dung lượng cũ và mới.",
+        "Mở tệp đã tải và kiểm tra xem còn rõ nét không. Nếu quá mờ, hãy thử mức thấp hơn. Nếu vẫn còn quá nặng, hãy thử mức cao hơn."
       ],
       "features": [
-        "Ba mức nén để cân bằng giữa kích thước và chất lượng",
-        "Thường giảm đáng kể kích thước các PDF lớn",
-        "Thông báo rõ ràng rằng văn bản kết quả sẽ không thể chọn được",
-        "Xử lý hoàn toàn trên trình duyệt của bạn"
+        "Ba mức: nén thấp, vừa và cao",
+        "Giữ nguyên kích thước và hướng trang gốc",
+        "Không bao giờ tải xuống tệp lớn hơn bản gốc",
+        "Hiển thị bộ đếm trang và nút Hủy cho PDF dài",
+        "Chạy trong trình duyệt — tệp không bao giờ bị tải lên",
+        "Thông báo rõ ràng cho PDF có mật khẩu hoặc bị hỏng"
       ],
       "faq": [
         {
-          "question": "Tại sao văn bản trong PDF đã nén của tôi không thể chọn được?",
-          "answer": "Nén hoạt động bằng cách kết xuất lại mỗi trang thành hình ảnh JPEG để giảm kích thước, nghĩa là kết quả không có lớp văn bản có thể chọn được — phù hợp nhất để xem hoặc chia sẻ, không phải để chỉnh sửa."
+          "question": "Vì sao tôi không chọn được văn bản trong PDF đã nén?",
+          "answer": "Để làm tệp nhỏ hơn, mỗi trang được biến thành một bức ảnh. Ảnh của văn bản không phải văn bản thật nên không thể chọn, sao chép hay tìm kiếm. Nếu cần văn bản, hãy dùng tệp gốc."
         },
         {
           "question": "Tôi nên chọn mức nén nào?",
-          "answer": "\"Thấp\" giữ chất lượng hình ảnh tốt nhất với mức tiết kiệm dung lượng khiêm tốn; \"Cao\" cho ra tệp nhỏ nhất nhưng hình ảnh sẽ mềm hơn rõ rệt — \"Trung bình\" là lựa chọn mặc định tốt."
+          "answer": "Bắt đầu với Vừa. Chọn Thấp nếu bạn cần kết quả sắc nét nhất, ví dụ với chữ nhỏ. Chọn Cao để có tệp nhỏ nhất khi bạn chỉ cần đọc các trang trên màn hình."
         },
         {
-          "question": "Nếu tệp đã nén không nhỏ hơn thì sao?",
-          "answer": "Một số PDF đã được mã hóa hiệu quả sẵn; hãy thử mức nén cao hơn, hoặc tệp gốc có thể đã gần như tối ưu."
+          "question": "Vì sao không có gì được tải xuống?",
+          "answer": "Bản đã nén sẽ lớn hơn tệp gốc của bạn. Điều này xảy ra với PDF chủ yếu là văn bản vốn đã rất nhỏ. Công cụ không tải xuống tệp lớn hơn. Hãy giữ bản gốc, hoặc thử mức Cao."
         },
         {
-          "question": "Tệp PDF của tôi có được tải lên đâu không?",
-          "answer": "Không, việc nén diễn ra hoàn toàn trên trình duyệt của bạn."
+          "question": "PDF của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Việc nén chạy trong trình duyệt và tệp không bao giờ rời khỏi thiết bị của bạn. MugoX chỉ ghi lại thống kê sử dụng ẩn danh như mức nén đã chọn, không bao giờ ghi tài liệu của bạn."
+        },
+        {
+          "question": "Kích thước trang có thay đổi không?",
+          "answer": "Không. Mỗi trang giữ nguyên kích thước và hướng gốc, nên tệp in ra cùng cỡ như trước. Chỉ độ sắc nét của hình ảnh trang thay đổi."
+        },
+        {
+          "question": "Vì sao công cụ báo PDF của tôi có mật khẩu?",
+          "answer": "Công cụ không thể mở PDF bị khóa. Hãy gỡ mật khẩu trong chương trình bạn đã dùng tạo tệp, lưu một bản sao rồi nén bản sao đó."
+        },
+        {
+          "question": "Dung lượng tệp tối đa là bao nhiêu?",
+          "answer": "Bạn có thể nén PDF tối đa 50 MB. PDF rất dài cũng được, nhưng mất nhiều thời gian hơn vì từng trang được xử lý lần lượt."
+        },
+        {
+          "question": "Liên kết và dấu trang có còn hoạt động không?",
+          "answer": "Không. Vì các trang trở thành ảnh, liên kết, dấu trang và trường biểu mẫu không được giữ lại. Hãy dùng tệp gốc khi bạn cần chúng."
         }
-      ]
+      ],
+      "aboutTitle": "Công cụ nén PDF này hoạt động thế nào?",
+      "about": [
+        "PDF dung lượng lớn khó gửi qua email và thường bị các biểu mẫu tải lên có giới hạn dung lượng từ chối. Công cụ này tạo một bản sao nhẹ hơn của PDF, giúp gửi, tải lên và lưu trữ dễ dàng hơn.",
+        "Cách làm là biến mỗi trang thành một bức ảnh rồi lưu các ảnh đó thành một PDF mới. Các trang trông giống nhau và giữ nguyên kích thước gốc. Vì các trang trở thành ảnh, bạn không thể chọn hay tìm kiếm văn bản nữa, và các liên kết sẽ không hoạt động. Vì vậy công cụ phù hợp nhất với tài liệu đã quét và PDF nhiều ảnh, thường là những tệp nặng nhất.",
+        "Mọi thứ diễn ra trong trình duyệt của bạn nên PDF không bao giờ được tải lên. Nếu kết quả lớn hơn tệp gốc, điều có thể xảy ra với PDF chỉ có văn bản vốn đã nhỏ, công cụ sẽ báo cho bạn và không tải xuống, nên bạn không bao giờ nhận được tệp lớn hơn."
+      ],
+      "useCases": [
+        {
+          "title": "Tệp đính kèm email",
+          "text": "Giúp hợp đồng hoặc báo cáo đã quét nằm trong giới hạn dung lượng của dịch vụ email, thường khoảng 20–25 MB."
+        },
+        {
+          "title": "Biểu mẫu trực tuyến",
+          "text": "Đáp ứng giới hạn dung lượng của cổng thông tin xin visa, việc làm hoặc trường đại học chỉ nhận tệp nhỏ."
+        },
+        {
+          "title": "Giấy tờ đã quét",
+          "text": "Thu nhỏ bản quét từ điện thoại hoặc máy quét văn phòng. Chúng thường chiếm vài MB cho mỗi trang."
+        },
+        {
+          "title": "Ứng dụng nhắn tin",
+          "text": "Gửi PDF nhanh qua kết nối di động chậm, hoặc tiết kiệm bộ nhớ điện thoại."
+        }
+      ],
+      "tips": [
+        "Hãy thử mức Vừa trước. Nếu chữ quá mờ, quay lại mức Thấp.",
+        "Dùng công cụ này cho bản quét và PDF nhiều ảnh. PDF gần như toàn văn bản thường đã nhỏ, và công cụ có thể không làm nó nhỏ hơn.",
+        "Hãy giữ tệp gốc. Bản đã nén không có văn bản để chọn, nên bạn có thể cần bản gốc để sao chép, chỉnh sửa hoặc tìm kiếm.",
+        "Nếu chỉ cần một vài trang, hãy xóa các trang còn lại trước bằng công cụ Xóa Trang PDF rồi mới nén. Ít trang hơn nghĩa là tệp nhỏ hơn."
+      ],
+      "tryHigher": "Bạn cũng có thể thử mức nén cao hơn.",
+      "errorPassword": "PDF này có mật khẩu. Hãy gỡ mật khẩu rồi thử lại.",
+      "errorInvalid": "Không thể đọc tệp này như một PDF. Tệp có thể bị hỏng."
     },
     "rotate_pdf": {
       "title": "Xoay PDF",

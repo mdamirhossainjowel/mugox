@@ -218,7 +218,10 @@
       "fromTheBlog": "Dari blog",
       "aboutTitle": "Tentang alat ini",
       "useCasesTitle": "Kegunaan umum",
-      "tipsTitle": "Tips untuk hasil terbaik"
+      "tipsTitle": "Tips untuk hasil terbaik",
+      "notPdfFile": "Ini bukan file PDF. Pilih file yang berakhiran .pdf.",
+      "pdfTooLarge": "PDF ini lebih besar dari {max} MB. Pilih file yang lebih kecil.",
+      "cancel": "Batal"
     },
     "index": {
       "title": "Alat online gratis",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "Kompres PDF",
-      "description": "Perkecil ukuran file PDF dengan me-render ulang halaman pada tingkat kualitas pilihan Anda — cocok untuk PDF yang hanya perlu dilihat atau dibagikan.",
+      "description": "Kecilkan PDF untuk email atau unggahan. Kompres PDF hasil pindaian dan penuh foto gratis di browser — pilih tingkat, tidak ada yang diunggah.",
       "dropzoneTitle": "Letakkan PDF Anda di sini",
       "dropzoneHint": "Hanya PDF · hingga 50MB",
       "levelLabel": "Tingkat kompresi",
@@ -1406,43 +1409,95 @@
         "medium": "Sedang (seimbang)",
         "high": "Tinggi (file terkecil)"
       },
-      "disclosure": "Kompresi me-render ulang setiap halaman sebagai gambar, sehingga ukuran file berkurang banyak tetapi teks pada hasil tidak dapat dipilih. Terbaik untuk PDF yang hanya perlu dilihat atau dibagikan.",
+      "disclosure": "Setiap halaman diubah menjadi gambar untuk menghemat ruang. Hasilnya terlihat sama, tetapi teks tidak bisa lagi dipilih atau dicari, dan tautan tidak berfungsi. Paling cocok untuk hasil pindaian dan PDF penuh foto.",
       "renderingPage": "Merender halaman {page} dari {total}…",
       "compressionFailed": "Terjadi kesalahan saat mengompres PDF ini. Silakan coba file lain.",
-      "doneSmaller": "PDF terkompresi berhasil diunduh — {size} (lebih kecil {percent}%)",
-      "doneNotSmaller": "PDF terkompresi berhasil diunduh — {size} (sudah sangat optimal — coba tingkat kompresi yang lebih tinggi)",
+      "doneSmaller": "Terunduh: {original} → {size} ({percent}% lebih kecil).",
+      "doneNotSmaller": "Tidak ada yang diunduh. File hasil kompres ({size}) akan lebih besar dari file asli Anda ({original}). PDF ini kemungkinan sudah kecil. Simpan file asli Anda.",
       "compressButton": "Kompres PDF",
       "newFile": "File baru",
       "howTo": [
-        "Letakkan atau pilih PDF yang ingin Anda kompres.",
-        "Pilih tingkat kompresi — rendah, sedang, atau tinggi.",
-        "Klik Kompres PDF untuk mengunduh file yang lebih kecil.",
-        "Periksa persentase pengurangan ukuran; coba tingkat lebih tinggi jika perlu lebih kecil lagi."
+        "Tambahkan PDF Anda dengan menjatuhkannya ke kotak atau mengeklik untuk memilihnya (hingga 50 MB).",
+        "Pilih tingkat kompresi. Rendah menjaga kualitas terbaik. Tinggi menghasilkan file terkecil.",
+        "Klik Kompres PDF dan tunggu. File besar butuh waktu lebih lama. Anda bisa melihat penghitung halaman dan menekan Batal kapan saja.",
+        "Jika file baru lebih kecil, file itu terunduh otomatis dan alat ini menampilkan ukuran lama dan baru.",
+        "Buka file yang diunduh dan pastikan masih terlihat jelas. Jika terlalu buram, coba tingkat yang lebih rendah. Jika masih terlalu besar, coba yang lebih tinggi."
       ],
       "features": [
-        "Tiga tingkat kompresi untuk menyeimbangkan ukuran vs. kualitas",
-        "Sering kali memperkecil PDF besar secara signifikan",
-        "Pemberitahuan jelas bahwa teks hasil tidak dapat dipilih",
-        "Diproses sepenuhnya di browser Anda"
+        "Tiga tingkat: kompresi rendah, sedang, dan tinggi",
+        "Mempertahankan ukuran dan orientasi halaman asli",
+        "Tidak pernah mengunduh file yang lebih besar dari aslinya",
+        "Menampilkan penghitung halaman dan tombol Batal untuk PDF panjang",
+        "Berjalan di browser — file tidak pernah diunggah",
+        "Pesan yang jelas untuk PDF berkata sandi atau rusak"
       ],
       "faq": [
         {
-          "question": "Mengapa teks di PDF terkompresi saya tidak dapat dipilih?",
-          "answer": "Kompresi bekerja dengan me-render ulang setiap halaman sebagai gambar JPEG untuk mengurangi ukuran, artinya hasilnya tidak memiliki lapisan teks yang dapat dipilih — terbaik untuk dilihat atau dibagikan, bukan diedit."
+          "question": "Mengapa saya tidak bisa memilih teks di PDF hasil kompres?",
+          "answer": "Untuk memperkecil file, setiap halaman diubah menjadi gambar. Gambar teks bukan teks sungguhan, jadi tidak bisa dipilih, disalin, atau dicari. Jika Anda memerlukan teksnya, gunakan file asli."
         },
         {
-          "question": "Tingkat kompresi mana yang sebaiknya saya pilih?",
-          "answer": "\"Rendah\" mempertahankan kualitas visual terbaik dengan penghematan ukuran sedang; \"Tinggi\" memberikan file terkecil tetapi gambar terlihat jelas lebih lembut — \"Sedang\" adalah pilihan default yang baik."
+          "question": "Tingkat kompresi mana yang sebaiknya dipilih?",
+          "answer": "Mulailah dengan Sedang. Pilih Rendah jika Anda butuh hasil paling tajam, misalnya untuk tulisan kecil. Pilih Tinggi untuk file terkecil jika Anda hanya perlu membaca halaman di layar."
         },
         {
-          "question": "Bagaimana jika file terkompresi tidak lebih kecil?",
-          "answer": "Beberapa PDF sudah dienkode secara efisien; coba tingkat kompresi lebih tinggi, atau file aslinya mungkin sudah hampir optimal."
+          "question": "Mengapa tidak ada yang diunduh?",
+          "answer": "Versi hasil kompres akan lebih besar dari file asli Anda. Ini terjadi pada PDF yang sebagian besar berisi teks dan sudah sangat kecil. Alat ini tidak mengunduh file yang lebih besar. Simpan file asli Anda, atau coba tingkat Tinggi."
         },
         {
-          "question": "Apakah PDF saya diunggah ke suatu tempat?",
-          "answer": "Tidak, kompresi sepenuhnya terjadi di browser Anda."
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak. Kompresi berjalan di browser Anda dan file tidak pernah keluar dari perangkat. MugoX hanya mencatat statistik penggunaan anonim seperti tingkat yang dipilih, tidak pernah dokumen Anda."
+        },
+        {
+          "question": "Apakah ukuran halaman berubah?",
+          "answer": "Tidak. Setiap halaman mempertahankan ukuran dan orientasi aslinya, sehingga file tercetak dengan ukuran yang sama seperti sebelumnya. Yang berubah hanya ketajaman gambar halaman."
+        },
+        {
+          "question": "Mengapa PDF saya disebut dilindungi kata sandi?",
+          "answer": "Alat ini tidak dapat membuka PDF yang terkunci. Hapus kata sandi di program tempat Anda membuat file, simpan salinannya, lalu kompres salinan itu."
+        },
+        {
+          "question": "Berapa ukuran file maksimum?",
+          "answer": "Anda dapat mengompres PDF hingga 50 MB. PDF yang sangat panjang juga bisa, tetapi butuh waktu lebih lama karena setiap halaman diproses satu per satu."
+        },
+        {
+          "question": "Apakah tautan dan bookmark masih berfungsi?",
+          "answer": "Tidak. Karena halaman menjadi gambar, tautan, bookmark, dan kolom formulir tidak dipertahankan. Gunakan file asli bila Anda memerlukannya."
         }
-      ]
+      ],
+      "aboutTitle": "Bagaimana cara kerja kompresor PDF ini?",
+      "about": [
+        "PDF besar sulit dikirim lewat email dan sering ditolak oleh formulir unggah yang memiliki batas ukuran. Alat ini membuat salinan PDF yang lebih kecil, sehingga lebih mudah dikirim, diunggah, dan disimpan.",
+        "Caranya, setiap halaman diubah menjadi gambar, lalu gambar-gambar itu disimpan sebagai PDF baru. Halaman terlihat sama dan tetap berukuran asli. Karena halaman menjadi gambar, teks tidak bisa lagi dipilih atau dicari, dan tautan tidak berfungsi. Karena itu alat ini paling cocok untuk dokumen hasil pindaian dan PDF yang penuh foto, yang biasanya berukuran paling besar.",
+        "Semuanya terjadi di browser Anda, sehingga PDF tidak pernah diunggah. Jika hasilnya akan lebih besar dari file asli, yang bisa terjadi pada PDF berisi teks saja yang sudah kecil, alat ini memberi tahu Anda dan tidak mengunduhnya, sehingga Anda tidak pernah mendapat file yang lebih besar."
+      ],
+      "useCases": [
+        {
+          "title": "Lampiran email",
+          "text": "Buat kontrak atau laporan hasil pindaian muat dalam batas ukuran layanan email Anda, yang sering sekitar 20–25 MB."
+        },
+        {
+          "title": "Formulir daring",
+          "text": "Penuhi batas ukuran portal visa, lowongan kerja, atau universitas yang hanya menerima file kecil."
+        },
+        {
+          "title": "Berkas hasil pindaian",
+          "text": "Kecilkan pindaian dari ponsel atau pemindai kantor. Pindaian sering memakan beberapa MB per halaman."
+        },
+        {
+          "title": "Aplikasi pesan",
+          "text": "Kirim PDF dengan cepat lewat koneksi seluler yang lambat, atau hemat ruang di ponsel."
+        }
+      ],
+      "tips": [
+        "Coba Sedang lebih dulu. Jika teks terlihat terlalu buram, kembali ke Rendah.",
+        "Gunakan alat ini untuk hasil pindaian dan PDF yang penuh foto. PDF yang hampir seluruhnya teks biasanya sudah kecil, dan alat ini mungkin tidak bisa memperkecilnya.",
+        "Simpan file asli Anda. Salinan hasil kompres tidak memiliki teks yang bisa dipilih, jadi Anda mungkin memerlukan file asli untuk menyalin, mengedit, atau mencari.",
+        "Jika hanya butuh beberapa halaman, hapus halaman lainnya lebih dulu dengan alat Hapus Halaman PDF, lalu kompres. Halaman lebih sedikit berarti file lebih kecil."
+      ],
+      "tryHigher": "Anda juga bisa mencoba tingkat kompresi yang lebih tinggi.",
+      "errorPassword": "PDF ini dilindungi kata sandi. Hapus kata sandinya, lalu coba lagi.",
+      "errorInvalid": "File ini tidak dapat dibaca sebagai PDF. File mungkin rusak."
     },
     "rotate_pdf": {
       "title": "Putar PDF",

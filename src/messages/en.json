@@ -218,7 +218,10 @@
       "fromTheBlog": "From the blog",
       "aboutTitle": "About this tool",
       "useCasesTitle": "Common uses",
-      "tipsTitle": "Tips for best results"
+      "tipsTitle": "Tips for best results",
+      "notPdfFile": "This is not a PDF file. Please choose a file that ends in .pdf.",
+      "pdfTooLarge": "This PDF is larger than {max} MB. Please choose a smaller file.",
+      "cancel": "Cancel"
     },
     "index": {
       "title": "Free online tools",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "Compress PDF",
-      "description": "Shrink a PDF's file size by re-rendering pages at a chosen quality level — great for PDFs you just need to view or share.",
+      "description": "Make a PDF smaller for email or upload. Compress scanned and photo-heavy PDFs free in your browser — pick a level, nothing is uploaded.",
       "dropzoneTitle": "Drop your PDF here",
       "dropzoneHint": "PDF only · up to 50MB",
       "levelLabel": "Compression level",
@@ -1406,43 +1409,95 @@
         "medium": "Medium (balanced)",
         "high": "High (smallest file)"
       },
-      "disclosure": "Compression re-renders each page as an image, so file size drops a lot but text becomes non-selectable in the output. Best for PDFs you just need to view or share.",
+      "disclosure": "Each page is turned into a picture to save space. The result looks the same, but you can no longer select or search the text, and links stop working. Best for scans and PDFs full of photos.",
       "renderingPage": "Rendering page {page} of {total}…",
       "compressionFailed": "Something went wrong compressing this PDF. Please try another file.",
-      "doneSmaller": "Compressed PDF downloaded — {size} ({percent}% smaller)",
-      "doneNotSmaller": "Compressed PDF downloaded — {size} (already highly optimized — try a higher compression level)",
+      "doneSmaller": "Downloaded: {original} → {size} ({percent}% smaller).",
+      "doneNotSmaller": "Nothing was downloaded. The compressed file ({size}) would be larger than your original ({original}). This PDF is probably already small. Keep your original file.",
       "compressButton": "Compress PDF",
       "newFile": "New file",
       "howTo": [
-        "Drop or select the PDF you want to compress.",
-        "Choose a compression level — low, medium, or high.",
-        "Click Compress PDF to download the smaller file.",
-        "Check the reported size reduction; try a higher level if you need it smaller."
+        "Add your PDF by dropping it on the box or clicking to choose it (up to 50 MB).",
+        "Choose a compression level. Low keeps the best quality. High gives the smallest file.",
+        "Click Compress PDF and wait. Large files take longer. You can watch the page counter and press Cancel at any time.",
+        "If the new file is smaller, it downloads automatically and the tool shows the old and new size.",
+        "Open the downloaded file and check that it still looks clear. If it is too soft, try a lower level. If it is still too big, try a higher one."
       ],
       "features": [
-        "Three compression levels to balance size vs. quality",
-        "Often shrinks large PDFs significantly",
-        "Clear disclosure that output text won't be selectable",
-        "Processed entirely in your browser"
+        "Three levels: low, medium and high compression",
+        "Keeps the original page size and orientation",
+        "Never downloads a file that is bigger than your original",
+        "Shows a page counter and a Cancel button for long PDFs",
+        "Works in your browser — files are never uploaded",
+        "Clear messages for password-protected or damaged PDFs"
       ],
       "faq": [
         {
-          "question": "Why isn't the text selectable in my compressed PDF?",
-          "answer": "Compression works by re-rendering each page as a JPEG image to reduce size, which means the output has no selectable text layer — it's best for viewing or sharing, not editing."
+          "question": "Why can't I select text in the compressed PDF?",
+          "answer": "To make the file smaller, each page is turned into a picture. A picture of text is not real text, so it cannot be selected, copied or searched. If you need the text, use your original file."
         },
         {
-          "question": "What compression level should I choose?",
-          "answer": "\"Low\" keeps the best visual quality with modest size savings; \"High\" gives the smallest file but noticeably softer images — \"Medium\" is a good default."
+          "question": "Which compression level should I choose?",
+          "answer": "Start with Medium. Choose Low if you need the sharpest result, for example for small print. Choose High for the smallest file when you only need to read the pages on a screen."
         },
         {
-          "question": "What if the compressed file isn't smaller?",
-          "answer": "Some PDFs are already efficiently encoded; try a higher compression level, or the original may already be near-optimal."
+          "question": "Why was nothing downloaded?",
+          "answer": "The compressed version would have been bigger than your original. This happens with PDFs made mostly from text, which are already very small. The tool does not download a larger file. Keep your original, or try the High level."
         },
         {
-          "question": "Is my PDF uploaded anywhere?",
-          "answer": "No, compression happens entirely in your browser."
+          "question": "Is my PDF uploaded to a server?",
+          "answer": "No. Compression runs in your browser and your file never leaves your device. MugoX only records anonymous usage statistics such as the level you chose, never your document."
+        },
+        {
+          "question": "Does the page size change?",
+          "answer": "No. Every page keeps its original size and orientation, so the file prints at the same size as before. Only the sharpness of the page image changes."
+        },
+        {
+          "question": "Why does it say my PDF is password-protected?",
+          "answer": "The tool cannot open locked PDFs. Remove the password in the program that created the file, save a copy, and compress that copy."
+        },
+        {
+          "question": "What is the maximum file size?",
+          "answer": "You can compress PDFs of up to 50 MB. Very long PDFs work too, but they take more time because every page is processed one by one."
+        },
+        {
+          "question": "Will links and bookmarks still work?",
+          "answer": "No. Because the pages become pictures, links, bookmarks and form fields are not kept. Use the original file when you need them."
         }
-      ]
+      ],
+      "aboutTitle": "How does this PDF compressor work?",
+      "about": [
+        "Big PDFs are hard to email and are often rejected by upload forms that have a size limit. This tool makes a smaller copy of your PDF, so it is easier to send, upload and store.",
+        "It works by turning each page into a picture and saving the pictures as a new PDF. The pages look the same and keep their original size. Because the pages become pictures, you can no longer select or search the text, and links stop working. That makes the tool best for scanned documents and PDFs full of photos, which are usually the biggest files.",
+        "Everything happens in your browser, so your PDF is never uploaded. If the result would be bigger than your original — which can happen with text-only PDFs that are already small — the tool tells you and does not download it, so you never end up with a larger file."
+      ],
+      "useCases": [
+        {
+          "title": "Email attachments",
+          "text": "Bring a scanned contract or report under the size limit of your email service, which is often around 20–25 MB."
+        },
+        {
+          "title": "Online forms",
+          "text": "Meet the size limit of a visa, job or university portal that only accepts small files."
+        },
+        {
+          "title": "Scanned paperwork",
+          "text": "Shrink a scan from a phone or an office scanner. These often use several MB for every page."
+        },
+        {
+          "title": "Messaging apps",
+          "text": "Send a PDF quickly over a slow mobile connection, or save space on your phone."
+        }
+      ],
+      "tips": [
+        "Try Medium first. If the text looks too soft, go back to Low.",
+        "Use this tool for scans and PDFs full of photos. A PDF that is already mostly text is usually small, and this tool may not make it smaller.",
+        "Keep your original file. The compressed copy has no selectable text, so you may need the original to copy, edit or search.",
+        "If you only need some pages, remove the others first with the Delete PDF Pages tool, then compress. Fewer pages means a smaller file."
+      ],
+      "tryHigher": "You can also try a higher compression level.",
+      "errorPassword": "This PDF is password-protected. Remove the password, then try again.",
+      "errorInvalid": "This file could not be read as a PDF. It may be damaged."
     },
     "rotate_pdf": {
       "title": "Rotate PDF",

@@ -59,6 +59,14 @@ export async function renderPageToBlob(
   await page.render({ canvasContext: ctx, viewport, canvas }).promise;
 
   return new Promise((resolve, reject) => {
-    canvas.toBlob((blob) => (blob ? resolve(blob) : reject(new Error("Canvas export failed"))), mimeType, quality);
+    canvas.toBlob((blob) => {
+      // Release the bitmap right away. Long PDFs render hundreds of pages in a
+      // row; without this phones run out of memory and the tab reloads.
+      page.cleanup();
+      canvas.width = 0;
+      canvas.height = 0;
+      if (blob) resolve(blob);
+      else reject(new Error("Canvas export failed"));
+    }, mimeType, quality);
   });
 }

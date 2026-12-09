@@ -218,7 +218,10 @@
       "fromTheBlog": "Blogdan",
       "aboutTitle": "Bu araç hakkında",
       "useCasesTitle": "Yaygın kullanım alanları",
-      "tipsTitle": "En iyi sonuç için ipuçları"
+      "tipsTitle": "En iyi sonuç için ipuçları",
+      "notPdfFile": "Bu bir PDF dosyası değil. Lütfen .pdf ile biten bir dosya seçin.",
+      "pdfTooLarge": "Bu PDF {max} MB’tan büyük. Lütfen daha küçük bir dosya seçin.",
+      "cancel": "İptal"
     },
     "index": {
       "title": "Ücretsiz çevrimiçi araçlar",
@@ -1397,7 +1400,7 @@
     },
     "compress_pdf": {
       "title": "PDF Sıkıştır",
-      "description": "Sayfaları seçtiğiniz kalite düzeyinde yeniden oluşturarak bir PDF'nin dosya boyutunu küçültün — yalnızca görüntülemeniz veya paylaşmanız gereken PDF'ler için idealdir.",
+      "description": "E-posta veya yükleme için PDF’yi küçültün. Taranmış ve fotoğraf dolu PDF’leri tarayıcınızda ücretsiz sıkıştırın; seviyeyi seçin, hiçbir şey yüklenmez.",
       "dropzoneTitle": "PDF'nizi buraya bırakın",
       "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
       "levelLabel": "Sıkıştırma düzeyi",
@@ -1406,43 +1409,95 @@
         "medium": "Orta (dengeli)",
         "high": "Yüksek (en küçük dosya)"
       },
-      "disclosure": "Sıkıştırma her sayfayı görüntü olarak yeniden oluşturur, bu nedenle dosya boyutu büyük ölçüde azalır ancak çıktıda metin seçilemez hale gelir. Yalnızca görüntülemeniz veya paylaşmanız gereken PDF'ler için idealdir.",
+      "disclosure": "Yer kazanmak için her sayfa bir resme dönüştürülür. Sonuç aynı görünür, ancak metin artık seçilemez ve aranamaz, bağlantılar da çalışmaz. Taramalar ve fotoğraf dolu PDF’ler için en iyisidir.",
       "renderingPage": "{total} sayfadan {page}. sayfa oluşturuluyor…",
       "compressionFailed": "Bu PDF sıkıştırılırken bir sorun oluştu. Lütfen başka bir dosya deneyin.",
-      "doneSmaller": "Sıkıştırılmış PDF indirildi — {size} (%{percent} daha küçük)",
-      "doneNotSmaller": "Sıkıştırılmış PDF indirildi — {size} (zaten oldukça optimize edilmiş — daha yüksek bir sıkıştırma düzeyi deneyin)",
+      "doneSmaller": "İndirildi: {original} → {size} (%{percent} daha küçük).",
+      "doneNotSmaller": "Hiçbir şey indirilmedi. Sıkıştırılmış dosya ({size}) özgün dosyanızdan ({original}) büyük olacaktı. Bu PDF büyük olasılıkla zaten küçük. Özgün dosyanızı saklayın.",
       "compressButton": "PDF'yi Sıkıştır",
       "newFile": "Yeni dosya",
       "howTo": [
-        "Sıkıştırmak istediğiniz PDF'yi bırakın veya seçin.",
-        "Bir sıkıştırma düzeyi seçin — düşük, orta veya yüksek.",
-        "Daha küçük dosyayı indirmek için PDF'yi Sıkıştır'a tıklayın.",
-        "Bildirilen boyut azalmasını kontrol edin; daha küçük gerekiyorsa daha yüksek bir düzey deneyin."
+        "PDF’inizi kutuya bırakarak ya da tıklayıp seçerek ekleyin (en fazla 50 MB).",
+        "Bir sıkıştırma seviyesi seçin. Düşük, en iyi kaliteyi korur. Yüksek, en küçük dosyayı verir.",
+        "PDF’yi Sıkıştır’a tıklayın ve bekleyin. Büyük dosyalar daha uzun sürer. Sayfa sayacını izleyebilir, istediğiniz an İptal’e basabilirsiniz.",
+        "Yeni dosya daha küçükse otomatik olarak iner ve araç eski ile yeni boyutu gösterir.",
+        "İndirilen dosyayı açın ve hâlâ net görünüp görünmediğini kontrol edin. Çok bulanıksa daha düşük bir seviye deneyin. Hâlâ büyükse daha yüksek bir seviye deneyin."
       ],
       "features": [
-        "Boyut ile kalite arasında denge kurmak için üç sıkıştırma düzeyi",
-        "Genellikle büyük PDF'leri önemli ölçüde küçültür",
-        "Çıktı metninin seçilemeyeceğine dair net bilgilendirme",
-        "Tamamen tarayıcınızda işlenir"
+        "Üç seviye: düşük, orta ve yüksek sıkıştırma",
+        "Sayfaların özgün boyutunu ve yönünü korur",
+        "Özgün dosyadan büyük bir dosyayı asla indirmez",
+        "Uzun PDF’ler için sayfa sayacı ve İptal düğmesi gösterir",
+        "Tarayıcınızda çalışır — dosyalar yüklenmez",
+        "Parola korumalı veya hasarlı PDF’ler için açık mesajlar"
       ],
       "faq": [
         {
-          "question": "Sıkıştırılmış PDF'imde metin neden seçilemiyor?",
-          "answer": "Sıkıştırma, boyutu azaltmak için her sayfayı bir JPEG görüntüsü olarak yeniden oluşturarak çalışır, bu da çıktının seçilebilir bir metin katmanına sahip olmadığı anlamına gelir — düzenleme için değil, görüntüleme veya paylaşım için idealdir."
+          "question": "Sıkıştırılmış PDF’teki metni neden seçemiyorum?",
+          "answer": "Dosyayı küçültmek için her sayfa bir resme dönüştürülür. Metnin resmi gerçek metin değildir; seçilemez, kopyalanamaz ve aranamaz. Metne ihtiyacınız varsa özgün dosyanızı kullanın."
         },
         {
-          "question": "Hangi sıkıştırma düzeyini seçmeliyim?",
-          "answer": "\"Düşük\", mütevazı boyut tasarrufuyla en iyi görsel kaliteyi korur; \"Yüksek\" en küçük dosyayı verir ama görüntüler belirgin şekilde daha yumuşak olur — \"Orta\" iyi bir varsayılan seçimdir."
+          "question": "Hangi sıkıştırma seviyesini seçmeliyim?",
+          "answer": "Orta ile başlayın. En keskin sonucu istiyorsanız, örneğin küçük yazılar için, Düşük’ü seçin. Sayfaları yalnızca ekranda okuyacaksanız en küçük dosya için Yüksek’i seçin."
         },
         {
-          "question": "Sıkıştırılmış dosya daha küçük değilse ne olur?",
-          "answer": "Bazı PDF'ler zaten verimli şekilde kodlanmıştır; daha yüksek bir sıkıştırma düzeyi deneyin veya orijinal dosya zaten neredeyse optimal olabilir."
+          "question": "Neden hiçbir şey indirilmedi?",
+          "answer": "Sıkıştırılmış sürüm özgün dosyanızdan büyük olacaktı. Bu, çoğunlukla metinden oluşan ve zaten çok küçük olan PDF’lerde olur. Araç daha büyük bir dosyayı indirmez. Özgün dosyanızı saklayın veya Yüksek seviyeyi deneyin."
         },
         {
-          "question": "PDF'im herhangi bir yere yükleniyor mu?",
-          "answer": "Hayır, sıkıştırma tamamen tarayıcınızda gerçekleşir."
+          "question": "PDF’im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Sıkıştırma tarayıcınızda çalışır ve dosyanız cihazınızdan asla çıkmaz. MugoX yalnızca seçtiğiniz seviye gibi anonim kullanım istatistiklerini kaydeder, belgenizi asla."
+        },
+        {
+          "question": "Sayfa boyutu değişiyor mu?",
+          "answer": "Hayır. Her sayfa özgün boyutunu ve yönünü korur; dosya eskisiyle aynı boyutta yazdırılır. Yalnızca sayfa görüntüsünün keskinliği değişir."
+        },
+        {
+          "question": "PDF’imin parola korumalı olduğunu neden söylüyor?",
+          "answer": "Araç kilitli PDF’leri açamaz. Dosyayı oluşturduğunuz programda parolayı kaldırın, bir kopya kaydedin ve o kopyayı sıkıştırın."
+        },
+        {
+          "question": "En büyük dosya boyutu nedir?",
+          "answer": "50 MB’a kadar PDF’leri sıkıştırabilirsiniz. Çok uzun PDF’ler de çalışır, ancak her sayfa tek tek işlendiği için daha uzun sürer."
+        },
+        {
+          "question": "Bağlantılar ve yer imleri hâlâ çalışır mı?",
+          "answer": "Hayır. Sayfalar resim olduğu için bağlantılar, yer imleri ve form alanları korunmaz. Bunlara ihtiyacınız olduğunda özgün dosyayı kullanın."
         }
-      ]
+      ],
+      "aboutTitle": "Bu PDF sıkıştırıcı nasıl çalışır?",
+      "about": [
+        "Büyük PDF’leri e-postayla göndermek zordur ve boyut sınırı olan yükleme formları onları çoğu zaman reddeder. Bu araç PDF’inizin daha küçük bir kopyasını oluşturur; böylece göndermesi, yüklemesi ve saklaması kolaylaşır.",
+        "Araç her sayfayı bir resme dönüştürür ve resimleri yeni bir PDF olarak kaydeder. Sayfalar aynı görünür ve özgün boyutunu korur. Sayfalar resim olduğu için metin artık seçilemez ve aranamaz, bağlantılar da çalışmaz. Bu yüzden araç en çok taranmış belgeler ve fotoğraf dolu PDF’ler için uygundur; bunlar genellikle en büyük dosyalardır.",
+        "Her şey tarayıcınızda olur, bu yüzden PDF’iniz hiçbir zaman yüklenmez. Sonuç özgün dosyanızdan büyük olacaksa — bu, zaten küçük olan salt metin PDF’lerinde olabilir — araç sizi uyarır ve dosyayı indirmez; böylece asla daha büyük bir dosyayla kalmazsınız."
+      ],
+      "useCases": [
+        {
+          "title": "E-posta ekleri",
+          "text": "Taranmış bir sözleşmeyi veya raporu, e-posta hizmetinizin çoğunlukla 20–25 MB civarındaki boyut sınırının altına indirin."
+        },
+        {
+          "title": "Çevrimiçi formlar",
+          "text": "Yalnızca küçük dosya kabul eden bir vize, iş veya üniversite portalının boyut sınırına uyun."
+        },
+        {
+          "title": "Taranmış evraklar",
+          "text": "Telefonla ya da ofis tarayıcısıyla yapılmış bir taramayı küçültün. Bunlar sayfa başına genellikle birkaç MB yer kaplar."
+        },
+        {
+          "title": "Mesajlaşma uygulamaları",
+          "text": "Yavaş bir mobil bağlantıda PDF’yi hızlıca gönderin veya telefonunuzda yer açın."
+        }
+      ],
+      "tips": [
+        "Önce Orta’yı deneyin. Metin çok bulanık görünürse Düşük’e dönün.",
+        "Bu aracı taramalar ve fotoğraf dolu PDF’ler için kullanın. Çoğunlukla metinden oluşan bir PDF genellikle zaten küçüktür ve araç onu küçültemeyebilir.",
+        "Özgün dosyanızı saklayın. Sıkıştırılmış kopyada seçilebilir metin yoktur; kopyalamak, düzenlemek veya aramak için özgün dosyaya ihtiyaç duyabilirsiniz.",
+        "Yalnızca bazı sayfalara ihtiyacınız varsa önce diğerlerini PDF Sayfalarını Sil aracıyla çıkarın, sonra sıkıştırın. Daha az sayfa, daha küçük dosya demektir."
+      ],
+      "tryHigher": "Daha yüksek bir sıkıştırma seviyesini de deneyebilirsiniz.",
+      "errorPassword": "Bu PDF parola korumalı. Parolayı kaldırın, sonra yeniden deneyin.",
+      "errorInvalid": "Bu dosya PDF olarak okunamadı. Hasarlı olabilir."
     },
     "rotate_pdf": {
       "title": "PDF Döndür",
