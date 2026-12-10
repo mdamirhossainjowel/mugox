@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Contador de Palabras",
-      "description": "Cuenta palabras, caracteres, oraciones y párrafos en tu texto, además de un tiempo de lectura estimado, al instante en tu navegador.",
+      "description": "Contador de palabras online gratis. Cuenta palabras, caracteres, frases y párrafos mientras escribes, con tiempo de lectura y límites de redes sociales. Funciona en cualquier idioma.",
       "placeholder": "Pega o escribe tu texto aquí…",
       "words": "Palabras",
       "characters": "Caracteres",
@@ -338,35 +338,91 @@
       "readTime": "Tiempo de lectura",
       "min": "min",
       "howTo": [
-        "Pega o escribe tu texto en el cuadro.",
-        "Observa cómo se actualizan los conteos de palabras, caracteres, oraciones y párrafos en vivo.",
-        "Consulta el tiempo de lectura estimado según una velocidad de lectura promedio.",
-        "Copia tu texto o borra el cuadro para empezar de nuevo."
+        "Escribe o pega tu texto en el cuadro.",
+        "Lee los recuentos bajo el cuadro. Se actualizan mientras escribes. Pulsa Intro para empezar un párrafo nuevo.",
+        "Mira el tiempo de lectura (200 palabras por minuto) y el tiempo de habla (130 palabras por minuto).",
+        "Observa las barras de límite. Cada una muestra cuántos caracteres has usado y cuántos te quedan o cuántos te sobran.",
+        "Copia tu texto o pulsa Borrar para empezar de nuevo."
       ],
       "features": [
-        "Conteo en vivo mientras escribes, sin botones",
-        "Cuenta palabras, caracteres, oraciones y párrafos",
-        "Tiempo de lectura estimado a 200 palabras por minuto",
-        "Nada se sube — tu texto permanece en tu navegador"
+        "Recuentos en vivo de palabras, caracteres (con y sin espacios), frases y párrafos",
+        "Funciona con chino, japonés, tailandés y otros idiomas que se escriben sin espacios",
+        "Tiempo de lectura y tiempo de habla",
+        "Barras de límite para título de página, meta descripción, publicación en X y pie de foto de Instagram",
+        "Maneja documentos muy largos sin bloquearse",
+        "Privado: tu texto se queda en tu navegador"
       ],
       "faq": [
         {
+          "question": "¿Cómo se cuentan las palabras?",
+          "answer": "Las palabras son grupos de letras o números separados por espacios. Un símbolo suelto, como un guion o una viñeta, no se cuenta. En chino, japonés, tailandés e idiomas parecidos, la herramienta usa la detección de palabras de tu navegador en lugar de los espacios, así que el recuento es una estimación."
+        },
+        {
+          "question": "¿Los espacios entran en el recuento de caracteres?",
+          "answer": "Sí. «Caracteres» incluye espacios y signos de puntuación. «Sin espacios» excluye espacios, tabulaciones y saltos de línea. Un emoji cuenta como un carácter."
+        },
+        {
+          "question": "¿Cómo se cuentan las frases?",
+          "answer": "Una frase termina en un punto, un signo de interrogación o uno de exclamación, incluidas las versiones china, japonesa, árabe e hindi. A veces las abreviaturas como «Dr.» se cuentan como final de frase, así que toma la cifra como una buena estimación."
+        },
+        {
+          "question": "¿Cómo se cuentan los párrafos?",
+          "answer": "Cada línea de texto cuenta como un párrafo, así que pulsa Intro para empezar uno nuevo. Las líneas vacías se ignoran."
+        },
+        {
           "question": "¿Cómo se calcula el tiempo de lectura?",
-          "answer": "Usamos una velocidad de lectura promedio de 200 palabras por minuto y redondeamos al minuto más cercano."
+          "answer": "El tiempo de lectura usa 200 palabras por minuto y el de habla, 130. Son promedios habituales en adultos. Tu propia velocidad puede ser distinta."
         },
         {
-          "question": "¿Se cuentan los espacios como caracteres?",
-          "answer": "La estadística \"Caracteres\" incluye espacios; usa \"Sin espacios\" para un conteo sin ellos."
+          "question": "¿Por qué el recuento de X difiere del de caracteres?",
+          "answer": "X cuenta como dos los caracteres chinos, japoneses y coreanos, y esta herramienta hace lo mismo. X también cuenta cada enlace web como 23 caracteres. Esta herramienta no detecta enlaces, así que una publicación con enlaces puede variar."
         },
         {
-          "question": "¿Hay un límite de texto que puedo pegar?",
-          "answer": "No hay límite estricto — los documentos muy grandes pueden tardar un poco más en actualizarse."
+          "question": "¿Hay un límite de longitud del texto?",
+          "answer": "No hay un límite fijo. También funcionan documentos con cientos de miles de caracteres, aunque las cifras pueden tardar un momento en actualizarse."
         },
         {
-          "question": "¿Se envía mi texto a un servidor?",
-          "answer": "No. El conteo ocurre completamente en tu navegador; nada de lo que escribas se sube."
+          "question": "¿Mi texto se envía a un servidor?",
+          "answer": "No. Todo se cuenta en tu navegador y nada de lo que escribes se sube. MugoX solo registra estadísticas de uso anónimas, nunca tu texto."
         }
-      ]
+      ],
+      "aboutTitle": "¿Qué hace un contador de palabras?",
+      "about": [
+        "Un contador de palabras te dice cuánto mide un texto. Cuenta palabras, caracteres, frases y párrafos, y calcula cuánto se tarda en leerlo o en decirlo en voz alta. Escritores, estudiantes, profesionales del marketing y traductores lo usan para cumplir un límite de longitud o revisar un borrador.",
+        "Los recuentos se actualizan al instante mientras escribes o pegas. La herramienta funciona con muchos idiomas, incluidos el chino, el japonés y el tailandés, que se escriben sin espacios entre palabras. Para ellos usa la detección de palabras de tu navegador, así que la cifra es una buena estimación.",
+        "Tu texto nunca sale del navegador, así que puedes pegar borradores privados con tranquilidad. Debajo de las cifras, unas barras muestran cuánto te acercas a los límites habituales: título de página, meta descripción, publicación en X y pie de foto de Instagram."
+      ],
+      "useCases": [
+        {
+          "title": "Ensayos y trabajos",
+          "text": "Comprueba que tu texto cumple el mínimo o el máximo de palabras que pide un profesor o una editorial."
+        },
+        {
+          "title": "Textos para web y SEO",
+          "text": "Mantén el título de una página cerca de 60 caracteres y la meta descripción cerca de 160 para que los resultados de búsqueda no los corten."
+        },
+        {
+          "title": "Publicaciones en redes sociales",
+          "text": "Mira cuánto espacio queda en una publicación de X o en un pie de foto de Instagram antes de publicar."
+        },
+        {
+          "title": "Discursos y vídeos",
+          "text": "Usa el tiempo de habla para planificar una charla, una presentación o un guion de vídeo."
+        }
+      ],
+      "tips": [
+        "Para contar solo una parte del texto, selecciónala, cópiala y pégala en el cuadro.",
+        "Los buscadores cortan los títulos y las descripciones por ancho, no por número de caracteres. Toma 60 y 160 como orientación y revisa el resultado en una vista previa de búsqueda.",
+        "El tiempo de lectura es un promedio. Un texto difícil o técnico lleva más tiempo y uno sencillo, menos.",
+        "Una palabra con guion, como «bien-conocido», cuenta como una sola palabra. Un símbolo suelto, como un guion, no cuenta como palabra."
+      ],
+      "speakTime": "Tiempo de habla",
+      "sec": "s",
+      "limitsTitle": "Límites de longitud habituales",
+      "limitMeta": "Meta descripción",
+      "limitTitle": "Título de página",
+      "limitOver": "{count} de más",
+      "limitLeft": "{count} libres"
     },
     "character_counter": {
       "title": "Contador de Caracteres",

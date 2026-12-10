@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Word Counter",
-      "description": "Count words, characters, sentences, and paragraphs in your text, plus an estimated reading time — instantly, right in your browser.",
+      "description": "Free online word counter. Count words, characters, sentences and paragraphs as you type, with reading time and social media limits. Works in any language.",
       "placeholder": "Paste or type your text here…",
       "words": "Words",
       "characters": "Characters",
@@ -338,35 +338,91 @@
       "readTime": "Read time",
       "min": "min",
       "howTo": [
-        "Paste or type your text into the box.",
-        "Watch the word, character, sentence, and paragraph counts update live.",
-        "Check the estimated reading time based on an average reading speed.",
-        "Copy your text or clear the box to start over."
+        "Type or paste your text into the box.",
+        "Read the counts under the box. They update as you type. Press Enter to start a new paragraph.",
+        "Check the reading time (200 words a minute) and the speaking time (130 words a minute).",
+        "Look at the limit bars. Each one shows how many characters you have used, and how many are left or how many you are over.",
+        "Copy your text, or press Clear to start again."
       ],
       "features": [
-        "Live counts as you type — no button to click",
-        "Counts words, characters, sentences, and paragraphs",
-        "Estimated reading time at 200 words per minute",
-        "Nothing is uploaded — your text stays in your browser"
+        "Live counts of words, characters (with and without spaces), sentences and paragraphs",
+        "Works with Chinese, Japanese, Thai and other languages written without spaces",
+        "Reading time and speaking time",
+        "Limit bars for page title, meta description, X post and Instagram caption",
+        "Handles very long documents without freezing",
+        "Private: your text stays in your browser"
       ],
       "faq": [
         {
-          "question": "How is reading time calculated?",
-          "answer": "We use an average adult reading speed of 200 words per minute and round up to the nearest minute."
+          "question": "How are words counted?",
+          "answer": "Words are groups of letters or numbers separated by spaces. A symbol on its own, such as a dash or a bullet, is not counted. For Chinese, Japanese, Thai and similar languages, the tool uses your browser's word detection instead of spaces, so the count is an estimate."
         },
         {
-          "question": "Does this count spaces as characters?",
-          "answer": "The \"Characters\" stat includes spaces; use \"No spaces\" for a count without them."
+          "question": "Are spaces included in the character count?",
+          "answer": "Yes. “Characters” includes spaces and punctuation. “No spaces” leaves out spaces, tabs and line breaks. An emoji counts as one character."
         },
         {
-          "question": "Is there a limit to how much text I can paste?",
-          "answer": "No hard limit — very large documents may just take a moment longer to update."
+          "question": "How are sentences counted?",
+          "answer": "A sentence ends at a full stop, question mark or exclamation mark, including the Chinese, Japanese, Arabic and Hindi versions. Abbreviations such as “Dr.” can sometimes be counted as the end of a sentence, so treat the number as a close estimate."
+        },
+        {
+          "question": "How are paragraphs counted?",
+          "answer": "Every line of text counts as a paragraph, so press Enter to start a new one. Empty lines are ignored."
+        },
+        {
+          "question": "How is reading time worked out?",
+          "answer": "Reading time uses 200 words a minute and speaking time uses 130 words a minute. These are common averages for adults. Your own speed may be different."
+        },
+        {
+          "question": "Why does the X count differ from the character count?",
+          "answer": "X counts Chinese, Japanese and Korean characters as two, and this tool does the same. X also counts every web link as 23 characters. This tool does not detect links, so a post with links may differ."
+        },
+        {
+          "question": "Is there a limit on the text length?",
+          "answer": "There is no fixed limit. Documents with hundreds of thousands of characters work too, though the numbers may take a moment to update."
         },
         {
           "question": "Is my text sent to a server?",
-          "answer": "No. Counting happens entirely in your browser; nothing you type is uploaded."
+          "answer": "No. Everything is counted in your browser and nothing you type is uploaded. MugoX only records anonymous usage statistics, never your text."
         }
-      ]
+      ],
+      "aboutTitle": "What does a word counter do?",
+      "about": [
+        "A word counter tells you how long a piece of text is. It counts words, characters, sentences and paragraphs, and estimates how long the text takes to read or to say out loud. Writers, students, marketers and translators use it to meet a length limit or to check a draft.",
+        "The counts update instantly while you type or paste. The tool works with many languages, including Chinese, Japanese and Thai, which are written without spaces between words. For these languages it uses your browser's word detection, so the number is a close estimate.",
+        "Your text never leaves your browser, so you can safely paste private drafts. Under the numbers, bars show how close your text is to common limits: page title, meta description, X post and Instagram caption."
+      ],
+      "useCases": [
+        {
+          "title": "Essays and assignments",
+          "text": "Check that your text meets the minimum or maximum word count set by a teacher or a publisher."
+        },
+        {
+          "title": "Website and SEO text",
+          "text": "Keep a page title near 60 characters and a meta description near 160, so search results do not cut them off."
+        },
+        {
+          "title": "Social media posts",
+          "text": "See how much room is left in an X post or an Instagram caption before you publish."
+        },
+        {
+          "title": "Speeches and videos",
+          "text": "Use the speaking time to plan a talk, a presentation or a video script."
+        }
+      ],
+      "tips": [
+        "To count only part of a text, select that part, copy it and paste it into the box.",
+        "Search engines cut titles and descriptions by width, not by character count. Treat 60 and 160 as a guide and check the result in a search preview.",
+        "Reading time is an average. Difficult or technical text takes longer, and easy text takes less.",
+        "A hyphenated word such as well-known counts as one word. A symbol on its own, such as a dash, is not counted as a word."
+      ],
+      "speakTime": "Speak time",
+      "sec": "sec",
+      "limitsTitle": "Common length limits",
+      "limitMeta": "Meta description",
+      "limitTitle": "Page title",
+      "limitOver": "{count} over",
+      "limitLeft": "{count} left"
     },
     "character_counter": {
       "title": "Character Counter",

@@ -24,6 +24,7 @@ export const tools: ToolDefinition[] = [
     category: "text",
     icon: "AlignLeft",
     isPremium: false,
+    enhanced: true,
     translationKey: "tools.word_counter",
     loadComponent: () => import("@/features/tools/word-counter/word-counter-tool"),
   },

@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Contatore di Parole",
-      "description": "Conta parole, caratteri, frasi e paragrafi nel tuo testo, più un tempo di lettura stimato — istantaneamente nel tuo browser.",
+      "description": "Contaparole online gratuito. Conta parole, caratteri, frasi e paragrafi mentre scrivi, con tempo di lettura e limiti dei social. Funziona in qualsiasi lingua.",
       "placeholder": "Incolla o digita il tuo testo qui…",
       "words": "Parole",
       "characters": "Caratteri",
@@ -338,35 +338,91 @@
       "readTime": "Tempo di lettura",
       "min": "min",
       "howTo": [
-        "Incolla o digita il tuo testo nella casella.",
-        "Osserva i conteggi di parole, caratteri, frasi e paragrafi aggiornarsi in tempo reale.",
-        "Controlla il tempo di lettura stimato basato su una velocità di lettura media.",
-        "Copia il tuo testo o svuota la casella per ricominciare."
+        "Scrivi o incolla il testo nella casella.",
+        "Leggi i conteggi sotto la casella. Si aggiornano mentre scrivi. Premi Invio per iniziare un nuovo paragrafo.",
+        "Controlla il tempo di lettura (200 parole al minuto) e il tempo di parlato (130 parole al minuto).",
+        "Guarda le barre dei limiti. Ognuna mostra quanti caratteri hai usato e quanti ne restano o quanti ne hai in più.",
+        "Copia il testo oppure premi Cancella per ricominciare."
       ],
       "features": [
-        "Conteggio in tempo reale mentre digiti — nessun pulsante da premere",
-        "Conta parole, caratteri, frasi e paragrafi",
-        "Tempo di lettura stimato a 200 parole al minuto",
-        "Niente viene caricato — il tuo testo rimane nel tuo browser"
+        "Conteggio in tempo reale di parole, caratteri (con e senza spazi), frasi e paragrafi",
+        "Funziona con cinese, giapponese, thailandese e altre lingue scritte senza spazi",
+        "Tempo di lettura e tempo di parlato",
+        "Barre dei limiti per titolo della pagina, meta description, post su X e didascalia di Instagram",
+        "Gestisce documenti molto lunghi senza bloccarsi",
+        "Privato: il testo resta nel tuo browser"
       ],
       "faq": [
         {
-          "question": "Come viene calcolato il tempo di lettura?",
-          "answer": "Usiamo una velocità di lettura media di 200 parole al minuto, arrotondata al minuto successivo."
+          "question": "Come vengono contate le parole?",
+          "answer": "Le parole sono gruppi di lettere o numeri separati da spazi. Un simbolo da solo, come un trattino o un punto elenco, non viene contato. Per cinese, giapponese, thailandese e lingue simili, lo strumento usa il rilevamento delle parole del browser al posto degli spazi, quindi il conteggio è una stima."
         },
         {
-          "question": "Gli spazi vengono contati come caratteri?",
-          "answer": "La statistica \"Caratteri\" include gli spazi; usa \"Senza spazi\" per un conteggio senza di essi."
+          "question": "Gli spazi sono inclusi nel conteggio dei caratteri?",
+          "answer": "Sì. «Caratteri» include spazi e punteggiatura. «Senza spazi» esclude spazi, tabulazioni e a capo. Un'emoji conta come un carattere."
         },
         {
-          "question": "C'è un limite al testo che posso incollare?",
-          "answer": "Nessun limite rigido — documenti molto grandi potrebbero richiedere un po' più di tempo per aggiornarsi."
+          "question": "Come vengono contate le frasi?",
+          "answer": "Una frase termina con un punto, un punto interrogativo o un punto esclamativo, comprese le versioni cinese, giapponese, araba e hindi. Le abbreviazioni come «Dott.» possono a volte essere contate come fine frase, quindi considera il numero una buona stima."
+        },
+        {
+          "question": "Come vengono contati i paragrafi?",
+          "answer": "Ogni riga di testo conta come un paragrafo, quindi premi Invio per iniziarne uno nuovo. Le righe vuote vengono ignorate."
+        },
+        {
+          "question": "Come si calcola il tempo di lettura?",
+          "answer": "Il tempo di lettura usa 200 parole al minuto e il tempo di parlato 130 parole al minuto, medie comuni per gli adulti. La tua velocità può essere diversa."
+        },
+        {
+          "question": "Perché il conteggio di X è diverso da quello dei caratteri?",
+          "answer": "X conta come due i caratteri cinesi, giapponesi e coreani, e questo strumento fa lo stesso. X conta inoltre ogni link come 23 caratteri. Questo strumento non rileva i link, quindi un post con link può differire."
+        },
+        {
+          "question": "C'è un limite alla lunghezza del testo?",
+          "answer": "Non c'è un limite fisso. Funzionano anche documenti con centinaia di migliaia di caratteri, anche se i numeri possono impiegare un istante ad aggiornarsi."
         },
         {
           "question": "Il mio testo viene inviato a un server?",
-          "answer": "No. Il conteggio avviene interamente nel tuo browser; nulla di ciò che digiti viene caricato."
+          "answer": "No. Tutto viene contato nel tuo browser e nulla di ciò che scrivi viene caricato. MugoX registra solo statistiche d'uso anonime, mai il tuo testo."
         }
-      ]
+      ],
+      "aboutTitle": "A cosa serve un contaparole?",
+      "about": [
+        "Un contaparole ti dice quanto è lungo un testo. Conta parole, caratteri, frasi e paragrafi e stima quanto tempo serve per leggerlo o dirlo ad alta voce. Scrittori, studenti, esperti di marketing e traduttori lo usano per rispettare un limite di lunghezza o controllare una bozza.",
+        "I conteggi si aggiornano subito mentre scrivi o incolli. Lo strumento funziona con molte lingue, tra cui cinese, giapponese e thailandese, che si scrivono senza spazi tra le parole. Per queste usa il rilevamento delle parole del tuo browser, quindi il numero è una buona stima.",
+        "Il tuo testo non lascia mai il browser, quindi puoi incollare bozze private in tutta sicurezza. Sotto i numeri, alcune barre mostrano quanto sei vicino ai limiti più comuni: titolo della pagina, meta description, post su X e didascalia di Instagram."
+      ],
+      "useCases": [
+        {
+          "title": "Saggi e compiti",
+          "text": "Controlla che il testo rispetti il numero minimo o massimo di parole richiesto da un insegnante o da un editore."
+        },
+        {
+          "title": "Testi per il web e SEO",
+          "text": "Tieni il titolo di una pagina vicino a 60 caratteri e la meta description vicino a 160, così i risultati di ricerca non li tagliano."
+        },
+        {
+          "title": "Post sui social",
+          "text": "Guarda quanto spazio resta in un post su X o in una didascalia di Instagram prima di pubblicare."
+        },
+        {
+          "title": "Discorsi e video",
+          "text": "Usa il tempo di parlato per pianificare un intervento, una presentazione o uno script video."
+        }
+      ],
+      "tips": [
+        "Per contare solo una parte del testo, selezionala, copiala e incollala nella casella.",
+        "I motori di ricerca tagliano titoli e descrizioni in base alla larghezza, non al numero di caratteri. Considera 60 e 160 come indicazione e controlla il risultato in un'anteprima di ricerca.",
+        "Il tempo di lettura è una media. Un testo difficile o tecnico richiede più tempo, uno facile meno.",
+        "Una parola con il trattino, come «ben-noto», conta come una sola parola. Un simbolo da solo, come un trattino, non conta come parola."
+      ],
+      "speakTime": "Tempo di parlato",
+      "sec": "s",
+      "limitsTitle": "Limiti di lunghezza comuni",
+      "limitMeta": "Meta description",
+      "limitTitle": "Titolo della pagina",
+      "limitOver": "{count} in più",
+      "limitLeft": "{count} rimasti"
     },
     "character_counter": {
       "title": "Contatore di Caratteri",

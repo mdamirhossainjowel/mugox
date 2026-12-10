@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Đếm Từ",
-      "description": "Đếm số từ, ký tự, câu và đoạn văn trong văn bản của bạn, cùng với thời gian đọc ước tính — ngay lập tức trong trình duyệt của bạn.",
+      "description": "Công cụ đếm từ trực tuyến miễn phí. Đếm từ, ký tự, câu và đoạn văn ngay khi bạn gõ, kèm thời gian đọc và giới hạn mạng xã hội. Dùng được cho mọi ngôn ngữ.",
       "placeholder": "Dán hoặc nhập văn bản của bạn tại đây…",
       "words": "Từ",
       "characters": "Ký tự",
@@ -338,35 +338,91 @@
       "readTime": "Thời gian đọc",
       "min": "phút",
       "howTo": [
-        "Dán hoặc nhập văn bản vào ô.",
-        "Xem số từ, ký tự, câu và đoạn văn cập nhật trực tiếp.",
-        "Kiểm tra thời gian đọc ước tính dựa trên tốc độ đọc trung bình.",
-        "Sao chép văn bản của bạn hoặc xóa ô để bắt đầu lại."
+        "Gõ hoặc dán văn bản vào khung.",
+        "Đọc các số liệu bên dưới khung. Chúng cập nhật khi bạn gõ. Nhấn Enter để bắt đầu một đoạn mới.",
+        "Xem thời gian đọc (200 từ mỗi phút) và thời gian nói (130 từ mỗi phút).",
+        "Nhìn các thanh giới hạn. Mỗi thanh cho biết bạn đã dùng bao nhiêu ký tự, còn lại bao nhiêu hoặc vượt bao nhiêu.",
+        "Sao chép văn bản, hoặc nhấn Xóa để bắt đầu lại."
       ],
       "features": [
-        "Đếm trực tiếp khi gõ — không cần nhấn nút",
-        "Đếm từ, ký tự, câu và đoạn văn",
-        "Thời gian đọc ước tính ở tốc độ 200 từ mỗi phút",
-        "Không có gì được tải lên — văn bản của bạn ở lại trong trình duyệt"
+        "Đếm trực tiếp từ, ký tự (có và không có dấu cách), câu và đoạn văn",
+        "Hoạt động với tiếng Trung, tiếng Nhật, tiếng Thái và các ngôn ngữ viết không có dấu cách",
+        "Thời gian đọc và thời gian nói",
+        "Thanh giới hạn cho tiêu đề trang, mô tả meta, bài đăng X và chú thích Instagram",
+        "Xử lý tài liệu rất dài mà không bị treo",
+        "Riêng tư: văn bản của bạn ở lại trong trình duyệt"
       ],
       "faq": [
         {
-          "question": "Thời gian đọc được tính như thế nào?",
-          "answer": "Chúng tôi sử dụng tốc độ đọc trung bình 200 từ mỗi phút, làm tròn lên phút gần nhất."
+          "question": "Từ được đếm như thế nào?",
+          "answer": "Từ là nhóm chữ cái hoặc chữ số được ngăn cách bằng dấu cách. Ký hiệu đứng riêng, như dấu gạch ngang hay dấu đầu dòng, không được đếm. Với tiếng Trung, tiếng Nhật, tiếng Thái và các ngôn ngữ tương tự, công cụ dùng tính năng nhận diện từ của trình duyệt thay cho dấu cách, nên số đếm là một ước tính."
         },
         {
-          "question": "Khoảng trắng có được tính là ký tự không?",
-          "answer": "Số liệu \"Ký tự\" bao gồm khoảng trắng; sử dụng \"Không khoảng trắng\" để đếm mà không có chúng."
+          "question": "Dấu cách có được tính vào số ký tự không?",
+          "answer": "Có. «Ký tự» bao gồm dấu cách và dấu câu. «Không khoảng trắng» bỏ qua dấu cách, tab và ngắt dòng. Một emoji được tính là một ký tự."
         },
         {
-          "question": "Có giới hạn văn bản tôi có thể dán không?",
-          "answer": "Không có giới hạn cứng — các tài liệu rất lớn có thể mất thêm chút thời gian để cập nhật."
+          "question": "Câu được đếm như thế nào?",
+          "answer": "Một câu kết thúc bằng dấu chấm, dấu hỏi hoặc dấu chấm than, kể cả các dạng tương ứng trong tiếng Trung, Nhật, Ả Rập và Hindi. Các chữ viết tắt như «TS.» đôi khi bị tính là hết câu, nên hãy xem con số là ước tính sát."
         },
         {
-          "question": "Văn bản của tôi có được gửi đến máy chủ không?",
-          "answer": "Không. Việc đếm diễn ra hoàn toàn trong trình duyệt của bạn; không có gì bạn gõ được tải lên."
+          "question": "Đoạn văn được đếm như thế nào?",
+          "answer": "Mỗi dòng văn bản được tính là một đoạn, vì vậy hãy nhấn Enter để bắt đầu đoạn mới. Dòng trống bị bỏ qua."
+        },
+        {
+          "question": "Thời gian đọc được tính ra sao?",
+          "answer": "Thời gian đọc dựa trên 200 từ mỗi phút và thời gian nói dựa trên 130 từ mỗi phút, là các mức trung bình thường gặp ở người lớn. Tốc độ của bạn có thể khác."
+        },
+        {
+          "question": "Vì sao số đếm cho X khác với số ký tự?",
+          "answer": "X tính mỗi ký tự tiếng Trung, Nhật và Hàn là hai, và công cụ này cũng làm vậy. X còn tính mỗi liên kết web là 23 ký tự. Công cụ này không nhận diện liên kết, nên bài đăng có liên kết có thể chênh lệch."
+        },
+        {
+          "question": "Có giới hạn độ dài văn bản không?",
+          "answer": "Không có giới hạn cố định. Tài liệu hàng trăm nghìn ký tự vẫn dùng được, dù các con số có thể cần một lúc để cập nhật."
+        },
+        {
+          "question": "Văn bản của tôi có bị gửi lên máy chủ không?",
+          "answer": "Không. Mọi thứ được đếm trong trình duyệt và không có gì bạn gõ bị tải lên. MugoX chỉ ghi lại thống kê sử dụng ẩn danh, không bao giờ ghi văn bản của bạn."
         }
-      ]
+      ],
+      "aboutTitle": "Công cụ đếm từ dùng để làm gì?",
+      "about": [
+        "Công cụ đếm từ cho bạn biết một văn bản dài bao nhiêu. Nó đếm từ, ký tự, câu và đoạn văn, đồng thời ước tính thời gian đọc hoặc nói to văn bản đó. Người viết, sinh viên, người làm marketing và biên dịch viên dùng nó để đáp ứng giới hạn độ dài hoặc kiểm tra bản nháp.",
+        "Các số liệu cập nhật ngay khi bạn gõ hoặc dán. Công cụ hoạt động với nhiều ngôn ngữ, kể cả tiếng Trung, tiếng Nhật và tiếng Thái vốn viết không có dấu cách giữa các từ. Với các ngôn ngữ này, công cụ dùng tính năng nhận diện từ của trình duyệt, nên con số là một ước tính sát.",
+        "Văn bản của bạn không bao giờ rời khỏi trình duyệt, vì vậy bạn có thể yên tâm dán bản nháp riêng tư. Bên dưới các con số, các thanh cho biết văn bản của bạn gần mức giới hạn phổ biến đến đâu: tiêu đề trang, mô tả meta, bài đăng X và chú thích Instagram."
+      ],
+      "useCases": [
+        {
+          "title": "Bài luận và bài tập",
+          "text": "Kiểm tra văn bản có đạt số từ tối thiểu hoặc tối đa do giáo viên hay nhà xuất bản yêu cầu hay không."
+        },
+        {
+          "title": "Nội dung website và SEO",
+          "text": "Giữ tiêu đề trang gần 60 ký tự và mô tả meta gần 160 ký tự để kết quả tìm kiếm không cắt mất."
+        },
+        {
+          "title": "Bài đăng mạng xã hội",
+          "text": "Xem còn bao nhiêu chỗ trong bài đăng X hoặc chú thích Instagram trước khi đăng."
+        },
+        {
+          "title": "Bài phát biểu và video",
+          "text": "Dùng thời gian nói để lên kế hoạch cho buổi thuyết trình, bài phát biểu hoặc kịch bản video."
+        }
+      ],
+      "tips": [
+        "Để chỉ đếm một phần văn bản, hãy chọn phần đó, sao chép rồi dán vào khung.",
+        "Công cụ tìm kiếm cắt tiêu đề và mô tả theo chiều rộng chứ không theo số ký tự. Hãy coi 60 và 160 là mức tham khảo và kiểm tra kết quả trong bản xem trước tìm kiếm.",
+        "Thời gian đọc là mức trung bình. Văn bản khó hoặc chuyên môn đọc lâu hơn, văn bản dễ thì nhanh hơn.",
+        "Từ có dấu gạch nối như «kinh-tế» được tính là một từ. Một ký hiệu đứng riêng, ví dụ dấu gạch ngang, không được tính là từ."
+      ],
+      "speakTime": "Thời gian nói",
+      "sec": "giây",
+      "limitsTitle": "Giới hạn độ dài phổ biến",
+      "limitMeta": "Mô tả meta",
+      "limitTitle": "Tiêu đề trang",
+      "limitOver": "vượt {count}",
+      "limitLeft": "còn {count}"
     },
     "character_counter": {
       "title": "Đếm Ký Tự",

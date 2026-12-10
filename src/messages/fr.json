@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Compteur de Mots",
-      "description": "Comptez les mots, caractères, phrases et paragraphes de votre texte, plus un temps de lecture estimé, instantanément dans votre navigateur.",
+      "description": "Compteur de mots en ligne gratuit. Comptez mots, caractères, phrases et paragraphes en tapant, avec temps de lecture et limites des réseaux sociaux. Fonctionne dans toutes les langues.",
       "placeholder": "Collez ou tapez votre texte ici…",
       "words": "Mots",
       "characters": "Caractères",
@@ -338,35 +338,91 @@
       "readTime": "Temps de lecture",
       "min": "min",
       "howTo": [
-        "Collez ou tapez votre texte dans le champ.",
-        "Regardez les compteurs de mots, caractères, phrases et paragraphes se mettre à jour en direct.",
-        "Consultez le temps de lecture estimé basé sur une vitesse de lecture moyenne.",
-        "Copiez votre texte ou effacez le champ pour recommencer."
+        "Tapez ou collez votre texte dans la zone.",
+        "Lisez les compteurs sous la zone. Ils se mettent à jour en direct. Appuyez sur Entrée pour commencer un nouveau paragraphe.",
+        "Consultez le temps de lecture (200 mots par minute) et le temps de parole (130 mots par minute).",
+        "Regardez les barres de limite. Chacune indique combien de caractères vous avez utilisés, et combien il en reste ou combien vous en avez en trop.",
+        "Copiez votre texte, ou appuyez sur Effacer pour recommencer."
       ],
       "features": [
-        "Comptage en direct pendant la saisie — aucun bouton à cliquer",
-        "Compte les mots, caractères, phrases et paragraphes",
-        "Temps de lecture estimé à 200 mots par minute",
-        "Rien n'est envoyé — votre texte reste dans votre navigateur"
+        "Compteurs en direct des mots, caractères (avec et sans espaces), phrases et paragraphes",
+        "Fonctionne avec le chinois, le japonais, le thaï et d'autres langues écrites sans espaces",
+        "Temps de lecture et temps de parole",
+        "Barres de limite pour le titre de page, la méta-description, une publication X et une légende Instagram",
+        "Gère de très longs documents sans se figer",
+        "Confidentiel : votre texte reste dans votre navigateur"
       ],
       "faq": [
         {
+          "question": "Comment les mots sont-ils comptés ?",
+          "answer": "Les mots sont des groupes de lettres ou de chiffres séparés par des espaces. Un symbole isolé, comme un tiret ou une puce, n'est pas compté. Pour le chinois, le japonais, le thaï et les langues similaires, l'outil utilise la détection de mots de votre navigateur au lieu des espaces : le décompte est donc une estimation."
+        },
+        {
+          "question": "Les espaces sont-ils inclus dans le nombre de caractères ?",
+          "answer": "Oui. « Caractères » comprend les espaces et la ponctuation. « Sans espaces » exclut les espaces, les tabulations et les sauts de ligne. Un emoji compte pour un caractère."
+        },
+        {
+          "question": "Comment les phrases sont-elles comptées ?",
+          "answer": "Une phrase se termine par un point, un point d'interrogation ou un point d'exclamation, y compris leurs équivalents chinois, japonais, arabes et hindi. Les abréviations comme « M. » ou « etc. » peuvent parfois être comptées comme une fin de phrase : prenez le chiffre comme une bonne estimation."
+        },
+        {
+          "question": "Comment les paragraphes sont-ils comptés ?",
+          "answer": "Chaque ligne de texte compte pour un paragraphe : appuyez sur Entrée pour en commencer un nouveau. Les lignes vides sont ignorées."
+        },
+        {
           "question": "Comment le temps de lecture est-il calculé ?",
-          "answer": "Nous utilisons une vitesse de lecture moyenne de 200 mots par minute, arrondie à la minute supérieure."
+          "answer": "Le temps de lecture repose sur 200 mots par minute et le temps de parole sur 130 mots par minute, des moyennes courantes chez l'adulte. Votre propre rythme peut différer."
         },
         {
-          "question": "Les espaces sont-ils comptés comme des caractères ?",
-          "answer": "Le chiffre \"Caractères\" inclut les espaces ; utilisez \"Sans espaces\" pour un compte sans eux."
+          "question": "Pourquoi le décompte X diffère-t-il du nombre de caractères ?",
+          "answer": "X compte les caractères chinois, japonais et coréens pour deux, et cet outil fait de même. X compte aussi chaque lien web pour 23 caractères. Cet outil ne détecte pas les liens : une publication contenant des liens peut donc différer."
         },
         {
-          "question": "Y a-t-il une limite au texte que je peux coller ?",
-          "answer": "Aucune limite stricte — les très gros documents peuvent simplement prendre un peu plus de temps à se mettre à jour."
+          "question": "Y a-t-il une limite à la longueur du texte ?",
+          "answer": "Il n'y a pas de limite fixe. Des documents de plusieurs centaines de milliers de caractères fonctionnent aussi, même si les chiffres peuvent mettre un instant à s'actualiser."
         },
         {
           "question": "Mon texte est-il envoyé à un serveur ?",
-          "answer": "Non. Le comptage se fait entièrement dans votre navigateur ; rien de ce que vous tapez n'est envoyé."
+          "answer": "Non. Tout est compté dans votre navigateur et rien de ce que vous tapez n'est envoyé. MugoX n'enregistre que des statistiques d'usage anonymes, jamais votre texte."
         }
-      ]
+      ],
+      "aboutTitle": "À quoi sert un compteur de mots ?",
+      "about": [
+        "Un compteur de mots vous indique la longueur d'un texte. Il compte les mots, les caractères, les phrases et les paragraphes, et estime le temps nécessaire pour le lire ou le dire à voix haute. Rédacteurs, étudiants, professionnels du marketing et traducteurs l'utilisent pour respecter une limite de longueur ou vérifier un brouillon.",
+        "Les compteurs se mettent à jour instantanément pendant que vous tapez ou collez. L'outil fonctionne avec de nombreuses langues, dont le chinois, le japonais et le thaï, qui s'écrivent sans espaces entre les mots. Pour celles-ci, il utilise la détection de mots de votre navigateur : le chiffre est donc une bonne estimation.",
+        "Votre texte ne quitte jamais votre navigateur, vous pouvez donc coller des brouillons privés en toute sécurité. Sous les chiffres, des barres montrent où vous en êtes par rapport aux limites courantes : titre de page, méta-description, publication X et légende Instagram."
+      ],
+      "useCases": [
+        {
+          "title": "Dissertations et devoirs",
+          "text": "Vérifiez que votre texte respecte le nombre de mots minimum ou maximum fixé par un enseignant ou un éditeur."
+        },
+        {
+          "title": "Textes web et SEO",
+          "text": "Gardez un titre de page proche de 60 caractères et une méta-description proche de 160 pour que les résultats de recherche ne les coupent pas."
+        },
+        {
+          "title": "Publications sur les réseaux sociaux",
+          "text": "Voyez la place restante dans une publication X ou une légende Instagram avant de publier."
+        },
+        {
+          "title": "Discours et vidéos",
+          "text": "Utilisez le temps de parole pour préparer une intervention, une présentation ou un script vidéo."
+        }
+      ],
+      "tips": [
+        "Pour ne compter qu'une partie d'un texte, sélectionnez-la, copiez-la et collez-la dans la zone.",
+        "Les moteurs de recherche coupent les titres et les descriptions selon la largeur, pas selon le nombre de caractères. Prenez 60 et 160 comme repères et vérifiez le résultat dans un aperçu de recherche.",
+        "Le temps de lecture est une moyenne. Un texte difficile ou technique demande plus de temps, un texte facile moins.",
+        "Un mot composé avec trait d'union, comme « bien-aimé », compte pour un seul mot. Un symbole isolé, comme un tiret, n'est pas compté comme un mot."
+      ],
+      "speakTime": "Temps de parole",
+      "sec": "s",
+      "limitsTitle": "Limites de longueur courantes",
+      "limitMeta": "Méta-description",
+      "limitTitle": "Titre de page",
+      "limitOver": "{count} en trop",
+      "limitLeft": "{count} restants"
     },
     "character_counter": {
       "title": "Compteur de Caractères",

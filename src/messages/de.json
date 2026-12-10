@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Wortzähler",
-      "description": "Zähle Wörter, Zeichen, Sätze und Absätze in deinem Text, plus eine geschätzte Lesezeit — sofort in deinem Browser.",
+      "description": "Kostenloser Online-Wortzähler. Zählt Wörter, Zeichen, Sätze und Absätze beim Tippen, mit Lesezeit und Limits für soziale Netzwerke. Funktioniert in jeder Sprache.",
       "placeholder": "Text hier einfügen oder eingeben…",
       "words": "Wörter",
       "characters": "Zeichen",
@@ -338,35 +338,91 @@
       "readTime": "Lesezeit",
       "min": "Min",
       "howTo": [
-        "Füge deinen Text in das Feld ein oder tippe ihn.",
-        "Beobachte, wie sich Wort-, Zeichen-, Satz- und Absatzzahlen live aktualisieren.",
-        "Sieh dir die geschätzte Lesezeit basierend auf durchschnittlicher Lesegeschwindigkeit an.",
-        "Kopiere deinen Text oder leere das Feld, um neu zu beginnen."
+        "Tippen Sie Ihren Text in das Feld oder fügen Sie ihn ein.",
+        "Lesen Sie die Zahlen unter dem Feld. Sie aktualisieren sich beim Tippen. Mit der Eingabetaste beginnen Sie einen neuen Absatz.",
+        "Sehen Sie sich die Lesezeit (200 Wörter pro Minute) und die Sprechzeit (130 Wörter pro Minute) an.",
+        "Schauen Sie auf die Limit-Balken. Jeder zeigt, wie viele Zeichen Sie verbraucht haben und wie viele noch frei sind oder wie viele zu viel.",
+        "Kopieren Sie Ihren Text oder drücken Sie „Löschen“, um neu zu beginnen."
       ],
       "features": [
-        "Live-Zählung während der Eingabe — kein Button nötig",
-        "Zählt Wörter, Zeichen, Sätze und Absätze",
-        "Geschätzte Lesezeit bei 200 Wörtern pro Minute",
-        "Nichts wird hochgeladen — dein Text bleibt in deinem Browser"
+        "Live-Zählung von Wörtern, Zeichen (mit und ohne Leerzeichen), Sätzen und Absätzen",
+        "Funktioniert mit Chinesisch, Japanisch, Thai und anderen Sprachen ohne Leerzeichen",
+        "Lesezeit und Sprechzeit",
+        "Limit-Balken für Seitentitel, Meta-Beschreibung, X-Beitrag und Instagram-Bildunterschrift",
+        "Verarbeitet sehr lange Dokumente ohne zu hängen",
+        "Privat: Ihr Text bleibt in Ihrem Browser"
       ],
       "faq": [
         {
+          "question": "Wie werden Wörter gezählt?",
+          "answer": "Wörter sind Gruppen aus Buchstaben oder Ziffern, die durch Leerzeichen getrennt sind. Ein einzelnes Zeichen wie ein Strich oder ein Aufzählungspunkt wird nicht gezählt. Bei Chinesisch, Japanisch, Thai und ähnlichen Sprachen nutzt das Tool statt Leerzeichen die Worterkennung Ihres Browsers, die Zahl ist daher eine Schätzung."
+        },
+        {
+          "question": "Zählen Leerzeichen als Zeichen?",
+          "answer": "Ja. „Zeichen“ enthält Leerzeichen und Satzzeichen. „Ohne Leerzeichen“ lässt Leerzeichen, Tabulatoren und Zeilenumbrüche weg. Ein Emoji zählt als ein Zeichen."
+        },
+        {
+          "question": "Wie werden Sätze gezählt?",
+          "answer": "Ein Satz endet mit Punkt, Fragezeichen oder Ausrufezeichen, einschließlich der chinesischen, japanischen, arabischen und Hindi-Varianten. Abkürzungen wie „Dr.“ werden manchmal als Satzende gezählt, nehmen Sie die Zahl also als gute Schätzung."
+        },
+        {
+          "question": "Wie werden Absätze gezählt?",
+          "answer": "Jede Textzeile zählt als Absatz, drücken Sie also die Eingabetaste für einen neuen. Leere Zeilen werden ignoriert."
+        },
+        {
           "question": "Wie wird die Lesezeit berechnet?",
-          "answer": "Wir verwenden eine durchschnittliche Lesegeschwindigkeit von 200 Wörtern pro Minute und runden auf die nächste Minute auf."
+          "answer": "Die Lesezeit geht von 200 Wörtern pro Minute aus, die Sprechzeit von 130 Wörtern pro Minute. Das sind übliche Durchschnittswerte für Erwachsene. Ihr eigenes Tempo kann abweichen."
         },
         {
-          "question": "Werden Leerzeichen als Zeichen gezählt?",
-          "answer": "Die Statistik \"Zeichen\" schließt Leerzeichen ein; nutze \"Ohne Leerzeichen\" für eine Zählung ohne sie."
+          "question": "Warum weicht die X-Zählung von der Zeichenzahl ab?",
+          "answer": "X zählt chinesische, japanische und koreanische Zeichen doppelt, und dieses Tool macht das genauso. X zählt außerdem jeden Weblink als 23 Zeichen. Dieses Tool erkennt keine Links, ein Beitrag mit Links kann daher abweichen."
         },
         {
-          "question": "Gibt es ein Limit für einfügbaren Text?",
-          "answer": "Kein hartes Limit — sehr große Dokumente können etwas länger zur Aktualisierung brauchen."
+          "question": "Gibt es eine Längenbegrenzung für den Text?",
+          "answer": "Es gibt keine feste Grenze. Auch Dokumente mit Hunderttausenden Zeichen funktionieren, die Zahlen brauchen dann aber einen Moment zum Aktualisieren."
         },
         {
           "question": "Wird mein Text an einen Server gesendet?",
-          "answer": "Nein. Die Zählung erfolgt komplett in deinem Browser; nichts von dem, was du eingibst, wird hochgeladen."
+          "answer": "Nein. Alles wird in Ihrem Browser gezählt, und nichts, was Sie tippen, wird hochgeladen. MugoX erfasst nur anonyme Nutzungsstatistiken, niemals Ihren Text."
         }
-      ]
+      ],
+      "aboutTitle": "Was macht ein Wortzähler?",
+      "about": [
+        "Ein Wortzähler zeigt Ihnen, wie lang ein Text ist. Er zählt Wörter, Zeichen, Sätze und Absätze und schätzt, wie lange man zum Lesen oder Vorlesen braucht. Autoren, Studierende, Marketingleute und Übersetzer nutzen ihn, um eine Längenvorgabe einzuhalten oder einen Entwurf zu prüfen.",
+        "Die Zahlen aktualisieren sich sofort, während Sie tippen oder einfügen. Das Tool funktioniert mit vielen Sprachen, auch mit Chinesisch, Japanisch und Thai, die ohne Leerzeichen zwischen den Wörtern geschrieben werden. Dafür nutzt es die Worterkennung Ihres Browsers, die Zahl ist daher eine gute Schätzung.",
+        "Ihr Text verlässt nie Ihren Browser, Sie können also bedenkenlos private Entwürfe einfügen. Unter den Zahlen zeigen Balken, wie nah Ihr Text an gängigen Grenzen ist: Seitentitel, Meta-Beschreibung, X-Beitrag und Instagram-Bildunterschrift."
+      ],
+      "useCases": [
+        {
+          "title": "Aufsätze und Hausarbeiten",
+          "text": "Prüfen Sie, ob Ihr Text die vorgegebene Mindest- oder Höchstwortzahl von Lehrkraft oder Verlag einhält."
+        },
+        {
+          "title": "Webseiten- und SEO-Texte",
+          "text": "Halten Sie den Seitentitel bei etwa 60 und die Meta-Beschreibung bei etwa 160 Zeichen, damit Suchergebnisse sie nicht abschneiden."
+        },
+        {
+          "title": "Beiträge in sozialen Netzwerken",
+          "text": "Sehen Sie vor dem Veröffentlichen, wie viel Platz in einem X-Beitrag oder einer Instagram-Bildunterschrift noch bleibt."
+        },
+        {
+          "title": "Reden und Videos",
+          "text": "Nutzen Sie die Sprechzeit, um einen Vortrag, eine Präsentation oder ein Videoskript zu planen."
+        }
+      ],
+      "tips": [
+        "Um nur einen Teil des Textes zu zählen, markieren Sie ihn, kopieren Sie ihn und fügen Sie ihn in das Feld ein.",
+        "Suchmaschinen kürzen Titel und Beschreibungen nach Breite, nicht nach Zeichenzahl. Nehmen Sie 60 und 160 als Richtwert und prüfen Sie das Ergebnis in einer Suchvorschau.",
+        "Die Lesezeit ist ein Durchschnitt. Schwierige oder fachliche Texte brauchen länger, einfache weniger.",
+        "Ein Wort mit Bindestrich wie „Hals-Nasen-Ohren“ zählt als ein Wort. Ein Zeichen allein, etwa ein Gedankenstrich, zählt nicht als Wort."
+      ],
+      "speakTime": "Sprechzeit",
+      "sec": "Sek",
+      "limitsTitle": "Gängige Längenlimits",
+      "limitMeta": "Meta-Beschreibung",
+      "limitTitle": "Seitentitel",
+      "limitOver": "{count} zu viel",
+      "limitLeft": "{count} frei"
     },
     "character_counter": {
       "title": "Zeichenzähler",

@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Kelime Sayacı",
-      "description": "Metninizdeki kelimeleri, karakterleri, cümleleri ve paragrafları, ayrıca tahmini okuma süresini anında, doğrudan tarayıcınızda sayın.",
+      "description": "Ücretsiz çevrimiçi kelime sayacı. Yazarken kelime, karakter, cümle ve paragrafları sayın; okuma süresi ve sosyal medya sınırlarını görün. Her dilde çalışır.",
       "placeholder": "Metninizi buraya yapıştırın veya yazın…",
       "words": "Kelimeler",
       "characters": "Karakterler",
@@ -338,35 +338,91 @@
       "readTime": "Okuma süresi",
       "min": "dk",
       "howTo": [
-        "Metninizi kutuya yapıştırın veya yazın.",
-        "Kelime, karakter, cümle ve paragraf sayılarının canlı olarak güncellendiğini izleyin.",
-        "Ortalama okuma hızına dayalı tahmini okuma süresini kontrol edin.",
-        "Metninizi kopyalayın veya yeniden başlamak için kutuyu temizleyin."
+        "Metninizi kutuya yazın veya yapıştırın.",
+        "Kutunun altındaki sayımları okuyun. Yazdıkça güncellenirler. Yeni paragraf için Enter’a basın.",
+        "Okuma süresine (dakikada 200 kelime) ve konuşma süresine (dakikada 130 kelime) bakın.",
+        "Sınır çubuklarına bakın. Her biri kaç karakter kullandığınızı ve kaç karakterin kaldığını ya da kaç karakter fazla olduğunu gösterir.",
+        "Metninizi kopyalayın veya yeniden başlamak için Temizle’ye basın."
       ],
       "features": [
-        "Yazarken canlı sayımlar — tıklanacak düğme yok",
-        "Kelimeleri, karakterleri, cümleleri ve paragrafları sayar",
-        "Dakikada 200 kelime hızında tahmini okuma süresi",
-        "Hiçbir şey yüklenmez — metniniz tarayıcınızda kalır"
+        "Kelime, karakter (boşluklu ve boşluksuz), cümle ve paragraf için canlı sayım",
+        "Çince, Japonca, Tayca ve boşluksuz yazılan diğer dillerle çalışır",
+        "Okuma süresi ve konuşma süresi",
+        "Sayfa başlığı, meta açıklama, X gönderisi ve Instagram açıklaması için sınır çubukları",
+        "Çok uzun belgeleri donmadan işler",
+        "Gizli: metniniz tarayıcınızda kalır"
       ],
       "faq": [
         {
-          "question": "Okuma süresi nasıl hesaplanır?",
-          "answer": "Dakikada 200 kelimelik ortalama bir yetişkin okuma hızı kullanılır ve en yakın dakikaya yuvarlanır."
+          "question": "Kelimeler nasıl sayılıyor?",
+          "answer": "Kelimeler, boşlukla ayrılmış harf veya rakam gruplarıdır. Tire ya da madde işareti gibi tek başına bir sembol sayılmaz. Çince, Japonca, Tayca ve benzeri dillerde araç boşluk yerine tarayıcınızın kelime algılamasını kullanır; bu yüzden sayım bir tahmindir."
         },
         {
-          "question": "Bu, boşlukları karakter olarak sayıyor mu?",
-          "answer": "\"Karakterler\" istatistiği boşlukları içerir; boşluksuz bir sayım için \"Boşluksuz\"u kullanın."
+          "question": "Boşluklar karakter sayısına dahil mi?",
+          "answer": "Evet. “Karakterler” boşlukları ve noktalama işaretlerini içerir. “Boşluksuz” boşlukları, sekmeleri ve satır sonlarını hariç tutar. Bir emoji tek karakter sayılır."
         },
         {
-          "question": "Yapıştırabileceğim metin miktarında bir sınır var mı?",
-          "answer": "Kesin bir sınır yok — çok büyük belgelerin güncellenmesi biraz daha uzun sürebilir."
+          "question": "Cümleler nasıl sayılıyor?",
+          "answer": "Cümle, nokta, soru işareti veya ünlem işaretiyle biter; Çince, Japonca, Arapça ve Hintçe karşılıkları da buna dahildir. “Dr.” gibi kısaltmalar bazen cümle sonu olarak sayılabilir, bu yüzden sayıyı iyi bir tahmin olarak görün."
+        },
+        {
+          "question": "Paragraflar nasıl sayılıyor?",
+          "answer": "Her metin satırı bir paragraf sayılır; yenisini başlatmak için Enter’a basın. Boş satırlar yok sayılır."
+        },
+        {
+          "question": "Okuma süresi nasıl hesaplanıyor?",
+          "answer": "Okuma süresi dakikada 200 kelimeye, konuşma süresi dakikada 130 kelimeye göre hesaplanır. Bunlar yetişkinler için yaygın ortalamalardır. Sizin hızınız farklı olabilir."
+        },
+        {
+          "question": "X sayısı neden karakter sayısından farklı?",
+          "answer": "X, Çince, Japonca ve Korece karakterleri iki sayar; bu araç da aynısını yapar. X ayrıca her web bağlantısını 23 karakter sayar. Bu araç bağlantıları algılamaz, bu yüzden bağlantılı bir gönderide fark olabilir."
+        },
+        {
+          "question": "Metin uzunluğunda bir sınır var mı?",
+          "answer": "Sabit bir sınır yok. Yüz binlerce karakterlik belgeler de çalışır, ancak sayıların güncellenmesi biraz sürebilir."
         },
         {
           "question": "Metnim bir sunucuya gönderiliyor mu?",
-          "answer": "Hayır. Sayım tamamen tarayıcınızda gerçekleşir; yazdığınız hiçbir şey yüklenmez."
+          "answer": "Hayır. Her şey tarayıcınızda sayılır ve yazdığınız hiçbir şey yüklenmez. MugoX yalnızca anonim kullanım istatistiklerini kaydeder, metninizi asla."
         }
-      ]
+      ],
+      "aboutTitle": "Kelime sayacı ne işe yarar?",
+      "about": [
+        "Kelime sayacı, bir metnin ne kadar uzun olduğunu gösterir. Kelimeleri, karakterleri, cümleleri ve paragrafları sayar; metnin okunmasının ya da yüksek sesle söylenmesinin ne kadar süreceğini tahmin eder. Yazarlar, öğrenciler, pazarlamacılar ve çevirmenler bir uzunluk sınırına uymak veya taslağı kontrol etmek için kullanır.",
+        "Siz yazarken ya da yapıştırırken sayımlar anında güncellenir. Araç, kelimeler arasında boşluk bırakılmadan yazılan Çince, Japonca ve Tayca dahil birçok dille çalışır. Bu diller için tarayıcınızın kelime algılamasını kullanır; bu yüzden sayı iyi bir tahmindir.",
+        "Metniniz tarayıcınızdan asla çıkmaz, bu yüzden özel taslakları rahatça yapıştırabilirsiniz. Sayıların altındaki çubuklar, metninizin yaygın sınırlara ne kadar yaklaştığını gösterir: sayfa başlığı, meta açıklama, X gönderisi ve Instagram açıklaması."
+      ],
+      "useCases": [
+        {
+          "title": "Kompozisyon ve ödevler",
+          "text": "Metninizin öğretmenin veya yayıncının belirlediği en az ya da en çok kelime sayısına uyduğunu kontrol edin."
+        },
+        {
+          "title": "Web sitesi ve SEO metinleri",
+          "text": "Arama sonuçları kesmesin diye sayfa başlığını 60, meta açıklamayı 160 karakter civarında tutun."
+        },
+        {
+          "title": "Sosyal medya gönderileri",
+          "text": "Yayınlamadan önce bir X gönderisinde veya Instagram açıklamasında ne kadar yer kaldığını görün."
+        },
+        {
+          "title": "Konuşmalar ve videolar",
+          "text": "Bir konuşmayı, sunumu ya da video senaryosunu planlamak için konuşma süresini kullanın."
+        }
+      ],
+      "tips": [
+        "Metnin yalnızca bir bölümünü saymak için o bölümü seçin, kopyalayın ve kutuya yapıştırın.",
+        "Arama motorları başlıkları ve açıklamaları karakter sayısına göre değil, genişliğe göre keser. 60 ve 160’ı bir kılavuz olarak görün ve sonucu arama önizlemesinde kontrol edin.",
+        "Okuma süresi bir ortalamadır. Zor veya teknik metin daha uzun, kolay metin daha kısa sürer.",
+        "“Sosyo-ekonomik” gibi tireli bir sözcük tek kelime sayılır. Tek başına duran bir sembol, örneğin bir tire, kelime olarak sayılmaz."
+      ],
+      "speakTime": "Konuşma süresi",
+      "sec": "sn",
+      "limitsTitle": "Yaygın uzunluk sınırları",
+      "limitMeta": "Meta açıklama",
+      "limitTitle": "Sayfa başlığı",
+      "limitOver": "{count} fazla",
+      "limitLeft": "{count} kaldı"
     },
     "character_counter": {
       "title": "Karakter Sayacı",

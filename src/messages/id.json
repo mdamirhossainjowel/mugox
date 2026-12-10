@@ -328,7 +328,7 @@
     },
     "word_counter": {
       "title": "Penghitung Kata",
-      "description": "Hitung kata, karakter, kalimat, dan paragraf dalam teks Anda, plus perkiraan waktu baca — secara instan, langsung di browser Anda.",
+      "description": "Penghitung kata online gratis. Hitung kata, karakter, kalimat, dan paragraf saat mengetik, lengkap dengan waktu baca dan batas media sosial. Berfungsi di bahasa apa pun.",
       "placeholder": "Tempel atau ketik teks Anda di sini…",
       "words": "Kata",
       "characters": "Karakter",
@@ -338,35 +338,91 @@
       "readTime": "Waktu baca",
       "min": "menit",
       "howTo": [
-        "Tempel atau ketik teks Anda ke dalam kotak.",
-        "Lihat jumlah kata, karakter, kalimat, dan paragraf diperbarui secara langsung.",
-        "Periksa perkiraan waktu baca berdasarkan kecepatan membaca rata-rata.",
-        "Salin teks Anda atau kosongkan kotak untuk memulai lagi."
+        "Ketik atau tempel teks Anda ke dalam kotak.",
+        "Baca hitungan di bawah kotak. Hitungan diperbarui saat Anda mengetik. Tekan Enter untuk memulai paragraf baru.",
+        "Lihat waktu baca (200 kata per menit) dan waktu bicara (130 kata per menit).",
+        "Perhatikan bilah batas. Masing-masing menunjukkan berapa karakter yang sudah dipakai dan berapa yang tersisa atau berlebih.",
+        "Salin teks Anda, atau tekan Hapus untuk mulai lagi."
       ],
       "features": [
-        "Jumlah langsung saat Anda mengetik — tanpa tombol untuk diklik",
-        "Menghitung kata, karakter, kalimat, dan paragraf",
-        "Perkiraan waktu baca pada 200 kata per menit",
-        "Tidak ada yang diunggah — teks Anda tetap di browser Anda"
+        "Hitungan langsung untuk kata, karakter (dengan dan tanpa spasi), kalimat, dan paragraf",
+        "Bekerja dengan bahasa Mandarin, Jepang, Thai, dan bahasa lain yang ditulis tanpa spasi",
+        "Waktu baca dan waktu bicara",
+        "Bilah batas untuk judul halaman, deskripsi meta, unggahan X, dan keterangan Instagram",
+        "Menangani dokumen yang sangat panjang tanpa macet",
+        "Privat: teks Anda tetap di browser"
       ],
       "faq": [
         {
+          "question": "Bagaimana kata dihitung?",
+          "answer": "Kata adalah kelompok huruf atau angka yang dipisahkan spasi. Simbol yang berdiri sendiri, seperti tanda pisah atau butir daftar, tidak dihitung. Untuk bahasa Mandarin, Jepang, Thai, dan sejenisnya, alat memakai deteksi kata dari browser sebagai ganti spasi, sehingga hitungannya berupa perkiraan."
+        },
+        {
+          "question": "Apakah spasi termasuk dalam jumlah karakter?",
+          "answer": "Ya. «Karakter» mencakup spasi dan tanda baca. «Tanpa spasi» tidak menghitung spasi, tab, dan jeda baris. Satu emoji dihitung sebagai satu karakter."
+        },
+        {
+          "question": "Bagaimana kalimat dihitung?",
+          "answer": "Kalimat berakhir pada titik, tanda tanya, atau tanda seru, termasuk padanannya dalam bahasa Mandarin, Jepang, Arab, dan Hindi. Singkatan seperti «Dr.» kadang dihitung sebagai akhir kalimat, jadi anggap angkanya sebagai perkiraan yang dekat."
+        },
+        {
+          "question": "Bagaimana paragraf dihitung?",
+          "answer": "Setiap baris teks dihitung sebagai satu paragraf, jadi tekan Enter untuk memulai yang baru. Baris kosong diabaikan."
+        },
+        {
           "question": "Bagaimana waktu baca dihitung?",
-          "answer": "Kami menggunakan kecepatan membaca orang dewasa rata-rata 200 kata per menit dan membulatkan ke atas ke menit terdekat."
+          "answer": "Waktu baca memakai 200 kata per menit dan waktu bicara memakai 130 kata per menit, yang merupakan rata-rata umum untuk orang dewasa. Kecepatan Anda sendiri mungkin berbeda."
         },
         {
-          "question": "Apakah ini menghitung spasi sebagai karakter?",
-          "answer": "Statistik \"Karakter\" mencakup spasi; gunakan \"Tanpa spasi\" untuk jumlah tanpa spasi."
+          "question": "Mengapa hitungan X berbeda dari jumlah karakter?",
+          "answer": "X menghitung karakter Mandarin, Jepang, dan Korea sebagai dua, dan alat ini melakukan hal yang sama. X juga menghitung setiap tautan web sebagai 23 karakter. Alat ini tidak mendeteksi tautan, jadi unggahan dengan tautan bisa berbeda."
         },
         {
-          "question": "Apakah ada batas jumlah teks yang bisa saya tempel?",
-          "answer": "Tidak ada batas ketat — dokumen yang sangat besar mungkin hanya membutuhkan waktu sedikit lebih lama untuk diperbarui."
+          "question": "Apakah ada batas panjang teks?",
+          "answer": "Tidak ada batas tetap. Dokumen dengan ratusan ribu karakter juga bisa, meskipun angkanya mungkin butuh sesaat untuk diperbarui."
         },
         {
           "question": "Apakah teks saya dikirim ke server?",
-          "answer": "Tidak. Penghitungan terjadi sepenuhnya di browser Anda; tidak ada yang Anda ketik yang diunggah."
+          "answer": "Tidak. Semuanya dihitung di browser Anda dan tidak ada yang Anda ketik yang diunggah. MugoX hanya mencatat statistik penggunaan anonim, tidak pernah teks Anda."
         }
-      ]
+      ],
+      "aboutTitle": "Apa fungsi penghitung kata?",
+      "about": [
+        "Penghitung kata menunjukkan seberapa panjang sebuah teks. Alat ini menghitung kata, karakter, kalimat, dan paragraf, lalu memperkirakan berapa lama teks dibaca atau diucapkan. Penulis, pelajar, pemasar, dan penerjemah memakainya untuk memenuhi batas panjang atau memeriksa draf.",
+        "Hitungan diperbarui seketika saat Anda mengetik atau menempel. Alat ini bekerja dengan banyak bahasa, termasuk Mandarin, Jepang, dan Thai yang ditulis tanpa spasi antarkata. Untuk bahasa tersebut, alat memakai deteksi kata dari browser Anda, sehingga angkanya merupakan perkiraan yang dekat.",
+        "Teks Anda tidak pernah keluar dari browser, jadi Anda aman menempel draf pribadi. Di bawah angka-angka, bilah menunjukkan seberapa dekat teks Anda dengan batas umum: judul halaman, deskripsi meta, unggahan X, dan keterangan Instagram."
+      ],
+      "useCases": [
+        {
+          "title": "Esai dan tugas",
+          "text": "Pastikan teks Anda memenuhi jumlah kata minimum atau maksimum yang ditetapkan guru atau penerbit."
+        },
+        {
+          "title": "Teks situs web dan SEO",
+          "text": "Jaga judul halaman mendekati 60 karakter dan deskripsi meta mendekati 160 agar tidak terpotong di hasil pencarian."
+        },
+        {
+          "title": "Unggahan media sosial",
+          "text": "Lihat berapa ruang tersisa di unggahan X atau keterangan Instagram sebelum Anda menerbitkannya."
+        },
+        {
+          "title": "Pidato dan video",
+          "text": "Gunakan waktu bicara untuk merencanakan ceramah, presentasi, atau naskah video."
+        }
+      ],
+      "tips": [
+        "Untuk menghitung sebagian teks saja, pilih bagian itu, salin, lalu tempel ke kotak.",
+        "Mesin pencari memotong judul dan deskripsi berdasarkan lebar, bukan jumlah karakter. Anggap 60 dan 160 sebagai patokan, lalu periksa hasilnya di pratinjau pencarian.",
+        "Waktu baca adalah rata-rata. Teks yang sulit atau teknis butuh waktu lebih lama, teks yang mudah lebih singkat.",
+        "Kata bertanda hubung seperti «sosial-ekonomi» dihitung satu kata. Simbol yang berdiri sendiri, seperti tanda pisah, tidak dihitung sebagai kata."
+      ],
+      "speakTime": "Waktu bicara",
+      "sec": "dtk",
+      "limitsTitle": "Batas panjang umum",
+      "limitMeta": "Deskripsi meta",
+      "limitTitle": "Judul halaman",
+      "limitOver": "lebih {count}",
+      "limitLeft": "sisa {count}"
     },
     "character_counter": {
       "title": "Penghitung Karakter",
