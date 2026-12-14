@@ -221,7 +221,14 @@
       "tipsTitle": "Tipps für beste Ergebnisse",
       "notPdfFile": "Das ist keine PDF-Datei. Bitte wählen Sie eine Datei, die auf .pdf endet.",
       "pdfTooLarge": "Dieses PDF ist größer als {max} MB. Bitte wählen Sie eine kleinere Datei.",
-      "cancel": "Abbrechen"
+      "cancel": "Abbrechen",
+      "rangeEmpty": "Geben Sie mindestens eine Seite oder einen Bereich ein, zum Beispiel 1-3, 5, 8-10.",
+      "rangeOutsideRange": "„{part}“ liegt außerhalb dieses Dokuments, das {total} Seiten hat.",
+      "rangeOutsidePage": "Seite {page} liegt außerhalb dieses Dokuments, das {total} Seiten hat.",
+      "rangeInvalid": "„{part}“ ist keine gültige Seite und kein gültiger Bereich. Verwenden Sie Zahlen, Kommas und Bindestriche, etwa 1-3, 5, 8-10.",
+      "rangeRemovesAll": "Sie können nicht alle Seiten löschen. Mindestens eine Seite muss bleiben.",
+      "pdfPassword": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort und versuchen Sie es erneut.",
+      "pdfUnreadable": "Diese Datei konnte nicht als PDF gelesen werden. Sie ist möglicherweise beschädigt."
     },
     "index": {
       "title": "Kostenlose Online-Tools",
@@ -597,7 +604,7 @@
     },
     "json_formatter": {
       "title": "JSON-Formatierer",
-      "description": "Formatiere oder minifiziere JSON mit sofortiger Validierung und klaren Fehlermeldungen — direkt in deinem Browser.",
+      "description": "JSON online formatieren, verschönern und minifizieren. JSON mit exakter Zeilen- und Spaltenangabe prüfen, Einrückung wählen, Schlüssel sortieren. Kostenlos, privat, nichts wird hochgeladen.",
       "inputLabel": "JSON-Eingabe",
       "inputPlaceholder": "{\"beispiel\": \"füge dein JSON hier ein\"}",
       "outputLabel": "Ausgabe",
@@ -605,35 +612,109 @@
       "prettify": "Formatieren",
       "minify": "Minifizieren",
       "howTo": [
-        "Füge dein JSON in das Eingabefeld ein.",
-        "Klicke auf Formatieren für lesbare, eingerückte Ausgabe, oder Minifizieren zum Komprimieren.",
-        "Prüfe die Fehlermeldung, falls dein JSON ungültig ist.",
-        "Kopiere das formatierte Ergebnis in deine Zwischenablage."
+        "Fügen Sie Ihr JSON in das linke Feld ein oder tippen Sie es. Das Tool prüft es laufend und zeigt, ob es gültig ist.",
+        "Wählen Sie die Einrückung: 2 Leerzeichen, 4 Leerzeichen oder einen Tabulator. Aktivieren Sie „Schlüssel sortieren“, wenn die Schlüssel von A–Z geordnet sein sollen.",
+        "Klicken Sie auf „Verschönern“ für lesbare Ausgabe oder auf „Minifizieren“ für die kleinste Ausgabe in einer Zeile.",
+        "Bei einem Fehler lesen Sie die Meldung. Sie nennt Zeile und Spalte und zeigt die Stelle. Beheben Sie ihn und versuchen Sie es erneut.",
+        "Kopieren Sie das Ergebnis oder laden Sie es als .json-Datei herunter."
       ],
       "features": [
-        "Formatieren mit 2-Leerzeichen-Einrückung oder Minifizieren auf eine Zeile",
-        "Klare, spezifische Fehlermeldungen für ungültiges JSON",
-        "Verarbeitet tief verschachtelte Objekte und Arrays",
-        "Läuft komplett clientseitig — deine Daten werden nicht hochgeladen"
+        "Verschönern mit 2 Leerzeichen, 4 Leerzeichen oder Tabs, oder Minifizieren in eine Zeile",
+        "Live-Prüfung mit Zeile und Spalte jedes Fehlers",
+        "Verständliche Meldungen für häufige Fehler wie überzählige Kommas und einfache Anführungszeichen",
+        "Sortiert Schlüssel von A–Z auf Wunsch",
+        "Behält Zahlen, Text und doppelte Schlüssel genau wie geschrieben",
+        "Privat: läuft in Ihrem Browser, nichts wird hochgeladen"
       ],
       "faq": [
         {
           "question": "Warum heißt es, mein JSON sei ungültig?",
-          "answer": "Häufige Ursachen sind abschließende Kommas, einfache statt doppelte Anführungszeichen oder fehlende Klammern — die Fehlermeldung zeigt, was der Parser gefunden hat."
+          "answer": "Die Meldung nennt Zeile, Spalte und das Problem. Die häufigsten Ursachen sind ein Komma nach dem letzten Element, einfache statt doppelter Anführungszeichen, ein fehlendes Komma zwischen Elementen und Schlüssel ohne Anführungszeichen."
         },
         {
-          "question": "Was ist der Unterschied zwischen Formatieren und Minifizieren?",
-          "answer": "Formatieren fügt Einrückung und Zeilenumbrüche zur Lesbarkeit hinzu; Minifizieren entfernt allen unnötigen Leerraum, um die kleinstmögliche Ausgabe zu erzeugen."
+          "question": "Was ist der Unterschied zwischen Verschönern und Minifizieren?",
+          "answer": "Verschönern fügt Zeilenumbrüche und Einrückungen ein, damit Menschen das JSON lesen können. Minifizieren entfernt alle überflüssigen Leerzeichen und Zeilenumbrüche für die kleinste Datei. Die Daten bleiben gleich."
         },
         {
-          "question": "Gibt es eine Größenbeschränkung?",
-          "answer": "Kein hartes Limit, obwohl sehr große JSON-Dateien etwas länger zur Verarbeitung brauchen können."
+          "question": "Verändert das Tool meine Zahlen oder meinen Text?",
+          "answer": "Nein. Zahlen, Text und die Reihenfolge der Schlüssel bleiben genau wie geschrieben. So werden etwa 12345678901234567890 und 1.0 weder gerundet noch geändert. Tools, die JSON mit JavaScript neu schreiben, können große Zahlen runden; dieses nicht."
         },
         {
-          "question": "Werden meine JSON-Daten an einen Server gesendet?",
-          "answer": "Nein — die Formatierung erfolgt komplett in deinem Browser."
+          "question": "Ändert das Sortieren der Schlüssel die Bedeutung?",
+          "answer": "Das Sortieren ändert nur die Reihenfolge der Schlüssel innerhalb von Objekten, was die Bedeutung der Daten nicht verändert. Arrays werden nie umsortiert, weil die Reihenfolge der Elemente in einem Array wichtig ist."
+        },
+        {
+          "question": "Kann ich Kommentare oder einfache Anführungszeichen verwenden?",
+          "answer": "Nein. Standard-JSON erlaubt keine Kommentare, keine einfachen Anführungszeichen, keine Schlüssel ohne Anführungszeichen und keine überzähligen Kommas. Das Tool zeigt Ihnen, wo sie stehen, damit Sie sie entfernen können."
+        },
+        {
+          "question": "Wird mein JSON an einen Server gesendet?",
+          "answer": "Nein. Alles geschieht in Ihrem Browser, API-Antworten, Tokens und private Daten bleiben auf Ihrem Gerät. MugoX erfasst nur anonyme Nutzungsstatistiken, niemals Ihr JSON."
+        },
+        {
+          "question": "Gibt es eine Größenbegrenzung?",
+          "answer": "Es gibt keine feste Grenze. Dateien mit mehreren Megabyte funktionieren, brauchen aber einen Moment, besonders auf dem Smartphone. Das Tool bricht bei 1.000 Verschachtelungsebenen ab."
+        },
+        {
+          "question": "Was passiert mit doppelten Schlüsseln?",
+          "answer": "Beide Exemplare bleiben genau so in der Ausgabe, wie Sie sie geschrieben haben. Viele Tools verwerfen stillschweigend eines. Sehen Sie einen doppelten Schlüssel, prüfen Sie, welchen Wert Ihr Programm tatsächlich verwendet."
         }
-      ]
+      ],
+      "aboutTitle": "Was macht ein JSON-Formatierer?",
+      "about": [
+        "JSON ist ein Textformat, mit dem Programme Daten austauschen. Auf eine Zeile gequetscht, ist es für Menschen kaum lesbar. Ein JSON-Formatierer fügt Zeilenumbrüche und Einrückungen ein, damit Sie die Struktur sehen, oder entfernt sie, damit die Datei klein wird.",
+        "Dieses Tool prüft außerdem, ob Ihr JSON gültig ist. Falls nicht, nennt es Zeile und Spalte des Problems in einfachen Worten, etwa ein fehlendes Komma oder ein Komma nach dem letzten Element, und zeigt die genaue Stelle.",
+        "Anders als viele Formatierer verändert es Ihre Daten nicht. Große Zahlen, Dezimalzahlen wie 1.0, Text-Escapes und doppelte Schlüssel bleiben genau so, wie Sie sie geschrieben haben. Alles läuft in Ihrem Browser, API-Antworten, Tokens und private Daten werden also nie hochgeladen."
+      ],
+      "useCases": [
+        {
+          "title": "API-Antworten lesen",
+          "text": "Verwandeln Sie eine einzeilige Antwort einer API oder einer Logdatei in etwas, das Sie lesen und durchblättern können."
+        },
+        {
+          "title": "Defektes JSON reparieren",
+          "text": "Finden Sie die genaue Zeile eines fehlenden Kommas, einer Klammer oder eines Anführungszeichens in einer Konfigurationsdatei."
+        },
+        {
+          "title": "Kleinere Nutzdaten",
+          "text": "Minifizieren Sie JSON vor dem Speichern oder Senden, um Leerzeichen und Zeilenumbrüche zu entfernen."
+        },
+        {
+          "title": "Dateien vergleichen",
+          "text": "Sortieren Sie die Schlüssel und nutzen Sie dieselbe Einrückung, damit sich zwei JSON-Dateien Zeile für Zeile vergleichen lassen."
+        }
+      ],
+      "tips": [
+        "JSON braucht doppelte Anführungszeichen (\") um Schlüssel und Text. Einfache und typografische Anführungszeichen aus Textverarbeitungen sind Fehler.",
+        "JSON erlaubt keine Kommentare und kein Komma nach dem letzten Element. Enthält Ihre Datei so etwas, ist es vermutlich JSON5 oder JavaScript, nicht JSON.",
+        "Zeigt ein Fehler auf ein scheinbar normales Leerzeichen, kann es ein unsichtbares Sonderleerzeichen von einer Webseite sein. Löschen Sie es und tippen Sie ein normales Leerzeichen.",
+        "Minifizieren Sie, bevor Sie JSON über ein Netzwerk senden, und verschönern Sie es, wenn Sie es lesen oder bearbeiten möchten."
+      ],
+      "indentLabel": "Einrückung",
+      "indent2": "2 Leerzeichen",
+      "indent4": "4 Leerzeichen",
+      "indentTab": "Tabulator",
+      "sortKeys": "Schlüssel A–Z sortieren",
+      "valid": "Gültiges JSON",
+      "sizeChange": "{before} → {after}",
+      "errors": {
+        "unexpectedEnd": "Das JSON endet zu früh. Vermutlich fehlt eine schließende Klammer oder ein schließendes Anführungszeichen.",
+        "unexpectedChar": "Zeile {line}, Spalte {column}: unerwartetes Zeichen „{char}“.",
+        "trailingComma": "Zeile {line}, Spalte {column}: Vor einer schließenden Klammer steht ein Komma. Entfernen Sie das letzte Komma.",
+        "singleQuote": "Zeile {line}, Spalte {column}: JSON braucht doppelte, keine einfachen Anführungszeichen.",
+        "smartQuote": "Zeile {line}, Spalte {column}: Das ist ein typografisches Anführungszeichen. JSON braucht gerade doppelte Anführungszeichen.",
+        "unquotedKey": "Zeile {line}, Spalte {column}: Ein Schlüssel muss in doppelten Anführungszeichen stehen.",
+        "missingComma": "Zeile {line}, Spalte {column}: Davor fehlt ein Komma.",
+        "missingColon": "Zeile {line}, Spalte {column}: Nach dem Schlüssel fehlt ein Doppelpunkt.",
+        "invalidNumber": "Zeile {line}, Spalte {column}: Das ist keine gültige JSON-Zahl. Eine Zahl darf nicht mit + oder einem Punkt beginnen, keine führenden Nullen wie 007 haben und nicht mit einem Punkt enden.",
+        "invalidLiteral": "Zeile {line}, Spalte {column}: „{word}“ ist kein gültiges JSON. Verwenden Sie true, false oder null in Kleinbuchstaben, oder setzen Sie Text in doppelte Anführungszeichen.",
+        "invalidEscape": "Zeile {line}, Spalte {column}: Auf einen Backslash im Text folgt ein ungültiges Zeichen. Um einen Backslash zu schreiben, tippen Sie zwei.",
+        "controlChar": "Zeile {line}, Spalte {column}: Text in Anführungszeichen darf keinen echten Zeilenumbruch oder Tabulator enthalten. Schreiben Sie stattdessen \\n oder \\t.",
+        "comment": "Zeile {line}, Spalte {column}: JSON erlaubt keine Kommentare. Entfernen Sie sie.",
+        "extraData": "Zeile {line}, Spalte {column}: Nach dem Ende des JSON steht zusätzlicher Text.",
+        "weirdSpace": "Zeile {line}, Spalte {column}: Das ist ein unsichtbares oder spezielles Leerzeichen ({code}). Löschen Sie es und tippen Sie ein normales Leerzeichen.",
+        "tooDeep": "Das JSON ist mehr als {max} Ebenen tief verschachtelt, das kann dieses Tool nicht verarbeiten."
+      }
     },
     "bmi_calculator": {
       "title": "BMI-Rechner",
@@ -1409,50 +1490,110 @@
     },
     "split_pdf": {
       "title": "PDF Teilen",
-      "description": "Extrahiere einen Seitenbereich aus einem PDF oder teile jede Seite in eine eigene Datei, einzeln oder als Zip heruntergeladen.",
+      "description": "PDF in einzelne Dateien teilen oder nur die benötigten Seiten herausziehen. Nach Seitenbereichen, Seite für Seite oder alle paar Seiten teilen – kostenlos, im Browser, ohne Upload.",
       "dropzoneTitle": "PDF hier ablegen",
       "dropzoneHint": "Nur PDF · bis zu 50MB",
       "readFailed": "PDF konnte nicht gelesen werden — es könnte beschädigt oder passwortgeschützt sein.",
-      "customRange": "Benutzerdefinierter Bereich",
-      "splitEveryPage": "Jede Seite teilen",
-      "pagesToExtract": "Zu extrahierende Seiten",
+      "pagesToExtract": "Seiten",
       "rangePlaceholder": "z.B. 1-3, 5, 8-10",
       "pageCountHint": "Dieses Dokument hat {count} Seiten.",
-      "disclosure": "Extrahierte Seiten behalten die volle Originalqualität — Text bleibt auswählbar.",
+      "disclosure": "Die Seiten werden unverändert kopiert, der Text bleibt markierbar und die Qualität ändert sich nicht.",
       "splitFailed": "Teilen fehlgeschlagen. Bitte überprüfe deine Seitenbereiche.",
-      "doneMessage": "Geteiltes PDF erfolgreich heruntergeladen.",
+      "doneMessage": "Teilen abgeschlossen.",
       "splitButton": "PDF teilen",
       "newFile": "Neue Datei",
       "howTo": [
-        "Lege das zu teilende PDF ab oder wähle es aus.",
-        "Wähle einen benutzerdefinierten Seitenbereich oder teile jede Seite in eine eigene Datei.",
-        "Für einen benutzerdefinierten Bereich gib Seiten wie \"1-3, 5, 8-10\" ein.",
-        "Klicke auf PDF teilen — du erhältst eine einzelne Datei oder ein Zip bei mehreren Ausgaben."
+        "Fügen Sie Ihr PDF hinzu, indem Sie es auf das Feld ziehen oder zum Auswählen klicken (bis 50 MB). Die Seitenzahl erscheint.",
+        "Wählen Sie, wie geteilt wird: Seiten in eine Datei, eine Datei pro Bereich oder feste Seitenzahl pro Datei.",
+        "Geben Sie die Seiten ein, zum Beispiel 1-3, 5, 8-10. Schreiben Sie 7-, wenn Seite 7 bis zum Ende gemeint ist. Oder geben Sie ein, wie viele Seiten jede Datei haben soll.",
+        "Sehen Sie sich die Zusammenfassung unter dem Feld an. Sie zeigt, wie viele Dateien Sie erhalten. Liegt eine Seite außerhalb des Dokuments, sagt es Ihnen eine Meldung.",
+        "Klicken Sie auf „PDF teilen“. Sie erhalten ein PDF oder eine ZIP-Datei mit allen Dateien."
       ],
       "features": [
-        "Extrahiere einen bestimmten Seitenbereich oder teile jede Seite einzeln",
-        "Mehrere Ausgaben werden automatisch in einem Zip gebündelt",
-        "Behält die volle Originalqualität — Text bleibt auswählbar",
-        "Kein Upload — komplett in deinem Browser verarbeitet"
+        "Drei Arten zu teilen: Seiten in eine Datei, eine Datei pro Bereich oder feste Seitenzahl pro Datei",
+        "Live-Zusammenfassung, wie viele Dateien Sie erhalten",
+        "Seitenbereiche wie 1-3, 5, 8-10 oder 7- für Seite 7 bis zum Ende",
+        "Akzeptiert Zahlen und Kommas in Ihrer eigenen Sprache, etwa arabische, Hindi- oder Bengali-Ziffern",
+        "Die Dateien im ZIP sind nach Seiten benannt und richtig sortiert",
+        "Läuft in Ihrem Browser – Ihr PDF wird nie hochgeladen"
       ],
       "faq": [
         {
-          "question": "Wie gebe ich einen Seitenbereich ein?",
-          "answer": "Nutze Kommas zum Trennen von Seiten oder Bereichen, wie \"1-3, 5, 8-10\" — dies extrahiert die Seiten 1 bis 3, Seite 5 und die Seiten 8 bis 10."
+          "question": "Wie schreibe ich die Seiten?",
+          "answer": "Trennen Sie Seiten oder Bereiche mit Kommas, etwa 1-3, 5, 8-10. Das bedeutet Seiten 1 bis 3, Seite 5 und Seiten 8 bis 10. Schreiben Sie 7- für Seite 7 bis zum Ende des Dokuments."
         },
         {
-          "question": "Was passiert, wenn ich \"jede Seite teilen\" wähle?",
-          "answer": "Jede Seite wird zu einer eigenen PDF-Datei, und da das mehrere Dateien sind, werden sie in einem einzigen Zip zum Herunterladen gebündelt."
+          "question": "Was ist der Unterschied zwischen den drei Arten?",
+          "answer": "„Seiten in eine Datei“ fügt alle genannten Seiten in einem PDF zusammen. „Eine Datei pro Bereich“ erstellt für jeden Bereich ein eigenes PDF. „Feste Seitenzahl pro Datei“ zerlegt das ganze Dokument in gleich große Teile, zum Beispiel alle 5 Seiten."
+        },
+        {
+          "question": "Wie bekomme ich jede Seite als eigene Datei?",
+          "answer": "Wählen Sie „Feste Seitenzahl pro Datei“ und geben Sie 1 ein. Sie erhalten für jede Seite ein PDF, zusammen in einer ZIP-Datei."
         },
         {
           "question": "Verringert das Teilen die Qualität?",
-          "answer": "Nein — Seiten werden strukturell kopiert, nicht als Bilder neu gerendert, sodass Text und Bildqualität vollständig erhalten bleiben."
+          "answer": "Nein. Die Seiten werden unverändert kopiert und nicht in Bilder umgewandelt, Text, Bilder und Schriften bleiben gleich."
         },
         {
-          "question": "Wird mein PDF an einen Server hochgeladen?",
-          "answer": "Nein, die gesamte Verarbeitung erfolgt lokal in deinem Browser."
+          "question": "Wird mein PDF auf einen Server hochgeladen?",
+          "answer": "Nein. Das Teilen läuft in Ihrem Browser, Ihre Datei verlässt Ihr Gerät nie. MugoX erfasst nur anonyme Nutzungsstatistiken, etwa die Art des Teilens, niemals Ihr Dokument."
+        },
+        {
+          "question": "Warum heißt es, mein PDF sei passwortgeschützt?",
+          "answer": "Das Tool kann gesperrte PDFs nicht öffnen. Entfernen Sie das Passwort in dem Programm, mit dem Sie die Datei erstellt haben, speichern Sie eine Kopie und verwenden Sie diese."
+        },
+        {
+          "question": "Warum kann die ZIP-Datei größer sein als mein ursprüngliches PDF?",
+          "answer": "Seiten teilen sich oft Schriften und Bilder. Wird jede Seite als eigene Datei gespeichert, braucht jede Datei ihre eigene Kopie dessen, was ihre Seite nutzt, die Summe kann also größer sein als das Original."
+        },
+        {
+          "question": "Stimmen die Seitenzahlen mit den aufgedruckten Nummern überein?",
+          "answer": "Nein. Das Tool zählt die Seiten der PDF-Datei ab 1, auch wenn die aufgedruckten Nummern später beginnen oder römisch sind. Prüfen Sie es anhand der Seitenzahl unter dem Feld."
         }
-      ]
+      ],
+      "aboutTitle": "Wie funktioniert das Teilen eines PDFs?",
+      "about": [
+        "Ein PDF zu teilen heißt, ein Dokument in kleinere Dokumente zu zerlegen. Vielleicht möchten Sie nur einige Seiten verschicken, Kapitel oder Rechnungen trennen oder einen großen Scan in Teile zerlegen. Dieses Tool bietet drei Möglichkeiten.",
+        "„Seiten in eine Datei“ nimmt die von Ihnen genannten Seiten und fügt sie in einem neuen PDF zusammen. „Eine Datei pro Bereich“ macht aus jedem Bereich, den Sie schreiben, eine eigene Datei: 1-3, 4-6 ergibt zwei PDFs. „Feste Seitenzahl pro Datei“ beginnt nach einer festgelegten Seitenzahl ein neues PDF, zum Beispiel alle 5 Seiten oder jede einzelne Seite.",
+        "Die Seiten werden unverändert kopiert, der Text bleibt markierbar und die Qualität ändert sich nicht. Alles läuft in Ihrem Browser, Ihr PDF wird nie hochgeladen. Bekommen Sie mehr als eine Datei, kommen sie gemeinsam in einer ZIP-Datei."
+      ],
+      "useCases": [
+        {
+          "title": "Nur einige Seiten senden",
+          "text": "Ziehen Sie die Seiten heraus, die jemand braucht, statt das ganze Dokument zu mailen."
+        },
+        {
+          "title": "Kapitel oder Berichte trennen",
+          "text": "Zerlegen Sie ein langes Dokument an den Kapitelgrenzen, mit einer Datei pro Bereich."
+        },
+        {
+          "title": "Einen großen Scan aufteilen",
+          "text": "Teilen Sie einen Scan mit vielen Seiten in Teile zu 10 oder 20 Seiten."
+        },
+        {
+          "title": "Eine Datei pro Seite",
+          "text": "Machen Sie aus einem Stapel gescannter Formulare oder Rechnungen einzelne Dateien, eine je Seite."
+        }
+      ],
+      "tips": [
+        "Prüfen Sie Ihre Zahlen anhand der Seitenzahl unter dem Feld. Seite 1 ist die erste Seite der PDF-Datei, die von der aufgedruckten Nummer abweichen kann.",
+        "Um ein Dokument in Kapitel zu teilen, schreiben Sie die Bereiche hintereinander, etwa 1-12, 13-30, 31-. So wird jede Seite genau einmal verwendet.",
+        "Die Dateien im ZIP sind mit führenden Nullen nummeriert und lassen sich daher auf jedem Computer richtig sortieren.",
+        "Um die Dateien später wieder zusammenzufügen, nutzen Sie das Tool „PDF Zusammenführen“."
+      ],
+      "modeLabel": "So wird geteilt",
+      "modeExtract": "Seiten in eine Datei",
+      "modeRanges": "Eine Datei pro Bereich",
+      "modeEvery": "Feste Seitenzahl pro Datei",
+      "modeExtractHint": "Alle genannten Seiten werden in einem neuen PDF zusammengefügt.",
+      "modeRangesHint": "Jeder genannte Bereich wird ein eigenes PDF. Zum Beispiel ergibt 1-3, 4-6 zwei Dateien.",
+      "modeEveryHint": "Nach jeder festen Seitenzahl beginnt ein neues PDF. Mit 1 erhalten Sie eine Datei pro Seite.",
+      "rangesPlaceholder": "z. B. 1-3, 4-6, 7-",
+      "perFileLabel": "Seiten pro Datei",
+      "summaryPages": "Ausgewählte Seiten: {count} von {total}",
+      "summaryFiles": "Zu erstellende Dateien: {files}",
+      "creatingFile": "Datei {current} von {total} wird erstellt …",
+      "doneDetail": "Dateien: {files}, Gesamtgröße: {size}."
     },
     "compress_pdf": {
       "title": "PDF Komprimieren",
@@ -1785,7 +1926,7 @@
     },
     "pdf_to_jpg": {
       "title": "PDF zu JPG",
-      "description": "Konvertiere jede Seite eines PDFs in ein JPG- oder PNG-Bild, mit anpassbarer Auflösung.",
+      "description": "PDF-Seiten kostenlos im Browser in JPG- oder PNG-Bilder umwandeln. Seiten und Auflösung wählen – nichts wird hochgeladen, keine Anmeldung nötig.",
       "dropzoneTitle": "PDF hier ablegen",
       "dropzoneHint": "Nur PDF · bis zu 50MB",
       "formatLabel": "Ausgabeformat",
@@ -1802,35 +1943,89 @@
       "convertButton": "Zu Bildern konvertieren",
       "newFile": "Neue Datei",
       "howTo": [
-        "Lege das zu konvertierende PDF ab oder wähle es aus.",
-        "Wähle JPG oder PNG und eine Auflösung.",
-        "Klicke auf Zu Bildern konvertieren.",
-        "Ein PDF mit einer Seite wird als einzelnes Bild heruntergeladen; mehrseitige PDFs als Zip."
+        "Fügen Sie Ihr PDF hinzu, indem Sie es auf das Feld ziehen oder zum Auswählen klicken (bis 50 MB). Die Seitenzahl erscheint.",
+        "Um nur einige Seiten umzuwandeln, geben Sie sie ein, zum Beispiel 1-3, 5. Lassen Sie das Feld leer, um alle Seiten umzuwandeln.",
+        "Wählen Sie JPG oder PNG und eine Auflösung. 150 DPI passt für die meisten Bildschirme, für den Druck wählen Sie 300 DPI.",
+        "Klicken Sie auf „Zu Bildern konvertieren“ und warten Sie. Bei einem langen PDF sehen Sie den Seitenzähler und können jederzeit „Abbrechen“ drücken.",
+        "Ihr Bild wird heruntergeladen, bei mehreren Seiten eine ZIP-Datei."
       ],
       "features": [
-        "Konvertiert jede Seite zu JPG oder PNG",
-        "Drei Auflösungsstufen zur Balance von Qualität und Größe",
-        "Mehrseitige PDFs werden in einem praktischen Zip gebündelt",
-        "Komplett in deinem Browser verarbeitet"
+        "Alle Seiten umwandeln oder nur die gewählten",
+        "JPG für kleine Dateien, PNG für scharfen Text und Strichzeichnungen",
+        "Drei Auflösungen: 96, 150 und 300 DPI",
+        "Jedes Bild behält Form und Ausrichtung seiner Seite",
+        "Mehrere Seiten kommen in einer ZIP-Datei mit sortierten Dateinamen",
+        "Privat: läuft in Ihrem Browser, nichts wird hochgeladen"
       ],
       "faq": [
         {
-          "question": "Welche Auflösung sollte ich wählen?",
-          "answer": "\"Standard\" reicht für schnelles Ansehen; wähle \"Hoch\" oder \"Sehr hoch\", wenn du hineinzoomen oder die Bilder drucken musst."
+          "question": "Welche Auflösung soll ich wählen?",
+          "answer": "96 DPI genügt für einen schnellen Blick am Bildschirm. 150 DPI reicht für die meisten Zwecke, 300 DPI ist am besten zum Drucken oder Hineinzoomen. Höhere Auflösungen ergeben größere Dateien."
         },
         {
-          "question": "Sollte ich JPG oder PNG wählen?",
-          "answer": "JPG erzeugt kleinere Dateien und funktioniert gut für die meisten Dokumente; PNG ist verlustfrei und besser, wenn die Seite feinen Text oder Strichzeichnungen enthält, die du exakt erhalten möchtest."
+          "question": "Soll ich JPG oder PNG wählen?",
+          "answer": "JPG erzeugt kleinere Dateien und eignet sich für Fotos und Scans. PNG hält Text und Strichzeichnungen perfekt scharf, die Dateien sind aber größer."
         },
         {
-          "question": "Warum habe ich eine Zip-Datei erhalten?",
-          "answer": "Wenn dein PDF mehr als eine Seite hat, wird jede Seite zu einem eigenen Bild, daher werden sie für einen einzigen Download in einem Zip gebündelt."
+          "question": "Wie wandle ich nur einige Seiten um?",
+          "answer": "Geben Sie die Seiten im Feld „Seiten“ ein, zum Beispiel 1-3, 5, 8-10. Lassen Sie es leer, um das ganze PDF umzuwandeln. Sie können auch 7- für Seite 7 bis zum Ende schreiben."
         },
         {
-          "question": "Wird mein PDF irgendwohin hochgeladen?",
-          "answer": "Nein, die Konvertierung erfolgt komplett in deinem Browser."
+          "question": "Warum habe ich eine ZIP-Datei bekommen?",
+          "answer": "Hat das Ergebnis mehr als eine Seite, ist jede Seite ein eigenes Bild, und alle werden in einer ZIP-Datei gebündelt. Wählen Sie eine einzelne Seite, um ein Bild zu erhalten."
+        },
+        {
+          "question": "Wird mein PDF auf einen Server hochgeladen?",
+          "answer": "Nein. Die Umwandlung läuft in Ihrem Browser, Ihre Datei verlässt Ihr Gerät nie. MugoX erfasst nur anonyme Nutzungsstatistiken wie das gewählte Format, niemals Ihr Dokument."
+        },
+        {
+          "question": "Warum heißt es, mein PDF sei passwortgeschützt?",
+          "answer": "Das Tool kann gesperrte PDFs nicht öffnen. Entfernen Sie das Passwort in dem Programm, mit dem Sie die Datei erstellt haben, speichern Sie eine Kopie und verwenden Sie diese."
+        },
+        {
+          "question": "Warum ist das Bild bei einer sehr großen Seite kleiner als erwartet?",
+          "answer": "Sehr große Seiten, etwa Poster, werden automatisch verkleinert, damit ein Bild an der längsten Seite nicht mehr als etwa 4.096 Pixel hat. So geht Smartphones und Browsern nicht der Speicher aus."
+        },
+        {
+          "question": "Kann ich den Text in den Bildern noch markieren?",
+          "answer": "Nein. Der Text wird Teil des Bildes und lässt sich weder markieren noch durchsuchen. Um den Text zu behalten, nutzen Sie Ihr Original-PDF."
         }
-      ]
+      ],
+      "aboutTitle": "Was macht ein PDF-zu-JPG-Konverter?",
+      "about": [
+        "Dieses Tool verwandelt die Seiten eines PDFs in Bilder. Jede Seite wird zu einem JPG- oder PNG-Bild, das Sie auf jedem Gerät öffnen, auf einer Website veröffentlichen, in eine Folie einfügen oder im Chat senden können.",
+        "Sie wählen, welche Seiten umgewandelt werden (oder lassen das Feld für alle leer), das Bildformat und die Auflösung. Eine Seite wird als einzelnes Bild heruntergeladen. Mehrere Seiten kommen gemeinsam in einer ZIP-Datei, benannt als page-01, page-02 usw.",
+        "Alles läuft in Ihrem Browser, Ihr PDF wird also nie hochgeladen. Sehr große Seiten werden automatisch verkleinert, damit Smartphones sie verarbeiten können."
+      ],
+      "useCases": [
+        {
+          "title": "Eine Seite als Bild teilen",
+          "text": "Senden Sie eine PDF-Seite im Chat oder veröffentlichen Sie sie online, wo ein Bild besser funktioniert als eine Datei."
+        },
+        {
+          "title": "Seiten in Folien oder Dokumenten nutzen",
+          "text": "Fügen Sie eine PDF-Seite als Bild in eine Präsentation, eine Website oder ein Textdokument ein."
+        },
+        {
+          "title": "Vorschaubilder erstellen",
+          "text": "Erzeugen Sie ein Vorschaubild der ersten Seite eines Berichts oder einer Speisekarte."
+        },
+        {
+          "title": "Drucken oder Software, die Bilder verlangt",
+          "text": "Wandeln Sie Seiten in Bilder mit 300 DPI um, zum Drucken oder für Software, die nur Bilder akzeptiert."
+        }
+      ],
+      "tips": [
+        "Wählen Sie JPG für Fotos und gescannte Seiten. Wählen Sie PNG für Seiten mit scharfem Text, Diagrammen oder Logos, bei denen JPG unscharfe Kanten hinterlassen kann.",
+        "Nutzen Sie 96 DPI für einen schnellen Blick am Bildschirm, 150 DPI für die meisten Zwecke und 300 DPI zum Drucken. Höhere DPI bedeuten eine größere Datei und längere Wartezeit.",
+        "Um nur eine Seite umzuwandeln, geben Sie ihre Nummer ein. Dann erhalten Sie ein Bild statt einer ZIP-Datei.",
+        "Um Bilder später wieder in ein PDF zu verwandeln, nutzen Sie das Tool „Bilder zu PDF“."
+      ],
+      "pagesLabel": "Seiten",
+      "pagesPlaceholder": "Alle oder zum Beispiel 1-3, 5",
+      "pagesHint": "Seiten in diesem PDF: {count}",
+      "selectedSummary": "Umzuwandelnde Seiten: {count}",
+      "doneDetail": "Gesamtgröße: {size}."
     },
     "pdf_to_word": {
       "title": "PDF zu Word",

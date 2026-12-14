@@ -221,7 +221,14 @@
       "tipsTitle": "Tips for best results",
       "notPdfFile": "This is not a PDF file. Please choose a file that ends in .pdf.",
       "pdfTooLarge": "This PDF is larger than {max} MB. Please choose a smaller file.",
-      "cancel": "Cancel"
+      "cancel": "Cancel",
+      "rangeEmpty": "Enter at least one page or range, for example 1-3, 5, 8-10.",
+      "rangeOutsideRange": "“{part}” is outside this document, which has {total} pages.",
+      "rangeOutsidePage": "Page {page} is outside this document, which has {total} pages.",
+      "rangeInvalid": "“{part}” is not a valid page or range. Use numbers, commas and dashes, like 1-3, 5, 8-10.",
+      "rangeRemovesAll": "You cannot delete every page. At least one page must stay.",
+      "pdfPassword": "This PDF is password-protected. Remove the password, then try again.",
+      "pdfUnreadable": "This file could not be read as a PDF. It may be damaged."
     },
     "index": {
       "title": "Free online tools",
@@ -597,7 +604,7 @@
     },
     "json_formatter": {
       "title": "JSON Formatter",
-      "description": "Prettify or minify JSON with instant validation and clear error messages — right in your browser.",
+      "description": "Format, beautify and minify JSON online. Validate JSON with exact line and column errors, choose the indent and sort keys. Free, private, nothing is uploaded.",
       "inputLabel": "Input JSON",
       "inputPlaceholder": "{\"example\": \"paste your JSON here\"}",
       "outputLabel": "Output",
@@ -605,35 +612,109 @@
       "prettify": "Prettify",
       "minify": "Minify",
       "howTo": [
-        "Paste your JSON into the input box.",
-        "Click Prettify for readable, indented output, or Minify to compress it.",
-        "Check the error message if your JSON is invalid.",
-        "Copy the formatted result to your clipboard."
+        "Paste your JSON into the left box, or type it. The tool checks it as you go and shows whether it is valid.",
+        "Choose the indent: 2 spaces, 4 spaces or a tab. Tick Sort keys if you want the keys in A–Z order.",
+        "Click Prettify for readable output, or Minify for the smallest one-line output.",
+        "If there is an error, read the message. It gives the line and column and shows the spot. Fix it and try again.",
+        "Copy the result, or download it as a .json file."
       ],
       "features": [
-        "Prettify with 2-space indentation or minify to one line",
-        "Clear, specific error messages for invalid JSON",
-        "Handles deeply nested objects and arrays",
-        "Runs entirely client-side — your data isn't uploaded"
+        "Prettify with 2 spaces, 4 spaces or tabs, or minify to one line",
+        "Live validation with the line and column of each error",
+        "Plain-language messages for common mistakes such as trailing commas and single quotes",
+        "Sorts keys A–Z when you ask",
+        "Keeps numbers, text and repeated keys exactly as written",
+        "Private: runs in your browser, nothing is uploaded"
       ],
       "faq": [
         {
           "question": "Why does it say my JSON is invalid?",
-          "answer": "Common causes are trailing commas, single quotes instead of double quotes, or missing brackets — the error message points to what the parser found."
+          "answer": "The message shows the line, the column and the problem. The most common causes are a comma after the last item, single quotes instead of double quotes, a missing comma between items, and keys without quotes."
         },
         {
-          "question": "What's the difference between prettify and minify?",
-          "answer": "Prettify adds indentation and line breaks for readability; minify removes all unnecessary whitespace to produce the smallest possible output."
+          "question": "What is the difference between prettify and minify?",
+          "answer": "Prettify adds line breaks and indents so people can read the JSON. Minify removes all extra spaces and line breaks to make the smallest file. The data stays the same."
+        },
+        {
+          "question": "Does the tool change my numbers or text?",
+          "answer": "No. Numbers, text and the order of keys stay exactly as written. For example 12345678901234567890 and 1.0 are not rounded or changed. Tools that rewrite JSON with JavaScript can round big numbers; this one does not."
+        },
+        {
+          "question": "Does sorting keys change the meaning?",
+          "answer": "Sorting only changes the order of keys inside objects, which does not change the meaning of the data. Arrays are never reordered, because the order of items in an array matters."
+        },
+        {
+          "question": "Can I use comments or single quotes?",
+          "answer": "No. Standard JSON does not allow comments, single quotes, keys without quotes or trailing commas. The tool tells you where they are so you can remove them."
+        },
+        {
+          "question": "Is my JSON sent to a server?",
+          "answer": "No. Everything happens in your browser, so API responses, tokens and private data stay on your device. MugoX only records anonymous usage statistics, never your JSON."
         },
         {
           "question": "Is there a size limit?",
-          "answer": "No hard limit, though very large JSON files may take a moment longer to process."
+          "answer": "There is no fixed limit. Files of several megabytes work, though they may take a moment, especially on a phone. The tool stops at 1,000 levels of nesting."
         },
         {
-          "question": "Is my JSON data sent to a server?",
-          "answer": "No — formatting happens entirely in your browser."
+          "question": "What happens to duplicate keys?",
+          "answer": "Both copies stay in the output exactly as you wrote them. Many tools silently drop one. If you see a repeated key, check which value your program really uses."
         }
-      ]
+      ],
+      "aboutTitle": "What does a JSON formatter do?",
+      "about": [
+        "JSON is a text format that programs use to exchange data. When it is squeezed onto one line, it is very hard for a person to read. A JSON formatter adds line breaks and indents so you can see the structure, or removes them to make the file small.",
+        "This tool also checks that your JSON is valid. If it is not, it tells you the line and column of the problem in plain words, such as a missing comma or a comma after the last item, and shows the exact spot.",
+        "Unlike many formatters, it does not change your data. Large numbers, decimals such as 1.0, text escapes and repeated keys stay exactly as you wrote them. Everything runs in your browser, so API responses, tokens and private data are never uploaded."
+      ],
+      "useCases": [
+        {
+          "title": "Reading API responses",
+          "text": "Turn a one-line response from an API or a log file into something you can read and scroll."
+        },
+        {
+          "title": "Fixing broken JSON",
+          "text": "Find the exact line of a missing comma, bracket or quote in a configuration file."
+        },
+        {
+          "title": "Smaller payloads",
+          "text": "Minify JSON before you store it or send it, to remove spaces and line breaks."
+        },
+        {
+          "title": "Comparing files",
+          "text": "Sort the keys and use the same indent, so two JSON files can be compared line by line."
+        }
+      ],
+      "tips": [
+        "JSON needs double quotes (\") around keys and text. Single quotes and curly quotes from word processors are errors.",
+        "JSON does not allow comments or a comma after the last item. If your file has them, it is probably JSON5 or JavaScript, not JSON.",
+        "If an error points at a space that looks normal, it may be a hidden special space copied from a web page. Delete it and type a normal space.",
+        "Minify before sending JSON over a network, and prettify when you need to read or edit it."
+      ],
+      "indentLabel": "Indent",
+      "indent2": "2 spaces",
+      "indent4": "4 spaces",
+      "indentTab": "Tab",
+      "sortKeys": "Sort keys A–Z",
+      "valid": "Valid JSON",
+      "sizeChange": "{before} → {after}",
+      "errors": {
+        "unexpectedEnd": "The JSON ends too early. A closing bracket, brace or quote is probably missing.",
+        "unexpectedChar": "Line {line}, column {column}: unexpected character “{char}”.",
+        "trailingComma": "Line {line}, column {column}: there is a comma before a closing bracket. Remove the last comma.",
+        "singleQuote": "Line {line}, column {column}: JSON needs double quotes, not single quotes.",
+        "smartQuote": "Line {line}, column {column}: this is a curly quote. JSON needs straight double quotes.",
+        "unquotedKey": "Line {line}, column {column}: a key must be written inside double quotes.",
+        "missingComma": "Line {line}, column {column}: a comma is missing before this.",
+        "missingColon": "Line {line}, column {column}: a colon is missing after the key.",
+        "invalidNumber": "Line {line}, column {column}: this is not a valid JSON number. A number cannot start with + or a dot, have extra leading zeros like 007, or end with a dot.",
+        "invalidLiteral": "Line {line}, column {column}: “{word}” is not valid JSON. Use true, false or null in lowercase, or put text in double quotes.",
+        "invalidEscape": "Line {line}, column {column}: a backslash in the text is followed by an invalid character. To write a backslash, type two of them.",
+        "controlChar": "Line {line}, column {column}: text inside quotes cannot contain a real line break or tab. Write it as \\n or \\t instead.",
+        "comment": "Line {line}, column {column}: JSON does not allow comments. Remove them.",
+        "extraData": "Line {line}, column {column}: there is extra text after the end of the JSON.",
+        "weirdSpace": "Line {line}, column {column}: this is a hidden or special space character ({code}). Delete it and type a normal space.",
+        "tooDeep": "The JSON is nested more than {max} levels deep, which this tool cannot handle."
+      }
     },
     "bmi_calculator": {
       "title": "BMI Calculator",
@@ -1409,50 +1490,110 @@
     },
     "split_pdf": {
       "title": "Split PDF",
-      "description": "Extract a page range from a PDF, or split every page into its own file, downloaded individually or as a zip.",
+      "description": "Split a PDF into separate files, or pull out only the pages you need. Split by page ranges, by every page or every few pages — free, in your browser, nothing uploaded.",
       "dropzoneTitle": "Drop your PDF here",
       "dropzoneHint": "PDF only · up to 50MB",
       "readFailed": "Couldn't read this PDF — it may be corrupted or password-protected.",
-      "customRange": "Custom range",
-      "splitEveryPage": "Split every page",
-      "pagesToExtract": "Pages to extract",
+      "pagesToExtract": "Pages",
       "rangePlaceholder": "e.g. 1-3, 5, 8-10",
       "pageCountHint": "This document has {count} pages.",
-      "disclosure": "Extracted pages keep full original quality — text stays selectable.",
+      "disclosure": "Pages are copied as they are, so text stays selectable and the quality does not change.",
       "splitFailed": "Split failed. Please check your page ranges.",
-      "doneMessage": "Split PDF downloaded successfully.",
+      "doneMessage": "Split complete.",
       "splitButton": "Split PDF",
       "newFile": "New file",
       "howTo": [
-        "Drop or select the PDF you want to split.",
-        "Choose a custom page range, or split every page into its own file.",
-        "For a custom range, enter pages like \"1-3, 5, 8-10\".",
-        "Click Split PDF — you'll get a single file, or a zip if there are multiple outputs."
+        "Add your PDF by dropping it on the box or clicking to choose it (up to 50 MB). The number of pages appears.",
+        "Choose how to split: pages into one file, one file per range, or fixed pages per file.",
+        "Type the pages, for example 1-3, 5, 8-10. Write 7- to mean page 7 to the end. Or type how many pages each file should have.",
+        "Check the summary under the box. It shows how many files you will get. If a page is outside the document, a message tells you.",
+        "Click Split PDF. You get one PDF, or a zip with all the files."
       ],
       "features": [
-        "Extract a specific page range, or split every page individually",
-        "Multiple outputs are automatically bundled into a zip",
-        "Keeps full original quality — text remains selectable",
-        "No upload — processed entirely in your browser"
+        "Three ways to split: pages into one file, one file per range, or fixed pages per file",
+        "Live summary of how many files you will get",
+        "Page ranges such as 1-3, 5, 8-10, or 7- for page 7 to the end",
+        "Accepts numbers and commas typed in your own language, such as Arabic, Hindi or Bengali digits",
+        "Files in the zip are named by page and sort in the right order",
+        "Works in your browser — your PDF is never uploaded"
       ],
       "faq": [
         {
-          "question": "How do I enter a page range?",
-          "answer": "Use commas to separate pages or ranges, like \"1-3, 5, 8-10\" — this extracts pages 1 through 3, page 5, and pages 8 through 10."
+          "question": "How do I write the pages?",
+          "answer": "Separate pages or ranges with commas, like 1-3, 5, 8-10. That means pages 1 to 3, page 5 and pages 8 to 10. Write 7- for page 7 to the end of the document."
         },
         {
-          "question": "What happens if I choose \"split every page\"?",
-          "answer": "Each page becomes its own PDF file, and since that's multiple files, they're bundled into a single zip download."
+          "question": "What is the difference between the three ways?",
+          "answer": "“Pages into one file” joins all the pages you list into a single PDF. “One file per range” makes a separate PDF for each range you list. “Fixed pages per file” cuts the whole document into equal parts, for example every 5 pages."
+        },
+        {
+          "question": "How do I get every page as its own file?",
+          "answer": "Choose “Fixed pages per file” and type 1. You get one PDF for each page, together in a zip."
         },
         {
           "question": "Does splitting reduce quality?",
-          "answer": "No — pages are copied structurally, not re-rendered as images, so text and image quality are fully preserved."
+          "answer": "No. Pages are copied as they are, not turned into pictures, so text, images and fonts stay the same."
         },
         {
           "question": "Is my PDF uploaded to a server?",
-          "answer": "No, all processing happens locally in your browser."
+          "answer": "No. Splitting runs in your browser and your file never leaves your device. MugoX only records anonymous usage statistics such as the way you split, never your document."
+        },
+        {
+          "question": "Why does it say my PDF is password-protected?",
+          "answer": "The tool cannot open locked PDFs. Remove the password in the program that created the file, save a copy and use that copy."
+        },
+        {
+          "question": "Why can the zip be bigger than my original PDF?",
+          "answer": "Pages often share fonts and images. When each page is saved as its own file, every file needs its own copy of what its page uses, so the total can be larger than the original."
+        },
+        {
+          "question": "Do the page numbers match the numbers printed on the pages?",
+          "answer": "No. The tool counts the pages of the PDF file from 1, even if the printed numbers start later or use Roman numerals. Use the page count under the box to check."
         }
-      ]
+      ],
+      "aboutTitle": "How does splitting a PDF work?",
+      "about": [
+        "Splitting a PDF means cutting one document into smaller ones. You may want to send only a few pages, separate chapters or invoices, or break a large scan into parts. This tool gives you three ways to do it.",
+        "“Pages into one file” takes the pages you list and puts them together in one new PDF. “One file per range” turns each range you write into its own file, so 1-3, 4-6 gives two PDFs. “Fixed pages per file” starts a new PDF after a set number of pages, for example every 5 pages, or every single page.",
+        "Pages are copied as they are, so text stays selectable and quality does not change. Everything runs in your browser and your PDF is never uploaded. When you get more than one file, they arrive together in a single zip."
+      ],
+      "useCases": [
+        {
+          "title": "Send only some pages",
+          "text": "Pull out the pages a person needs instead of emailing the whole document."
+        },
+        {
+          "title": "Separate chapters or reports",
+          "text": "Cut a long document at the chapter breaks, with one file for each range."
+        },
+        {
+          "title": "Break up a big scan",
+          "text": "Cut a scan of many pages into parts of 10 or 20 pages."
+        },
+        {
+          "title": "One file per page",
+          "text": "Turn a stack of scanned forms or invoices into separate files, one for each page."
+        }
+      ],
+      "tips": [
+        "Use the page count shown under the box to check your numbers. Page 1 is the first page of the PDF file, which may differ from the number printed on the page.",
+        "To cut a document into chapters, write the ranges one after another, such as 1-12, 13-30, 31-. Every page is then used exactly once.",
+        "Files in the zip are numbered with leading zeros, so they sort in the right order on any computer.",
+        "To join the files together again later, use the Merge PDF tool."
+      ],
+      "modeLabel": "How to split",
+      "modeExtract": "Pages into one file",
+      "modeRanges": "One file per range",
+      "modeEvery": "Fixed pages per file",
+      "modeExtractHint": "All the pages you list are put together in one new PDF.",
+      "modeRangesHint": "Each range you list becomes its own PDF. For example 1-3, 4-6 makes two files.",
+      "modeEveryHint": "A new PDF starts after every set number of pages. Use 1 to get one file per page.",
+      "rangesPlaceholder": "e.g. 1-3, 4-6, 7-",
+      "perFileLabel": "Pages per file",
+      "summaryPages": "Pages selected: {count} of {total}",
+      "summaryFiles": "Files to create: {files}",
+      "creatingFile": "Creating file {current} of {total}…",
+      "doneDetail": "Files: {files}, total size: {size}."
     },
     "compress_pdf": {
       "title": "Compress PDF",
@@ -1785,7 +1926,7 @@
     },
     "pdf_to_jpg": {
       "title": "PDF to JPG",
-      "description": "Convert every page of a PDF into a JPG or PNG image, with adjustable resolution.",
+      "description": "Convert PDF pages to JPG or PNG images free in your browser. Choose the pages and the resolution — nothing is uploaded, no sign-up.",
       "dropzoneTitle": "Drop your PDF here",
       "dropzoneHint": "PDF only · up to 50MB",
       "formatLabel": "Output format",
@@ -1802,35 +1943,89 @@
       "convertButton": "Convert to images",
       "newFile": "New file",
       "howTo": [
-        "Drop or select the PDF you want to convert.",
-        "Choose JPG or PNG, and a resolution.",
-        "Click Convert to images.",
-        "A single-page PDF downloads as one image; multi-page PDFs download as a zip."
+        "Add your PDF by dropping it on the box or clicking to choose it (up to 50 MB). The number of pages appears.",
+        "To convert only some pages, type them, for example 1-3, 5. Leave the box empty to convert every page.",
+        "Choose JPG or PNG, and a resolution. 150 DPI suits most screens; choose 300 DPI for printing.",
+        "Click Convert to images and wait. For a long PDF you can watch the page counter and press Cancel at any time.",
+        "Your image downloads, or a zip if there are several pages."
       ],
       "features": [
-        "Convert every page to JPG or PNG",
-        "Three resolution levels for quality vs. file size",
-        "Multi-page PDFs are bundled into a convenient zip",
-        "Processed entirely in your browser"
+        "Convert all pages, or only the pages you choose",
+        "JPG for small files, PNG for sharp text and line drawings",
+        "Three resolutions: 96, 150 and 300 DPI",
+        "Each image keeps the shape and orientation of its page",
+        "Several pages arrive in one zip with sorted file names",
+        "Private: runs in your browser, nothing is uploaded"
       ],
       "faq": [
         {
           "question": "What resolution should I choose?",
-          "answer": "\"Standard\" is fine for quick viewing; choose \"High\" or \"Very high\" if you need to zoom in or print the images."
+          "answer": "96 DPI is fine for a quick look on screen. 150 DPI works for most uses, and 300 DPI is best for printing or zooming in. Higher resolutions make larger files."
         },
         {
           "question": "Should I choose JPG or PNG?",
-          "answer": "JPG produces smaller files and works well for most documents; PNG is lossless and better if the page has fine text or line art you want to preserve exactly."
+          "answer": "JPG makes smaller files and suits photos and scans. PNG keeps text and line art perfectly sharp, but the files are larger."
+        },
+        {
+          "question": "How do I convert only some pages?",
+          "answer": "Type the pages in the Pages box, for example 1-3, 5, 8-10. Leave it empty to convert the whole PDF. You can also write 7- for page 7 to the end."
         },
         {
           "question": "Why did I get a zip file?",
-          "answer": "When your PDF has more than one page, each page becomes a separate image, so they're bundled into a zip for a single download."
+          "answer": "When the result has more than one page, each page is a separate image, so they are bundled into one zip. Choose a single page to get one image."
         },
         {
-          "question": "Is my PDF uploaded anywhere?",
-          "answer": "No, conversion happens entirely in your browser."
+          "question": "Is my PDF uploaded to a server?",
+          "answer": "No. The conversion runs in your browser and your file never leaves your device. MugoX only records anonymous usage statistics such as the format you chose, never your document."
+        },
+        {
+          "question": "Why does it say my PDF is password-protected?",
+          "answer": "The tool cannot open locked PDFs. Remove the password in the program that created the file, save a copy and use that copy."
+        },
+        {
+          "question": "Why is the image smaller than I expected for a very large page?",
+          "answer": "Very large pages, such as posters, are reduced automatically so that an image is not more than about 4,096 pixels on its longest side. This stops phones and browsers from running out of memory."
+        },
+        {
+          "question": "Can I still select the text in the images?",
+          "answer": "No. The text becomes part of the picture, so it cannot be selected or searched. To keep the text, use your original PDF."
         }
-      ]
+      ],
+      "aboutTitle": "What does a PDF to JPG converter do?",
+      "about": [
+        "This tool turns the pages of a PDF into pictures. Each page becomes one JPG or PNG image that you can open on any device, post on a website, add to a slide or send in a chat.",
+        "You choose which pages to convert (or leave the box empty for all of them), the picture format and the resolution. One page downloads as a single image. Several pages arrive together in one zip, named page-01, page-02 and so on.",
+        "Everything happens in your browser, so your PDF is never uploaded. Very large pages are reduced automatically so that phones can handle them."
+      ],
+      "useCases": [
+        {
+          "title": "Share a page as a picture",
+          "text": "Send one page of a PDF in a chat or post it online, where a picture works better than a file."
+        },
+        {
+          "title": "Use pages in slides or documents",
+          "text": "Put a page from a PDF into a presentation, a website or a text document as an image."
+        },
+        {
+          "title": "Make thumbnails and previews",
+          "text": "Create a preview image of the first page of a report or a menu."
+        },
+        {
+          "title": "Print or software that wants images",
+          "text": "Turn pages into 300 DPI images for printing, or for software that only accepts pictures."
+        }
+      ],
+      "tips": [
+        "Pick JPG for photos and scanned pages. Pick PNG for pages with sharp text, charts or logos, where JPG can leave fuzzy edges.",
+        "Use 96 DPI for a quick look on screen, 150 DPI for most uses and 300 DPI for printing. A higher DPI means a larger file and a longer wait.",
+        "To convert just one page, type its number. You then get one image instead of a zip.",
+        "To turn images back into a PDF later, use the Images to PDF tool."
+      ],
+      "pagesLabel": "Pages",
+      "pagesPlaceholder": "All pages, or for example 1-3, 5",
+      "pagesHint": "Pages in this PDF: {count}",
+      "selectedSummary": "Pages to convert: {count}",
+      "doneDetail": "Total size: {size}."
     },
     "pdf_to_word": {
       "title": "PDF to Word",

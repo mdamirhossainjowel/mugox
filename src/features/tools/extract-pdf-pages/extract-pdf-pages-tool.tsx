@@ -7,11 +7,14 @@ import { Label } from "@/components/ui/label";
 import { SinglePdfToolShell } from "@/components/tools/single-pdf-tool-shell";
 import { downloadBlob, stripExtension } from "@/lib/tools/file-utils";
 import { useToolTracking } from "@/features/tools/use-tool-tracking";
+import { PageRangeError, rangeErrorMessage } from "@/lib/tools/page-ranges";
+import { PdfLoadError, pdfLoadErrorMessage } from "@/lib/tools/pdf-errors";
 import { getPdfPageCount, extractPdfPages } from "./extract-pdf-pages";
 
 const TOOL_SLUG = "extract-pdf-pages";
 
 export default function ExtractPdfPagesTool() {
+  const tCommon = useTranslations("tools.common");
   const t = useTranslations("tools.extract_pdf_pages");
   const { limitState, trackStarted, trackCompleted, trackFailed, trackDownload } = useToolTracking(TOOL_SLUG);
 
@@ -29,8 +32,8 @@ export default function ExtractPdfPagesTool() {
     setPageCount(null);
     try {
       setPageCount(await getPdfPageCount(f));
-    } catch {
-      setError(t("readFailed"));
+    } catch (e) {
+      setError(e instanceof PdfLoadError ? pdfLoadErrorMessage(e, tCommon) : t("readFailed"));
       setFile(null);
     }
   }
@@ -49,7 +52,13 @@ export default function ExtractPdfPagesTool() {
       trackCompleted();
       trackDownload();
     } catch (e) {
-      setError(e instanceof Error ? e.message : t("extractFailed"));
+      setError(
+        e instanceof PageRangeError
+          ? rangeErrorMessage(e, tCommon)
+          : e instanceof PdfLoadError
+            ? pdfLoadErrorMessage(e, tCommon)
+            : t("extractFailed"),
+      );
       trackFailed("extract");
     } finally {
       setProcessing(false);

@@ -221,7 +221,14 @@
       "tipsTitle": "Tips untuk hasil terbaik",
       "notPdfFile": "Ini bukan file PDF. Pilih file yang berakhiran .pdf.",
       "pdfTooLarge": "PDF ini lebih besar dari {max} MB. Pilih file yang lebih kecil.",
-      "cancel": "Batal"
+      "cancel": "Batal",
+      "rangeEmpty": "Masukkan setidaknya satu halaman atau rentang, misalnya 1-3, 5, 8-10.",
+      "rangeOutsideRange": "“{part}” berada di luar dokumen ini, yang memiliki {total} halaman.",
+      "rangeOutsidePage": "Halaman {page} berada di luar dokumen ini, yang memiliki {total} halaman.",
+      "rangeInvalid": "“{part}” bukan halaman atau rentang yang valid. Gunakan angka, koma, dan tanda hubung, seperti 1-3, 5, 8-10.",
+      "rangeRemovesAll": "Anda tidak dapat menghapus semua halaman. Setidaknya satu halaman harus tersisa.",
+      "pdfPassword": "PDF ini dilindungi kata sandi. Hapus kata sandinya, lalu coba lagi.",
+      "pdfUnreadable": "File ini tidak dapat dibaca sebagai PDF. File mungkin rusak."
     },
     "index": {
       "title": "Alat online gratis",
@@ -597,7 +604,7 @@
     },
     "json_formatter": {
       "title": "Pemformat JSON",
-      "description": "Percantik atau perkecil JSON dengan validasi instan dan pesan error yang jelas — langsung di browser Anda.",
+      "description": "Format, percantik, dan minify JSON online. Validasi JSON dengan error baris dan kolom yang tepat, pilih indentasi, dan urutkan kunci. Gratis, privat, tanpa unggah.",
       "inputLabel": "Input JSON",
       "inputPlaceholder": "{\"contoh\": \"tempel JSON Anda di sini\"}",
       "outputLabel": "Output",
@@ -605,35 +612,109 @@
       "prettify": "Percantik",
       "minify": "Perkecil",
       "howTo": [
-        "Tempel JSON Anda ke dalam kotak input.",
-        "Klik Percantik untuk output yang mudah dibaca dengan indentasi, atau Perkecil untuk mengompresnya.",
-        "Periksa pesan error jika JSON Anda tidak valid.",
-        "Salin hasil terformat ke clipboard Anda."
+        "Tempel JSON Anda ke kotak kiri, atau ketik. Alat ini memeriksanya saat Anda mengetik dan menunjukkan apakah valid.",
+        "Pilih indentasi: 2 spasi, 4 spasi, atau tab. Centang Urutkan kunci jika Anda ingin kunci terurut A–Z.",
+        "Klik Percantik untuk hasil yang mudah dibaca, atau Minify untuk hasil satu baris yang paling kecil.",
+        "Jika ada error, baca pesannya. Pesan itu memberi baris dan kolom serta menunjukkan lokasinya. Perbaiki lalu coba lagi.",
+        "Salin hasilnya, atau unduh sebagai file .json."
       ],
       "features": [
-        "Percantik dengan indentasi 2 spasi atau perkecil menjadi satu baris",
-        "Pesan error yang jelas dan spesifik untuk JSON tidak valid",
-        "Menangani objek dan array yang bersarang dalam",
-        "Berjalan sepenuhnya di sisi klien — data Anda tidak diunggah"
+        "Mempercantik dengan 2 spasi, 4 spasi, atau tab, atau minify menjadi satu baris",
+        "Validasi langsung dengan baris dan kolom setiap error",
+        "Pesan berbahasa sederhana untuk kesalahan umum seperti koma berlebih dan tanda kutip tunggal",
+        "Mengurutkan kunci A–Z jika diminta",
+        "Mempertahankan angka, teks, dan kunci berulang persis seperti yang ditulis",
+        "Privat: berjalan di browser, tidak ada yang diunggah"
       ],
       "faq": [
         {
-          "question": "Mengapa dikatakan JSON saya tidak valid?",
-          "answer": "Penyebab umum adalah koma tertinggal, tanda kutip tunggal alih-alih tanda kutip ganda, atau kurung yang hilang — pesan error menunjukkan apa yang ditemukan parser."
+          "question": "Mengapa JSON saya dinyatakan tidak valid?",
+          "answer": "Pesan menunjukkan baris, kolom, dan masalahnya. Penyebab paling umum adalah koma setelah item terakhir, tanda kutip tunggal sebagai pengganti tanda kutip ganda, koma yang hilang di antara item, dan kunci tanpa tanda kutip."
         },
         {
-          "question": "Apa bedanya percantik dan perkecil?",
-          "answer": "Percantik menambahkan indentasi dan jeda baris untuk keterbacaan; perkecil menghapus semua spasi yang tidak perlu untuk menghasilkan output sekecil mungkin."
+          "question": "Apa beda mempercantik dan minify?",
+          "answer": "Mempercantik menambahkan jeda baris dan indentasi agar manusia bisa membaca JSON. Minify menghapus semua spasi dan jeda baris berlebih agar file sekecil mungkin. Datanya tetap sama."
+        },
+        {
+          "question": "Apakah alat ini mengubah angka atau teks saya?",
+          "answer": "Tidak. Angka, teks, dan urutan kunci tetap persis seperti yang ditulis. Misalnya 12345678901234567890 dan 1.0 tidak dibulatkan atau diubah. Alat yang menulis ulang JSON dengan JavaScript dapat membulatkan angka besar; alat ini tidak."
+        },
+        {
+          "question": "Apakah mengurutkan kunci mengubah artinya?",
+          "answer": "Pengurutan hanya mengubah urutan kunci di dalam objek, yang tidak mengubah makna data. Array tidak pernah diurutkan ulang, karena urutan item dalam array itu penting."
+        },
+        {
+          "question": "Bolehkah saya memakai komentar atau tanda kutip tunggal?",
+          "answer": "Tidak. JSON standar tidak mengizinkan komentar, tanda kutip tunggal, kunci tanpa tanda kutip, atau koma berlebih. Alat ini memberi tahu lokasinya agar Anda dapat menghapusnya."
+        },
+        {
+          "question": "Apakah JSON saya dikirim ke server?",
+          "answer": "Tidak. Semuanya terjadi di browser Anda, sehingga respons API, token, dan data pribadi tetap di perangkat Anda. MugoX hanya mencatat statistik penggunaan anonim, tidak pernah JSON Anda."
         },
         {
           "question": "Apakah ada batas ukuran?",
-          "answer": "Tidak ada batas ketat, meskipun file JSON yang sangat besar mungkin membutuhkan waktu sedikit lebih lama untuk diproses."
+          "answer": "Tidak ada batas tetap. File berukuran beberapa megabyte bisa diproses, meski mungkin butuh waktu sejenak, terutama di ponsel. Alat ini berhenti pada kedalaman 1.000 tingkat."
         },
         {
-          "question": "Apakah data JSON saya dikirim ke server?",
-          "answer": "Tidak — pemformatan terjadi sepenuhnya di browser Anda."
+          "question": "Apa yang terjadi pada kunci duplikat?",
+          "answer": "Kedua salinan tetap ada di hasil persis seperti yang Anda tulis. Banyak alat membuang salah satunya tanpa memberi tahu. Jika Anda melihat kunci berulang, periksa nilai mana yang sebenarnya dipakai program Anda."
         }
-      ]
+      ],
+      "aboutTitle": "Apa fungsi pemformat JSON?",
+      "about": [
+        "JSON adalah format teks yang dipakai program untuk bertukar data. Jika dijejalkan dalam satu baris, JSON sangat sulit dibaca manusia. Pemformat JSON menambahkan jeda baris dan indentasi agar Anda bisa melihat strukturnya, atau menghapusnya agar file menjadi kecil.",
+        "Alat ini juga memeriksa apakah JSON Anda valid. Jika tidak, alat ini menyebutkan baris dan kolom masalahnya dengan kata-kata sederhana, misalnya koma yang kurang atau koma setelah item terakhir, dan menunjukkan titik persisnya.",
+        "Berbeda dari banyak pemformat, alat ini tidak mengubah data Anda. Angka besar, desimal seperti 1.0, escape teks, dan kunci yang berulang tetap persis seperti yang Anda tulis. Semuanya berjalan di browser Anda, sehingga respons API, token, dan data pribadi tidak pernah diunggah."
+      ],
+      "useCases": [
+        {
+          "title": "Membaca respons API",
+          "text": "Ubah respons satu baris dari API atau file log menjadi sesuatu yang bisa dibaca dan digulir."
+        },
+        {
+          "title": "Memperbaiki JSON yang rusak",
+          "text": "Temukan baris persis dari koma, kurung, atau tanda kutip yang hilang di file konfigurasi."
+        },
+        {
+          "title": "Data lebih kecil",
+          "text": "Minify JSON sebelum menyimpan atau mengirimnya untuk menghapus spasi dan jeda baris."
+        },
+        {
+          "title": "Membandingkan file",
+          "text": "Urutkan kunci dan gunakan indentasi yang sama agar dua file JSON dapat dibandingkan baris demi baris."
+        }
+      ],
+      "tips": [
+        "JSON memerlukan tanda kutip ganda (\") di sekitar kunci dan teks. Tanda kutip tunggal dan tanda kutip lengkung dari pengolah kata adalah kesalahan.",
+        "JSON tidak mengizinkan komentar atau koma setelah item terakhir. Jika file Anda memilikinya, kemungkinan itu JSON5 atau JavaScript, bukan JSON.",
+        "Jika error menunjuk ke spasi yang tampak normal, mungkin itu spasi khusus tersembunyi yang tersalin dari halaman web. Hapus dan ketik spasi biasa.",
+        "Minify sebelum mengirim JSON lewat jaringan, dan percantik saat Anda perlu membaca atau mengeditnya."
+      ],
+      "indentLabel": "Indentasi",
+      "indent2": "2 spasi",
+      "indent4": "4 spasi",
+      "indentTab": "Tab",
+      "sortKeys": "Urutkan kunci A–Z",
+      "valid": "JSON valid",
+      "sizeChange": "{before} → {after}",
+      "errors": {
+        "unexpectedEnd": "JSON berakhir terlalu cepat. Kemungkinan ada kurung atau tanda kutip penutup yang hilang.",
+        "unexpectedChar": "Baris {line}, kolom {column}: karakter tak terduga “{char}”.",
+        "trailingComma": "Baris {line}, kolom {column}: ada koma sebelum penutup. Hapus koma terakhir.",
+        "singleQuote": "Baris {line}, kolom {column}: JSON memerlukan tanda kutip ganda, bukan tanda kutip tunggal.",
+        "smartQuote": "Baris {line}, kolom {column}: ini tanda kutip lengkung. JSON memerlukan tanda kutip ganda yang lurus.",
+        "unquotedKey": "Baris {line}, kolom {column}: kunci harus ditulis di dalam tanda kutip ganda.",
+        "missingComma": "Baris {line}, kolom {column}: ada koma yang hilang sebelum ini.",
+        "missingColon": "Baris {line}, kolom {column}: ada titik dua yang hilang setelah kunci.",
+        "invalidNumber": "Baris {line}, kolom {column}: ini bukan angka JSON yang valid. Angka tidak boleh diawali + atau titik, memiliki nol di depan seperti 007, atau diakhiri titik.",
+        "invalidLiteral": "Baris {line}, kolom {column}: “{word}” bukan JSON yang valid. Gunakan true, false, atau null dalam huruf kecil, atau letakkan teks di dalam tanda kutip ganda.",
+        "invalidEscape": "Baris {line}, kolom {column}: garis miring terbalik di dalam teks diikuti karakter yang tidak valid. Untuk menulis garis miring terbalik, ketik dua.",
+        "controlChar": "Baris {line}, kolom {column}: teks di dalam tanda kutip tidak boleh berisi jeda baris atau tab yang sebenarnya. Tulis sebagai \\n atau \\t.",
+        "comment": "Baris {line}, kolom {column}: JSON tidak mengizinkan komentar. Hapus komentarnya.",
+        "extraData": "Baris {line}, kolom {column}: ada teks berlebih setelah akhir JSON.",
+        "weirdSpace": "Baris {line}, kolom {column}: ini karakter spasi tersembunyi atau khusus ({code}). Hapus dan ketik spasi biasa.",
+        "tooDeep": "JSON bersarang lebih dari {max} tingkat, yang tidak dapat ditangani alat ini."
+      }
     },
     "bmi_calculator": {
       "title": "Kalkulator BMI",
@@ -1409,50 +1490,110 @@
     },
     "split_pdf": {
       "title": "Pisahkan PDF",
-      "description": "Ekstrak rentang halaman dari PDF, atau pisahkan setiap halaman menjadi file terpisah, diunduh satu per satu atau sebagai zip.",
+      "description": "Pisahkan PDF menjadi beberapa file, atau ambil hanya halaman yang Anda butuhkan. Pisahkan menurut rentang, tiap halaman, atau setiap beberapa halaman — gratis, di browser, tanpa unggah.",
       "dropzoneTitle": "Letakkan PDF Anda di sini",
       "dropzoneHint": "Hanya PDF · hingga 50MB",
       "readFailed": "Tidak dapat membaca PDF ini — mungkin rusak atau dilindungi kata sandi.",
-      "customRange": "Rentang khusus",
-      "splitEveryPage": "Pisahkan setiap halaman",
-      "pagesToExtract": "Halaman yang akan diekstrak",
+      "pagesToExtract": "Halaman",
       "rangePlaceholder": "mis. 1-3, 5, 8-10",
       "pageCountHint": "Dokumen ini memiliki {count} halaman.",
-      "disclosure": "Halaman yang diekstrak mempertahankan kualitas asli sepenuhnya — teks tetap dapat dipilih.",
+      "disclosure": "Halaman disalin apa adanya, sehingga teks tetap bisa dipilih dan kualitas tidak berubah.",
       "splitFailed": "Pemisahan gagal. Silakan periksa rentang halaman Anda.",
-      "doneMessage": "PDF hasil pemisahan berhasil diunduh.",
+      "doneMessage": "Pemisahan selesai.",
       "splitButton": "Pisahkan PDF",
       "newFile": "File baru",
       "howTo": [
-        "Letakkan atau pilih PDF yang ingin Anda pisahkan.",
-        "Pilih rentang halaman khusus, atau pisahkan setiap halaman menjadi file sendiri.",
-        "Untuk rentang khusus, masukkan halaman seperti \"1-3, 5, 8-10\".",
-        "Klik Pisahkan PDF — Anda akan mendapatkan satu file, atau zip jika ada beberapa hasil."
+        "Tambahkan PDF Anda dengan menjatuhkannya ke kotak atau mengeklik untuk memilihnya (hingga 50 MB). Jumlah halaman akan muncul.",
+        "Pilih cara memisahkan: halaman jadi satu file, satu file per rentang, atau jumlah halaman tetap per file.",
+        "Ketik halamannya, misalnya 1-3, 5, 8-10. Tulis 7- untuk halaman 7 sampai akhir. Atau ketik berapa halaman yang harus ada di setiap file.",
+        "Periksa ringkasan di bawah kotak. Ringkasan menunjukkan berapa file yang akan Anda dapatkan. Jika ada halaman di luar dokumen, sebuah pesan akan memberi tahu.",
+        "Klik Pisahkan PDF. Anda mendapat satu PDF, atau zip berisi semua file."
       ],
       "features": [
-        "Ekstrak rentang halaman tertentu, atau pisahkan setiap halaman secara individual",
-        "Beberapa hasil secara otomatis dikemas menjadi zip",
-        "Mempertahankan kualitas asli sepenuhnya — teks tetap dapat dipilih",
-        "Tanpa unggah — diproses sepenuhnya di browser Anda"
+        "Tiga cara memisahkan: halaman jadi satu file, satu file per rentang, atau jumlah halaman tetap per file",
+        "Ringkasan langsung tentang jumlah file yang akan Anda dapatkan",
+        "Rentang halaman seperti 1-3, 5, 8-10, atau 7- untuk halaman 7 sampai akhir",
+        "Menerima angka dan koma yang diketik dalam bahasa Anda, seperti angka Arab, Hindi, atau Bengali",
+        "File di dalam zip diberi nama menurut halaman dan terurut dengan benar",
+        "Berjalan di browser — PDF Anda tidak pernah diunggah"
       ],
       "faq": [
         {
-          "question": "Bagaimana cara memasukkan rentang halaman?",
-          "answer": "Gunakan koma untuk memisahkan halaman atau rentang, seperti \"1-3, 5, 8-10\" — ini mengekstrak halaman 1 sampai 3, halaman 5, dan halaman 8 sampai 10."
+          "question": "Bagaimana cara menulis halaman?",
+          "answer": "Pisahkan halaman atau rentang dengan koma, seperti 1-3, 5, 8-10. Artinya halaman 1 sampai 3, halaman 5, dan halaman 8 sampai 10. Tulis 7- untuk halaman 7 sampai akhir dokumen."
         },
         {
-          "question": "Apa yang terjadi jika saya memilih \"pisahkan setiap halaman\"?",
-          "answer": "Setiap halaman menjadi file PDF tersendiri, dan karena itu beberapa file, semuanya dikemas menjadi satu unduhan zip."
+          "question": "Apa beda ketiga cara itu?",
+          "answer": "“Halaman jadi satu file” menggabungkan semua halaman yang disebutkan menjadi satu PDF. “Satu file per rentang” membuat PDF terpisah untuk setiap rentang. “Jumlah halaman tetap per file” memotong seluruh dokumen menjadi bagian yang sama, misalnya setiap 5 halaman."
         },
         {
-          "question": "Apakah pemisahan mengurangi kualitas?",
-          "answer": "Tidak — halaman disalin secara struktural, bukan dirender ulang sebagai gambar, sehingga kualitas teks dan gambar sepenuhnya terjaga."
+          "question": "Bagaimana agar setiap halaman jadi file sendiri?",
+          "answer": "Pilih “Jumlah halaman tetap per file” dan ketik 1. Anda mendapat satu PDF untuk setiap halaman, bersama dalam satu zip."
+        },
+        {
+          "question": "Apakah memisahkan menurunkan kualitas?",
+          "answer": "Tidak. Halaman disalin apa adanya, tidak diubah menjadi gambar, sehingga teks, gambar, dan font tetap sama."
         },
         {
           "question": "Apakah PDF saya diunggah ke server?",
-          "answer": "Tidak, semua pemrosesan terjadi secara lokal di browser Anda."
+          "answer": "Tidak. Pemisahan berjalan di browser Anda dan file tidak pernah keluar dari perangkat. MugoX hanya mencatat statistik penggunaan anonim seperti cara memisahkan, tidak pernah dokumen Anda."
+        },
+        {
+          "question": "Mengapa PDF saya disebut dilindungi kata sandi?",
+          "answer": "Alat ini tidak dapat membuka PDF yang terkunci. Hapus kata sandi di program tempat Anda membuat file, simpan salinannya, lalu gunakan salinan itu."
+        },
+        {
+          "question": "Mengapa zip bisa lebih besar dari PDF asli?",
+          "answer": "Halaman sering berbagi font dan gambar. Saat setiap halaman disimpan sebagai file sendiri, setiap file butuh salinan sendiri dari apa yang dipakai halamannya, sehingga totalnya bisa lebih besar dari aslinya."
+        },
+        {
+          "question": "Apakah nomor halaman sama dengan nomor yang tercetak di halaman?",
+          "answer": "Tidak. Alat ini menghitung halaman file PDF mulai dari 1, meskipun nomor cetak dimulai belakangan atau memakai angka Romawi. Gunakan jumlah halaman di bawah kotak untuk memeriksa."
         }
-      ]
+      ],
+      "aboutTitle": "Bagaimana cara kerja memisahkan PDF?",
+      "about": [
+        "Memisahkan PDF berarti memotong satu dokumen menjadi dokumen yang lebih kecil. Mungkin Anda ingin mengirim beberapa halaman saja, memisahkan bab atau faktur, atau membagi pindaian besar menjadi beberapa bagian. Alat ini menyediakan tiga cara.",
+        "“Halaman jadi satu file” mengambil halaman yang Anda sebutkan dan menggabungkannya dalam satu PDF baru. “Satu file per rentang” mengubah setiap rentang yang Anda tulis menjadi file sendiri, sehingga 1-3, 4-6 menghasilkan dua PDF. “Jumlah halaman tetap per file” memulai PDF baru setelah jumlah halaman tertentu, misalnya setiap 5 halaman, atau setiap halaman.",
+        "Halaman disalin apa adanya, sehingga teks tetap bisa dipilih dan kualitas tidak berubah. Semuanya berjalan di browser Anda dan PDF tidak pernah diunggah. Jika Anda mendapat lebih dari satu file, semuanya datang bersama dalam satu zip."
+      ],
+      "useCases": [
+        {
+          "title": "Kirim sebagian halaman saja",
+          "text": "Ambil halaman yang dibutuhkan seseorang, bukan mengirim seluruh dokumen lewat email."
+        },
+        {
+          "title": "Memisahkan bab atau laporan",
+          "text": "Potong dokumen panjang di pergantian bab, dengan satu file untuk setiap rentang."
+        },
+        {
+          "title": "Memecah pindaian besar",
+          "text": "Potong pindaian berhalaman banyak menjadi bagian-bagian berisi 10 atau 20 halaman."
+        },
+        {
+          "title": "Satu file per halaman",
+          "text": "Ubah setumpuk formulir atau faktur hasil pindaian menjadi file terpisah, satu untuk setiap halaman."
+        }
+      ],
+      "tips": [
+        "Gunakan jumlah halaman yang ditampilkan di bawah kotak untuk memeriksa angka Anda. Halaman 1 adalah halaman pertama file PDF, yang mungkin berbeda dari nomor yang tercetak di halaman.",
+        "Untuk memotong dokumen menjadi bab, tulis rentang berurutan, seperti 1-12, 13-30, 31-. Dengan begitu setiap halaman dipakai tepat satu kali.",
+        "File di dalam zip diberi nomor dengan nol di depan, sehingga terurut dengan benar di komputer mana pun.",
+        "Untuk menggabungkan file kembali nanti, gunakan alat Gabungkan PDF."
+      ],
+      "modeLabel": "Cara memisahkan",
+      "modeExtract": "Halaman jadi satu file",
+      "modeRanges": "Satu file per rentang",
+      "modeEvery": "Jumlah halaman tetap per file",
+      "modeExtractHint": "Semua halaman yang Anda sebutkan digabung dalam satu PDF baru.",
+      "modeRangesHint": "Setiap rentang yang Anda sebutkan menjadi PDF sendiri. Misalnya 1-3, 4-6 membuat dua file.",
+      "modeEveryHint": "PDF baru dimulai setelah setiap jumlah halaman tertentu. Gunakan 1 untuk mendapat satu file per halaman.",
+      "rangesPlaceholder": "mis. 1-3, 4-6, 7-",
+      "perFileLabel": "Halaman per file",
+      "summaryPages": "Halaman terpilih: {count} dari {total}",
+      "summaryFiles": "File yang akan dibuat: {files}",
+      "creatingFile": "Membuat file {current} dari {total}…",
+      "doneDetail": "File: {files}, ukuran total: {size}."
     },
     "compress_pdf": {
       "title": "Kompres PDF",
@@ -1785,7 +1926,7 @@
     },
     "pdf_to_jpg": {
       "title": "PDF ke JPG",
-      "description": "Konversi setiap halaman PDF menjadi gambar JPG atau PNG, dengan resolusi yang dapat disesuaikan.",
+      "description": "Ubah halaman PDF menjadi gambar JPG atau PNG gratis di browser. Pilih halaman dan resolusinya — tanpa unggah, tanpa daftar.",
       "dropzoneTitle": "Letakkan PDF Anda di sini",
       "dropzoneHint": "Hanya PDF · hingga 50MB",
       "formatLabel": "Format output",
@@ -1802,35 +1943,89 @@
       "convertButton": "Konversi ke gambar",
       "newFile": "File baru",
       "howTo": [
-        "Letakkan atau pilih PDF yang ingin Anda konversi.",
-        "Pilih JPG atau PNG, dan resolusi.",
-        "Klik Konversi ke gambar.",
-        "PDF satu halaman diunduh sebagai satu gambar; PDF banyak halaman diunduh sebagai zip."
+        "Tambahkan PDF Anda dengan menjatuhkannya ke kotak atau mengeklik untuk memilihnya (hingga 50 MB). Jumlah halaman akan muncul.",
+        "Untuk mengonversi sebagian halaman saja, ketik halamannya, misalnya 1-3, 5. Biarkan kotak kosong untuk mengonversi semua halaman.",
+        "Pilih JPG atau PNG, lalu resolusi. 150 DPI cocok untuk kebanyakan layar; pilih 300 DPI untuk dicetak.",
+        "Klik Konversi ke gambar dan tunggu. Untuk PDF yang panjang, Anda dapat melihat penghitung halaman dan menekan Batal kapan saja.",
+        "Gambar Anda terunduh, atau berupa zip jika ada beberapa halaman."
       ],
       "features": [
-        "Konversi setiap halaman ke JPG atau PNG",
-        "Tiga tingkat resolusi untuk kualitas vs. ukuran file",
-        "PDF banyak halaman dikemas menjadi zip yang praktis",
-        "Diproses sepenuhnya di browser Anda"
+        "Mengonversi semua halaman, atau hanya halaman yang Anda pilih",
+        "JPG untuk file kecil, PNG untuk teks tajam dan gambar garis",
+        "Tiga resolusi: 96, 150, dan 300 DPI",
+        "Setiap gambar mempertahankan bentuk dan orientasi halamannya",
+        "Beberapa halaman datang dalam satu zip dengan nama file terurut",
+        "Privat: berjalan di browser, tidak ada yang diunggah"
       ],
       "faq": [
         {
           "question": "Resolusi apa yang sebaiknya saya pilih?",
-          "answer": "\"Standar\" cukup untuk melihat cepat; pilih \"Tinggi\" atau \"Sangat tinggi\" jika Anda perlu memperbesar atau mencetak gambar."
+          "answer": "96 DPI cukup untuk melihat sekilas di layar. 150 DPI cocok untuk kebanyakan keperluan, dan 300 DPI paling baik untuk dicetak atau diperbesar. Resolusi lebih tinggi menghasilkan file lebih besar."
         },
         {
-          "question": "Sebaiknya saya pilih JPG atau PNG?",
-          "answer": "JPG menghasilkan file lebih kecil dan cocok untuk sebagian besar dokumen; PNG bersifat lossless dan lebih baik jika halaman memiliki teks halus atau line art yang ingin dipertahankan secara persis."
+          "question": "Sebaiknya JPG atau PNG?",
+          "answer": "JPG menghasilkan file lebih kecil dan cocok untuk foto serta pindaian. PNG menjaga teks dan gambar garis tetap tajam sempurna, tetapi file lebih besar."
         },
         {
-          "question": "Mengapa saya mendapatkan file zip?",
-          "answer": "Ketika PDF Anda memiliki lebih dari satu halaman, setiap halaman menjadi gambar terpisah, sehingga dikemas menjadi zip untuk satu unduhan."
+          "question": "Bagaimana cara mengonversi sebagian halaman saja?",
+          "answer": "Ketik halaman di kotak Halaman, misalnya 1-3, 5, 8-10. Biarkan kosong untuk mengonversi seluruh PDF. Anda juga bisa menulis 7- untuk halaman 7 sampai akhir."
         },
         {
-          "question": "Apakah PDF saya diunggah ke suatu tempat?",
-          "answer": "Tidak, konversi sepenuhnya terjadi di browser Anda."
+          "question": "Mengapa saya mendapat file zip?",
+          "answer": "Jika hasilnya lebih dari satu halaman, setiap halaman adalah gambar terpisah, sehingga dikemas dalam satu zip. Pilih satu halaman saja untuk mendapat satu gambar."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak. Konversi berjalan di browser Anda dan file tidak pernah keluar dari perangkat. MugoX hanya mencatat statistik penggunaan anonim seperti format yang dipilih, tidak pernah dokumen Anda."
+        },
+        {
+          "question": "Mengapa PDF saya disebut dilindungi kata sandi?",
+          "answer": "Alat ini tidak dapat membuka PDF yang terkunci. Hapus kata sandi di program tempat Anda membuat file, simpan salinannya, lalu gunakan salinan itu."
+        },
+        {
+          "question": "Mengapa gambar lebih kecil dari perkiraan pada halaman yang sangat besar?",
+          "answer": "Halaman yang sangat besar, seperti poster, dikecilkan otomatis agar gambar tidak lebih dari sekitar 4.096 piksel pada sisi terpanjangnya. Ini mencegah ponsel dan browser kehabisan memori."
+        },
+        {
+          "question": "Apakah saya masih bisa memilih teks di dalam gambar?",
+          "answer": "Tidak. Teks menjadi bagian dari gambar, sehingga tidak bisa dipilih atau dicari. Untuk mempertahankan teks, gunakan PDF asli Anda."
         }
-      ]
+      ],
+      "aboutTitle": "Apa fungsi pengonversi PDF ke JPG?",
+      "about": [
+        "Alat ini mengubah halaman PDF menjadi gambar. Setiap halaman menjadi satu gambar JPG atau PNG yang bisa dibuka di perangkat mana pun, dipasang di situs web, dimasukkan ke slide, atau dikirim lewat chat.",
+        "Anda memilih halaman mana yang dikonversi (atau biarkan kotak kosong untuk semuanya), format gambar, dan resolusi. Satu halaman diunduh sebagai satu gambar. Beberapa halaman datang bersama dalam satu zip, dengan nama page-01, page-02, dan seterusnya.",
+        "Semuanya terjadi di browser Anda, sehingga PDF tidak pernah diunggah. Halaman yang sangat besar dikecilkan otomatis agar ponsel dapat memprosesnya."
+      ],
+      "useCases": [
+        {
+          "title": "Membagikan satu halaman sebagai gambar",
+          "text": "Kirim satu halaman PDF lewat chat atau unggah ke internet, di tempat yang lebih cocok memakai gambar daripada file."
+        },
+        {
+          "title": "Memakai halaman di slide atau dokumen",
+          "text": "Masukkan halaman PDF sebagai gambar ke presentasi, situs web, atau dokumen teks."
+        },
+        {
+          "title": "Membuat thumbnail dan pratinjau",
+          "text": "Buat gambar pratinjau dari halaman pertama laporan atau menu."
+        },
+        {
+          "title": "Mencetak atau perangkat lunak yang butuh gambar",
+          "text": "Ubah halaman menjadi gambar 300 DPI untuk dicetak atau untuk perangkat lunak yang hanya menerima gambar."
+        }
+      ],
+      "tips": [
+        "Pilih JPG untuk foto dan halaman hasil pindaian. Pilih PNG untuk halaman dengan teks tajam, grafik, atau logo, di mana JPG bisa meninggalkan tepi yang buram.",
+        "Gunakan 96 DPI untuk melihat sekilas di layar, 150 DPI untuk kebanyakan keperluan, dan 300 DPI untuk mencetak. DPI lebih tinggi berarti file lebih besar dan waktu tunggu lebih lama.",
+        "Untuk mengonversi satu halaman saja, ketik nomornya. Anda akan mendapat satu gambar, bukan zip.",
+        "Untuk mengubah gambar kembali menjadi PDF nanti, gunakan alat Gambar ke PDF."
+      ],
+      "pagesLabel": "Halaman",
+      "pagesPlaceholder": "Semua, atau misalnya 1-3, 5",
+      "pagesHint": "Halaman dalam PDF ini: {count}",
+      "selectedSummary": "Halaman yang akan dikonversi: {count}",
+      "doneDetail": "Ukuran total: {size}."
     },
     "pdf_to_word": {
       "title": "PDF ke Word",

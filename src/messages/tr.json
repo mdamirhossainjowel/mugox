@@ -221,7 +221,14 @@
       "tipsTitle": "En iyi sonuç için ipuçları",
       "notPdfFile": "Bu bir PDF dosyası değil. Lütfen .pdf ile biten bir dosya seçin.",
       "pdfTooLarge": "Bu PDF {max} MB’tan büyük. Lütfen daha küçük bir dosya seçin.",
-      "cancel": "İptal"
+      "cancel": "İptal",
+      "rangeEmpty": "En az bir sayfa veya aralık girin, örneğin 1-3, 5, 8-10.",
+      "rangeOutsideRange": "“{part}” bu belgenin dışında; belgede {total} sayfa var.",
+      "rangeOutsidePage": "{page}. sayfa bu belgenin dışında; belgede {total} sayfa var.",
+      "rangeInvalid": "“{part}” geçerli bir sayfa veya aralık değil. 1-3, 5, 8-10 gibi sayılar, virgüller ve tireler kullanın.",
+      "rangeRemovesAll": "Tüm sayfaları silemezsiniz. En az bir sayfa kalmalı.",
+      "pdfPassword": "Bu PDF parola korumalı. Parolayı kaldırın, sonra yeniden deneyin.",
+      "pdfUnreadable": "Bu dosya PDF olarak okunamadı. Hasarlı olabilir."
     },
     "index": {
       "title": "Ücretsiz çevrimiçi araçlar",
@@ -597,7 +604,7 @@
     },
     "json_formatter": {
       "title": "JSON Biçimlendirici",
-      "description": "Anında doğrulama ve net hata mesajlarıyla JSON'u güzelleştirin veya küçültün — doğrudan tarayıcınızda.",
+      "description": "JSON’u çevrimiçi biçimlendirin, güzelleştirin ve küçültün. JSON’u tam satır ve sütun hatalarıyla doğrulayın, girintiyi seçin, anahtarları sıralayın. Ücretsiz, gizli, hiçbir şey yüklenmez.",
       "inputLabel": "Giriş JSON",
       "inputPlaceholder": "{\"örnek\": \"JSON'unuzu buraya yapıştırın\"}",
       "outputLabel": "Çıktı",
@@ -605,35 +612,109 @@
       "prettify": "Güzelleştir",
       "minify": "Küçült",
       "howTo": [
-        "JSON'unuzu giriş kutusuna yapıştırın.",
-        "Okunabilir, girintili çıktı için Güzelleştir'e, sıkıştırmak için Küçült'e tıklayın.",
-        "JSON'unuz geçersizse hata mesajını kontrol edin.",
-        "Biçimlendirilmiş sonucu panonuza kopyalayın."
+        "JSON’unuzu soldaki kutuya yapıştırın veya yazın. Araç siz yazdıkça denetler ve geçerli olup olmadığını gösterir.",
+        "Girintiyi seçin: 2 boşluk, 4 boşluk veya sekme. Anahtarların A–Z sırasında olmasını istiyorsanız Anahtarları sırala’yı işaretleyin.",
+        "Okunaklı çıktı için Güzelleştir’e, tek satırlık en küçük çıktı için Küçült’e tıklayın.",
+        "Hata varsa iletiyi okuyun. İleti satırı ve sütunu verir, yeri de gösterir. Düzeltin ve yeniden deneyin.",
+        "Sonucu kopyalayın veya .json dosyası olarak indirin."
       ],
       "features": [
-        "2 boşluklu girinti ile güzelleştirin veya tek satıra küçültün",
-        "Geçersiz JSON için net, spesifik hata mesajları",
-        "Derinlemesine iç içe geçmiş nesneleri ve dizileri işler",
-        "Tamamen istemci tarafında çalışır — verileriniz yüklenmez"
+        "2 boşluk, 4 boşluk veya sekmeyle güzelleştirme ya da tek satıra küçültme",
+        "Her hatanın satırını ve sütununu gösteren canlı doğrulama",
+        "Fazladan virgül ve tek tırnak gibi yaygın hatalar için sade dilli iletiler",
+        "İstediğinizde anahtarları A–Z sıralar",
+        "Sayıları, metni ve tekrarlanan anahtarları yazıldığı gibi korur",
+        "Gizli: tarayıcınızda çalışır, hiçbir şey yüklenmez"
       ],
       "faq": [
         {
-          "question": "Neden JSON'umun geçersiz olduğu söyleniyor?",
-          "answer": "Yaygın nedenler sondaki virgüller, çift tırnak yerine tek tırnak veya eksik parantezlerdir — hata mesajı ayrıştırıcının ne bulduğunu gösterir."
+          "question": "JSON’um neden geçersiz diyor?",
+          "answer": "İleti satırı, sütunu ve sorunu gösterir. En yaygın nedenler son öğeden sonra virgül, çift tırnak yerine tek tırnak, öğeler arasında eksik virgül ve tırnaksız anahtarlardır."
         },
         {
           "question": "Güzelleştirme ile küçültme arasındaki fark nedir?",
-          "answer": "Güzelleştirme, okunabilirlik için girinti ve satır sonları ekler; küçültme, mümkün olan en küçük çıktıyı üretmek için tüm gereksiz boşlukları kaldırır."
+          "answer": "Güzelleştirme, insanların JSON’u okuyabilmesi için satır sonları ve girintiler ekler. Küçültme, en küçük dosyayı elde etmek için tüm fazladan boşlukları ve satır sonlarını kaldırır. Veriler aynı kalır."
         },
         {
-          "question": "Bir boyut sınırı var mı?",
-          "answer": "Kesin bir sınır yok, ancak çok büyük JSON dosyalarının işlenmesi biraz daha uzun sürebilir."
+          "question": "Araç sayılarımı veya metnimi değiştirir mi?",
+          "answer": "Hayır. Sayılar, metin ve anahtar sırası yazıldığı gibi kalır. Örneğin 12345678901234567890 ve 1.0 yuvarlanmaz ya da değiştirilmez. JSON’u JavaScript ile yeniden yazan araçlar büyük sayıları yuvarlayabilir; bu araç yuvarlamaz."
         },
         {
-          "question": "JSON verilerim bir sunucuya gönderiliyor mu?",
-          "answer": "Hayır — biçimlendirme tamamen tarayıcınızda gerçekleşir."
+          "question": "Anahtarları sıralamak anlamı değiştirir mi?",
+          "answer": "Sıralama yalnızca nesnelerin içindeki anahtarların sırasını değiştirir; bu, verinin anlamını değiştirmez. Diziler asla yeniden sıralanmaz, çünkü bir dizideki öğelerin sırası önemlidir."
+        },
+        {
+          "question": "Yorum veya tek tırnak kullanabilir miyim?",
+          "answer": "Hayır. Standart JSON yorumlara, tek tırnaklara, tırnaksız anahtarlara ve fazladan virgüllere izin vermez. Araç, kaldırabilmeniz için bunların nerede olduğunu söyler."
+        },
+        {
+          "question": "JSON’um bir sunucuya gönderiliyor mu?",
+          "answer": "Hayır. Her şey tarayıcınızda olur; API yanıtları, belirteçler ve özel veriler cihazınızda kalır. MugoX yalnızca anonim kullanım istatistiklerini kaydeder, JSON’unuzu asla."
+        },
+        {
+          "question": "Boyut sınırı var mı?",
+          "answer": "Sabit bir sınır yok. Birkaç megabaytlık dosyalar çalışır, ancak özellikle telefonda biraz zaman alabilir. Araç 1.000 iç içe geçme düzeyinde durur."
+        },
+        {
+          "question": "Yinelenen anahtarlara ne olur?",
+          "answer": "İki kopya da çıktıda yazdığınız gibi kalır. Birçok araç sessizce birini atar. Tekrarlanan bir anahtar görürseniz programınızın gerçekte hangi değeri kullandığını kontrol edin."
         }
-      ]
+      ],
+      "aboutTitle": "JSON biçimlendirici ne işe yarar?",
+      "about": [
+        "JSON, programların veri alışverişinde kullandığı bir metin biçimidir. Tek satıra sıkıştırıldığında bir insan için okunması çok zordur. JSON biçimlendirici, yapıyı görebilmeniz için satır sonları ve girintiler ekler ya da dosyayı küçültmek için bunları kaldırır.",
+        "Bu araç ayrıca JSON’unuzun geçerli olup olmadığını da denetler. Geçerli değilse sorunun satırını ve sütununu, eksik virgül ya da son öğeden sonra gelen virgül gibi sade sözlerle söyler ve tam yeri gösterir.",
+        "Birçok biçimlendiricinin aksine verilerinizi değiştirmez. Büyük sayılar, 1.0 gibi ondalıklar, metin kaçışları ve tekrarlanan anahtarlar tam olarak yazdığınız gibi kalır. Her şey tarayıcınızda çalışır; bu yüzden API yanıtları, belirteçler ve özel veriler asla yüklenmez."
+      ],
+      "useCases": [
+        {
+          "title": "API yanıtlarını okuma",
+          "text": "Bir API’den ya da günlük dosyasından gelen tek satırlık yanıtı okuyup kaydırabileceğiniz hâle getirin."
+        },
+        {
+          "title": "Bozuk JSON’u onarma",
+          "text": "Bir yapılandırma dosyasında eksik virgülün, parantezin veya tırnağın tam satırını bulun."
+        },
+        {
+          "title": "Daha küçük veri",
+          "text": "Saklamadan veya göndermeden önce JSON’u küçülterek boşlukları ve satır sonlarını kaldırın."
+        },
+        {
+          "title": "Dosyaları karşılaştırma",
+          "text": "Anahtarları sıralayın ve aynı girintiyi kullanın; böylece iki JSON dosyası satır satır karşılaştırılabilir."
+        }
+      ],
+      "tips": [
+        "JSON, anahtarların ve metnin çevresinde çift tırnak (\") ister. Kelime işlemcilerden gelen tek tırnaklar ve kıvrık tırnaklar hatadır.",
+        "JSON yorum satırına ve son öğeden sonra virgüle izin vermez. Dosyanızda bunlar varsa muhtemelen JSON değil, JSON5 veya JavaScript’tir.",
+        "Bir hata normal görünen bir boşluğu işaret ediyorsa, bir web sayfasından kopyalanmış görünmez özel bir boşluk olabilir. Silin ve normal bir boşluk yazın.",
+        "JSON’u bir ağ üzerinden göndermeden önce küçültün, okumanız veya düzenlemeniz gerektiğinde güzelleştirin."
+      ],
+      "indentLabel": "Girinti",
+      "indent2": "2 boşluk",
+      "indent4": "4 boşluk",
+      "indentTab": "Sekme",
+      "sortKeys": "Anahtarları A–Z sırala",
+      "valid": "Geçerli JSON",
+      "sizeChange": "{before} → {after}",
+      "errors": {
+        "unexpectedEnd": "JSON çok erken bitiyor. Büyük olasılıkla kapatan bir parantez, küme parantezi veya tırnak eksik.",
+        "unexpectedChar": "Satır {line}, sütun {column}: beklenmeyen karakter “{char}”.",
+        "trailingComma": "Satır {line}, sütun {column}: kapanıştan önce bir virgül var. Son virgülü kaldırın.",
+        "singleQuote": "Satır {line}, sütun {column}: JSON çift tırnak ister, tek tırnak değil.",
+        "smartQuote": "Satır {line}, sütun {column}: bu kıvrık bir tırnak. JSON düz çift tırnak ister.",
+        "unquotedKey": "Satır {line}, sütun {column}: anahtar çift tırnak içinde yazılmalı.",
+        "missingComma": "Satır {line}, sütun {column}: bundan önce bir virgül eksik.",
+        "missingColon": "Satır {line}, sütun {column}: anahtardan sonra iki nokta üst üste eksik.",
+        "invalidNumber": "Satır {line}, sütun {column}: bu geçerli bir JSON sayısı değil. Bir sayı + veya nokta ile başlayamaz, 007 gibi baştaki fazladan sıfırlara sahip olamaz ve nokta ile bitemez.",
+        "invalidLiteral": "Satır {line}, sütun {column}: “{word}” geçerli JSON değil. true, false veya null değerlerini küçük harfle kullanın ya da metni çift tırnağa alın.",
+        "invalidEscape": "Satır {line}, sütun {column}: metindeki ters eğik çizgiden sonra geçersiz bir karakter geliyor. Ters eğik çizgi yazmak için iki tane yazın.",
+        "controlChar": "Satır {line}, sütun {column}: tırnak içindeki metin gerçek bir satır sonu veya sekme içeremez. Bunları \\n veya \\t olarak yazın.",
+        "comment": "Satır {line}, sütun {column}: JSON yorumlara izin vermez. Bunları kaldırın.",
+        "extraData": "Satır {line}, sütun {column}: JSON’un bitişinden sonra fazladan metin var.",
+        "weirdSpace": "Satır {line}, sütun {column}: bu görünmez veya özel bir boşluk karakteri ({code}). Silin ve normal bir boşluk yazın.",
+        "tooDeep": "JSON {max} düzeyden fazla iç içe geçmiş; bu araç bunu işleyemez."
+      }
     },
     "bmi_calculator": {
       "title": "VKİ Hesaplayıcı",
@@ -1409,50 +1490,110 @@
     },
     "split_pdf": {
       "title": "PDF Böl",
-      "description": "Bir PDF'den sayfa aralığı çıkarın veya her sayfayı ayrı ayrı dosya olarak bölün; tek tek veya zip olarak indirin.",
+      "description": "Bir PDF’yi ayrı dosyalara bölün veya yalnızca ihtiyacınız olan sayfaları çıkarın. Sayfa aralığına, her sayfaya ya da her birkaç sayfaya göre bölün — ücretsiz, tarayıcınızda, hiçbir şey yüklenmez.",
       "dropzoneTitle": "PDF'nizi buraya bırakın",
       "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
       "readFailed": "Bu PDF okunamadı — bozuk veya parola korumalı olabilir.",
-      "customRange": "Özel aralık",
-      "splitEveryPage": "Her sayfayı böl",
-      "pagesToExtract": "Çıkarılacak sayfalar",
+      "pagesToExtract": "Sayfalar",
       "rangePlaceholder": "örn. 1-3, 5, 8-10",
       "pageCountHint": "Bu belgede {count} sayfa var.",
-      "disclosure": "Çıkarılan sayfalar orijinal kalitesini tamamen korur — metin seçilebilir kalır.",
+      "disclosure": "Sayfalar olduğu gibi kopyalanır; metin seçilebilir kalır ve kalite değişmez.",
       "splitFailed": "Bölme başarısız oldu. Lütfen sayfa aralıklarınızı kontrol edin.",
-      "doneMessage": "Bölünmüş PDF başarıyla indirildi.",
+      "doneMessage": "Bölme tamamlandı.",
       "splitButton": "PDF'yi Böl",
       "newFile": "Yeni dosya",
       "howTo": [
-        "Bölmek istediğiniz PDF'yi bırakın veya seçin.",
-        "Özel bir sayfa aralığı seçin ya da her sayfayı kendi dosyasına bölün.",
-        "Özel aralık için sayfaları \"1-3, 5, 8-10\" gibi girin.",
-        "PDF'yi Böl'e tıklayın — tek bir dosya veya birden fazla çıktı varsa bir zip alacaksınız."
+        "PDF’inizi kutuya bırakarak ya da tıklayıp seçerek ekleyin (en fazla 50 MB). Sayfa sayısı görünür.",
+        "Nasıl böleceğinizi seçin: sayfalar tek dosyada, her aralık ayrı dosya veya dosya başına sabit sayfa.",
+        "Sayfaları yazın, örneğin 1-3, 5, 8-10. 7. sayfadan sona kadar için 7- yazın. Ya da her dosyada kaç sayfa olacağını yazın.",
+        "Kutunun altındaki özete bakın. Kaç dosya alacağınızı gösterir. Bir sayfa belgenin dışındaysa bir ileti sizi uyarır.",
+        "PDF’yi Böl’e tıklayın. Tek bir PDF veya tüm dosyaları içeren bir zip alırsınız."
       ],
       "features": [
-        "Belirli bir sayfa aralığını çıkarın veya her sayfayı ayrı ayrı bölün",
-        "Birden fazla çıktı otomatik olarak bir zip'e paketlenir",
-        "Orijinal kaliteyi tamamen korur — metin seçilebilir kalır",
-        "Yükleme yok — tamamen tarayıcınızda işlenir"
+        "Üç bölme yolu: sayfalar tek dosyada, her aralık ayrı dosya veya dosya başına sabit sayfa",
+        "Kaç dosya alacağınızı gösteren canlı özet",
+        "1-3, 5, 8-10 gibi sayfa aralıkları veya 7. sayfadan sona kadar için 7-",
+        "Kendi dilinizde yazılan sayıları ve virgülleri kabul eder; örneğin Arap, Hint ve Bengal rakamları",
+        "Zip içindeki dosyalar sayfaya göre adlandırılır ve doğru sırada dizilir",
+        "Tarayıcınızda çalışır — PDF’iniz asla yüklenmez"
       ],
       "faq": [
         {
-          "question": "Sayfa aralığını nasıl girerim?",
-          "answer": "Sayfaları veya aralıkları ayırmak için virgül kullanın, örneğin \"1-3, 5, 8-10\" — bu, 1'den 3'e kadar sayfaları, 5. sayfayı ve 8'den 10'a kadar sayfaları çıkarır."
+          "question": "Sayfaları nasıl yazarım?",
+          "answer": "Sayfaları veya aralıkları virgülle ayırın, örneğin 1-3, 5, 8-10. Bu, 1’den 3’e kadar sayfalar, 5. sayfa ve 8’den 10’a kadar sayfalar demektir. Belgenin 7. sayfasından sonuna kadar için 7- yazın."
         },
         {
-          "question": "\"Her sayfayı böl\"ü seçersem ne olur?",
-          "answer": "Her sayfa kendi PDF dosyası olur ve bu birden fazla dosya olduğundan, tek bir zip indirmesinde paketlenirler."
+          "question": "Üç yol arasındaki fark nedir?",
+          "answer": "“Sayfalar tek dosyada”, yazdığınız tüm sayfaları tek bir PDF’de birleştirir. “Her aralık ayrı dosya”, her aralık için ayrı bir PDF oluşturur. “Dosya başına sabit sayfa”, tüm belgeyi eşit parçalara böler; örneğin her 5 sayfada bir."
         },
         {
-          "question": "Bölme kaliteyi düşürür mü?",
-          "answer": "Hayır — sayfalar görüntü olarak yeniden oluşturulmak yerine yapısal olarak kopyalanır, böylece metin ve görsel kalitesi tamamen korunur."
+          "question": "Her sayfayı kendi dosyası olarak nasıl alırım?",
+          "answer": "“Dosya başına sabit sayfa”yı seçin ve 1 yazın. Her sayfa için bir PDF alırsınız; hepsi bir zip içinde gelir."
         },
         {
-          "question": "PDF'im bir sunucuya yükleniyor mu?",
-          "answer": "Hayır, tüm işlem tarayıcınızda yerel olarak gerçekleşir."
+          "question": "Bölmek kaliteyi düşürür mü?",
+          "answer": "Hayır. Sayfalar resme dönüştürülmeden olduğu gibi kopyalanır; metin, görseller ve yazı tipleri aynı kalır."
+        },
+        {
+          "question": "PDF’im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Bölme tarayıcınızda çalışır ve dosyanız cihazınızdan asla çıkmaz. MugoX yalnızca bölme yolu gibi anonim kullanım istatistiklerini kaydeder, belgenizi asla."
+        },
+        {
+          "question": "PDF’imin parola korumalı olduğunu neden söylüyor?",
+          "answer": "Araç kilitli PDF’leri açamaz. Dosyayı oluşturduğunuz programda parolayı kaldırın, bir kopya kaydedin ve o kopyayı kullanın."
+        },
+        {
+          "question": "Zip neden özgün PDF’imden büyük olabilir?",
+          "answer": "Sayfalar çoğu zaman yazı tiplerini ve görselleri paylaşır. Her sayfa kendi dosyası olarak kaydedildiğinde, her dosyanın sayfasının kullandıklarının kendi kopyasına ihtiyacı olur; bu yüzden toplam özgün dosyadan büyük olabilir."
+        },
+        {
+          "question": "Sayfa numaraları sayfalarda basılı numaralarla aynı mı?",
+          "answer": "Hayır. Araç, basılı numaralar daha sonra başlasa ya da Romen rakamıyla olsa bile PDF dosyasının sayfalarını 1’den başlayarak sayar. Denetlemek için kutunun altındaki sayfa sayısını kullanın."
         }
-      ]
+      ],
+      "aboutTitle": "PDF bölme nasıl çalışır?",
+      "about": [
+        "PDF bölmek, bir belgeyi daha küçük belgelere ayırmak demektir. Belki yalnızca birkaç sayfa göndermek, bölümleri ya da faturaları ayırmak veya büyük bir taramayı parçalara bölmek istersiniz. Bu araç bunu yapmanız için üç yol sunar.",
+        "“Sayfalar tek dosyada”, yazdığınız sayfaları alıp yeni bir PDF’de birleştirir. “Her aralık ayrı dosya”, yazdığınız her aralığı kendi dosyasına çevirir; yani 1-3, 4-6 iki PDF verir. “Dosya başına sabit sayfa”, belirlenen sayfa sayısından sonra yeni bir PDF başlatır; örneğin her 5 sayfada bir ya da her sayfada.",
+        "Sayfalar olduğu gibi kopyalanır; böylece metin seçilebilir kalır ve kalite değişmez. Her şey tarayıcınızda çalışır ve PDF’iniz asla yüklenmez. Birden fazla dosya aldığınızda hepsi tek bir zip içinde gelir."
+      ],
+      "useCases": [
+        {
+          "title": "Yalnızca bazı sayfaları gönderme",
+          "text": "Tüm belgeyi e-postalamak yerine birinin ihtiyaç duyduğu sayfaları çıkarın."
+        },
+        {
+          "title": "Bölümleri veya raporları ayırma",
+          "text": "Uzun bir belgeyi bölüm sınırlarından kesin; her aralık için bir dosya olsun."
+        },
+        {
+          "title": "Büyük bir taramayı parçalama",
+          "text": "Çok sayfalı bir taramayı 10 veya 20 sayfalık parçalara bölün."
+        },
+        {
+          "title": "Sayfa başına bir dosya",
+          "text": "Taranmış formlardan veya faturalardan oluşan bir yığını, sayfa başına bir tane olacak şekilde ayrı dosyalara çevirin."
+        }
+      ],
+      "tips": [
+        "Sayılarınızı denetlemek için kutunun altında gösterilen sayfa sayısını kullanın. 1. sayfa PDF dosyasının ilk sayfasıdır; sayfada basılı numaradan farklı olabilir.",
+        "Bir belgeyi bölümlere ayırmak için aralıkları art arda yazın, örneğin 1-12, 13-30, 31-. Böylece her sayfa tam bir kez kullanılır.",
+        "Zip içindeki dosyalar başında sıfırlarla numaralandırılır; bu yüzden her bilgisayarda doğru sırada dizilir.",
+        "Dosyaları sonradan yeniden birleştirmek için PDF Birleştir aracını kullanın."
+      ],
+      "modeLabel": "Nasıl bölünsün",
+      "modeExtract": "Sayfalar tek dosyada",
+      "modeRanges": "Her aralık ayrı dosya",
+      "modeEvery": "Dosya başına sabit sayfa",
+      "modeExtractHint": "Yazdığınız tüm sayfalar yeni bir PDF’de birleştirilir.",
+      "modeRangesHint": "Yazdığınız her aralık kendi PDF’si olur. Örneğin 1-3, 4-6 iki dosya oluşturur.",
+      "modeEveryHint": "Belirlenen her sayfa sayısından sonra yeni bir PDF başlar. Sayfa başına bir dosya için 1 yazın.",
+      "rangesPlaceholder": "örn. 1-3, 4-6, 7-",
+      "perFileLabel": "Dosya başına sayfa",
+      "summaryPages": "Seçilen sayfa: {count} / {total}",
+      "summaryFiles": "Oluşturulacak dosya: {files}",
+      "creatingFile": "{total} dosyadan {current}. dosya oluşturuluyor…",
+      "doneDetail": "Dosya: {files}, toplam boyut: {size}."
     },
     "compress_pdf": {
       "title": "PDF Sıkıştır",
@@ -1785,7 +1926,7 @@
     },
     "pdf_to_jpg": {
       "title": "PDF'den JPG'ye",
-      "description": "Bir PDF'nin her sayfasını, ayarlanabilir çözünürlükle JPG veya PNG görseline dönüştürün.",
+      "description": "PDF sayfalarını tarayıcınızda ücretsiz JPG veya PNG görsellerine dönüştürün. Sayfaları ve çözünürlüğü seçin — hiçbir şey yüklenmez, kayıt gerekmez.",
       "dropzoneTitle": "PDF'nizi buraya bırakın",
       "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
       "formatLabel": "Çıktı formatı",
@@ -1802,35 +1943,89 @@
       "convertButton": "Görsellere dönüştür",
       "newFile": "Yeni dosya",
       "howTo": [
-        "Dönüştürmek istediğiniz PDF'yi bırakın veya seçin.",
-        "JPG veya PNG ile bir çözünürlük seçin.",
-        "Görsellere dönüştür'e tıklayın.",
-        "Tek sayfalık bir PDF tek görsel olarak indirilir; çok sayfalı PDF'ler zip olarak indirilir."
+        "PDF’inizi kutuya bırakarak ya da tıklayıp seçerek ekleyin (en fazla 50 MB). Sayfa sayısı görünür.",
+        "Yalnızca bazı sayfaları dönüştürmek için bunları yazın, örneğin 1-3, 5. Tüm sayfalar için kutuyu boş bırakın.",
+        "JPG veya PNG’yi ve bir çözünürlüğü seçin. 150 DPI çoğu ekrana uygundur; yazdırmak için 300 DPI seçin.",
+        "Görsellere Dönüştür’e tıklayın ve bekleyin. Uzun bir PDF’te sayfa sayacını izleyebilir, istediğiniz an İptal’e basabilirsiniz.",
+        "Görseliniz iner; birden çok sayfa varsa bir zip iner."
       ],
       "features": [
-        "Her sayfayı JPG veya PNG'ye dönüştürün",
-        "Kalite ile dosya boyutu arasında üç çözünürlük düzeyi",
-        "Çok sayfalı PDF'ler kullanışlı bir zip'e paketlenir",
-        "Tamamen tarayıcınızda işlenir"
+        "Tüm sayfaları ya da yalnızca seçtiklerinizi dönüştürür",
+        "Küçük dosyalar için JPG, net metin ve çizgi çizimleri için PNG",
+        "Üç çözünürlük: 96, 150 ve 300 DPI",
+        "Her görsel kendi sayfasının şeklini ve yönünü korur",
+        "Birden çok sayfa, sıralı dosya adlarıyla tek bir zip içinde gelir",
+        "Gizli: tarayıcınızda çalışır, hiçbir şey yüklenmez"
       ],
       "faq": [
         {
           "question": "Hangi çözünürlüğü seçmeliyim?",
-          "answer": "Hızlı görüntüleme için \"Standart\" yeterlidir; görsellere yakınlaşmanız veya yazdırmanız gerekiyorsa \"Yüksek\" veya \"Çok yüksek\"i seçin."
+          "answer": "Ekranda hızlı bakış için 96 DPI yeterlidir. 150 DPI çoğu kullanıma uyar, 300 DPI ise yazdırma veya yakınlaştırma için en iyisidir. Daha yüksek çözünürlükler daha büyük dosyalar üretir."
         },
         {
           "question": "JPG mi PNG mi seçmeliyim?",
-          "answer": "JPG daha küçük dosyalar üretir ve çoğu belge için iyi çalışır; PNG kayıpsızdır ve sayfada tam olarak korumak istediğiniz ince metin veya çizgi grafikleri varsa daha iyidir."
+          "answer": "JPG daha küçük dosyalar üretir ve fotoğraflara ile taramalara uygundur. PNG metni ve çizgi çizimlerini mükemmel net tutar, ancak dosyalar daha büyüktür."
         },
         {
-          "question": "Neden bir zip dosyası aldım?",
-          "answer": "PDF'inizde birden fazla sayfa olduğunda, her sayfa ayrı bir görsel olur, bu yüzden tek bir indirme için zip'e paketlenirler."
+          "question": "Yalnızca bazı sayfaları nasıl dönüştürürüm?",
+          "answer": "Sayfaları Sayfalar kutusuna yazın, örneğin 1-3, 5, 8-10. Tüm PDF’i dönüştürmek için boş bırakın. 7. sayfadan sona kadar için 7- da yazabilirsiniz."
         },
         {
-          "question": "PDF'im herhangi bir yere yükleniyor mu?",
-          "answer": "Hayır, dönüştürme tamamen tarayıcınızda gerçekleşir."
+          "question": "Neden bir zip aldım?",
+          "answer": "Sonuçta birden fazla sayfa olduğunda her sayfa ayrı bir görsel olur ve hepsi tek bir zip içinde toplanır. Tek bir görsel almak için tek sayfa seçin."
+        },
+        {
+          "question": "PDF’im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Dönüştürme tarayıcınızda çalışır ve dosyanız cihazınızdan asla çıkmaz. MugoX yalnızca seçtiğiniz biçim gibi anonim kullanım istatistiklerini kaydeder, belgenizi asla."
+        },
+        {
+          "question": "PDF’imin parola korumalı olduğunu neden söylüyor?",
+          "answer": "Araç kilitli PDF’leri açamaz. Dosyayı oluşturduğunuz programda parolayı kaldırın, bir kopya kaydedin ve o kopyayı kullanın."
+        },
+        {
+          "question": "Çok büyük bir sayfada görsel neden beklediğimden küçük?",
+          "answer": "Afiş gibi çok büyük sayfalar, bir görselin en uzun kenarı yaklaşık 4.096 pikseli geçmesin diye otomatik olarak küçültülür. Bu, telefonların ve tarayıcıların belleğinin tükenmesini önler."
+        },
+        {
+          "question": "Görsellerdeki metni hâlâ seçebilir miyim?",
+          "answer": "Hayır. Metin resmin parçası olur; bu yüzden seçilemez ve aranamaz. Metni korumak için özgün PDF’inizi kullanın."
         }
-      ]
+      ],
+      "aboutTitle": "PDF’den JPG’ye dönüştürücü ne yapar?",
+      "about": [
+        "Bu araç bir PDF’nin sayfalarını resimlere dönüştürür. Her sayfa, herhangi bir cihazda açabileceğiniz, bir web sitesinde yayımlayabileceğiniz, bir slayta ekleyebileceğiniz ya da sohbette gönderebileceğiniz bir JPG veya PNG görseli olur.",
+        "Hangi sayfaların dönüştürüleceğini (ya da hepsi için kutuyu boş bırakmayı), görsel biçimini ve çözünürlüğü siz seçersiniz. Tek sayfa tek görsel olarak iner. Birden çok sayfa, page-01, page-02 gibi adlarla tek bir zip içinde birlikte gelir.",
+        "Her şey tarayıcınızda olur, bu yüzden PDF’iniz asla yüklenmez. Çok büyük sayfalar, telefonların işleyebilmesi için otomatik olarak küçültülür."
+      ],
+      "useCases": [
+        {
+          "title": "Bir sayfayı görsel olarak paylaşma",
+          "text": "PDF’in bir sayfasını sohbette gönderin ya da bir görselin dosyadan daha iyi çalıştığı yerde çevrimiçi yayımlayın."
+        },
+        {
+          "title": "Sayfaları slaytlarda veya belgelerde kullanma",
+          "text": "PDF’teki bir sayfayı görsel olarak bir sunuya, web sitesine ya da metin belgesine koyun."
+        },
+        {
+          "title": "Küçük resim ve önizleme oluşturma",
+          "text": "Bir raporun ya da menünün ilk sayfası için önizleme görseli oluşturun."
+        },
+        {
+          "title": "Yazdırma veya görsel isteyen yazılımlar",
+          "text": "Sayfaları, yazdırmak ya da yalnızca resim kabul eden yazılımlar için 300 DPI görsellere dönüştürün."
+        }
+      ],
+      "tips": [
+        "Fotoğraflar ve taranmış sayfalar için JPG seçin. Net metin, grafik veya logo içeren sayfalar için PNG seçin; JPG’de kenarlar bulanık kalabilir.",
+        "Ekranda hızlı bakış için 96 DPI, çoğu kullanım için 150 DPI, yazdırma için 300 DPI kullanın. Daha yüksek DPI, daha büyük dosya ve daha uzun bekleme demektir.",
+        "Yalnızca tek sayfayı dönüştürmek için numarasını yazın. Zip yerine tek bir görsel alırsınız.",
+        "Görselleri sonradan yeniden PDF’e çevirmek için Görselden PDF’e aracını kullanın."
+      ],
+      "pagesLabel": "Sayfalar",
+      "pagesPlaceholder": "Tümü veya örneğin 1-3, 5",
+      "pagesHint": "Bu PDF’teki sayfa sayısı: {count}",
+      "selectedSummary": "Dönüştürülecek sayfa: {count}",
+      "doneDetail": "Toplam boyut: {size}."
     },
     "pdf_to_word": {
       "title": "PDF'den Word'e",

@@ -221,7 +221,14 @@
       "tipsTitle": "Consejos para mejores resultados",
       "notPdfFile": "Este archivo no es un PDF. Elige un archivo que termine en .pdf.",
       "pdfTooLarge": "Este PDF pesa más de {max} MB. Elige un archivo más pequeño.",
-      "cancel": "Cancelar"
+      "cancel": "Cancelar",
+      "rangeEmpty": "Escribe al menos una página o un rango, por ejemplo 1-3, 5, 8-10.",
+      "rangeOutsideRange": "«{part}» está fuera de este documento, que tiene {total} páginas.",
+      "rangeOutsidePage": "La página {page} está fuera de este documento, que tiene {total} páginas.",
+      "rangeInvalid": "«{part}» no es una página ni un rango válido. Usa números, comas y guiones, como 1-3, 5, 8-10.",
+      "rangeRemovesAll": "No puedes eliminar todas las páginas. Debe quedar al menos una.",
+      "pdfPassword": "Este PDF tiene contraseña. Quítala e inténtalo de nuevo.",
+      "pdfUnreadable": "No se pudo leer este archivo como PDF. Puede estar dañado."
     },
     "index": {
       "title": "Herramientas gratuitas en línea",
@@ -597,7 +604,7 @@
     },
     "json_formatter": {
       "title": "Formateador JSON",
-      "description": "Formatea o minifica JSON con validación instantánea y mensajes de error claros — directamente en tu navegador.",
+      "description": "Formatea, embellece y minifica JSON online. Valida JSON con errores exactos de línea y columna, elige la sangría y ordena las claves. Gratis, privado, no se sube nada.",
       "inputLabel": "JSON de entrada",
       "inputPlaceholder": "{\"ejemplo\": \"pega tu JSON aquí\"}",
       "outputLabel": "Salida",
@@ -605,35 +612,109 @@
       "prettify": "Formatear",
       "minify": "Minificar",
       "howTo": [
-        "Pega tu JSON en el cuadro de entrada.",
-        "Haz clic en Formatear para salida legible con sangría, o Minificar para comprimirlo.",
-        "Revisa el mensaje de error si tu JSON es inválido.",
-        "Copia el resultado formateado a tu portapapeles."
+        "Pega tu JSON en el cuadro de la izquierda, o escríbelo. La herramienta lo comprueba mientras escribes y muestra si es válido.",
+        "Elige la sangría: 2 espacios, 4 espacios o un tabulador. Marca Ordenar claves si quieres las claves en orden A–Z.",
+        "Pulsa Embellecer para obtener una salida legible, o Minificar para obtener la salida más pequeña en una sola línea.",
+        "Si hay un error, lee el mensaje. Indica la línea y la columna y muestra el punto. Corrígelo e inténtalo de nuevo.",
+        "Copia el resultado, o descárgalo como archivo .json."
       ],
       "features": [
-        "Formatea con sangría de 2 espacios o minifica a una línea",
-        "Mensajes de error claros y específicos para JSON inválido",
-        "Maneja objetos y arreglos profundamente anidados",
-        "Funciona totalmente del lado del cliente — tus datos no se suben"
+        "Embellece con 2 espacios, 4 espacios o tabuladores, o minifica en una línea",
+        "Validación en vivo con la línea y la columna de cada error",
+        "Mensajes en lenguaje sencillo para errores comunes como comas finales y comillas simples",
+        "Ordena las claves de la A a la Z cuando lo pides",
+        "Conserva los números, el texto y las claves repetidas exactamente como están escritos",
+        "Privado: se ejecuta en tu navegador y no se sube nada"
       ],
       "faq": [
         {
-          "question": "¿Por qué dice que mi JSON es inválido?",
-          "answer": "Las causas comunes son comas finales, comillas simples en lugar de dobles, o corchetes faltantes — el mensaje de error indica lo que encontró el analizador."
+          "question": "¿Por qué dice que mi JSON no es válido?",
+          "answer": "El mensaje indica la línea, la columna y el problema. Las causas más comunes son una coma después del último elemento, comillas simples en lugar de dobles, una coma que falta entre elementos y claves sin comillas."
         },
         {
-          "question": "¿Cuál es la diferencia entre formatear y minificar?",
-          "answer": "Formatear añade sangría y saltos de línea para legibilidad; minificar elimina todo espacio innecesario para producir la salida más pequeña posible."
+          "question": "¿Qué diferencia hay entre embellecer y minificar?",
+          "answer": "Embellecer añade saltos de línea y sangrías para que las personas lean el JSON. Minificar quita todos los espacios y saltos de línea sobrantes para obtener el archivo más pequeño. Los datos siguen siendo los mismos."
+        },
+        {
+          "question": "¿La herramienta cambia mis números o mi texto?",
+          "answer": "No. Los números, el texto y el orden de las claves se quedan exactamente como están escritos. Por ejemplo, 12345678901234567890 y 1.0 no se redondean ni se modifican. Las herramientas que reescriben el JSON con JavaScript pueden redondear números grandes; esta no."
+        },
+        {
+          "question": "¿Ordenar las claves cambia el significado?",
+          "answer": "Ordenar solo cambia el orden de las claves dentro de los objetos, lo que no cambia el significado de los datos. Las listas nunca se reordenan, porque el orden de los elementos en una lista importa."
+        },
+        {
+          "question": "¿Puedo usar comentarios o comillas simples?",
+          "answer": "No. El JSON estándar no permite comentarios, comillas simples, claves sin comillas ni comas finales. La herramienta te dice dónde están para que puedas quitarlos."
+        },
+        {
+          "question": "¿Mi JSON se envía a un servidor?",
+          "answer": "No. Todo ocurre en tu navegador, así que las respuestas de API, los tokens y los datos privados se quedan en tu dispositivo. MugoX solo registra estadísticas de uso anónimas, nunca tu JSON."
         },
         {
           "question": "¿Hay un límite de tamaño?",
-          "answer": "No hay límite estricto, aunque archivos JSON muy grandes pueden tardar un poco más en procesarse."
+          "answer": "No hay un límite fijo. Funcionan archivos de varios megabytes, aunque pueden tardar un momento, sobre todo en el móvil. La herramienta se detiene a los 1000 niveles de anidación."
         },
         {
-          "question": "¿Se envían mis datos JSON a un servidor?",
-          "answer": "No — el formateo ocurre completamente en tu navegador."
+          "question": "¿Qué pasa con las claves duplicadas?",
+          "answer": "Las dos copias se quedan en la salida exactamente como las escribiste. Muchas herramientas descartan una sin avisar. Si ves una clave repetida, comprueba qué valor usa realmente tu programa."
         }
-      ]
+      ],
+      "aboutTitle": "¿Qué hace un formateador de JSON?",
+      "about": [
+        "JSON es un formato de texto que los programas usan para intercambiar datos. Cuando está comprimido en una sola línea, a una persona le resulta muy difícil de leer. Un formateador de JSON añade saltos de línea y sangrías para que veas la estructura, o los quita para que el archivo pese poco.",
+        "Esta herramienta también comprueba que tu JSON sea válido. Si no lo es, te dice la línea y la columna del problema con palabras sencillas, como una coma que falta o una coma después del último elemento, y te muestra el punto exacto.",
+        "A diferencia de muchos formateadores, no cambia tus datos. Los números grandes, los decimales como 1.0, los escapes de texto y las claves repetidas se quedan exactamente como los escribiste. Todo se ejecuta en tu navegador, así que las respuestas de API, los tokens y los datos privados nunca se suben."
+      ],
+      "useCases": [
+        {
+          "title": "Leer respuestas de API",
+          "text": "Convierte una respuesta de una sola línea de una API o de un archivo de registro en algo que puedas leer y recorrer."
+        },
+        {
+          "title": "Arreglar JSON roto",
+          "text": "Encuentra la línea exacta de una coma, un corchete o unas comillas que faltan en un archivo de configuración."
+        },
+        {
+          "title": "Cargas más pequeñas",
+          "text": "Minifica el JSON antes de guardarlo o enviarlo para quitar espacios y saltos de línea."
+        },
+        {
+          "title": "Comparar archivos",
+          "text": "Ordena las claves y usa la misma sangría para poder comparar dos archivos JSON línea por línea."
+        }
+      ],
+      "tips": [
+        "JSON necesita comillas dobles (\") alrededor de las claves y del texto. Las comillas simples y las comillas curvas de los procesadores de texto son errores.",
+        "JSON no permite comentarios ni una coma después del último elemento. Si tu archivo los tiene, probablemente sea JSON5 o JavaScript, no JSON.",
+        "Si un error señala un espacio que parece normal, puede ser un espacio especial oculto copiado de una página web. Bórralo y escribe un espacio normal.",
+        "Minifica antes de enviar JSON por la red y embellece cuando necesites leerlo o editarlo."
+      ],
+      "indentLabel": "Sangría",
+      "indent2": "2 espacios",
+      "indent4": "4 espacios",
+      "indentTab": "Tabulador",
+      "sortKeys": "Ordenar claves A–Z",
+      "valid": "JSON válido",
+      "sizeChange": "{before} → {after}",
+      "errors": {
+        "unexpectedEnd": "El JSON termina demasiado pronto. Probablemente falta un corchete, una llave o unas comillas de cierre.",
+        "unexpectedChar": "Línea {line}, columna {column}: carácter inesperado «{char}».",
+        "trailingComma": "Línea {line}, columna {column}: hay una coma antes de un cierre. Quita la última coma.",
+        "singleQuote": "Línea {line}, columna {column}: JSON necesita comillas dobles, no simples.",
+        "smartQuote": "Línea {line}, columna {column}: son comillas curvas. JSON necesita comillas dobles rectas.",
+        "unquotedKey": "Línea {line}, columna {column}: una clave debe escribirse entre comillas dobles.",
+        "missingComma": "Línea {line}, columna {column}: falta una coma antes de esto.",
+        "missingColon": "Línea {line}, columna {column}: falta dos puntos después de la clave.",
+        "invalidNumber": "Línea {line}, columna {column}: no es un número JSON válido. Un número no puede empezar por + ni por un punto, tener ceros a la izquierda como 007 ni terminar en punto.",
+        "invalidLiteral": "Línea {line}, columna {column}: «{word}» no es JSON válido. Usa true, false o null en minúsculas, o pon el texto entre comillas dobles.",
+        "invalidEscape": "Línea {line}, columna {column}: una barra invertida del texto va seguida de un carácter no válido. Para escribir una barra invertida, escribe dos.",
+        "controlChar": "Línea {line}, columna {column}: el texto entre comillas no puede tener un salto de línea ni un tabulador reales. Escríbelos como \\n o \\t.",
+        "comment": "Línea {line}, columna {column}: JSON no permite comentarios. Quítalos.",
+        "extraData": "Línea {line}, columna {column}: hay texto de más después del final del JSON.",
+        "weirdSpace": "Línea {line}, columna {column}: es un carácter de espacio oculto o especial ({code}). Bórralo y escribe un espacio normal.",
+        "tooDeep": "El JSON tiene más de {max} niveles de anidación, algo que esta herramienta no puede procesar."
+      }
     },
     "bmi_calculator": {
       "title": "Calculadora de IMC",
@@ -1409,50 +1490,110 @@
     },
     "split_pdf": {
       "title": "Dividir PDF",
-      "description": "Extrae un rango de páginas de un PDF, o divide cada página en su propio archivo, descargado individualmente o como zip.",
+      "description": "Divide un PDF en archivos separados o extrae solo las páginas que necesitas. Divide por rangos, por cada página o cada varias páginas: gratis, en tu navegador, sin subir nada.",
       "dropzoneTitle": "Suelta tu PDF aquí",
       "dropzoneHint": "Solo PDF · hasta 50MB",
       "readFailed": "No se pudo leer este PDF — puede estar corrupto o protegido con contraseña.",
-      "customRange": "Rango personalizado",
-      "splitEveryPage": "Dividir cada página",
-      "pagesToExtract": "Páginas a extraer",
+      "pagesToExtract": "Páginas",
       "rangePlaceholder": "ej. 1-3, 5, 8-10",
       "pageCountHint": "Este documento tiene {count} páginas.",
-      "disclosure": "Las páginas extraídas mantienen la calidad original completa — el texto permanece seleccionable.",
+      "disclosure": "Las páginas se copian tal cual, así que el texto sigue siendo seleccionable y la calidad no cambia.",
       "splitFailed": "La división falló. Por favor verifica tus rangos de páginas.",
-      "doneMessage": "PDF dividido descargado exitosamente.",
+      "doneMessage": "División completada.",
       "splitButton": "Dividir PDF",
       "newFile": "Nuevo archivo",
       "howTo": [
-        "Suelta o selecciona el PDF que quieres dividir.",
-        "Elige un rango de páginas personalizado, o divide cada página en su propio archivo.",
-        "Para un rango personalizado, ingresa páginas como \"1-3, 5, 8-10\".",
-        "Haz clic en Dividir PDF — obtendrás un solo archivo, o un zip si hay múltiples salidas."
+        "Añade tu PDF arrastrándolo al cuadro o haciendo clic para elegirlo (hasta 50 MB). Aparece el número de páginas.",
+        "Elige cómo dividir: páginas en un archivo, un archivo por rango o páginas fijas por archivo.",
+        "Escribe las páginas, por ejemplo 1-3, 5, 8-10. Escribe 7- para indicar de la página 7 al final. O escribe cuántas páginas debe tener cada archivo.",
+        "Mira el resumen bajo el cuadro. Indica cuántos archivos obtendrás. Si una página está fuera del documento, un mensaje te lo dice.",
+        "Pulsa Dividir PDF. Obtienes un PDF, o un zip con todos los archivos."
       ],
       "features": [
-        "Extrae un rango de páginas específico, o divide cada página individualmente",
-        "Las salidas múltiples se agrupan automáticamente en un zip",
-        "Mantiene la calidad original completa — el texto permanece seleccionable",
-        "Sin subida — procesado totalmente en tu navegador"
+        "Tres formas de dividir: páginas en un archivo, un archivo por rango o páginas fijas por archivo",
+        "Resumen en vivo de cuántos archivos obtendrás",
+        "Rangos de páginas como 1-3, 5, 8-10, o 7- para de la página 7 al final",
+        "Acepta números y comas escritos en tu idioma, como cifras árabes, hindi o bengalíes",
+        "Los archivos del zip se nombran por página y se ordenan correctamente",
+        "Funciona en tu navegador: tu PDF nunca se sube"
       ],
       "faq": [
         {
-          "question": "¿Cómo ingreso un rango de páginas?",
-          "answer": "Usa comas para separar páginas o rangos, como \"1-3, 5, 8-10\" — esto extrae las páginas 1 a 3, la página 5, y las páginas 8 a 10."
+          "question": "¿Cómo escribo las páginas?",
+          "answer": "Separa páginas o rangos con comas, como 1-3, 5, 8-10. Eso significa páginas de la 1 a la 3, la página 5 y de la 8 a la 10. Escribe 7- para de la página 7 al final del documento."
         },
         {
-          "question": "¿Qué pasa si elijo \"dividir cada página\"?",
-          "answer": "Cada página se convierte en su propio archivo PDF, y como son múltiples archivos, se agrupan en un solo archivo zip para descargar."
+          "question": "¿Qué diferencia hay entre las tres formas?",
+          "answer": "«Páginas en un archivo» junta todas las páginas que indicas en un solo PDF. «Un archivo por rango» crea un PDF distinto para cada rango. «Páginas fijas por archivo» corta todo el documento en partes iguales, por ejemplo cada 5 páginas."
+        },
+        {
+          "question": "¿Cómo obtengo cada página como archivo propio?",
+          "answer": "Elige «Páginas fijas por archivo» y escribe 1. Obtienes un PDF por página, juntos en un zip."
         },
         {
           "question": "¿Dividir reduce la calidad?",
-          "answer": "No — las páginas se copian estructuralmente, no se vuelven a renderizar como imágenes, así que el texto y la calidad de imagen se preservan completamente."
+          "answer": "No. Las páginas se copian tal cual, sin convertirlas en imágenes, así que el texto, las imágenes y las fuentes se quedan igual."
         },
         {
-          "question": "¿Se sube mi PDF a un servidor?",
-          "answer": "No, todo el procesamiento ocurre localmente en tu navegador."
+          "question": "¿Mi PDF se sube a un servidor?",
+          "answer": "No. La división se hace en tu navegador y tu archivo nunca sale de tu dispositivo. MugoX solo registra estadísticas de uso anónimas, como la forma de dividir, nunca tu documento."
+        },
+        {
+          "question": "¿Por qué dice que mi PDF tiene contraseña?",
+          "answer": "La herramienta no puede abrir PDF bloqueados. Quita la contraseña en el programa con el que creaste el archivo, guarda una copia y usa esa copia."
+        },
+        {
+          "question": "¿Por qué el zip puede pesar más que mi PDF original?",
+          "answer": "Las páginas suelen compartir fuentes e imágenes. Cuando cada página se guarda como archivo propio, cada archivo necesita su propia copia de lo que usa su página, así que el total puede ser mayor que el original."
+        },
+        {
+          "question": "¿Los números de página coinciden con los impresos en las páginas?",
+          "answer": "No. La herramienta cuenta las páginas del archivo PDF desde 1, aunque los números impresos empiecen más tarde o sean romanos. Usa el número de páginas bajo el cuadro para comprobarlo."
         }
-      ]
+      ],
+      "aboutTitle": "¿Cómo funciona dividir un PDF?",
+      "about": [
+        "Dividir un PDF es cortar un documento en otros más pequeños. Puede que quieras enviar solo unas páginas, separar capítulos o facturas, o partir un escaneo grande en trozos. Esta herramienta te ofrece tres formas de hacerlo.",
+        "«Páginas en un archivo» toma las páginas que indicas y las junta en un PDF nuevo. «Un archivo por rango» convierte cada rango que escribas en su propio archivo, así que 1-3, 4-6 da dos PDF. «Páginas fijas por archivo» empieza un PDF nuevo tras un número de páginas, por ejemplo cada 5 páginas, o cada página.",
+        "Las páginas se copian tal cual, así que el texto sigue siendo seleccionable y la calidad no cambia. Todo se ejecuta en tu navegador y tu PDF nunca se sube. Cuando obtienes más de un archivo, llegan juntos en un solo zip."
+      ],
+      "useCases": [
+        {
+          "title": "Enviar solo algunas páginas",
+          "text": "Extrae las páginas que una persona necesita en lugar de enviar todo el documento por correo."
+        },
+        {
+          "title": "Separar capítulos o informes",
+          "text": "Corta un documento largo por los capítulos, con un archivo para cada rango."
+        },
+        {
+          "title": "Partir un escaneo grande",
+          "text": "Corta un escaneo de muchas páginas en partes de 10 o 20 páginas."
+        },
+        {
+          "title": "Un archivo por página",
+          "text": "Convierte un montón de formularios o facturas escaneados en archivos separados, uno por página."
+        }
+      ],
+      "tips": [
+        "Usa el número de páginas que aparece bajo el cuadro para comprobar tus números. La página 1 es la primera del archivo PDF, que puede no coincidir con el número impreso en la página.",
+        "Para cortar un documento en capítulos, escribe los rangos uno tras otro, como 1-12, 13-30, 31-. Así cada página se usa exactamente una vez.",
+        "Los archivos del zip se numeran con ceros a la izquierda, así que se ordenan bien en cualquier ordenador.",
+        "Para volver a unir los archivos más adelante, usa la herramienta Combinar PDF."
+      ],
+      "modeLabel": "Cómo dividir",
+      "modeExtract": "Páginas en un archivo",
+      "modeRanges": "Un archivo por rango",
+      "modeEvery": "Páginas fijas por archivo",
+      "modeExtractHint": "Todas las páginas que indicas se juntan en un PDF nuevo.",
+      "modeRangesHint": "Cada rango que indicas se convierte en su propio PDF. Por ejemplo, 1-3, 4-6 crea dos archivos.",
+      "modeEveryHint": "Empieza un PDF nuevo tras cada número fijo de páginas. Usa 1 para obtener un archivo por página.",
+      "rangesPlaceholder": "p. ej. 1-3, 4-6, 7-",
+      "perFileLabel": "Páginas por archivo",
+      "summaryPages": "Páginas seleccionadas: {count} de {total}",
+      "summaryFiles": "Archivos que se crearán: {files}",
+      "creatingFile": "Creando archivo {current} de {total}…",
+      "doneDetail": "Archivos: {files}, tamaño total: {size}."
     },
     "compress_pdf": {
       "title": "Comprimir PDF",
@@ -1785,7 +1926,7 @@
     },
     "pdf_to_jpg": {
       "title": "PDF a JPG",
-      "description": "Convierte cada página de un PDF en una imagen JPG o PNG, con resolución ajustable.",
+      "description": "Convierte páginas de PDF en imágenes JPG o PNG gratis en tu navegador. Elige las páginas y la resolución: no se sube nada ni hace falta registrarse.",
       "dropzoneTitle": "Suelta tu PDF aquí",
       "dropzoneHint": "Solo PDF · hasta 50MB",
       "formatLabel": "Formato de salida",
@@ -1802,35 +1943,89 @@
       "convertButton": "Convertir a imágenes",
       "newFile": "Nuevo archivo",
       "howTo": [
-        "Suelta o selecciona el PDF que quieres convertir.",
-        "Elige JPG o PNG, y una resolución.",
-        "Haz clic en Convertir a imágenes.",
-        "Un PDF de una página se descarga como una imagen; los PDFs de múltiples páginas se descargan como zip."
+        "Añade tu PDF arrastrándolo al cuadro o haciendo clic para elegirlo (hasta 50 MB). Aparece el número de páginas.",
+        "Para convertir solo algunas páginas, escríbelas, por ejemplo 1-3, 5. Deja el cuadro vacío para convertir todas.",
+        "Elige JPG o PNG y una resolución. 150 DPI sirve para la mayoría de pantallas; elige 300 DPI para imprimir.",
+        "Pulsa Convertir en imágenes y espera. En un PDF largo puedes ver el contador de páginas y pulsar Cancelar en cualquier momento.",
+        "Se descarga tu imagen, o un zip si hay varias páginas."
       ],
       "features": [
-        "Convierte cada página a JPG o PNG",
-        "Tres niveles de resolución para balance de calidad vs. tamaño",
-        "Los PDFs de múltiples páginas se agrupan en un zip conveniente",
-        "Procesado totalmente en tu navegador"
+        "Convierte todas las páginas, o solo las que elijas",
+        "JPG para archivos pequeños, PNG para texto nítido y dibujos de líneas",
+        "Tres resoluciones: 96, 150 y 300 DPI",
+        "Cada imagen conserva la forma y la orientación de su página",
+        "Varias páginas llegan en un zip con nombres ordenados",
+        "Privado: se ejecuta en tu navegador y no se sube nada"
       ],
       "faq": [
         {
           "question": "¿Qué resolución debo elegir?",
-          "answer": "\"Estándar\" está bien para vista rápida; elige \"Alta\" o \"Muy alta\" si necesitas hacer zoom o imprimir las imágenes."
+          "answer": "96 DPI basta para un vistazo rápido en pantalla. 150 DPI sirve para la mayoría de usos y 300 DPI es lo mejor para imprimir o ampliar. Las resoluciones más altas generan archivos mayores."
         },
         {
           "question": "¿Debo elegir JPG o PNG?",
-          "answer": "JPG produce archivos más pequeños y funciona bien para la mayoría de documentos; PNG es sin pérdida y mejor si la página tiene texto fino o arte lineal que quieres preservar exactamente."
+          "answer": "JPG genera archivos más pequeños y va bien para fotos y escaneos. PNG mantiene el texto y los dibujos de líneas perfectamente nítidos, pero los archivos pesan más."
         },
         {
-          "question": "¿Por qué obtuve un archivo zip?",
-          "answer": "Cuando tu PDF tiene más de una página, cada página se convierte en una imagen separada, así que se agrupan en un zip para una sola descarga."
+          "question": "¿Cómo convierto solo algunas páginas?",
+          "answer": "Escribe las páginas en el cuadro Páginas, por ejemplo 1-3, 5, 8-10. Déjalo vacío para convertir todo el PDF. También puedes escribir 7- para de la página 7 al final."
         },
         {
-          "question": "¿Se sube mi PDF a algún lugar?",
-          "answer": "No, la conversión ocurre totalmente en tu navegador."
+          "question": "¿Por qué obtuve un zip?",
+          "answer": "Cuando el resultado tiene más de una página, cada página es una imagen distinta, así que se agrupan en un zip. Elige una sola página para obtener una imagen."
+        },
+        {
+          "question": "¿Mi PDF se sube a un servidor?",
+          "answer": "No. La conversión se hace en tu navegador y tu archivo nunca sale de tu dispositivo. MugoX solo registra estadísticas de uso anónimas, como el formato elegido, nunca tu documento."
+        },
+        {
+          "question": "¿Por qué dice que mi PDF tiene contraseña?",
+          "answer": "La herramienta no puede abrir PDF bloqueados. Quita la contraseña en el programa con el que creaste el archivo, guarda una copia y usa esa copia."
+        },
+        {
+          "question": "¿Por qué la imagen es más pequeña de lo esperado en una página muy grande?",
+          "answer": "Las páginas muy grandes, como los carteles, se reducen automáticamente para que una imagen no pase de unos 4096 píxeles en su lado más largo. Así los móviles y los navegadores no se quedan sin memoria."
+        },
+        {
+          "question": "¿Puedo seguir seleccionando el texto de las imágenes?",
+          "answer": "No. El texto pasa a formar parte de la imagen, así que no se puede seleccionar ni buscar. Para conservar el texto, usa tu PDF original."
         }
-      ]
+      ],
+      "aboutTitle": "¿Qué hace un conversor de PDF a JPG?",
+      "about": [
+        "Esta herramienta convierte las páginas de un PDF en imágenes. Cada página pasa a ser una imagen JPG o PNG que puedes abrir en cualquier dispositivo, publicar en una web, añadir a una diapositiva o enviar por chat.",
+        "Tú eliges qué páginas convertir (o dejas el cuadro vacío para todas), el formato de imagen y la resolución. Una página se descarga como una sola imagen. Varias páginas llegan juntas en un zip, con nombres como página-01, página-02, etc.",
+        "Todo ocurre en tu navegador, así que tu PDF nunca se sube. Las páginas muy grandes se reducen automáticamente para que los móviles puedan procesarlas."
+      ],
+      "useCases": [
+        {
+          "title": "Compartir una página como imagen",
+          "text": "Envía una página de un PDF por chat o publícala en línea, donde una imagen funciona mejor que un archivo."
+        },
+        {
+          "title": "Usar páginas en diapositivas o documentos",
+          "text": "Pon una página de un PDF como imagen en una presentación, una web o un documento de texto."
+        },
+        {
+          "title": "Crear miniaturas y vistas previas",
+          "text": "Crea una imagen de vista previa de la primera página de un informe o de un menú."
+        },
+        {
+          "title": "Imprimir o programas que piden imágenes",
+          "text": "Convierte páginas en imágenes de 300 DPI para imprimir o para programas que solo aceptan imágenes."
+        }
+      ],
+      "tips": [
+        "Elige JPG para fotos y páginas escaneadas. Elige PNG para páginas con texto nítido, gráficos o logotipos, donde JPG puede dejar bordes borrosos.",
+        "Usa 96 DPI para un vistazo rápido en pantalla, 150 DPI para la mayoría de usos y 300 DPI para imprimir. Más DPI significa un archivo mayor y más espera.",
+        "Para convertir una sola página, escribe su número. Obtendrás una imagen en lugar de un zip.",
+        "Para volver a convertir imágenes en PDF más adelante, usa la herramienta Imágenes a PDF."
+      ],
+      "pagesLabel": "Páginas",
+      "pagesPlaceholder": "Todas, o por ejemplo 1-3, 5",
+      "pagesHint": "Páginas de este PDF: {count}",
+      "selectedSummary": "Páginas que se convertirán: {count}",
+      "doneDetail": "Tamaño total: {size}."
     },
     "pdf_to_word": {
       "title": "PDF a Word",

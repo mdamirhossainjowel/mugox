@@ -7,11 +7,14 @@ import { Label } from "@/components/ui/label";
 import { SinglePdfToolShell } from "@/components/tools/single-pdf-tool-shell";
 import { downloadBlob, stripExtension } from "@/lib/tools/file-utils";
 import { useToolTracking } from "@/features/tools/use-tool-tracking";
+import { PageRangeError, rangeErrorMessage } from "@/lib/tools/page-ranges";
+import { PdfLoadError, pdfLoadErrorMessage } from "@/lib/tools/pdf-errors";
 import { getPdfPageCount, deletePdfPages } from "./delete-pdf-pages";
 
 const TOOL_SLUG = "delete-pdf-pages";
 
 export default function DeletePdfPagesTool() {
+  const tCommon = useTranslations("tools.common");
   const t = useTranslations("tools.delete_pdf_pages");
   const { limitState, trackStarted, trackCompleted, trackFailed, trackDownload } = useToolTracking(TOOL_SLUG);
 
@@ -29,8 +32,8 @@ export default function DeletePdfPagesTool() {
     setPageCount(null);
     try {
       setPageCount(await getPdfPageCount(f));
-    } catch {
-      setError(t("readFailed"));
+    } catch (e) {
+      setError(e instanceof PdfLoadError ? pdfLoadErrorMessage(e, tCommon) : t("readFailed"));
       setFile(null);
     }
   }
@@ -49,7 +52,13 @@ export default function DeletePdfPagesTool() {
       trackCompleted();
       trackDownload();
     } catch (e) {
-      setError(e instanceof Error ? e.message : t("deleteFailed"));
+      setError(
+        e instanceof PageRangeError
+          ? rangeErrorMessage(e, tCommon)
+          : e instanceof PdfLoadError
+            ? pdfLoadErrorMessage(e, tCommon)
+            : t("deleteFailed"),
+      );
       trackFailed("delete");
     } finally {
       setProcessing(false);

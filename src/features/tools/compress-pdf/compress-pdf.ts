@@ -1,5 +1,5 @@
 import { PDFDocument } from "pdf-lib";
-import { loadPdfDocument, renderPageToBlob, bytesToBlob } from "@/lib/tools/pdfjs-client";
+import { loadPdfDocument, renderPageToBlob, bytesToBlob, safeRenderScale, pdfjsErrorKind } from "@/lib/tools/pdfjs-client";
 
 export type CompressionLevel = "low" | "medium" | "high";
 
@@ -9,14 +9,6 @@ export const LEVEL_SETTINGS: Record<CompressionLevel, { dpi: number; quality: nu
   medium: { dpi: 120, quality: 0.72 },
   high: { dpi: 96, quality: 0.6 },
 };
-
-/**
- * Browsers cap canvas size (iOS Safari fails silently above ~16.7 million
- * pixels, producing blank pages). Oversized pages such as posters or
- * architectural drawings are rendered at a lower scale so they stay under it.
- */
-const MAX_CANVAS_SIDE = 4096;
-const MAX_CANVAS_PIXELS = 12_000_000;
 
 export type CompressErrorCode = "password" | "invalid" | "cancelled";
 
@@ -33,13 +25,6 @@ export interface CompressCancelToken {
 export interface CompressResult {
   blob: Blob;
   pageCount: number;
-}
-
-function renderScaleFor(widthPt: number, heightPt: number, dpi: number): number {
-  const wanted = dpi / 72;
-  const bySide = MAX_CANVAS_SIDE / Math.max(widthPt, heightPt);
-  const byArea = Math.sqrt(MAX_CANVAS_PIXELS / (widthPt * heightPt));
-  return Math.max(0.1, Math.min(wanted, bySide, byArea));
 }
 
 /**
@@ -59,8 +44,7 @@ export async function compressPdf(
   try {
     source = await loadPdfDocument(file);
   } catch (error) {
-    const name = error instanceof Error ? error.name : "";
-    throw new CompressError(name === "PasswordException" ? "password" : "invalid");
+    throw new CompressError(pdfjsErrorKind(error));
   }
 
   try {
@@ -73,7 +57,7 @@ export async function compressPdf(
 
       const page = await source.getPage(i);
       const { width, height } = page.getViewport({ scale: 1 }); // original size in points, rotation applied
-      const scale = renderScaleFor(width, height, dpi);
+      const scale = safeRenderScale(width, height, dpi);
 
       const blob = await renderPageToBlob(source, i, scale, "image/jpeg", quality);
       const image = await output.embedJpg(new Uint8Array(await blob.arrayBuffer()));

@@ -1,4 +1,5 @@
-import { EncryptedPDFError, PDFDocument } from "pdf-lib";
+import { PDFDocument } from "pdf-lib";
+import { isEncryptedPdfError } from "@/lib/tools/pdf-errors";
 import { bytesToBlob } from "@/lib/tools/pdfjs-client";
 
 export type MergeErrorCode = "unreadable" | "invalid" | "encrypted";
@@ -14,17 +15,6 @@ export class MergeError extends Error {
   ) {
     super(`${code}: ${fileName}`);
   }
-}
-
-/**
- * pdf-lib compiles its error classes to ES5, which breaks `instanceof` for
- * them (the thrown object is a plain Error), so an `instanceof
- * EncryptedPDFError` check never matches. Fall back to the message pdf-lib
- * uses for this case. Covered by a real encrypted file in the tests.
- */
-export function isEncryptedPdfError(error: unknown): boolean {
-  if (error instanceof EncryptedPDFError) return true;
-  return error instanceof Error && /\bencrypted\b/i.test(error.message);
 }
 
 export interface MergeResult {

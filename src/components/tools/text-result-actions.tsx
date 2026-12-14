@@ -3,10 +3,12 @@
 import * as React from "react";
 import { Copy, Check, Download, Trash2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { downloadBlob } from "@/lib/tools/file-utils";
 
 export function TextResultActions({
   text,
   filename,
+  mimeType = "text/plain",
   onClear,
   onCopy,
   onDownload,
@@ -17,6 +19,8 @@ export function TextResultActions({
 }: {
   text: string;
   filename?: string;
+  /** MIME type of the downloaded file; plain text unless the tool says otherwise. */
+  mimeType?: string;
   onClear?: () => void;
   onCopy?: () => void;
   onDownload?: () => void;
@@ -41,13 +45,7 @@ export function TextResultActions({
 
   function handleDownload() {
     if (!text || !filename) return;
-    const blob = new Blob([text], { type: "text/plain" });
-    const url = URL.createObjectURL(blob);
-    const link = document.createElement("a");
-    link.href = url;
-    link.download = filename;
-    link.click();
-    URL.revokeObjectURL(url);
+    downloadBlob(new Blob([text], { type: mimeType }), filename);
     onDownload?.();
   }
 

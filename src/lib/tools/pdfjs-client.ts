@@ -23,6 +23,27 @@ export async function getPdfjs() {
   return pdfjsLib;
 }
 
+/**
+ * Browsers cap canvas size (iOS Safari fails silently above ~16.7 million
+ * pixels and draws a blank page). Oversized pages such as posters or
+ * architectural drawings are rendered at a lower scale so they stay under it.
+ */
+const MAX_CANVAS_SIDE = 4096;
+const MAX_CANVAS_PIXELS = 12_000_000;
+
+/** The pdfjs render scale for `dpi` (PDF pages are 72 points per inch), lowered if the page would be too big to draw. */
+export function safeRenderScale(widthPt: number, heightPt: number, dpi: number): number {
+  const wanted = dpi / 72;
+  const bySide = MAX_CANVAS_SIDE / Math.max(widthPt, heightPt);
+  const byArea = Math.sqrt(MAX_CANVAS_PIXELS / (widthPt * heightPt));
+  return Math.max(0.1, Math.min(wanted, bySide, byArea));
+}
+
+/** Tells a password-protected PDF apart from a damaged one in an error thrown by pdfjs. */
+export function pdfjsErrorKind(error: unknown): "password" | "invalid" {
+  return error instanceof Error && error.name === "PasswordException" ? "password" : "invalid";
+}
+
 /** Loads a File into a pdfjs PDFDocumentProxy. */
 export async function loadPdfDocument(file: File) {
   const pdfjsLib = await getPdfjs();

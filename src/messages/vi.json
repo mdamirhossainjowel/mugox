@@ -221,7 +221,14 @@
       "tipsTitle": "Mẹo để có kết quả tốt nhất",
       "notPdfFile": "Đây không phải tệp PDF. Hãy chọn tệp có đuôi .pdf.",
       "pdfTooLarge": "PDF này lớn hơn {max} MB. Hãy chọn tệp nhỏ hơn.",
-      "cancel": "Hủy"
+      "cancel": "Hủy",
+      "rangeEmpty": "Nhập ít nhất một trang hoặc một khoảng trang, ví dụ 1-3, 5, 8-10.",
+      "rangeOutsideRange": "“{part}” nằm ngoài tài liệu này, tài liệu có {total} trang.",
+      "rangeOutsidePage": "Trang {page} nằm ngoài tài liệu này, tài liệu có {total} trang.",
+      "rangeInvalid": "“{part}” không phải trang hoặc khoảng trang hợp lệ. Hãy dùng số, dấu phẩy và dấu gạch ngang, như 1-3, 5, 8-10.",
+      "rangeRemovesAll": "Bạn không thể xóa tất cả các trang. Phải giữ lại ít nhất một trang.",
+      "pdfPassword": "PDF này có mật khẩu. Hãy gỡ mật khẩu rồi thử lại.",
+      "pdfUnreadable": "Không thể đọc tệp này như một PDF. Tệp có thể bị hỏng."
     },
     "index": {
       "title": "Công cụ trực tuyến miễn phí",
@@ -597,7 +604,7 @@
     },
     "json_formatter": {
       "title": "Định Dạng JSON",
-      "description": "Định dạng hoặc rút gọn JSON với xác thực tức thì và thông báo lỗi rõ ràng — trực tiếp trong trình duyệt của bạn.",
+      "description": "Định dạng, làm đẹp và rút gọn JSON trực tuyến. Kiểm tra JSON với lỗi chính xác theo dòng và cột, chọn thụt lề và sắp xếp khóa. Miễn phí, riêng tư, không tải lên.",
       "inputLabel": "JSON đầu vào",
       "inputPlaceholder": "{\"vi_du\": \"dán JSON của bạn tại đây\"}",
       "outputLabel": "Đầu ra",
@@ -605,35 +612,109 @@
       "prettify": "Định dạng",
       "minify": "Rút gọn",
       "howTo": [
-        "Dán JSON của bạn vào ô đầu vào.",
-        "Nhấp Định dạng để có đầu ra dễ đọc, có thụt lề, hoặc Rút gọn để nén nó lại.",
-        "Kiểm tra thông báo lỗi nếu JSON của bạn không hợp lệ.",
-        "Sao chép kết quả đã định dạng vào clipboard của bạn."
+        "Dán JSON vào khung bên trái, hoặc gõ vào. Công cụ kiểm tra khi bạn gõ và cho biết JSON có hợp lệ không.",
+        "Chọn thụt lề: 2 dấu cách, 4 dấu cách hoặc tab. Đánh dấu Sắp xếp khóa nếu muốn các khóa theo thứ tự A–Z.",
+        "Nhấp Làm đẹp để có kết quả dễ đọc, hoặc Rút gọn để có kết quả nhỏ nhất trên một dòng.",
+        "Nếu có lỗi, hãy đọc thông báo. Thông báo cho biết dòng và cột và chỉ ra vị trí. Sửa rồi thử lại.",
+        "Sao chép kết quả, hoặc tải xuống dưới dạng tệp .json."
       ],
       "features": [
-        "Định dạng với thụt lề 2 khoảng trắng hoặc rút gọn thành một dòng",
-        "Thông báo lỗi rõ ràng, cụ thể cho JSON không hợp lệ",
-        "Xử lý các đối tượng và mảng lồng nhau sâu",
-        "Hoạt động hoàn toàn phía máy khách — dữ liệu của bạn không được tải lên"
+        "Làm đẹp với 2 dấu cách, 4 dấu cách hoặc tab, hoặc rút gọn thành một dòng",
+        "Kiểm tra trực tiếp kèm dòng và cột của từng lỗi",
+        "Thông báo dễ hiểu cho các lỗi thường gặp như dấu phẩy thừa và dấu nháy đơn",
+        "Sắp xếp khóa A–Z khi bạn yêu cầu",
+        "Giữ nguyên số, văn bản và khóa lặp lại đúng như đã viết",
+        "Riêng tư: chạy trong trình duyệt, không có gì bị tải lên"
       ],
       "faq": [
         {
-          "question": "Tại sao nó nói JSON của tôi không hợp lệ?",
-          "answer": "Nguyên nhân phổ biến là dấu phẩy cuối, dấu ngoặc kép đơn thay vì kép, hoặc thiếu dấu ngoặc — thông báo lỗi cho biết trình phân tích cú pháp đã tìm thấy gì."
+          "question": "Vì sao công cụ báo JSON của tôi không hợp lệ?",
+          "answer": "Thông báo cho biết dòng, cột và vấn đề. Nguyên nhân phổ biến nhất là dấu phẩy sau phần tử cuối, dấu nháy đơn thay cho dấu nháy kép, thiếu dấu phẩy giữa các phần tử và khóa không có dấu nháy."
         },
         {
-          "question": "Sự khác biệt giữa định dạng và rút gọn là gì?",
-          "answer": "Định dạng thêm thụt lề và ngắt dòng để dễ đọc; rút gọn loại bỏ tất cả khoảng trắng không cần thiết để tạo ra đầu ra nhỏ nhất có thể."
+          "question": "Làm đẹp và rút gọn khác nhau thế nào?",
+          "answer": "Làm đẹp thêm ngắt dòng và thụt lề để con người đọc được JSON. Rút gọn bỏ mọi dấu cách và ngắt dòng thừa để tệp nhỏ nhất. Dữ liệu vẫn giữ nguyên."
         },
         {
-          "question": "Có giới hạn kích thước không?",
-          "answer": "Không có giới hạn cứng, mặc dù các tệp JSON rất lớn có thể mất thêm chút thời gian để xử lý."
+          "question": "Công cụ có thay đổi số hoặc văn bản của tôi không?",
+          "answer": "Không. Số, văn bản và thứ tự khóa giữ nguyên đúng như đã viết. Ví dụ 12345678901234567890 và 1.0 không bị làm tròn hay thay đổi. Các công cụ viết lại JSON bằng JavaScript có thể làm tròn số lớn; công cụ này thì không."
         },
         {
-          "question": "Dữ liệu JSON của tôi có được gửi đến máy chủ không?",
-          "answer": "Không — việc định dạng diễn ra hoàn toàn trong trình duyệt của bạn."
+          "question": "Sắp xếp khóa có làm thay đổi ý nghĩa không?",
+          "answer": "Sắp xếp chỉ đổi thứ tự khóa bên trong đối tượng, điều này không làm đổi ý nghĩa của dữ liệu. Mảng không bao giờ bị sắp xếp lại, vì thứ tự phần tử trong mảng rất quan trọng."
+        },
+        {
+          "question": "Tôi có thể dùng chú thích hoặc dấu nháy đơn không?",
+          "answer": "Không. JSON chuẩn không cho phép chú thích, dấu nháy đơn, khóa không có dấu nháy hay dấu phẩy thừa. Công cụ cho bạn biết chúng ở đâu để bạn xóa đi."
+        },
+        {
+          "question": "JSON của tôi có bị gửi lên máy chủ không?",
+          "answer": "Không. Mọi thứ diễn ra trong trình duyệt, nên phản hồi API, token và dữ liệu riêng tư ở lại trên thiết bị của bạn. MugoX chỉ ghi lại thống kê sử dụng ẩn danh, không bao giờ ghi JSON của bạn."
+        },
+        {
+          "question": "Có giới hạn dung lượng không?",
+          "answer": "Không có giới hạn cố định. Tệp vài megabyte vẫn dùng được, dù có thể mất một lúc, nhất là trên điện thoại. Công cụ dừng ở 1.000 cấp lồng nhau."
+        },
+        {
+          "question": "Khóa trùng lặp được xử lý ra sao?",
+          "answer": "Cả hai bản sao đều giữ nguyên trong kết quả đúng như bạn viết. Nhiều công cụ lặng lẽ bỏ một bản. Nếu thấy khóa lặp lại, hãy kiểm tra xem chương trình của bạn thực sự dùng giá trị nào."
         }
-      ]
+      ],
+      "aboutTitle": "Công cụ định dạng JSON để làm gì?",
+      "about": [
+        "JSON là định dạng văn bản mà các chương trình dùng để trao đổi dữ liệu. Khi bị nén vào một dòng, JSON rất khó đọc với con người. Công cụ định dạng JSON thêm ngắt dòng và thụt lề để bạn nhìn thấy cấu trúc, hoặc bỏ chúng đi để tệp nhỏ lại.",
+        "Công cụ này cũng kiểm tra JSON của bạn có hợp lệ không. Nếu không, nó nói rõ dòng và cột của lỗi bằng lời dễ hiểu, chẳng hạn thiếu dấu phẩy hoặc có dấu phẩy sau phần tử cuối, và chỉ ra vị trí chính xác.",
+        "Khác với nhiều công cụ định dạng, nó không thay đổi dữ liệu của bạn. Số lớn, số thập phân như 1.0, ký tự thoát trong văn bản và khóa lặp lại giữ nguyên đúng như bạn viết. Mọi thứ chạy trong trình duyệt, nên phản hồi API, token và dữ liệu riêng tư không bao giờ bị tải lên."
+      ],
+      "useCases": [
+        {
+          "title": "Đọc phản hồi API",
+          "text": "Biến phản hồi một dòng từ API hoặc tệp nhật ký thành thứ bạn có thể đọc và cuộn."
+        },
+        {
+          "title": "Sửa JSON bị lỗi",
+          "text": "Tìm đúng dòng thiếu dấu phẩy, dấu ngoặc hoặc dấu nháy trong một tệp cấu hình."
+        },
+        {
+          "title": "Dữ liệu nhỏ hơn",
+          "text": "Rút gọn JSON trước khi lưu hoặc gửi để bỏ dấu cách và ngắt dòng."
+        },
+        {
+          "title": "So sánh tệp",
+          "text": "Sắp xếp khóa và dùng cùng một thụt lề để có thể so sánh hai tệp JSON từng dòng."
+        }
+      ],
+      "tips": [
+        "JSON cần dấu nháy kép (\") quanh khóa và văn bản. Dấu nháy đơn và dấu nháy cong từ trình soạn thảo văn bản là lỗi.",
+        "JSON không cho phép chú thích hay dấu phẩy sau phần tử cuối. Nếu tệp của bạn có, có lẽ đó là JSON5 hoặc JavaScript chứ không phải JSON.",
+        "Nếu lỗi chỉ vào một dấu cách trông bình thường, đó có thể là ký tự cách đặc biệt vô hình sao chép từ trang web. Hãy xóa và gõ dấu cách thường.",
+        "Hãy rút gọn trước khi gửi JSON qua mạng, và làm đẹp khi cần đọc hoặc chỉnh sửa."
+      ],
+      "indentLabel": "Thụt lề",
+      "indent2": "2 dấu cách",
+      "indent4": "4 dấu cách",
+      "indentTab": "Tab",
+      "sortKeys": "Sắp xếp khóa A–Z",
+      "valid": "JSON hợp lệ",
+      "sizeChange": "{before} → {after}",
+      "errors": {
+        "unexpectedEnd": "JSON kết thúc quá sớm. Có thể đang thiếu dấu ngoặc hoặc dấu nháy đóng.",
+        "unexpectedChar": "Dòng {line}, cột {column}: ký tự không mong đợi “{char}”.",
+        "trailingComma": "Dòng {line}, cột {column}: có dấu phẩy trước dấu đóng. Hãy xóa dấu phẩy cuối.",
+        "singleQuote": "Dòng {line}, cột {column}: JSON cần dấu nháy kép, không phải dấu nháy đơn.",
+        "smartQuote": "Dòng {line}, cột {column}: đây là dấu nháy cong. JSON cần dấu nháy kép thẳng.",
+        "unquotedKey": "Dòng {line}, cột {column}: khóa phải được viết trong dấu nháy kép.",
+        "missingComma": "Dòng {line}, cột {column}: thiếu dấu phẩy trước phần này.",
+        "missingColon": "Dòng {line}, cột {column}: thiếu dấu hai chấm sau khóa.",
+        "invalidNumber": "Dòng {line}, cột {column}: đây không phải số JSON hợp lệ. Số không được bắt đầu bằng + hoặc dấu chấm, có số 0 thừa ở đầu như 007, hay kết thúc bằng dấu chấm.",
+        "invalidLiteral": "Dòng {line}, cột {column}: “{word}” không phải JSON hợp lệ. Hãy dùng true, false hoặc null viết thường, hoặc đặt văn bản trong dấu nháy kép.",
+        "invalidEscape": "Dòng {line}, cột {column}: sau dấu gạch chéo ngược trong văn bản là một ký tự không hợp lệ. Để viết dấu gạch chéo ngược, hãy gõ hai dấu.",
+        "controlChar": "Dòng {line}, cột {column}: văn bản trong dấu nháy không được chứa ngắt dòng hay tab thật. Hãy viết là \\n hoặc \\t.",
+        "comment": "Dòng {line}, cột {column}: JSON không cho phép chú thích. Hãy xóa chúng.",
+        "extraData": "Dòng {line}, cột {column}: có văn bản thừa sau phần kết thúc của JSON.",
+        "weirdSpace": "Dòng {line}, cột {column}: đây là ký tự cách ẩn hoặc đặc biệt ({code}). Hãy xóa và gõ dấu cách thường.",
+        "tooDeep": "JSON lồng nhau hơn {max} cấp, công cụ này không thể xử lý."
+      }
     },
     "bmi_calculator": {
       "title": "Máy Tính BMI",
@@ -1409,50 +1490,110 @@
     },
     "split_pdf": {
       "title": "Tách PDF",
-      "description": "Trích xuất một dải trang từ PDF, hoặc tách mỗi trang thành một tệp riêng, tải xuống từng tệp hoặc dưới dạng zip.",
+      "description": "Tách PDF thành nhiều tệp riêng hoặc chỉ lấy những trang bạn cần. Tách theo khoảng trang, từng trang hoặc cứ vài trang một — miễn phí, ngay trong trình duyệt, không tải lên.",
       "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
       "dropzoneHint": "Chỉ PDF · tối đa 50MB",
       "readFailed": "Không thể đọc tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
-      "customRange": "Dải tùy chỉnh",
-      "splitEveryPage": "Tách mọi trang",
-      "pagesToExtract": "Các trang cần trích xuất",
+      "pagesToExtract": "Trang",
       "rangePlaceholder": "vd. 1-3, 5, 8-10",
       "pageCountHint": "Tài liệu này có {count} trang.",
-      "disclosure": "Các trang được trích xuất giữ nguyên chất lượng gốc hoàn toàn — văn bản vẫn có thể chọn được.",
+      "disclosure": "Các trang được sao chép nguyên trạng, nên văn bản vẫn chọn được và chất lượng không đổi.",
       "splitFailed": "Tách thất bại. Vui lòng kiểm tra lại dải trang của bạn.",
-      "doneMessage": "Đã tải xuống PDF đã tách thành công.",
+      "doneMessage": "Đã tách xong.",
       "splitButton": "Tách PDF",
       "newFile": "Tệp mới",
       "howTo": [
-        "Thả hoặc chọn PDF bạn muốn tách.",
-        "Chọn dải trang tùy chỉnh, hoặc tách mọi trang thành tệp riêng.",
-        "Với dải tùy chỉnh, nhập các trang như \"1-3, 5, 8-10\".",
-        "Nhấp Tách PDF — bạn sẽ nhận được một tệp, hoặc một tệp zip nếu có nhiều kết quả."
+        "Thêm PDF của bạn bằng cách thả vào khung hoặc nhấp để chọn (tối đa 50 MB). Số trang sẽ hiện ra.",
+        "Chọn cách tách: các trang vào một tệp, mỗi khoảng trang một tệp, hoặc số trang cố định mỗi tệp.",
+        "Nhập các trang, ví dụ 1-3, 5, 8-10. Viết 7- để chỉ từ trang 7 đến hết. Hoặc nhập mỗi tệp có bao nhiêu trang.",
+        "Xem phần tóm tắt dưới khung. Nó cho biết bạn sẽ nhận được bao nhiêu tệp. Nếu có trang nằm ngoài tài liệu, sẽ có thông báo.",
+        "Nhấp Tách PDF. Bạn nhận được một PDF, hoặc một tệp zip chứa tất cả các tệp."
       ],
       "features": [
-        "Trích xuất một dải trang cụ thể, hoặc tách từng trang riêng lẻ",
-        "Nhiều kết quả sẽ tự động được đóng gói thành một tệp zip",
-        "Giữ nguyên chất lượng gốc hoàn toàn — văn bản vẫn có thể chọn được",
-        "Không tải lên — xử lý hoàn toàn trên trình duyệt của bạn"
+        "Ba cách tách: các trang vào một tệp, mỗi khoảng trang một tệp, hoặc số trang cố định mỗi tệp",
+        "Tóm tắt trực tiếp số tệp bạn sẽ nhận được",
+        "Khoảng trang như 1-3, 5, 8-10, hoặc 7- cho từ trang 7 đến hết",
+        "Chấp nhận số và dấu phẩy gõ bằng ngôn ngữ của bạn, như chữ số Ả Rập, Hindi hay Bengal",
+        "Các tệp trong zip được đặt tên theo trang và xếp đúng thứ tự",
+        "Chạy trong trình duyệt — PDF của bạn không bao giờ bị tải lên"
       ],
       "faq": [
         {
-          "question": "Làm thế nào để nhập dải trang?",
-          "answer": "Dùng dấu phẩy để phân tách các trang hoặc dải trang, như \"1-3, 5, 8-10\" — thao tác này trích xuất trang 1 đến 3, trang 5, và trang 8 đến 10."
+          "question": "Tôi viết các trang như thế nào?",
+          "answer": "Ngăn cách các trang hoặc khoảng trang bằng dấu phẩy, như 1-3, 5, 8-10. Nghĩa là trang 1 đến 3, trang 5 và trang 8 đến 10. Viết 7- để chỉ từ trang 7 đến hết tài liệu."
         },
         {
-          "question": "Điều gì xảy ra nếu tôi chọn \"tách mọi trang\"?",
-          "answer": "Mỗi trang sẽ trở thành một tệp PDF riêng, và vì đó là nhiều tệp, chúng sẽ được đóng gói thành một tệp zip duy nhất để tải xuống."
+          "question": "Ba cách này khác nhau thế nào?",
+          "answer": "“Các trang vào một tệp” ghép mọi trang bạn liệt kê vào một PDF. “Mỗi khoảng trang một tệp” tạo một PDF riêng cho mỗi khoảng trang. “Số trang cố định mỗi tệp” cắt cả tài liệu thành các phần bằng nhau, ví dụ cứ 5 trang."
         },
         {
-          "question": "Việc tách có làm giảm chất lượng không?",
-          "answer": "Không — các trang được sao chép theo cấu trúc, không được kết xuất lại thành hình ảnh, vì vậy chất lượng văn bản và hình ảnh được giữ nguyên hoàn toàn."
+          "question": "Làm sao để mỗi trang thành một tệp riêng?",
+          "answer": "Chọn “Số trang cố định mỗi tệp” và nhập 1. Bạn nhận được một PDF cho mỗi trang, gộp trong một tệp zip."
         },
         {
-          "question": "Tệp PDF của tôi có được tải lên máy chủ không?",
-          "answer": "Không, toàn bộ quá trình xử lý diễn ra cục bộ trên trình duyệt của bạn."
+          "question": "Tách có làm giảm chất lượng không?",
+          "answer": "Không. Các trang được sao chép nguyên trạng, không bị chuyển thành ảnh, nên văn bản, hình ảnh và phông chữ giữ nguyên."
+        },
+        {
+          "question": "PDF của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Việc tách chạy trong trình duyệt và tệp không bao giờ rời khỏi thiết bị. MugoX chỉ ghi lại thống kê sử dụng ẩn danh như cách tách, không bao giờ ghi tài liệu của bạn."
+        },
+        {
+          "question": "Vì sao công cụ báo PDF của tôi có mật khẩu?",
+          "answer": "Công cụ không thể mở PDF bị khóa. Hãy gỡ mật khẩu trong chương trình bạn đã dùng tạo tệp, lưu một bản sao rồi dùng bản sao đó."
+        },
+        {
+          "question": "Vì sao tệp zip có thể lớn hơn PDF gốc?",
+          "answer": "Các trang thường dùng chung phông chữ và hình ảnh. Khi mỗi trang được lưu thành tệp riêng, mỗi tệp cần bản sao riêng của những gì trang đó dùng, nên tổng dung lượng có thể lớn hơn bản gốc."
+        },
+        {
+          "question": "Số trang có khớp với số in trên trang không?",
+          "answer": "Không. Công cụ đếm các trang của tệp PDF từ 1, kể cả khi số in bắt đầu muộn hơn hoặc dùng chữ số La Mã. Hãy dùng số trang dưới khung để kiểm tra."
         }
-      ]
+      ],
+      "aboutTitle": "Tách PDF hoạt động thế nào?",
+      "about": [
+        "Tách PDF nghĩa là cắt một tài liệu thành các tài liệu nhỏ hơn. Có thể bạn chỉ muốn gửi vài trang, tách các chương hoặc hóa đơn, hoặc chia một bản quét lớn thành nhiều phần. Công cụ này cho bạn ba cách để làm việc đó.",
+        "“Các trang vào một tệp” lấy các trang bạn liệt kê và ghép vào một PDF mới. “Mỗi khoảng trang một tệp” biến mỗi khoảng trang bạn viết thành một tệp riêng, nên 1-3, 4-6 cho ra hai PDF. “Số trang cố định mỗi tệp” bắt đầu một PDF mới sau một số trang nhất định, ví dụ cứ 5 trang, hoặc từng trang một.",
+        "Các trang được sao chép nguyên trạng, nên văn bản vẫn chọn được và chất lượng không đổi. Mọi thứ chạy trong trình duyệt và PDF của bạn không bao giờ bị tải lên. Khi có nhiều hơn một tệp, chúng được gửi cùng nhau trong một tệp zip."
+      ],
+      "useCases": [
+        {
+          "title": "Chỉ gửi một số trang",
+          "text": "Lấy những trang ai đó cần thay vì gửi email cả tài liệu."
+        },
+        {
+          "title": "Tách chương hoặc báo cáo",
+          "text": "Cắt tài liệu dài tại các điểm chuyển chương, mỗi khoảng trang một tệp."
+        },
+        {
+          "title": "Chia bản quét lớn",
+          "text": "Cắt bản quét nhiều trang thành các phần 10 hoặc 20 trang."
+        },
+        {
+          "title": "Mỗi trang một tệp",
+          "text": "Biến một chồng biểu mẫu hoặc hóa đơn đã quét thành các tệp riêng, mỗi trang một tệp."
+        }
+      ],
+      "tips": [
+        "Hãy dùng số trang hiển thị dưới khung để kiểm tra các số của bạn. Trang 1 là trang đầu của tệp PDF, có thể khác với số in trên trang.",
+        "Để cắt tài liệu thành các chương, hãy viết các khoảng trang nối tiếp nhau, như 1-12, 13-30, 31-. Khi đó mỗi trang được dùng đúng một lần.",
+        "Các tệp trong zip được đánh số có số 0 ở đầu, nên xếp đúng thứ tự trên mọi máy tính.",
+        "Để ghép các tệp lại sau này, hãy dùng công cụ Ghép PDF."
+      ],
+      "modeLabel": "Cách tách",
+      "modeExtract": "Các trang vào một tệp",
+      "modeRanges": "Mỗi khoảng trang một tệp",
+      "modeEvery": "Số trang cố định mỗi tệp",
+      "modeExtractHint": "Tất cả các trang bạn liệt kê được ghép vào một PDF mới.",
+      "modeRangesHint": "Mỗi khoảng trang bạn liệt kê trở thành một PDF riêng. Ví dụ 1-3, 4-6 tạo ra hai tệp.",
+      "modeEveryHint": "Một PDF mới bắt đầu sau mỗi số trang nhất định. Dùng 1 để có một tệp cho mỗi trang.",
+      "rangesPlaceholder": "vd. 1-3, 4-6, 7-",
+      "perFileLabel": "Số trang mỗi tệp",
+      "summaryPages": "Số trang đã chọn: {count} trên {total}",
+      "summaryFiles": "Số tệp sẽ tạo: {files}",
+      "creatingFile": "Đang tạo tệp {current} trên {total}…",
+      "doneDetail": "Số tệp: {files}, tổng dung lượng: {size}."
     },
     "compress_pdf": {
       "title": "Nén PDF",
@@ -1785,7 +1926,7 @@
     },
     "pdf_to_jpg": {
       "title": "PDF sang JPG",
-      "description": "Chuyển đổi mọi trang của PDF thành ảnh JPG hoặc PNG, với độ phân giải có thể điều chỉnh.",
+      "description": "Chuyển các trang PDF thành ảnh JPG hoặc PNG miễn phí ngay trong trình duyệt. Chọn trang và độ phân giải — không tải lên, không cần đăng ký.",
       "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
       "dropzoneHint": "Chỉ PDF · tối đa 50MB",
       "formatLabel": "Định dạng đầu ra",
@@ -1802,35 +1943,89 @@
       "convertButton": "Chuyển đổi sang ảnh",
       "newFile": "Tệp mới",
       "howTo": [
-        "Thả hoặc chọn PDF bạn muốn chuyển đổi.",
-        "Chọn JPG hoặc PNG, và độ phân giải.",
-        "Nhấp Chuyển đổi sang ảnh.",
-        "PDF một trang sẽ tải xuống dưới dạng một ảnh; PDF nhiều trang sẽ tải xuống dưới dạng zip."
+        "Thêm PDF của bạn bằng cách thả vào khung hoặc nhấp để chọn (tối đa 50 MB). Số trang sẽ hiện ra.",
+        "Để chỉ chuyển một số trang, hãy nhập chúng, ví dụ 1-3, 5. Để trống ô để chuyển tất cả các trang.",
+        "Chọn JPG hoặc PNG và một độ phân giải. 150 DPI phù hợp với hầu hết màn hình; chọn 300 DPI để in.",
+        "Nhấp Chuyển đổi sang ảnh và đợi. Với PDF dài, bạn có thể xem bộ đếm trang và nhấn Hủy bất cứ lúc nào.",
+        "Ảnh của bạn được tải xuống, hoặc một tệp zip nếu có nhiều trang."
       ],
       "features": [
-        "Chuyển đổi mọi trang sang JPG hoặc PNG",
-        "Ba mức độ phân giải để cân bằng chất lượng và dung lượng tệp",
-        "PDF nhiều trang được đóng gói thành một tệp zip tiện lợi",
-        "Xử lý hoàn toàn trên trình duyệt của bạn"
+        "Chuyển tất cả các trang, hoặc chỉ những trang bạn chọn",
+        "JPG cho tệp nhỏ, PNG cho chữ sắc nét và hình vẽ nét",
+        "Ba độ phân giải: 96, 150 và 300 DPI",
+        "Mỗi ảnh giữ nguyên hình dạng và hướng của trang",
+        "Nhiều trang đến trong một tệp zip với tên tệp được sắp xếp",
+        "Riêng tư: chạy trong trình duyệt, không có gì bị tải lên"
       ],
       "faq": [
         {
           "question": "Tôi nên chọn độ phân giải nào?",
-          "answer": "\"Tiêu chuẩn\" phù hợp để xem nhanh; chọn \"Cao\" hoặc \"Rất cao\" nếu bạn cần phóng to hoặc in ảnh."
+          "answer": "96 DPI đủ để xem nhanh trên màn hình. 150 DPI phù hợp với hầu hết nhu cầu, còn 300 DPI tốt nhất để in hoặc phóng to. Độ phân giải cao hơn tạo ra tệp lớn hơn."
         },
         {
           "question": "Tôi nên chọn JPG hay PNG?",
-          "answer": "JPG tạo ra tệp nhỏ hơn và phù hợp với hầu hết tài liệu; PNG không mất dữ liệu và tốt hơn nếu trang có văn bản nhỏ hoặc hình vẽ đường nét bạn muốn giữ nguyên chính xác."
+          "answer": "JPG tạo tệp nhỏ hơn và phù hợp với ảnh chụp và bản quét. PNG giữ chữ và hình vẽ nét hoàn toàn sắc nét nhưng tệp lớn hơn."
         },
         {
-          "question": "Tại sao tôi nhận được tệp zip?",
-          "answer": "Khi PDF của bạn có nhiều hơn một trang, mỗi trang sẽ trở thành một ảnh riêng, vì vậy chúng được đóng gói thành zip để tải xuống một lần."
+          "question": "Làm sao để chỉ chuyển một số trang?",
+          "answer": "Nhập các trang vào ô Trang, ví dụ 1-3, 5, 8-10. Để trống để chuyển cả PDF. Bạn cũng có thể viết 7- để chỉ từ trang 7 đến hết."
         },
         {
-          "question": "Tệp PDF của tôi có được tải lên đâu không?",
-          "answer": "Không, việc chuyển đổi diễn ra hoàn toàn trên trình duyệt của bạn."
+          "question": "Vì sao tôi nhận được tệp zip?",
+          "answer": "Khi kết quả có hơn một trang, mỗi trang là một ảnh riêng nên chúng được gói vào một tệp zip. Chọn một trang duy nhất để nhận một ảnh."
+        },
+        {
+          "question": "PDF của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Việc chuyển đổi chạy trong trình duyệt và tệp không bao giờ rời khỏi thiết bị. MugoX chỉ ghi lại thống kê sử dụng ẩn danh như định dạng bạn chọn, không bao giờ ghi tài liệu của bạn."
+        },
+        {
+          "question": "Vì sao công cụ báo PDF của tôi có mật khẩu?",
+          "answer": "Công cụ không thể mở PDF bị khóa. Hãy gỡ mật khẩu trong chương trình bạn đã dùng tạo tệp, lưu một bản sao rồi dùng bản sao đó."
+        },
+        {
+          "question": "Vì sao ảnh nhỏ hơn dự kiến với trang rất lớn?",
+          "answer": "Các trang rất lớn, như áp phích, được tự động thu nhỏ để ảnh không vượt quá khoảng 4.096 điểm ảnh ở cạnh dài nhất. Điều này giúp điện thoại và trình duyệt không bị hết bộ nhớ."
+        },
+        {
+          "question": "Tôi còn chọn được chữ trong ảnh không?",
+          "answer": "Không. Chữ trở thành một phần của ảnh nên không thể chọn hay tìm kiếm. Để giữ lại chữ, hãy dùng PDF gốc."
         }
-      ]
+      ],
+      "aboutTitle": "Công cụ chuyển PDF sang JPG làm gì?",
+      "about": [
+        "Công cụ này biến các trang của PDF thành hình ảnh. Mỗi trang trở thành một ảnh JPG hoặc PNG mà bạn có thể mở trên mọi thiết bị, đăng lên website, thêm vào slide hoặc gửi trong cuộc trò chuyện.",
+        "Bạn chọn trang nào cần chuyển (hoặc để trống ô để chuyển tất cả), định dạng ảnh và độ phân giải. Một trang được tải về dưới dạng một ảnh. Nhiều trang đến cùng nhau trong một tệp zip, đặt tên là page-01, page-02 và tiếp tục như vậy.",
+        "Mọi thứ diễn ra trong trình duyệt của bạn nên PDF không bao giờ bị tải lên. Các trang rất lớn được tự động thu nhỏ để điện thoại xử lý được."
+      ],
+      "useCases": [
+        {
+          "title": "Chia sẻ một trang dưới dạng ảnh",
+          "text": "Gửi một trang PDF trong cuộc trò chuyện hoặc đăng lên mạng, nơi ảnh dùng tiện hơn tệp."
+        },
+        {
+          "title": "Dùng các trang trong slide hoặc tài liệu",
+          "text": "Đưa một trang PDF vào bài thuyết trình, website hoặc tài liệu văn bản dưới dạng ảnh."
+        },
+        {
+          "title": "Tạo ảnh thu nhỏ và bản xem trước",
+          "text": "Tạo ảnh xem trước cho trang đầu của một báo cáo hoặc thực đơn."
+        },
+        {
+          "title": "In ấn hoặc phần mềm cần ảnh",
+          "text": "Biến các trang thành ảnh 300 DPI để in hoặc cho phần mềm chỉ nhận hình ảnh."
+        }
+      ],
+      "tips": [
+        "Chọn JPG cho ảnh chụp và trang đã quét. Chọn PNG cho trang có chữ sắc nét, biểu đồ hoặc logo, nơi JPG có thể để lại viền mờ.",
+        "Dùng 96 DPI để xem nhanh trên màn hình, 150 DPI cho hầu hết nhu cầu và 300 DPI để in. DPI càng cao thì tệp càng lớn và chờ càng lâu.",
+        "Để chỉ chuyển một trang, hãy nhập số trang đó. Bạn sẽ nhận một ảnh thay vì zip.",
+        "Để chuyển ảnh trở lại thành PDF sau này, hãy dùng công cụ Ảnh sang PDF."
+      ],
+      "pagesLabel": "Trang",
+      "pagesPlaceholder": "Tất cả, hoặc ví dụ 1-3, 5",
+      "pagesHint": "Số trang trong PDF này: {count}",
+      "selectedSummary": "Số trang sẽ chuyển: {count}",
+      "doneDetail": "Tổng dung lượng: {size}."
     },
     "pdf_to_word": {
       "title": "PDF sang Word",

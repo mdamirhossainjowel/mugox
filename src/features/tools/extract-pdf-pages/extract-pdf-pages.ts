@@ -1,17 +1,15 @@
 import { PDFDocument } from "pdf-lib";
 import { bytesToBlob } from "@/lib/tools/pdfjs-client";
 import { parsePageRanges } from "@/lib/tools/page-ranges";
+import { loadEditablePdf } from "@/lib/tools/pdf-errors";
 
 export async function getPdfPageCount(file: File): Promise<number> {
-  const bytes = await file.arrayBuffer();
-  const doc = await PDFDocument.load(bytes, { ignoreEncryption: true });
-  return doc.getPageCount();
+  return (await loadEditablePdf(file)).getPageCount();
 }
 
 export async function extractPdfPages(file: File, ranges: string, pageCount: number): Promise<Blob> {
   const indices = parsePageRanges(ranges, pageCount);
-  const bytes = await file.arrayBuffer();
-  const srcDoc = await PDFDocument.load(bytes, { ignoreEncryption: true });
+  const srcDoc = await loadEditablePdf(file);
 
   const outDoc = await PDFDocument.create();
   const copied = await outDoc.copyPages(srcDoc, indices);
