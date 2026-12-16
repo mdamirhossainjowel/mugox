@@ -228,7 +228,13 @@
       "rangeInvalid": "“{part}” không phải trang hoặc khoảng trang hợp lệ. Hãy dùng số, dấu phẩy và dấu gạch ngang, như 1-3, 5, 8-10.",
       "rangeRemovesAll": "Bạn không thể xóa tất cả các trang. Phải giữ lại ít nhất một trang.",
       "pdfPassword": "PDF này có mật khẩu. Hãy gỡ mật khẩu rồi thử lại.",
-      "pdfUnreadable": "Không thể đọc tệp này như một PDF. Tệp có thể bị hỏng."
+      "pdfUnreadable": "Không thể đọc tệp này như một PDF. Tệp có thể bị hỏng.",
+      "pickerSelectAll": "Chọn tất cả",
+      "pickerOdd": "Trang lẻ",
+      "pickerEven": "Trang chẵn",
+      "pickerClear": "Bỏ chọn",
+      "pickerHint": "Nhấp vào ảnh của một trang để chọn hoặc bỏ chọn.",
+      "pickerPage": "Trang {page}"
     },
     "index": {
       "title": "Công cụ trực tuyến miễn phí",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "Xóa Trang PDF",
-      "description": "Xóa các trang cụ thể khỏi PDF bằng cách nhập số trang hoặc dải trang cần xóa.",
+      "description": "Xóa trang khỏi PDF. Nhấp vào các trang muốn xóa hoặc gõ số trang — trang đã xóa thật sự biến mất khỏi tệp. Miễn phí, trong trình duyệt.",
       "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
       "dropzoneHint": "Chỉ PDF · tối đa 50MB",
       "readFailed": "Không thể đọc tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Xóa trang",
       "newFile": "Tệp mới",
       "howTo": [
-        "Thả hoặc chọn PDF bạn muốn chỉnh sửa.",
-        "Nhập số trang hoặc dải trang bạn muốn xóa, như \"1-3, 5, 8-10\".",
-        "Nhấp Xóa trang để tải xuống PDF đã chỉnh sửa.",
-        "Phải còn lại ít nhất một trang trong tài liệu."
+        "Thêm PDF của bạn bằng cách thả vào khung hoặc nhấp để chọn (tối đa 50 MB). Ảnh nhỏ của các trang sẽ hiện ra.",
+        "Nhấp vào từng trang bạn muốn xóa, hoặc gõ số trang, ví dụ 2, 5-7. Các trang được đánh dấu xóa hiện dấu X đỏ.",
+        "Xem dòng dưới khung. Dòng này cho biết sẽ xóa bao nhiêu trang và còn lại bao nhiêu. Bạn không thể xóa tất cả các trang.",
+        "Nhấp Xóa trang.",
+        "PDF mới của bạn được tải xuống mà không có những trang đó."
       ],
       "features": [
-        "Xóa từng trang riêng lẻ hoặc dải trang chỉ trong một bước",
-        "Giữ nguyên chất lượng của các trang còn lại",
-        "Cú pháp dải trang đơn giản, phân tách bằng dấu phẩy",
-        "Xử lý hoàn toàn trên trình duyệt của bạn"
+        "Nhấp vào ảnh trang để đánh dấu xóa, hoặc gõ số trang",
+        "Hiển thị sẽ xóa bao nhiêu trang và còn lại bao nhiêu",
+        "Trang lẻ hoặc trang chẵn chỉ với một cú nhấp",
+        "Các trang đã xóa không bị giấu bên trong tệp mới",
+        "Ngăn bạn xóa tất cả các trang",
+        "Riêng tư: chạy trong trình duyệt, không có gì bị tải lên"
       ],
       "faq": [
         {
-          "question": "Tôi có thể xóa hết tất cả các trang không?",
-          "answer": "Không — phải còn lại ít nhất một trang trong tài liệu kết quả."
+          "question": "Làm sao để chọn trang cần xóa?",
+          "answer": "Nhấp vào ảnh của từng trang muốn bỏ, hoặc gõ số vào khung, như 2, 5-7. Viết 7- để chỉ từ trang 7 đến hết tài liệu."
         },
         {
-          "question": "Làm thế nào để chỉ định các trang cần xóa?",
-          "answer": "Dùng dấu phẩy để phân tách các trang hoặc dải trang, như \"1-3, 5, 8-10\" để xóa trang 1 đến 3, trang 5, và trang 8 đến 10."
+          "question": "Các trang đã xóa có thật sự biến mất khỏi tệp không?",
+          "answer": "Có. Tệp mới chỉ được dựng từ các trang bạn giữ, nên các trang đã xóa cùng văn bản và hình ảnh của chúng không được lưu bên trong. Một số công cụ chỉ ẩn trang, khi đó nội dung vẫn có thể được khôi phục."
         },
         {
-          "question": "Điều này có ảnh hưởng đến chất lượng của các trang còn lại không?",
-          "answer": "Không, các trang còn lại được sao chép mà không kết xuất lại, vì vậy chất lượng và văn bản có thể chọn được vẫn được giữ nguyên."
+          "question": "Tôi có thể xóa tất cả các trang không?",
+          "answer": "Không. Phải giữ lại ít nhất một trang. Nếu bạn chọn tất cả các trang, công cụ sẽ báo."
         },
         {
-          "question": "Tệp PDF của tôi có được tải lên máy chủ không?",
-          "answer": "Không, mọi thứ diễn ra cục bộ trên trình duyệt của bạn."
+          "question": "Xóa có làm giảm chất lượng các trang còn lại không?",
+          "answer": "Không. Các trang bạn giữ được sao chép nguyên trạng, nên văn bản, hình ảnh và phông chữ giữ nguyên."
+        },
+        {
+          "question": "Tệp gốc của tôi có bị thay đổi không?",
+          "answer": "Không. Công cụ tạo một tệp mới và để nguyên tệp gốc của bạn."
+        },
+        {
+          "question": "PDF của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Việc xóa chạy trong trình duyệt và tệp không bao giờ rời khỏi thiết bị. MugoX chỉ ghi lại thống kê sử dụng ẩn danh, không bao giờ ghi tài liệu của bạn."
+        },
+        {
+          "question": "Vì sao công cụ báo PDF của tôi có mật khẩu?",
+          "answer": "Công cụ không thể mở PDF bị khóa. Hãy gỡ mật khẩu trong chương trình bạn đã dùng tạo tệp, lưu một bản sao rồi dùng bản sao đó."
+        },
+        {
+          "question": "Tôi có thể hoàn tác việc xóa không?",
+          "answer": "Tệp gốc của bạn không bị thay đổi, nên chỉ cần mở lại và chọn các trang khác. Tệp mới không thể lấy lại các trang đã xóa, đó là lý do chúng thật sự biến mất."
         }
-      ]
+      ],
+      "aboutTitle": "Xóa trang PDF hoạt động thế nào?",
+      "about": [
+        "Xóa trang tạo ra một PDF mới không có những trang bạn chọn. Hãy dùng để bỏ trang trống, bìa cũ, trang có thông tin riêng tư hoặc bất cứ thứ gì bạn không cần.",
+        "Nhấp vào ảnh các trang để đánh dấu xóa, hoặc gõ số trang như 2, 5-7. Các trang được đánh dấu hiện dấu X đỏ. Các nút nhanh chọn trang lẻ hoặc trang chẵn, hữu ích khi bản quét có mặt sau trống.",
+        "Các trang đã xóa không chỉ bị ẩn. Tệp mới được dựng từ các trang bạn giữ, nên các trang đã xóa và nội dung của chúng không được lưu bên trong. Tệp gốc không bao giờ bị thay đổi, và mọi thứ chạy trong trình duyệt — không có gì bị tải lên."
+      ],
+      "useCases": [
+        {
+          "title": "Bỏ trang trống",
+          "text": "Loại các trang trống do máy quét hoặc máy in thêm vào."
+        },
+        {
+          "title": "Xóa thông tin riêng tư",
+          "text": "Bỏ trang chứa thông tin cá nhân trước khi chia sẻ tài liệu."
+        },
+        {
+          "title": "Cắt bìa cũ hoặc ghi chú",
+          "text": "Bỏ trang bìa, trang đã lỗi thời hoặc trang ghi chú."
+        },
+        {
+          "title": "Rút gọn tài liệu",
+          "text": "Chỉ giữ những trang quan trọng trước khi gửi hoặc in."
+        }
+      ],
+      "tips": [
+        "Hãy nhìn các ảnh trước khi nhấp Xóa trang. Các trang có dấu X đỏ là những trang sẽ bị bỏ.",
+        "Nếu bạn quét tài liệu hai mặt và các mặt sau trống, hãy chọn Trang chẵn rồi kiểm tra từng trang.",
+        "Công cụ không bao giờ thay đổi tệp gốc của bạn, nên bạn luôn có thể bắt đầu lại từ đó.",
+        "Số trang được đếm từ 1 trong tệp PDF. Số in trên trang có thể khác."
+      ],
+      "summaryDelete": "Số trang sẽ xóa: {count}. Số trang còn lại: {left}",
+      "doneDetail": "Số trang trong tệp mới: {count}, dung lượng: {size}."
     },
     "extract_pdf_pages": {
       "title": "Trích Xuất Trang PDF",
-      "description": "Lấy ra các trang cụ thể từ PDF thành một tài liệu mới, nhỏ hơn.",
+      "description": "Trích các trang cụ thể từ PDF sang một tệp mới. Nhấp vào ảnh trang hoặc gõ số trang — miễn phí, trong trình duyệt, không tải lên.",
       "dropzoneTitle": "Thả tệp PDF của bạn vào đây",
       "dropzoneHint": "Chỉ PDF · tối đa 50MB",
       "readFailed": "Không thể đọc tệp PDF này — có thể bị hỏng hoặc được bảo vệ bằng mật khẩu.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Trích xuất trang",
       "newFile": "Tệp mới",
       "howTo": [
-        "Thả hoặc chọn PDF bạn muốn trích xuất trang.",
-        "Nhập số trang hoặc dải trang bạn muốn giữ lại, như \"1-3, 5, 8-10\".",
-        "Nhấp Trích xuất trang để tải xuống PDF mới chỉ chứa những trang đó.",
-        "Tệp gốc không bị thay đổi."
+        "Thêm PDF của bạn bằng cách thả vào khung hoặc nhấp để chọn (tối đa 50 MB). Ảnh nhỏ của các trang sẽ hiện ra.",
+        "Nhấp vào các trang bạn muốn giữ, hoặc gõ chúng, ví dụ 1-3, 5. Viết 7- để chỉ từ trang 7 đến hết. Lẻ và Chẵn chọn cách một trang.",
+        "Xem dòng dưới khung. Dòng này cho biết đã chọn bao nhiêu trang.",
+        "Nhấp Trích trang.",
+        "PDF mới của bạn được tải xuống. Các trang theo cùng thứ tự như bản gốc."
       ],
       "features": [
-        "Trích xuất các trang hoặc dải trang cụ thể thành PDF mới",
-        "Giữ nguyên chất lượng đầy đủ và văn bản có thể chọn được",
-        "Cú pháp dải trang đơn giản, phân tách bằng dấu phẩy",
-        "Xử lý hoàn toàn trên trình duyệt của bạn"
+        "Nhấp vào ảnh trang để chọn, hoặc gõ số trang",
+        "Chọn tất cả, trang lẻ hoặc trang chẵn chỉ với một cú nhấp",
+        "Khoảng trang như 1-3, 5, 8-10, hoặc 7- cho từ trang 7 đến hết",
+        "Chấp nhận số gõ bằng ngôn ngữ của bạn, như chữ số Ả Rập, Hindi hay Bengal",
+        "Các trang giữ nguyên chất lượng gốc và văn bản vẫn chọn được",
+        "Riêng tư: chạy trong trình duyệt, không có gì bị tải lên"
       ],
       "faq": [
         {
-          "question": "Sự khác biệt giữa công cụ này và Xóa Trang PDF là gì?",
-          "answer": "Công cụ này chỉ giữ lại các trang bạn chỉ định (mọi thứ khác bị loại bỏ); Xóa Trang PDF làm điều ngược lại — nó xóa các trang bạn chỉ định và giữ lại phần còn lại."
+          "question": "Làm sao để chọn trang?",
+          "answer": "Nhấp vào ảnh các trang bạn muốn, hoặc gõ vào khung, như 1-3, 5, 8-10. Viết 7- để chỉ từ trang 7 đến hết tài liệu."
         },
         {
-          "question": "Làm thế nào để chỉ định các trang cần giữ lại?",
-          "answer": "Dùng dấu phẩy để phân tách các trang hoặc dải trang, như \"1-3, 5, 8-10\"."
+          "question": "Tôi có thể đổi thứ tự các trang không?",
+          "answer": "Không. PDF mới giữ các trang theo thứ tự gốc, dù bạn gõ theo thứ tự khác. Để đổi thứ tự, hãy trích các trang trong những lần riêng rồi ghép lại bằng công cụ Ghép PDF."
         },
         {
-          "question": "Việc trích xuất có ảnh hưởng đến chất lượng không?",
-          "answer": "Không, các trang được sao chép theo cấu trúc, giữ nguyên chất lượng gốc và văn bản có thể chọn được."
+          "question": "Trích trang có làm giảm chất lượng không?",
+          "answer": "Không. Các trang được sao chép nguyên trạng, không bị chuyển thành ảnh, nên văn bản, hình ảnh và phông chữ giữ nguyên."
         },
         {
-          "question": "Tệp của tôi có được tải lên đâu không?",
-          "answer": "Không, việc trích xuất diễn ra hoàn toàn trên trình duyệt của bạn."
+          "question": "Tệp gốc của tôi có bị thay đổi không?",
+          "answer": "Không. Công cụ tạo một tệp mới và để nguyên tệp gốc của bạn."
+        },
+        {
+          "question": "PDF của tôi có bị tải lên máy chủ không?",
+          "answer": "Không. Việc trích chạy trong trình duyệt và tệp không bao giờ rời khỏi thiết bị. MugoX chỉ ghi lại thống kê sử dụng ẩn danh, không bao giờ ghi tài liệu của bạn."
+        },
+        {
+          "question": "Vì sao công cụ báo PDF của tôi có mật khẩu?",
+          "answer": "Công cụ không thể mở PDF bị khóa. Hãy gỡ mật khẩu trong chương trình bạn đã dùng tạo tệp, lưu một bản sao rồi dùng bản sao đó."
+        },
+        {
+          "question": "Khác gì so với Tách PDF?",
+          "answer": "Công cụ này tạo một PDF mới từ các trang bạn chọn, và bạn có thể chọn bằng cách nhấp. Công cụ Tách PDF còn có thể tạo nhiều tệp cùng lúc, ví dụ mỗi chương một tệp."
+        },
+        {
+          "question": "Vì sao ảnh các trang trống trong chốc lát?",
+          "answer": "Các ảnh được tải lần lượt khi bạn cuộn, để PDF dài mở nhanh. Chúng không ảnh hưởng đến kết quả."
         }
-      ]
+      ],
+      "aboutTitle": "Trích trang PDF hoạt động thế nào?",
+      "about": [
+        "Trích trang nghĩa là tạo một PDF mới chỉ chứa những trang bạn chọn. Cách này hữu ích khi bạn chỉ cần gửi vài trang của một tài liệu dài, hoặc giữ lại phần quan trọng.",
+        "Bạn có thể nhấp vào ảnh các trang để chọn, hoặc gõ số trang như 1-3, 5, 8-10. Hai cách luôn khớp nhau: nhấp một trang thì các số cập nhật, gõ số thì các trang sáng lên. Các nút nhanh chọn tất cả, trang lẻ hoặc trang chẵn.",
+        "Các trang đã chọn được sao chép nguyên trạng, nên văn bản vẫn chọn được và chất lượng không đổi. Tệp gốc của bạn không bao giờ bị thay đổi. Mọi thứ chạy trong trình duyệt và PDF của bạn không bao giờ bị tải lên."
+      ],
+      "useCases": [
+        {
+          "title": "Chỉ gửi phần quan trọng",
+          "text": "Lấy vài trang đồng nghiệp cần từ một báo cáo dài thay vì gửi cả tệp."
+        },
+        {
+          "title": "Giữ lại một chương",
+          "text": "Lưu một chương hoặc một phần của tài liệu dài thành tệp riêng."
+        },
+        {
+          "title": "Lấy ra một biểu mẫu",
+          "text": "Trích trang chữ ký hoặc một biểu mẫu từ tài liệu lớn hơn."
+        },
+        {
+          "title": "Tạo bản sao ngắn hơn",
+          "text": "Tạo phiên bản ngắn của PDF dài để in hoặc đọc trên điện thoại."
+        }
+      ],
+      "tips": [
+        "Các ảnh hiển thị trang theo thứ tự của chính tệp PDF, đếm từ 1. Số in trên trang có thể khác.",
+        "Các trang luôn giữ thứ tự gốc. Nếu gõ 5, 1 thì trang 1 đứng trước, trang 5 đứng sau.",
+        "Dùng Lẻ hoặc Chẵn để lấy cách một trang, ví dụ từ bản quét của tài liệu in hai mặt.",
+        "Nếu muốn bỏ một số trang và giữ phần còn lại, hãy dùng công cụ Xóa Trang PDF."
+      ],
+      "summaryExtract": "Số trang đã chọn: {count} trên {total}",
+      "doneDetail": "Số trang trong tệp mới: {count}, dung lượng: {size}."
     },
     "images_to_pdf": {
       "title": "Ảnh sang PDF",

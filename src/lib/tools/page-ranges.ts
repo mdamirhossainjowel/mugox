@@ -106,6 +106,20 @@ export function pageLabel(indices: number[], padTo = 1): string {
   return label.length > 40 ? `${label.slice(0, 37)}etc` : label;
 }
 
+/** The reverse of parsing: [0,1,2,4,7,8,9] -> "1-3, 5, 8-10". Used to keep the text box in step with clicked thumbnails. */
+export function formatPageRanges(indices: number[]): string {
+  const sorted = Array.from(new Set(indices)).sort((a, b) => a - b);
+  const runs: string[] = [];
+  let i = 0;
+  while (i < sorted.length) {
+    let j = i;
+    while (j + 1 < sorted.length && sorted[j + 1] === sorted[j] + 1) j++;
+    runs.push(i === j ? String(sorted[i] + 1) : `${sorted[i] + 1}-${sorted[j] + 1}`);
+    i = j + 1;
+  }
+  return runs.join(", ");
+}
+
 /** Turns a PageRangeError into text in the visitor's language. `t` is the "tools.common" translator. */
 export function rangeErrorMessage(
   error: PageRangeError,

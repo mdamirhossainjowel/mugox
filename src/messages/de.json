@@ -228,7 +228,13 @@
       "rangeInvalid": "„{part}“ ist keine gültige Seite und kein gültiger Bereich. Verwenden Sie Zahlen, Kommas und Bindestriche, etwa 1-3, 5, 8-10.",
       "rangeRemovesAll": "Sie können nicht alle Seiten löschen. Mindestens eine Seite muss bleiben.",
       "pdfPassword": "Dieses PDF ist passwortgeschützt. Entfernen Sie das Passwort und versuchen Sie es erneut.",
-      "pdfUnreadable": "Diese Datei konnte nicht als PDF gelesen werden. Sie ist möglicherweise beschädigt."
+      "pdfUnreadable": "Diese Datei konnte nicht als PDF gelesen werden. Sie ist möglicherweise beschädigt.",
+      "pickerSelectAll": "Alle auswählen",
+      "pickerOdd": "Ungerade Seiten",
+      "pickerEven": "Gerade Seiten",
+      "pickerClear": "Zurücksetzen",
+      "pickerHint": "Klicken Sie auf das Bild einer Seite, um sie aus- oder abzuwählen.",
+      "pickerPage": "Seite {page}"
     },
     "index": {
       "title": "Kostenlose Online-Tools",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "PDF-Seiten Löschen",
-      "description": "Entferne bestimmte Seiten aus einem PDF, indem du die zu löschenden Seitenzahlen oder -bereiche eingibst.",
+      "description": "Seiten aus einem PDF entfernen. Seiten zum Löschen anklicken oder Nummern eintippen – gelöschte Seiten sind wirklich aus der Datei verschwunden. Kostenlos, im Browser.",
       "dropzoneTitle": "PDF hier ablegen",
       "dropzoneHint": "Nur PDF · bis zu 50MB",
       "readFailed": "PDF konnte nicht gelesen werden — es könnte beschädigt oder passwortgeschützt sein.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Seiten löschen",
       "newFile": "Neue Datei",
       "howTo": [
-        "Lege das zu bearbeitende PDF ab oder wähle es aus.",
-        "Gib die zu entfernenden Seitenzahlen oder -bereiche ein, wie \"1-3, 5, 8-10\".",
-        "Klicke auf Seiten löschen, um das bearbeitete PDF herunterzuladen.",
-        "Mindestens eine Seite muss im Dokument verbleiben."
+        "Fügen Sie Ihr PDF hinzu, indem Sie es auf das Feld ziehen oder zum Auswählen klicken (bis 50 MB). Kleine Bilder seiner Seiten erscheinen.",
+        "Klicken Sie jede Seite an, die gelöscht werden soll, oder tippen Sie die Nummern ein, zum Beispiel 2, 5-7. Zum Löschen markierte Seiten zeigen ein rotes Kreuz.",
+        "Sehen Sie sich die Zeile unter dem Feld an. Sie zeigt, wie viele Seiten gelöscht werden und wie viele übrig bleiben. Sie können nicht alle Seiten löschen.",
+        "Klicken Sie auf „Seiten löschen“.",
+        "Ihr neues PDF wird ohne diese Seiten heruntergeladen."
       ],
       "features": [
-        "Löscht einzelne Seiten oder Bereiche in einem Schritt",
-        "Erhält die Qualität der verbleibenden Seiten",
-        "Einfache durch Kommas getrennte Bereichssyntax",
-        "Komplett in deinem Browser verarbeitet"
+        "Seitenbilder anklicken, um Seiten zum Löschen zu markieren, oder Nummern eintippen",
+        "Zeigt, wie viele Seiten gelöscht werden und wie viele übrig bleiben",
+        "Ungerade oder gerade Seiten mit einem Klick",
+        "Gelöschte Seiten bleiben nicht versteckt in der neuen Datei",
+        "Verhindert das Löschen aller Seiten",
+        "Privat: läuft in Ihrem Browser, nichts wird hochgeladen"
       ],
       "faq": [
         {
+          "question": "Wie wähle ich Seiten zum Löschen aus?",
+          "answer": "Klicken Sie das Bild jeder Seite an, die entfernt werden soll, oder tippen Sie die Nummern in das Feld ein, etwa 2, 5-7. Schreiben Sie 7- für Seite 7 bis zum Ende des Dokuments."
+        },
+        {
+          "question": "Sind die gelöschten Seiten wirklich aus der Datei verschwunden?",
+          "answer": "Ja. Die neue Datei wird nur aus den Seiten aufgebaut, die Sie behalten, deshalb sind die gelöschten Seiten samt Text und Bildern nicht darin gespeichert. Manche Tools verstecken Seiten nur, dann lassen sich die Inhalte noch wiederherstellen."
+        },
+        {
           "question": "Kann ich alle Seiten löschen?",
-          "answer": "Nein — mindestens eine Seite muss im Ausgabedokument verbleiben."
+          "answer": "Nein. Mindestens eine Seite muss bleiben. Wählen Sie alle Seiten aus, weist das Tool Sie darauf hin."
         },
         {
-          "question": "Wie gebe ich an, welche Seiten gelöscht werden sollen?",
-          "answer": "Nutze Kommas zum Trennen von Seiten oder Bereichen, wie \"1-3, 5, 8-10\", um die Seiten 1 bis 3, Seite 5 und die Seiten 8 bis 10 zu entfernen."
+          "question": "Verringert das Löschen die Qualität der anderen Seiten?",
+          "answer": "Nein. Die Seiten, die Sie behalten, werden unverändert kopiert, Text, Bilder und Schriften bleiben gleich."
         },
         {
-          "question": "Beeinflusst das die Qualität der verbleibenden Seiten?",
-          "answer": "Nein, die verbleibenden Seiten werden ohne Neurendern kopiert, sodass Qualität und auswählbarer Text erhalten bleiben."
+          "question": "Verändert es meine Originaldatei?",
+          "answer": "Nein. Das Tool erstellt eine neue Datei und lässt Ihr Original unberührt."
         },
         {
-          "question": "Wird mein PDF an einen Server hochgeladen?",
-          "answer": "Nein, alles geschieht lokal in deinem Browser."
+          "question": "Wird mein PDF auf einen Server hochgeladen?",
+          "answer": "Nein. Das Löschen läuft in Ihrem Browser, Ihre Datei verlässt Ihr Gerät nie. MugoX erfasst nur anonyme Nutzungsstatistiken, niemals Ihr Dokument."
+        },
+        {
+          "question": "Warum heißt es, mein PDF sei passwortgeschützt?",
+          "answer": "Das Tool kann gesperrte PDFs nicht öffnen. Entfernen Sie das Passwort in dem Programm, mit dem Sie die Datei erstellt haben, speichern Sie eine Kopie und verwenden Sie diese."
+        },
+        {
+          "question": "Kann ich ein Löschen rückgängig machen?",
+          "answer": "Ihre Originaldatei bleibt unverändert, öffnen Sie sie einfach erneut und wählen Sie andere Seiten. Die neue Datei kann die gelöschten Seiten nicht zurückholen, denn sie sind wirklich weg."
         }
-      ]
+      ],
+      "aboutTitle": "Wie funktioniert das Löschen von PDF-Seiten?",
+      "about": [
+        "Beim Löschen von Seiten entsteht ein neues PDF ohne die von Ihnen gewählten Seiten. Nutzen Sie es, um eine leere Seite, ein altes Deckblatt, eine Seite mit privaten Angaben oder alles andere Unnötige zu entfernen.",
+        "Klicken Sie die Seitenbilder an, um Seiten zum Löschen zu markieren, oder tippen Sie Seitenzahlen wie 2, 5-7 ein. Markierte Seiten zeigen ein rotes Kreuz. Schnellschaltflächen wählen ungerade oder gerade Seiten aus, was hilft, wenn ein Scan leere Rückseiten hat.",
+        "Gelöschte Seiten werden nicht nur versteckt. Die neue Datei wird aus den Seiten aufgebaut, die Sie behalten, deshalb sind die gelöschten Seiten und ihre Inhalte nicht darin gespeichert. Ihr Original wird nie verändert, und alles läuft in Ihrem Browser – nichts wird hochgeladen."
+      ],
+      "useCases": [
+        {
+          "title": "Leere Seiten entfernen",
+          "text": "Entfernen Sie leere Seiten, die ein Scanner oder Drucker eingefügt hat."
+        },
+        {
+          "title": "Private Angaben löschen",
+          "text": "Entfernen Sie eine Seite mit persönlichen Daten, bevor Sie ein Dokument teilen."
+        },
+        {
+          "title": "Altes Deckblatt oder Notizen entfernen",
+          "text": "Lassen Sie ein Deckblatt, eine veraltete Seite oder eine Notizseite weg."
+        },
+        {
+          "title": "Ein Dokument kürzen",
+          "text": "Behalten Sie nur die wichtigen Seiten, bevor Sie es senden oder drucken."
+        }
+      ],
+      "tips": [
+        "Sehen Sie sich die Bilder an, bevor Sie auf „Seiten löschen“ klicken. Seiten mit rotem Kreuz werden entfernt.",
+        "Haben Sie ein doppelseitiges Dokument gescannt und die Rückseiten sind leer, wählen Sie „Gerade Seiten“ und prüfen dann jede einzelne.",
+        "Das Tool verändert Ihr Original nie, Sie können also jederzeit von vorn beginnen.",
+        "Die Seitenzahlen zählen in der PDF-Datei ab 1. Die aufgedruckte Nummer einer Seite kann abweichen."
+      ],
+      "summaryDelete": "Zu löschende Seiten: {count}. Verbleibende Seiten: {left}",
+      "doneDetail": "Seiten in der neuen Datei: {count}, Größe: {size}."
     },
     "extract_pdf_pages": {
       "title": "PDF-Seiten Extrahieren",
-      "description": "Extrahiere bestimmte Seiten aus einem PDF in ein neues, kleineres Dokument.",
+      "description": "Einzelne Seiten aus einem PDF in eine neue Datei herausziehen. Seitenbilder anklicken oder Seiten eintippen – kostenlos, im Browser, ohne Upload.",
       "dropzoneTitle": "PDF hier ablegen",
       "dropzoneHint": "Nur PDF · bis zu 50MB",
       "readFailed": "PDF konnte nicht gelesen werden — es könnte beschädigt oder passwortgeschützt sein.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Seiten extrahieren",
       "newFile": "Neue Datei",
       "howTo": [
-        "Lege das PDF ab, aus dem du Seiten extrahieren möchtest, oder wähle es aus.",
-        "Gib die zu behaltenden Seitenzahlen oder -bereiche ein, wie \"1-3, 5, 8-10\".",
-        "Klicke auf Seiten extrahieren, um ein neues PDF mit nur diesen Seiten herunterzuladen.",
-        "Die Originaldatei bleibt unverändert."
+        "Fügen Sie Ihr PDF hinzu, indem Sie es auf das Feld ziehen oder zum Auswählen klicken (bis 50 MB). Kleine Bilder seiner Seiten erscheinen.",
+        "Klicken Sie die Seiten an, die Sie behalten möchten, oder tippen Sie sie ein, zum Beispiel 1-3, 5. Schreiben Sie 7- für Seite 7 bis zum Ende. „Ungerade“ und „Gerade“ wählen jede zweite Seite.",
+        "Sehen Sie sich die Zeile unter dem Feld an. Sie zeigt, wie viele Seiten ausgewählt sind.",
+        "Klicken Sie auf „Seiten extrahieren“.",
+        "Ihr neues PDF wird heruntergeladen. Seine Seiten stehen in derselben Reihenfolge wie im Original."
       ],
       "features": [
-        "Extrahiert bestimmte Seiten oder Bereiche in ein neues PDF",
-        "Erhält volle Qualität und auswählbaren Text",
-        "Einfache durch Kommas getrennte Bereichssyntax",
-        "Komplett in deinem Browser verarbeitet"
+        "Seitenbilder anklicken, um Seiten auszuwählen, oder Seitenzahlen eintippen",
+        "Alle, ungerade oder gerade Seiten mit einem Klick auswählen",
+        "Seitenbereiche wie 1-3, 5, 8-10 oder 7- für Seite 7 bis zum Ende",
+        "Akzeptiert Zahlen in Ihrer eigenen Sprache, etwa arabische, Hindi- oder Bengali-Ziffern",
+        "Seiten behalten ihre ursprüngliche Qualität, der Text bleibt markierbar",
+        "Privat: läuft in Ihrem Browser, nichts wird hochgeladen"
       ],
       "faq": [
         {
-          "question": "Was ist der Unterschied zu PDF-Seiten löschen?",
-          "answer": "Dieses Tool behält nur die von dir angegebenen Seiten (alles andere wird verworfen); PDF-Seiten löschen macht das Gegenteil — es entfernt die angegebenen Seiten und behält den Rest."
+          "question": "Wie wähle ich die Seiten aus?",
+          "answer": "Klicken Sie die Bilder der gewünschten Seiten an oder tippen Sie sie in das Feld ein, etwa 1-3, 5, 8-10. Schreiben Sie 7- für Seite 7 bis zum Ende des Dokuments."
         },
         {
-          "question": "Wie gebe ich an, welche Seiten behalten werden sollen?",
-          "answer": "Nutze Kommas zum Trennen von Seiten oder Bereichen, wie \"1-3, 5, 8-10\"."
+          "question": "Kann ich die Reihenfolge der Seiten ändern?",
+          "answer": "Nein. Das neue PDF behält die Seiten in ihrer ursprünglichen Reihenfolge, auch wenn Sie sie anders eintippen. Um die Reihenfolge zu ändern, extrahieren Sie die Seiten in getrennten Durchgängen und fügen sie mit dem Tool „PDF Zusammenführen“ zusammen."
         },
         {
-          "question": "Beeinflusst die Extraktion die Qualität?",
-          "answer": "Nein, Seiten werden strukturell kopiert, wodurch Originalqualität und auswählbarer Text erhalten bleiben."
+          "question": "Verringert das Extrahieren die Qualität?",
+          "answer": "Nein. Die Seiten werden unverändert kopiert und nicht in Bilder umgewandelt, Text, Bilder und Schriften bleiben gleich."
         },
         {
-          "question": "Wird meine Datei irgendwohin hochgeladen?",
-          "answer": "Nein, die Extraktion erfolgt komplett in deinem Browser."
+          "question": "Verändert es meine Originaldatei?",
+          "answer": "Nein. Das Tool erstellt eine neue Datei und lässt Ihr Original unberührt."
+        },
+        {
+          "question": "Wird mein PDF auf einen Server hochgeladen?",
+          "answer": "Nein. Das Extrahieren läuft in Ihrem Browser, Ihre Datei verlässt Ihr Gerät nie. MugoX erfasst nur anonyme Nutzungsstatistiken, niemals Ihr Dokument."
+        },
+        {
+          "question": "Warum heißt es, mein PDF sei passwortgeschützt?",
+          "answer": "Das Tool kann gesperrte PDFs nicht öffnen. Entfernen Sie das Passwort in dem Programm, mit dem Sie die Datei erstellt haben, speichern Sie eine Kopie und verwenden Sie diese."
+        },
+        {
+          "question": "Was ist der Unterschied zu „PDF Teilen“?",
+          "answer": "Dieses Tool erstellt aus den gewählten Seiten ein neues PDF, und Sie können sie per Klick auswählen. Das Tool „PDF Teilen“ kann auch viele Dateien auf einmal erstellen, etwa eine Datei pro Kapitel."
+        },
+        {
+          "question": "Warum sind die Seitenbilder kurz leer?",
+          "answer": "Die Bilder werden beim Scrollen nacheinander geladen, damit lange PDFs schnell geöffnet werden. Sie haben keinen Einfluss auf das Ergebnis."
         }
-      ]
+      ],
+      "aboutTitle": "Wie funktioniert das Extrahieren von PDF-Seiten?",
+      "about": [
+        "Seiten zu extrahieren heißt, ein neues PDF zu erstellen, das nur die von Ihnen gewählten Seiten enthält. Das hilft, wenn Sie nur wenige Seiten eines langen Dokuments verschicken oder den wichtigen Teil behalten möchten.",
+        "Sie können die Seitenbilder anklicken, um sie auszuwählen, oder Seitenzahlen wie 1-3, 5, 8-10 eintippen. Beides stimmt immer überein: Klicken Sie eine Seite an, und die Zahlen aktualisieren sich; tippen Sie Zahlen ein, und die Seiten leuchten auf. Schnellschaltflächen wählen alle, ungerade oder gerade Seiten aus.",
+        "Die gewählten Seiten werden unverändert kopiert, der Text bleibt markierbar und die Qualität ändert sich nicht. Ihre Originaldatei wird nie verändert. Alles läuft in Ihrem Browser, Ihr PDF wird nie hochgeladen."
+      ],
+      "useCases": [
+        {
+          "title": "Nur das Wichtige senden",
+          "text": "Nehmen Sie die wenigen Seiten, die ein Kollege braucht, aus einem langen Bericht, statt die ganze Datei zu schicken."
+        },
+        {
+          "title": "Ein Kapitel behalten",
+          "text": "Speichern Sie ein Kapitel oder einen Abschnitt eines langen Dokuments als eigene Datei."
+        },
+        {
+          "title": "Ein Formular herausziehen",
+          "text": "Extrahieren Sie die Unterschriftenseite oder ein Formular aus einem größeren Dokument."
+        },
+        {
+          "title": "Eine kürzere Kopie erstellen",
+          "text": "Erstellen Sie eine Kurzfassung eines langen PDFs zum Drucken oder zum Lesen auf dem Smartphone."
+        }
+      ],
+      "tips": [
+        "Die Bilder zeigen die Seiten in der Reihenfolge der PDF-Datei, ab 1 gezählt. Die aufgedruckte Nummer einer Seite kann abweichen.",
+        "Die Seiten behalten immer ihre ursprüngliche Reihenfolge. Tippen Sie 5, 1 ein, kommt Seite 1 zuerst und Seite 5 danach.",
+        "Nutzen Sie „Ungerade“ oder „Gerade“, um jede zweite Seite zu nehmen, etwa aus dem Scan eines doppelseitigen Dokuments.",
+        "Wenn Sie einige Seiten entfernen und den Rest behalten möchten, nutzen Sie stattdessen das Tool „PDF-Seiten Löschen“."
+      ],
+      "summaryExtract": "Ausgewählte Seiten: {count} von {total}",
+      "doneDetail": "Seiten in der neuen Datei: {count}, Größe: {size}."
     },
     "images_to_pdf": {
       "title": "Bilder zu PDF",

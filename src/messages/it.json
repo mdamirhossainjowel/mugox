@@ -228,7 +228,13 @@
       "rangeInvalid": "«{part}» non è una pagina né un intervallo valido. Usa numeri, virgole e trattini, come 1-3, 5, 8-10.",
       "rangeRemovesAll": "Non puoi eliminare tutte le pagine. Ne deve restare almeno una.",
       "pdfPassword": "Questo PDF è protetto da password. Rimuovi la password e riprova.",
-      "pdfUnreadable": "Impossibile leggere questo file come PDF. Potrebbe essere danneggiato."
+      "pdfUnreadable": "Impossibile leggere questo file come PDF. Potrebbe essere danneggiato.",
+      "pickerSelectAll": "Seleziona tutte",
+      "pickerOdd": "Pagine dispari",
+      "pickerEven": "Pagine pari",
+      "pickerClear": "Cancella",
+      "pickerHint": "Clicca sull'immagine di una pagina per selezionarla o deselezionarla.",
+      "pickerPage": "Pagina {page}"
     },
     "index": {
       "title": "Strumenti online gratuiti",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "Elimina Pagine PDF",
-      "description": "Rimuovi pagine specifiche da un PDF inserendo i numeri o gli intervalli di pagine da eliminare.",
+      "description": "Rimuovi pagine da un PDF. Clicca sulle pagine da eliminare o scrivi i numeri: le pagine eliminate spariscono davvero dal file. Gratis, nel browser.",
       "dropzoneTitle": "Rilascia il tuo PDF qui",
       "dropzoneHint": "Solo PDF · fino a 50MB",
       "readFailed": "Impossibile leggere questo PDF — potrebbe essere danneggiato o protetto da password.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Elimina pagine",
       "newFile": "Nuovo file",
       "howTo": [
-        "Rilascia o seleziona il PDF che vuoi modificare.",
-        "Inserisci i numeri o gli intervalli di pagine che vuoi rimuovere, come \"1-3, 5, 8-10\".",
-        "Clicca su Elimina pagine per scaricare il PDF modificato.",
-        "Almeno una pagina deve rimanere nel documento."
+        "Aggiungi il tuo PDF trascinandolo nell'area o cliccando per sceglierlo (fino a 50 MB). Compaiono piccole immagini delle sue pagine.",
+        "Clicca su ogni pagina da eliminare, oppure scrivi i numeri, per esempio 2, 5-7. Le pagine segnate per l'eliminazione mostrano una croce rossa.",
+        "Controlla la riga sotto la casella. Indica quante pagine verranno eliminate e quante ne restano. Non puoi eliminare tutte le pagine.",
+        "Clicca su Elimina pagine.",
+        "Il nuovo PDF si scarica senza quelle pagine."
       ],
       "features": [
-        "Elimina pagine singole o intervalli in un unico passaggio",
-        "Preserva la qualità delle pagine rimanenti",
-        "Sintassi semplice di intervalli separati da virgola",
-        "Elaborato completamente nel tuo browser"
+        "Clicca sulle immagini per segnare le pagine da eliminare, o scrivi i numeri",
+        "Mostra quante pagine verranno eliminate e quante ne restano",
+        "Pagine dispari o pari con un clic",
+        "Le pagine eliminate non restano nascoste nel nuovo file",
+        "Ti impedisce di eliminare tutte le pagine",
+        "Privato: gira nel tuo browser, nulla viene caricato"
       ],
       "faq": [
         {
+          "question": "Come scelgo le pagine da eliminare?",
+          "answer": "Clicca sull'immagine di ogni pagina da togliere, oppure scrivi i numeri nella casella, come 2, 5-7. Scrivi 7- per dalla pagina 7 alla fine del documento."
+        },
+        {
+          "question": "Le pagine eliminate spariscono davvero dal file?",
+          "answer": "Sì. Il nuovo file è costruito solo con le pagine che tieni, quindi le pagine eliminate e il loro testo e le loro immagini non sono salvati al suo interno. Alcuni strumenti nascondono soltanto le pagine, e allora il contenuto si può ancora recuperare."
+        },
+        {
           "question": "Posso eliminare tutte le pagine?",
-          "answer": "No — almeno una pagina deve rimanere nel documento di output."
+          "answer": "No. Deve restare almeno una pagina. Se le selezioni tutte, lo strumento te lo segnala."
         },
         {
-          "question": "Come specifico quali pagine eliminare?",
-          "answer": "Usa virgole per separare pagine o intervalli, come \"1-3, 5, 8-10\" per rimuovere le pagine da 1 a 3, la pagina 5 e le pagine da 8 a 10."
+          "question": "Eliminare riduce la qualità delle altre pagine?",
+          "answer": "No. Le pagine che tieni vengono copiate così come sono, quindi testo, immagini e font restano uguali."
         },
         {
-          "question": "Questo influisce sulla qualità delle pagine rimanenti?",
-          "answer": "No, le pagine rimanenti vengono copiate senza ri-rendering, quindi qualità e testo selezionabile sono preservati."
+          "question": "Modifica il mio file originale?",
+          "answer": "No. Lo strumento crea un nuovo file e lascia intatto l'originale."
         },
         {
           "question": "Il mio PDF viene caricato su un server?",
-          "answer": "No, tutto avviene localmente nel tuo browser."
+          "answer": "No. L'eliminazione avviene nel tuo browser e il file non lascia mai il tuo dispositivo. MugoX registra solo statistiche d'uso anonime, mai il tuo documento."
+        },
+        {
+          "question": "Perché risulta che il mio PDF è protetto da password?",
+          "answer": "Lo strumento non può aprire PDF bloccati. Rimuovi la password nel programma con cui hai creato il file, salva una copia e usa quella."
+        },
+        {
+          "question": "Posso annullare un'eliminazione?",
+          "answer": "Il file originale non viene modificato, quindi riaprilo e scegli altre pagine. Il nuovo file non può riportare indietro le pagine eliminate, ed è per questo che spariscono davvero."
         }
-      ]
+      ],
+      "aboutTitle": "Come funziona l'eliminazione di pagine da un PDF?",
+      "about": [
+        "Eliminare pagine crea un nuovo PDF senza le pagine che scegli. Usalo per togliere una pagina bianca, una vecchia copertina, una pagina con dati privati o qualsiasi altra cosa che non ti serve.",
+        "Clicca sulle immagini delle pagine per segnarle da eliminare, oppure scrivi numeri di pagina come 2, 5-7. Le pagine segnate mostrano una croce rossa. Pulsanti rapidi selezionano le pagine dispari o pari, utile quando una scansione ha i retri bianchi.",
+        "Le pagine eliminate non vengono solo nascoste. Il nuovo file è costruito con le pagine che tieni, quindi le pagine eliminate e il loro contenuto non sono salvati al suo interno. L'originale non viene mai modificato e tutto avviene nel tuo browser: nulla viene caricato."
+      ],
+      "useCases": [
+        {
+          "title": "Togliere pagine bianche",
+          "text": "Elimina le pagine vuote aggiunte da uno scanner o da una stampante."
+        },
+        {
+          "title": "Cancellare informazioni private",
+          "text": "Rimuovi una pagina con dati personali prima di condividere un documento."
+        },
+        {
+          "title": "Tagliare una vecchia copertina o appunti",
+          "text": "Scarta un frontespizio, una pagina superata o una pagina di appunti."
+        },
+        {
+          "title": "Accorciare un documento",
+          "text": "Tieni solo le pagine che contano prima di inviarlo o stamparlo."
+        }
+      ],
+      "tips": [
+        "Guarda le immagini prima di cliccare su Elimina pagine. Le pagine con la croce rossa sono quelle che verranno rimosse.",
+        "Se hai scansionato un documento fronte-retro e i retri sono bianchi, scegli Pagine pari e poi controlla ciascuna.",
+        "Lo strumento non modifica mai il tuo originale, quindi puoi sempre ricominciare da lì.",
+        "I numeri di pagina si contano da 1 nel file PDF. Il numero stampato su una pagina può essere diverso."
+      ],
+      "summaryDelete": "Pagine da eliminare: {count}. Pagine rimaste: {left}",
+      "doneDetail": "Pagine nel nuovo file: {count}, dimensione: {size}."
     },
     "extract_pdf_pages": {
       "title": "Estrai Pagine PDF",
-      "description": "Estrai pagine specifiche da un PDF in un nuovo documento più piccolo.",
+      "description": "Estrai pagine specifiche da un PDF in un nuovo file. Clicca sulle immagini delle pagine o scrivile: gratis, nel browser, nulla viene caricato.",
       "dropzoneTitle": "Rilascia il tuo PDF qui",
       "dropzoneHint": "Solo PDF · fino a 50MB",
       "readFailed": "Impossibile leggere questo PDF — potrebbe essere danneggiato o protetto da password.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Estrai pagine",
       "newFile": "Nuovo file",
       "howTo": [
-        "Rilascia o seleziona il PDF da cui vuoi estrarre pagine.",
-        "Inserisci i numeri o gli intervalli di pagine che vuoi mantenere, come \"1-3, 5, 8-10\".",
-        "Clicca su Estrai pagine per scaricare un nuovo PDF con solo quelle pagine.",
-        "Il file originale rimane intatto."
+        "Aggiungi il tuo PDF trascinandolo nell'area o cliccando per sceglierlo (fino a 50 MB). Compaiono piccole immagini delle sue pagine.",
+        "Clicca sulle pagine da tenere, oppure scrivile, per esempio 1-3, 5. Scrivi 7- per dalla pagina 7 alla fine. Dispari e Pari selezionano una pagina sì e una no.",
+        "Controlla la riga sotto la casella. Indica quante pagine sono selezionate.",
+        "Clicca su Estrai pagine.",
+        "Il nuovo PDF si scarica. Le sue pagine sono nello stesso ordine dell'originale."
       ],
       "features": [
-        "Estrai pagine o intervalli specifici in un nuovo PDF",
-        "Preserva piena qualità e testo selezionabile",
-        "Sintassi semplice di intervalli separati da virgola",
-        "Elaborato completamente nel tuo browser"
+        "Clicca sulle immagini per selezionare le pagine, o scrivi i numeri",
+        "Seleziona tutte, dispari o pari con un clic",
+        "Intervalli come 1-3, 5, 8-10, oppure 7- per dalla pagina 7 alla fine",
+        "Accetta numeri scritti nella tua lingua, come cifre arabe, hindi o bengalesi",
+        "Le pagine mantengono la qualità originale e il testo resta selezionabile",
+        "Privato: gira nel tuo browser, nulla viene caricato"
       ],
       "faq": [
         {
-          "question": "Qual è la differenza con Elimina Pagine PDF?",
-          "answer": "Questo strumento mantiene solo le pagine che specifichi (tutto il resto viene scartato); Elimina Pagine PDF fa l'opposto — rimuove le pagine specificate e mantiene il resto."
+          "question": "Come scelgo le pagine?",
+          "answer": "Clicca sulle immagini delle pagine che vuoi, oppure scrivile nella casella, come 1-3, 5, 8-10. Scrivi 7- per dalla pagina 7 alla fine del documento."
         },
         {
-          "question": "Come specifico quali pagine mantenere?",
-          "answer": "Usa virgole per separare pagine o intervalli, come \"1-3, 5, 8-10\"."
+          "question": "Posso cambiare l'ordine delle pagine?",
+          "answer": "No. Il nuovo PDF mantiene le pagine nell'ordine originale, anche se le scrivi in un altro ordine. Per cambiare l'ordine, estrai le pagine in passaggi separati e uniscile con lo strumento Unisci PDF."
         },
         {
-          "question": "L'estrazione influisce sulla qualità?",
-          "answer": "No, le pagine vengono copiate strutturalmente, preservando la qualità originale e il testo selezionabile."
+          "question": "L'estrazione riduce la qualità?",
+          "answer": "No. Le pagine vengono copiate così come sono, senza essere trasformate in immagini, quindi testo, immagini e font restano uguali."
         },
         {
-          "question": "Il mio file viene caricato da qualche parte?",
-          "answer": "No, l'estrazione avviene completamente nel tuo browser."
+          "question": "Modifica il mio file originale?",
+          "answer": "No. Lo strumento crea un nuovo file e lascia intatto l'originale."
+        },
+        {
+          "question": "Il mio PDF viene caricato su un server?",
+          "answer": "No. L'estrazione avviene nel tuo browser e il file non lascia mai il tuo dispositivo. MugoX registra solo statistiche d'uso anonime, mai il tuo documento."
+        },
+        {
+          "question": "Perché risulta che il mio PDF è protetto da password?",
+          "answer": "Lo strumento non può aprire PDF bloccati. Rimuovi la password nel programma con cui hai creato il file, salva una copia e usa quella."
+        },
+        {
+          "question": "Che differenza c'è con Dividi PDF?",
+          "answer": "Questo strumento crea un nuovo PDF con le pagine che scegli, e puoi sceglierle cliccando. Lo strumento Dividi PDF può anche creare molti file in una volta, per esempio uno per capitolo."
+        },
+        {
+          "question": "Perché le immagini delle pagine sono vuote per un attimo?",
+          "answer": "Le immagini si caricano una alla volta mentre scorri, così i PDF lunghi si aprono in fretta. Non influiscono sul risultato."
         }
-      ]
+      ],
+      "aboutTitle": "Come funziona l'estrazione di pagine da un PDF?",
+      "about": [
+        "Estrarre pagine significa creare un nuovo PDF che contiene solo le pagine che scegli. Serve quando devi inviare poche pagine di un documento lungo, o tenere solo la parte che conta.",
+        "Puoi cliccare sulle immagini delle pagine per selezionarle, oppure scrivere numeri di pagina come 1-3, 5, 8-10. Le due cose coincidono sempre: clicchi una pagina e i numeri si aggiornano, scrivi dei numeri e le pagine si illuminano. Pulsanti rapidi selezionano tutte le pagine, quelle dispari o quelle pari.",
+        "Le pagine scelte vengono copiate così come sono, quindi il testo resta selezionabile e la qualità non cambia. Il file originale non viene mai modificato. Tutto avviene nel tuo browser e il PDF non viene mai caricato."
+      ],
+      "useCases": [
+        {
+          "title": "Inviare solo l'essenziale",
+          "text": "Prendi le poche pagine che servono a un collega da un lungo report, invece di inviare tutto il file."
+        },
+        {
+          "title": "Tenere un capitolo",
+          "text": "Salva un capitolo o una sezione di un documento lungo come file a sé."
+        },
+        {
+          "title": "Estrarre un modulo",
+          "text": "Estrai la pagina della firma o un modulo da un documento più grande."
+        },
+        {
+          "title": "Fare una copia più breve",
+          "text": "Crea una versione breve di un PDF lungo da stampare o leggere sul telefono."
+        }
+      ],
+      "tips": [
+        "Le immagini mostrano le pagine nell'ordine proprio del file PDF, contando da 1. Il numero stampato su una pagina può essere diverso.",
+        "Le pagine mantengono sempre l'ordine originale. Se scrivi 5, 1, la pagina 1 viene prima e la 5 dopo.",
+        "Usa Dispari o Pari per prendere una pagina sì e una no, per esempio dalla scansione di un documento fronte-retro.",
+        "Se vuoi togliere alcune pagine e tenere il resto, usa invece lo strumento Elimina Pagine PDF."
+      ],
+      "summaryExtract": "Pagine selezionate: {count} su {total}",
+      "doneDetail": "Pagine nel nuovo file: {count}, dimensione: {size}."
     },
     "images_to_pdf": {
       "title": "Immagini in PDF",

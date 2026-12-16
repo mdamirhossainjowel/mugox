@@ -1,23 +1,22 @@
+import { PDFDocument } from "pdf-lib";
+import { PageRangeError } from "@/lib/tools/page-ranges";
 import { bytesToBlob } from "@/lib/tools/pdfjs-client";
-import { PageRangeError, parsePageRanges } from "@/lib/tools/page-ranges";
-import { loadEditablePdf } from "@/lib/tools/pdf-errors";
 
-export async function getPdfPageCount(file: File): Promise<number> {
-  return (await loadEditablePdf(file)).getPageCount();
-}
+/**
+ * Returns a PDF without the pages in `toRemove` (zero-based).
+ *
+ * The kept pages are COPIED into a fresh document instead of calling
+ * `removePage` on the original. `removePage` only unlinks the page: its text
+ * and images stay inside the saved file as orphaned objects and can still be
+ * recovered with a PDF tool. That is a real problem when someone deletes a
+ * page to keep its contents private. Copying leaves the deleted pages behind.
+ */
+export async function deletePdfPages(source: PDFDocument, toRemove: number[]): Promise<Blob> {
+  const remove = new Set(toRemove);
+  const keep = Array.from({ length: source.getPageCount() }, (_, i) => i).filter((i) => !remove.has(i));
+  if (keep.length === 0) throw new PageRangeError("removesAll");
 
-export async function deletePdfPages(file: File, ranges: string, pageCount: number): Promise<Blob> {
-  const toRemove = parsePageRanges(ranges, pageCount);
-  if (toRemove.length >= pageCount) {
-    throw new PageRangeError("removesAll");
-  }
-
-  const doc = await loadEditablePdf(file);
-
-  // Remove highest indices first so earlier indices don't shift.
-  const sortedDesc = [...toRemove].sort((a, b) => b - a);
-  for (const index of sortedDesc) doc.removePage(index);
-
-  const outBytes = await doc.save();
-  return bytesToBlob(outBytes, "application/pdf");
+  const out = await PDFDocument.create();
+  (await out.copyPages(source, keep)).forEach((page) => out.addPage(page));
+  return bytesToBlob(await out.save(), "application/pdf");
 }

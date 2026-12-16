@@ -228,7 +228,13 @@
       "rangeInvalid": "« {part} » n'est pas une page ni une plage valide. Utilisez des chiffres, des virgules et des tirets, comme 1-3, 5, 8-10.",
       "rangeRemovesAll": "Vous ne pouvez pas supprimer toutes les pages. Au moins une page doit rester.",
       "pdfPassword": "Ce PDF est protégé par un mot de passe. Retirez le mot de passe, puis réessayez.",
-      "pdfUnreadable": "Ce fichier n'a pas pu être lu comme un PDF. Il est peut-être endommagé."
+      "pdfUnreadable": "Ce fichier n'a pas pu être lu comme un PDF. Il est peut-être endommagé.",
+      "pickerSelectAll": "Tout sélectionner",
+      "pickerOdd": "Pages impaires",
+      "pickerEven": "Pages paires",
+      "pickerClear": "Effacer",
+      "pickerHint": "Cliquez sur l'image d'une page pour la sélectionner ou la désélectionner.",
+      "pickerPage": "Page {page}"
     },
     "index": {
       "title": "Outils gratuits en ligne",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "Supprimer des Pages PDF",
-      "description": "Supprimez des pages spécifiques d'un PDF en entrant les numéros de page ou plages à supprimer.",
+      "description": "Supprimez des pages d'un PDF. Cliquez sur les pages à supprimer ou saisissez les numéros : les pages supprimées disparaissent vraiment du fichier. Gratuit, dans votre navigateur.",
       "dropzoneTitle": "Déposez votre PDF ici",
       "dropzoneHint": "PDF uniquement · jusqu'à 50 Mo",
       "readFailed": "Impossible de lire ce PDF — il peut être corrompu ou protégé par mot de passe.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Supprimer les pages",
       "newFile": "Nouveau fichier",
       "howTo": [
-        "Déposez ou sélectionnez le PDF que vous voulez éditer.",
-        "Entrez les numéros de page ou plages que vous voulez supprimer, comme \"1-3, 5, 8-10\".",
-        "Cliquez sur Supprimer les pages pour télécharger le PDF édité.",
-        "Au moins une page doit rester dans le document."
+        "Ajoutez votre PDF en le déposant dans la zone ou en cliquant pour le choisir (jusqu'à 50 Mo). De petites images de ses pages apparaissent.",
+        "Cliquez sur chaque page à supprimer, ou saisissez les numéros, par exemple 2, 5-7. Les pages marquées affichent une croix rouge.",
+        "Consultez la ligne sous la zone. Elle indique combien de pages seront supprimées et combien il en restera. Vous ne pouvez pas supprimer toutes les pages.",
+        "Cliquez sur Supprimer les pages.",
+        "Votre nouveau PDF se télécharge, sans ces pages."
       ],
       "features": [
-        "Supprimez des pages individuelles ou des plages en une étape",
-        "Préserve la qualité des pages restantes",
-        "Syntaxe simple de plages séparées par virgules",
-        "Traité entièrement dans votre navigateur"
+        "Cliquez sur les images pour marquer des pages à supprimer, ou saisissez les numéros",
+        "Affiche combien de pages seront supprimées et combien il en restera",
+        "Pages impaires ou paires en un clic",
+        "Les pages supprimées ne restent pas cachées dans le nouveau fichier",
+        "Vous empêche de supprimer toutes les pages",
+        "Confidentiel : fonctionne dans votre navigateur, rien n'est envoyé"
       ],
       "faq": [
         {
+          "question": "Comment choisir les pages à supprimer ?",
+          "answer": "Cliquez sur l'image de chaque page à retirer, ou saisissez les numéros dans la zone, comme 2, 5-7. Écrivez 7- pour de la page 7 à la fin du document."
+        },
+        {
+          "question": "Les pages supprimées disparaissent-elles vraiment du fichier ?",
+          "answer": "Oui. Le nouveau fichier est construit uniquement à partir des pages que vous gardez : les pages supprimées, leur texte et leurs images n'y sont pas stockés. Certains outils ne font que masquer les pages, et leur contenu peut alors être récupéré."
+        },
+        {
           "question": "Puis-je supprimer toutes les pages ?",
-          "answer": "Non — au moins une page doit rester dans le document de sortie."
+          "answer": "Non. Au moins une page doit rester. Si vous sélectionnez toutes les pages, l'outil vous le signale."
         },
         {
-          "question": "Comment spécifier quelles pages supprimer ?",
-          "answer": "Utilisez des virgules pour séparer les pages ou plages, comme \"1-3, 5, 8-10\" pour supprimer les pages 1 à 3, la page 5 et les pages 8 à 10."
+          "question": "La suppression réduit-elle la qualité des autres pages ?",
+          "answer": "Non. Les pages conservées sont copiées telles quelles : le texte, les images et les polices restent identiques."
         },
         {
-          "question": "Cela affecte-t-il la qualité des pages restantes ?",
-          "answer": "Non, les pages restantes sont copiées sans re-rendu, donc la qualité et le texte sélectionnable sont préservés."
+          "question": "Mon fichier d'origine est-il modifié ?",
+          "answer": "Non. L'outil crée un nouveau fichier et laisse l'original intact."
         },
         {
-          "question": "Mon PDF est-il téléchargé vers un serveur ?",
-          "answer": "Non, tout se passe localement dans votre navigateur."
+          "question": "Mon PDF est-il envoyé à un serveur ?",
+          "answer": "Non. La suppression se fait dans votre navigateur et votre fichier ne quitte jamais votre appareil. MugoX n'enregistre que des statistiques d'usage anonymes, jamais votre document."
+        },
+        {
+          "question": "Pourquoi mon PDF est-il signalé comme protégé par mot de passe ?",
+          "answer": "L'outil ne peut pas ouvrir les PDF verrouillés. Retirez le mot de passe dans le logiciel qui a créé le fichier, enregistrez une copie et utilisez cette copie."
+        },
+        {
+          "question": "Puis-je annuler une suppression ?",
+          "answer": "Votre fichier d'origine n'est pas modifié : rouvrez-le simplement et choisissez d'autres pages. Le nouveau fichier ne peut pas récupérer les pages supprimées, c'est pourquoi elles ont vraiment disparu."
         }
-      ]
+      ],
+      "aboutTitle": "Comment fonctionne la suppression de pages d'un PDF ?",
+      "about": [
+        "Supprimer des pages crée un nouveau PDF sans les pages que vous choisissez. Servez-vous-en pour retirer une page blanche, une ancienne couverture, une page contenant des informations privées, ou tout ce dont vous n'avez pas besoin.",
+        "Cliquez sur les images des pages pour les marquer à supprimer, ou saisissez des numéros de page comme 2, 5-7. Les pages marquées affichent une croix rouge. Des boutons rapides sélectionnent les pages impaires ou paires, ce qui aide quand un scan a des versos vierges.",
+        "Les pages supprimées ne sont pas seulement masquées. Le nouveau fichier est construit à partir des pages que vous gardez : les pages supprimées et leur contenu n'y sont donc pas stockés. Votre original n'est jamais modifié, et tout s'exécute dans votre navigateur : rien n'est envoyé."
+      ],
+      "useCases": [
+        {
+          "title": "Retirer des pages blanches",
+          "text": "Enlevez les pages vides ajoutées par un scanner ou une imprimante."
+        },
+        {
+          "title": "Supprimer des informations privées",
+          "text": "Retirez une page contenant des données personnelles avant de partager un document."
+        },
+        {
+          "title": "Couper une ancienne couverture ou des notes",
+          "text": "Écartez une page de garde, une page périmée ou une page de notes."
+        },
+        {
+          "title": "Raccourcir un document",
+          "text": "Gardez seulement les pages qui comptent avant de l'envoyer ou de l'imprimer."
+        }
+      ],
+      "tips": [
+        "Regardez les images avant de cliquer sur Supprimer les pages. Les pages avec une croix rouge sont celles qui seront retirées.",
+        "Si vous avez numérisé un document recto verso et que les versos sont blancs, choisissez Pages paires puis vérifiez chacune d'elles.",
+        "L'outil ne modifie jamais votre original : vous pouvez toujours recommencer depuis celui-ci.",
+        "Les numéros de page se comptent à partir de 1 dans le fichier PDF. Le numéro imprimé sur une page peut être différent."
+      ],
+      "summaryDelete": "Pages à supprimer : {count}. Pages restantes : {left}",
+      "doneDetail": "Pages dans le nouveau fichier : {count}, taille : {size}."
     },
     "extract_pdf_pages": {
       "title": "Extraire des Pages PDF",
-      "description": "Extrayez des pages spécifiques d'un PDF vers un nouveau document plus petit.",
+      "description": "Extrayez des pages précises d'un PDF dans un nouveau fichier. Cliquez sur les images des pages ou saisissez-les : gratuit, dans votre navigateur, rien n'est envoyé.",
       "dropzoneTitle": "Déposez votre PDF ici",
       "dropzoneHint": "PDF uniquement · jusqu'à 50 Mo",
       "readFailed": "Impossible de lire ce PDF — il peut être corrompu ou protégé par mot de passe.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Extraire les pages",
       "newFile": "Nouveau fichier",
       "howTo": [
-        "Déposez ou sélectionnez le PDF dont vous voulez extraire des pages.",
-        "Entrez les numéros de page ou plages que vous voulez conserver, comme \"1-3, 5, 8-10\".",
-        "Cliquez sur Extraire les pages pour télécharger un nouveau PDF avec seulement ces pages.",
-        "Le fichier original reste intact."
+        "Ajoutez votre PDF en le déposant dans la zone ou en cliquant pour le choisir (jusqu'à 50 Mo). De petites images de ses pages apparaissent.",
+        "Cliquez sur les pages à garder, ou saisissez-les, par exemple 1-3, 5. Écrivez 7- pour de la page 7 à la fin. Impaires et Paires sélectionnent une page sur deux.",
+        "Consultez la ligne sous la zone. Elle indique combien de pages sont sélectionnées.",
+        "Cliquez sur Extraire les pages.",
+        "Votre nouveau PDF se télécharge. Ses pages sont dans le même ordre que dans l'original."
       ],
       "features": [
-        "Extrayez des pages ou plages spécifiques vers un nouveau PDF",
-        "Préserve la qualité complète et le texte sélectionnable",
-        "Syntaxe simple de plages séparées par virgules",
-        "Traité entièrement dans votre navigateur"
+        "Cliquez sur les images pour sélectionner des pages, ou saisissez les numéros",
+        "Sélectionnez toutes les pages, les impaires ou les paires en un clic",
+        "Plages comme 1-3, 5, 8-10, ou 7- pour de la page 7 à la fin",
+        "Accepte les chiffres saisis dans votre langue, par exemple arabes, hindi ou bengali",
+        "Les pages gardent leur qualité d'origine et le texte reste sélectionnable",
+        "Confidentiel : fonctionne dans votre navigateur, rien n'est envoyé"
       ],
       "faq": [
         {
-          "question": "Quelle est la différence avec Supprimer des Pages PDF ?",
-          "answer": "Cet outil conserve seulement les pages que vous spécifiez (tout le reste est supprimé) ; Supprimer des Pages PDF fait l'inverse — il supprime les pages spécifiées et conserve le reste."
+          "question": "Comment choisir les pages ?",
+          "answer": "Cliquez sur les images des pages voulues, ou saisissez-les dans la zone, comme 1-3, 5, 8-10. Écrivez 7- pour de la page 7 à la fin du document."
         },
         {
-          "question": "Comment spécifier quelles pages conserver ?",
-          "answer": "Utilisez des virgules pour séparer les pages ou plages, comme \"1-3, 5, 8-10\"."
+          "question": "Puis-je changer l'ordre des pages ?",
+          "answer": "Non. Le nouveau PDF garde les pages dans leur ordre d'origine, même si vous les saisissez dans un autre ordre. Pour changer l'ordre, extrayez les pages en plusieurs fois et réunissez-les avec l'outil Fusionner des PDF."
         },
         {
-          "question": "L'extraction affecte-t-elle la qualité ?",
-          "answer": "Non, les pages sont copiées structurellement, préservant la qualité originale et le texte sélectionnable."
+          "question": "L'extraction réduit-elle la qualité ?",
+          "answer": "Non. Les pages sont copiées telles quelles, sans être converties en images : le texte, les images et les polices restent identiques."
         },
         {
-          "question": "Mon fichier est-il téléchargé quelque part ?",
-          "answer": "Non, l'extraction se fait entièrement dans votre navigateur."
+          "question": "Mon fichier d'origine est-il modifié ?",
+          "answer": "Non. L'outil crée un nouveau fichier et laisse l'original intact."
+        },
+        {
+          "question": "Mon PDF est-il envoyé à un serveur ?",
+          "answer": "Non. L'extraction se fait dans votre navigateur et votre fichier ne quitte jamais votre appareil. MugoX n'enregistre que des statistiques d'usage anonymes, jamais votre document."
+        },
+        {
+          "question": "Pourquoi mon PDF est-il signalé comme protégé par mot de passe ?",
+          "answer": "L'outil ne peut pas ouvrir les PDF verrouillés. Retirez le mot de passe dans le logiciel qui a créé le fichier, enregistrez une copie et utilisez cette copie."
+        },
+        {
+          "question": "Quelle différence avec Diviser un PDF ?",
+          "answer": "Cet outil crée un nouveau PDF à partir des pages que vous choisissez, et vous pouvez les choisir en cliquant. L'outil Diviser un PDF peut aussi créer plusieurs fichiers à la fois, par exemple un par chapitre."
+        },
+        {
+          "question": "Pourquoi les images des pages sont-elles vides un instant ?",
+          "answer": "Les images se chargent une par une pendant que vous faites défiler, pour que les longs PDF s'ouvrent vite. Elles n'ont aucun effet sur le résultat."
         }
-      ]
+      ],
+      "aboutTitle": "Comment fonctionne l'extraction de pages d'un PDF ?",
+      "about": [
+        "Extraire des pages, c'est créer un nouveau PDF qui ne contient que les pages que vous choisissez. C'est utile quand vous devez envoyer seulement quelques pages d'un long document, ou garder la partie qui compte.",
+        "Vous pouvez cliquer sur les images des pages pour les sélectionner, ou saisir des numéros de page comme 1-3, 5, 8-10. Les deux concordent toujours : cliquez sur une page et les numéros se mettent à jour, saisissez des numéros et les pages s'allument. Des boutons rapides sélectionnent toutes les pages, les impaires ou les paires.",
+        "Les pages choisies sont copiées telles quelles : le texte reste sélectionnable et la qualité ne change pas. Votre fichier d'origine n'est jamais modifié. Tout s'exécute dans votre navigateur et votre PDF n'est jamais envoyé."
+      ],
+      "useCases": [
+        {
+          "title": "N'envoyer que l'essentiel",
+          "text": "Prenez les quelques pages dont un collègue a besoin dans un long rapport au lieu d'envoyer tout le fichier."
+        },
+        {
+          "title": "Garder un chapitre",
+          "text": "Enregistrez un chapitre ou une section d'un long document comme fichier à part."
+        },
+        {
+          "title": "Sortir un formulaire",
+          "text": "Extrayez la page de signature ou un formulaire d'un document plus grand."
+        },
+        {
+          "title": "Faire une copie plus courte",
+          "text": "Créez une version courte d'un long PDF pour l'imprimer ou le lire sur téléphone."
+        }
+      ],
+      "tips": [
+        "Les images montrent les pages dans l'ordre propre au fichier PDF, en comptant à partir de 1. Le numéro imprimé sur une page peut être différent.",
+        "Les pages gardent toujours leur ordre d'origine. Si vous saisissez 5, 1, la page 1 vient en premier et la page 5 en second.",
+        "Utilisez Impaires ou Paires pour prendre une page sur deux, par exemple dans le scan d'un document recto verso.",
+        "Pour retirer certaines pages et garder le reste, utilisez plutôt l'outil Supprimer des Pages PDF."
+      ],
+      "summaryExtract": "Pages sélectionnées : {count} sur {total}",
+      "doneDetail": "Pages dans le nouveau fichier : {count}, taille : {size}."
     },
     "images_to_pdf": {
       "title": "Images vers PDF",

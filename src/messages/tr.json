@@ -228,7 +228,13 @@
       "rangeInvalid": "“{part}” geçerli bir sayfa veya aralık değil. 1-3, 5, 8-10 gibi sayılar, virgüller ve tireler kullanın.",
       "rangeRemovesAll": "Tüm sayfaları silemezsiniz. En az bir sayfa kalmalı.",
       "pdfPassword": "Bu PDF parola korumalı. Parolayı kaldırın, sonra yeniden deneyin.",
-      "pdfUnreadable": "Bu dosya PDF olarak okunamadı. Hasarlı olabilir."
+      "pdfUnreadable": "Bu dosya PDF olarak okunamadı. Hasarlı olabilir.",
+      "pickerSelectAll": "Tümünü seç",
+      "pickerOdd": "Tek sayfalar",
+      "pickerEven": "Çift sayfalar",
+      "pickerClear": "Temizle",
+      "pickerHint": "Bir sayfayı seçmek veya seçimini kaldırmak için resmine tıklayın.",
+      "pickerPage": "Sayfa {page}"
     },
     "index": {
       "title": "Ücretsiz çevrimiçi araçlar",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "PDF Sayfalarını Sil",
-      "description": "Silinecek sayfa numaralarını veya aralıklarını girerek bir PDF'den belirli sayfaları kaldırın.",
+      "description": "Bir PDF’den sayfaları kaldırın. Silmek istediğiniz sayfalara tıklayın veya numaralarını yazın — silinen sayfalar dosyadan gerçekten çıkar. Ücretsiz, tarayıcınızda.",
       "dropzoneTitle": "PDF'nizi buraya bırakın",
       "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
       "readFailed": "Bu PDF okunamadı — bozuk veya parola korumalı olabilir.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Sayfaları sil",
       "newFile": "Yeni dosya",
       "howTo": [
-        "Düzenlemek istediğiniz PDF'yi bırakın veya seçin.",
-        "Kaldırmak istediğiniz sayfa numaralarını veya aralıklarını girin, örneğin \"1-3, 5, 8-10\".",
-        "Düzenlenmiş PDF'yi indirmek için Sayfaları sil'e tıklayın.",
-        "Belgede en az bir sayfa kalmalıdır."
+        "PDF’inizi kutuya bırakarak ya da tıklayıp seçerek ekleyin (en fazla 50 MB). Sayfalarının küçük resimleri görünür.",
+        "Silmek istediğiniz her sayfaya tıklayın veya numaraları yazın, örneğin 2, 5-7. Silinmek üzere işaretli sayfalarda kırmızı bir çarpı görünür.",
+        "Kutunun altındaki satıra bakın. Kaç sayfanın silineceğini ve kaçının kalacağını gösterir. Tüm sayfaları silemezsiniz.",
+        "Sayfaları Sil’e tıklayın.",
+        "Yeni PDF’iniz bu sayfalar olmadan iner."
       ],
       "features": [
-        "Tek adımda tek tek sayfaları veya aralıkları silin",
-        "Kalan sayfaların kalitesini korur",
-        "Basit virgülle ayrılmış aralık söz dizimi",
-        "Tamamen tarayıcınızda işlenir"
+        "Sayfaları silinmek üzere resimlere tıklayarak işaretleyin veya numaralarını yazın",
+        "Kaç sayfanın silineceğini ve kaçının kalacağını gösterir",
+        "Tek veya çift sayfalar tek tıkla",
+        "Silinen sayfalar yeni dosyanın içinde gizli kalmaz",
+        "Tüm sayfaları silmenizi engeller",
+        "Gizli: tarayıcınızda çalışır, hiçbir şey yüklenmez"
       ],
       "faq": [
         {
+          "question": "Silinecek sayfaları nasıl seçerim?",
+          "answer": "Kaldırmak istediğiniz her sayfanın resmine tıklayın veya numaraları kutuya yazın, örneğin 2, 5-7. Belgenin 7. sayfasından sonuna kadar için 7- yazın."
+        },
+        {
+          "question": "Silinen sayfalar dosyadan gerçekten çıkıyor mu?",
+          "answer": "Evet. Yeni dosya yalnızca tuttuğunuz sayfalardan oluşturulur; bu yüzden silinen sayfalar ve onların metni ile görselleri içinde saklanmaz. Bazı araçlar sayfaları yalnızca gizler ve bu durumda içerik yine kurtarılabilir."
+        },
+        {
           "question": "Tüm sayfaları silebilir miyim?",
-          "answer": "Hayır — çıktı belgesinde en az bir sayfa kalmalıdır."
+          "answer": "Hayır. En az bir sayfa kalmalı. Tüm sayfaları seçerseniz araç sizi uyarır."
         },
         {
-          "question": "Hangi sayfaların silineceğini nasıl belirtirim?",
-          "answer": "Sayfaları veya aralıkları ayırmak için virgül kullanın, örneğin \"1-3, 5, 8-10\" ile 1'den 3'e kadar sayfaları, 5. sayfayı ve 8'den 10'a kadar sayfaları kaldırırsınız."
+          "question": "Silme, diğer sayfaların kalitesini düşürür mü?",
+          "answer": "Hayır. Tuttuğunuz sayfalar olduğu gibi kopyalanır; metin, görseller ve yazı tipleri aynı kalır."
         },
         {
-          "question": "Bu, kalan sayfaların kalitesini etkiler mi?",
-          "answer": "Hayır, kalan sayfalar herhangi bir yeniden oluşturma olmadan kopyalanır, böylece kalite ve seçilebilir metin korunur."
+          "question": "Özgün dosyamı değiştirir mi?",
+          "answer": "Hayır. Araç yeni bir dosya oluşturur ve özgün dosyanıza dokunmaz."
         },
         {
-          "question": "PDF'im bir sunucuya yükleniyor mu?",
-          "answer": "Hayır, her şey tarayıcınızda yerel olarak gerçekleşir."
+          "question": "PDF’im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Silme tarayıcınızda çalışır ve dosyanız cihazınızdan asla çıkmaz. MugoX yalnızca anonim kullanım istatistiklerini kaydeder, belgenizi asla."
+        },
+        {
+          "question": "PDF’imin parola korumalı olduğunu neden söylüyor?",
+          "answer": "Araç kilitli PDF’leri açamaz. Dosyayı oluşturduğunuz programda parolayı kaldırın, bir kopya kaydedin ve o kopyayı kullanın."
+        },
+        {
+          "question": "Bir silme işlemini geri alabilir miyim?",
+          "answer": "Özgün dosyanız değişmez; bu yüzden onu yeniden açıp başka sayfalar seçmeniz yeterli. Yeni dosya silinen sayfaları geri getiremez, sayfaların gerçekten gitmiş olmasının nedeni de budur."
         }
-      ]
+      ],
+      "aboutTitle": "PDF sayfalarını silme nasıl çalışır?",
+      "about": [
+        "Sayfa silmek, seçtiğiniz sayfalar olmadan yeni bir PDF oluşturur. Boş bir sayfayı, eski bir kapağı, özel bilgi içeren bir sayfayı ya da ihtiyacınız olmayan başka bir şeyi kaldırmak için kullanın.",
+        "Sayfaları silinmek üzere işaretlemek için resimlerine tıklayın veya 2, 5-7 gibi sayfa numaraları yazın. İşaretli sayfalarda kırmızı bir çarpı görünür. Hızlı düğmeler tek veya çift sayfaları seçer; bu, bir taramanın arka yüzleri boşsa işe yarar.",
+        "Silinen sayfalar yalnızca gizlenmez. Yeni dosya, tuttuğunuz sayfalardan oluşturulur; bu yüzden silinen sayfalar ve içerikleri onun içinde saklanmaz. Özgün dosyanız asla değiştirilmez ve her şey tarayıcınızda çalışır — hiçbir şey yüklenmez."
+      ],
+      "useCases": [
+        {
+          "title": "Boş sayfaları kaldırma",
+          "text": "Tarayıcının veya yazıcının eklediği boş sayfaları çıkarın."
+        },
+        {
+          "title": "Özel bilgileri silme",
+          "text": "Bir belgeyi paylaşmadan önce kişisel bilgi içeren bir sayfayı kaldırın."
+        },
+        {
+          "title": "Eski kapağı veya notları kesme",
+          "text": "Bir kapak sayfasını, eskimiş bir sayfayı ya da not sayfasını atın."
+        },
+        {
+          "title": "Belgeyi kısaltma",
+          "text": "Göndermeden veya yazdırmadan önce yalnızca önemli sayfaları tutun."
+        }
+      ],
+      "tips": [
+        "Sayfaları Sil’e tıklamadan önce resimlere bakın. Kırmızı çarpılı sayfalar kaldırılacak olanlardır.",
+        "Çift taraflı bir belgeyi taradıysanız ve arka yüzler boşsa Çift sayfaları seçin, sonra her birini kontrol edin.",
+        "Araç özgün dosyanızı asla değiştirmez; bu yüzden her zaman ondan yeniden başlayabilirsiniz.",
+        "Sayfa numaraları PDF dosyasında 1’den başlayarak sayılır. Sayfada basılı numara farklı olabilir."
+      ],
+      "summaryDelete": "Silinecek sayfa: {count}. Kalacak sayfa: {left}",
+      "doneDetail": "Yeni dosyadaki sayfa: {count}, boyut: {size}."
     },
     "extract_pdf_pages": {
       "title": "PDF Sayfalarını Çıkar",
-      "description": "Bir PDF'den belirli sayfaları alıp yeni, daha küçük bir belgeye aktarın.",
+      "description": "Bir PDF’den belirli sayfaları yeni bir dosyaya çıkarın. Sayfa resimlerine tıklayın veya sayfaları yazın — ücretsiz, tarayıcınızda, hiçbir şey yüklenmez.",
       "dropzoneTitle": "PDF'nizi buraya bırakın",
       "dropzoneHint": "Yalnızca PDF · en fazla 50MB",
       "readFailed": "Bu PDF okunamadı — bozuk veya parola korumalı olabilir.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Sayfaları çıkar",
       "newFile": "Yeni dosya",
       "howTo": [
-        "Sayfalarını çıkarmak istediğiniz PDF'yi bırakın veya seçin.",
-        "Tutmak istediğiniz sayfa numaralarını veya aralıklarını girin, örneğin \"1-3, 5, 8-10\".",
-        "Yalnızca o sayfaları içeren yeni bir PDF indirmek için Sayfaları çıkar'a tıklayın.",
-        "Orijinal dosya değiştirilmeden kalır."
+        "PDF’inizi kutuya bırakarak ya da tıklayıp seçerek ekleyin (en fazla 50 MB). Sayfalarının küçük resimleri görünür.",
+        "Tutmak istediğiniz sayfalara tıklayın veya yazın, örneğin 1-3, 5. 7. sayfadan sona kadar için 7- yazın. Tek ve Çift düğmeleri bir sayfa atlayarak seçer.",
+        "Kutunun altındaki satıra bakın. Kaç sayfa seçildiğini gösterir.",
+        "Sayfaları Çıkar’a tıklayın.",
+        "Yeni PDF’iniz iner. Sayfaları özgün dosyadaki sırayla yer alır."
       ],
       "features": [
-        "Belirli sayfaları veya aralıkları yeni bir PDF'ye çıkarın",
-        "Tam kaliteyi ve seçilebilir metni korur",
-        "Basit virgülle ayrılmış aralık söz dizimi",
-        "Tamamen tarayıcınızda işlenir"
+        "Sayfaları resimlere tıklayarak seçin veya numaralarını yazın",
+        "Tümünü, tek veya çift sayfaları tek tıkla seçin",
+        "1-3, 5, 8-10 gibi sayfa aralıkları veya 7. sayfadan sona kadar için 7-",
+        "Kendi dilinizde yazılan sayıları kabul eder; örneğin Arap, Hint ve Bengal rakamları",
+        "Sayfalar özgün kalitesini korur ve metin seçilebilir kalır",
+        "Gizli: tarayıcınızda çalışır, hiçbir şey yüklenmez"
       ],
       "faq": [
         {
-          "question": "Bunun PDF Sayfalarını Sil'den farkı nedir?",
-          "answer": "Bu araç yalnızca belirttiğiniz sayfaları tutar (geri kalan her şey atılır); PDF Sayfalarını Sil bunun tersini yapar — belirttiğiniz sayfaları kaldırır ve geri kalanını tutar."
+          "question": "Sayfaları nasıl seçerim?",
+          "answer": "İstediğiniz sayfaların resimlerine tıklayın veya kutuya yazın, örneğin 1-3, 5, 8-10. Belgenin 7. sayfasından sonuna kadar için 7- yazın."
         },
         {
-          "question": "Hangi sayfaların tutulacağını nasıl belirtirim?",
-          "answer": "Sayfaları veya aralıkları ayırmak için virgül kullanın, örneğin \"1-3, 5, 8-10\"."
+          "question": "Sayfaların sırasını değiştirebilir miyim?",
+          "answer": "Hayır. Yeni PDF, siz başka sırayla yazsanız bile sayfaları özgün sırasında tutar. Sırayı değiştirmek için sayfaları ayrı turlarda çıkarın ve PDF Birleştir aracıyla birleştirin."
         },
         {
-          "question": "Çıkarma kaliteyi etkiler mi?",
-          "answer": "Hayır, sayfalar yapısal olarak kopyalanır, orijinal kalite ve seçilebilir metin korunur."
+          "question": "Çıkarma kaliteyi düşürür mü?",
+          "answer": "Hayır. Sayfalar resme dönüştürülmeden olduğu gibi kopyalanır; metin, görseller ve yazı tipleri aynı kalır."
         },
         {
-          "question": "Dosyam herhangi bir yere yükleniyor mu?",
-          "answer": "Hayır, çıkarma tamamen tarayıcınızda gerçekleşir."
+          "question": "Özgün dosyamı değiştirir mi?",
+          "answer": "Hayır. Araç yeni bir dosya oluşturur ve özgün dosyanıza dokunmaz."
+        },
+        {
+          "question": "PDF’im bir sunucuya yükleniyor mu?",
+          "answer": "Hayır. Çıkarma tarayıcınızda çalışır ve dosyanız cihazınızdan asla çıkmaz. MugoX yalnızca anonim kullanım istatistiklerini kaydeder, belgenizi asla."
+        },
+        {
+          "question": "PDF’imin parola korumalı olduğunu neden söylüyor?",
+          "answer": "Araç kilitli PDF’leri açamaz. Dosyayı oluşturduğunuz programda parolayı kaldırın, bir kopya kaydedin ve o kopyayı kullanın."
+        },
+        {
+          "question": "PDF Böl aracından farkı nedir?",
+          "answer": "Bu araç, seçtiğiniz sayfalardan tek bir yeni PDF oluşturur ve sayfaları tıklayarak seçebilirsiniz. PDF Böl aracı ise aynı anda birçok dosya da oluşturabilir; örneğin her bölüm için bir dosya."
+        },
+        {
+          "question": "Sayfa resimleri neden bir an boş görünüyor?",
+          "answer": "Resimler, uzun PDF’ler hızlı açılsın diye kaydırdıkça tek tek yüklenir. Sonucu etkilemezler."
         }
-      ]
+      ],
+      "aboutTitle": "PDF sayfalarını çıkarma nasıl çalışır?",
+      "about": [
+        "Sayfaları çıkarmak, yalnızca seçtiğiniz sayfaları içeren yeni bir PDF oluşturmak demektir. Uzun bir belgeden sadece birkaç sayfa göndermeniz ya da önemli kısmı saklamanız gerektiğinde işe yarar.",
+        "Sayfa resimlerine tıklayarak seçebilir veya 1-3, 5, 8-10 gibi sayfa numaraları yazabilirsiniz. İkisi her zaman birbirine uyar: bir sayfaya tıklarsanız numaralar güncellenir, numara yazarsanız sayfalar parlar. Hızlı düğmeler tüm sayfaları, tek veya çift sayfaları seçer.",
+        "Seçilen sayfalar olduğu gibi kopyalanır; böylece metin seçilebilir kalır ve kalite değişmez. Özgün dosyanız asla değiştirilmez. Her şey tarayıcınızda çalışır ve PDF’iniz asla yüklenmez."
+      ],
+      "useCases": [
+        {
+          "title": "Yalnızca önemli olanı gönderme",
+          "text": "Tüm dosyayı göndermek yerine uzun bir rapordan bir meslektaşınızın ihtiyaç duyduğu birkaç sayfayı alın."
+        },
+        {
+          "title": "Bir bölümü saklama",
+          "text": "Uzun bir belgenin bir bölümünü kendi dosyası olarak kaydedin."
+        },
+        {
+          "title": "Bir formu çıkarma",
+          "text": "İmza sayfasını veya bir formu daha büyük bir belgeden çıkarın."
+        },
+        {
+          "title": "Daha kısa bir kopya oluşturma",
+          "text": "Uzun bir PDF’in yazdırmak veya telefonda okumak için kısa bir sürümünü oluşturun."
+        }
+      ],
+      "tips": [
+        "Resimler sayfaları PDF dosyasının kendi sırasıyla, 1’den başlayarak gösterir. Sayfada basılı numara farklı olabilir.",
+        "Sayfalar her zaman özgün sırasını korur. 5, 1 yazarsanız önce 1. sayfa, sonra 5. sayfa gelir.",
+        "Çift taraflı bir belgenin taramasından olduğu gibi bir sayfa atlayarak almak için Tek veya Çift’i kullanın.",
+        "Bazı sayfaları çıkarıp gerisini tutmak istiyorsanız bunun yerine PDF Sayfalarını Sil aracını kullanın."
+      ],
+      "summaryExtract": "Seçilen sayfa: {count} / {total}",
+      "doneDetail": "Yeni dosyadaki sayfa: {count}, boyut: {size}."
     },
     "images_to_pdf": {
       "title": "Görselden PDF'ye",

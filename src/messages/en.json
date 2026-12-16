@@ -228,7 +228,13 @@
       "rangeInvalid": "“{part}” is not a valid page or range. Use numbers, commas and dashes, like 1-3, 5, 8-10.",
       "rangeRemovesAll": "You cannot delete every page. At least one page must stay.",
       "pdfPassword": "This PDF is password-protected. Remove the password, then try again.",
-      "pdfUnreadable": "This file could not be read as a PDF. It may be damaged."
+      "pdfUnreadable": "This file could not be read as a PDF. It may be damaged.",
+      "pickerSelectAll": "Select all",
+      "pickerOdd": "Odd pages",
+      "pickerEven": "Even pages",
+      "pickerClear": "Clear",
+      "pickerHint": "Click a page picture to select or unselect it.",
+      "pickerPage": "Page {page}"
     },
     "index": {
       "title": "Free online tools",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "Delete PDF Pages",
-      "description": "Remove specific pages from a PDF by entering the page numbers or ranges to delete.",
+      "description": "Remove pages from a PDF. Click the pages you want to delete or type the numbers — deleted pages are really gone from the file. Free, in your browser.",
       "dropzoneTitle": "Drop your PDF here",
       "dropzoneHint": "PDF only · up to 50MB",
       "readFailed": "Couldn't read this PDF — it may be corrupted or password-protected.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Delete pages",
       "newFile": "New file",
       "howTo": [
-        "Drop or select the PDF you want to edit.",
-        "Enter the page numbers or ranges you want to remove, like \"1-3, 5, 8-10\".",
-        "Click Delete pages to download the edited PDF.",
-        "At least one page must remain in the document."
+        "Add your PDF by dropping it on the box or clicking to choose it (up to 50 MB). Small pictures of its pages appear.",
+        "Click each page you want to delete, or type the numbers, for example 2, 5-7. Pages marked for deletion show a red cross.",
+        "Check the line under the box. It shows how many pages will be deleted and how many are left. You cannot delete every page.",
+        "Click Delete pages.",
+        "Your new PDF downloads without those pages."
       ],
       "features": [
-        "Delete individual pages or ranges in one step",
-        "Preserves quality of the remaining pages",
-        "Simple comma-separated range syntax",
-        "Processed entirely in your browser"
+        "Click page pictures to mark pages for deletion, or type page numbers",
+        "Shows how many pages will be deleted and how many are left",
+        "Odd or even pages with one click",
+        "Deleted pages are not kept hidden inside the new file",
+        "Stops you from deleting every page",
+        "Private: runs in your browser, nothing is uploaded"
       ],
       "faq": [
         {
-          "question": "Can I delete all the pages?",
-          "answer": "No — at least one page must remain in the output document."
+          "question": "How do I choose pages to delete?",
+          "answer": "Click the picture of each page you want to remove, or type the numbers in the box, like 2, 5-7. Write 7- for page 7 to the end of the document."
         },
         {
-          "question": "How do I specify which pages to delete?",
-          "answer": "Use commas to separate pages or ranges, like \"1-3, 5, 8-10\" to remove pages 1 through 3, page 5, and pages 8 through 10."
+          "question": "Are the deleted pages really gone from the file?",
+          "answer": "Yes. The new file is built only from the pages you keep, so the deleted pages and their text and images are not stored in it. Some tools only hide pages, and then the contents can still be recovered."
         },
         {
-          "question": "Does this affect the quality of remaining pages?",
-          "answer": "No, the remaining pages are copied without any re-rendering, so quality and selectable text are preserved."
+          "question": "Can I delete every page?",
+          "answer": "No. At least one page must stay. If you select all pages, the tool tells you."
+        },
+        {
+          "question": "Does deleting reduce the quality of the other pages?",
+          "answer": "No. The pages you keep are copied as they are, so text, images and fonts stay the same."
+        },
+        {
+          "question": "Does it change my original file?",
+          "answer": "No. The tool makes a new file and leaves your original untouched."
         },
         {
           "question": "Is my PDF uploaded to a server?",
-          "answer": "No, everything happens locally in your browser."
+          "answer": "No. Deleting runs in your browser and your file never leaves your device. MugoX only records anonymous usage statistics, never your document."
+        },
+        {
+          "question": "Why does it say my PDF is password-protected?",
+          "answer": "The tool cannot open locked PDFs. Remove the password in the program that created the file, save a copy and use that copy."
+        },
+        {
+          "question": "Can I undo a deletion?",
+          "answer": "Your original file is not changed, so just open it again and choose different pages. The new file cannot get the deleted pages back, which is why they are really gone."
         }
-      ]
+      ],
+      "aboutTitle": "How does deleting PDF pages work?",
+      "about": [
+        "Deleting pages makes a new PDF without the pages you choose. Use it to remove a blank page, an old cover, a page with private details, or anything else you do not need.",
+        "Click the page pictures to mark pages for deletion, or type page numbers such as 2, 5-7. Marked pages show a red cross. Quick buttons select odd or even pages, which helps when a scan has blank backs.",
+        "The deleted pages are not just hidden. The new file is built from the pages you keep, so the deleted pages and their contents are not stored inside it. Your original is never changed, and everything runs in your browser — nothing is uploaded."
+      ],
+      "useCases": [
+        {
+          "title": "Remove blank pages",
+          "text": "Take out empty pages that a scanner or printer added."
+        },
+        {
+          "title": "Delete private information",
+          "text": "Remove a page with personal details before you share a document."
+        },
+        {
+          "title": "Cut an old cover or notes",
+          "text": "Drop a cover sheet, an outdated page or a page of notes."
+        },
+        {
+          "title": "Make a document shorter",
+          "text": "Keep only the pages that matter before you send or print it."
+        }
+      ],
+      "tips": [
+        "Look at the pictures before you click Delete pages. Pages with a red cross are the ones that will be removed.",
+        "If you scanned a two-sided document and the backs are blank, choose Even pages and then check each one.",
+        "The tool never changes your original, so you can always start again from it.",
+        "Page numbers count from 1 in the PDF file. The number printed on a page may be different."
+      ],
+      "summaryDelete": "Pages to delete: {count}. Pages left: {left}",
+      "doneDetail": "Pages in the new file: {count}, size: {size}."
     },
     "extract_pdf_pages": {
       "title": "Extract PDF Pages",
-      "description": "Pull out specific pages from a PDF into a new, smaller document.",
+      "description": "Pull out specific pages from a PDF into a new file. Click page pictures or type the pages — free, in your browser, nothing uploaded.",
       "dropzoneTitle": "Drop your PDF here",
       "dropzoneHint": "PDF only · up to 50MB",
       "readFailed": "Couldn't read this PDF — it may be corrupted or password-protected.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Extract pages",
       "newFile": "New file",
       "howTo": [
-        "Drop or select the PDF you want to extract pages from.",
-        "Enter the page numbers or ranges you want to keep, like \"1-3, 5, 8-10\".",
-        "Click Extract pages to download a new PDF with just those pages.",
-        "The original file is left untouched."
+        "Add your PDF by dropping it on the box or clicking to choose it (up to 50 MB). Small pictures of its pages appear.",
+        "Click the pages you want to keep, or type them, for example 1-3, 5. Write 7- for page 7 to the end. Odd and Even select every other page.",
+        "Check the line under the box. It shows how many pages are selected.",
+        "Click Extract pages.",
+        "Your new PDF downloads. Its pages are in the same order as in the original."
       ],
       "features": [
-        "Extract specific pages or ranges into a new PDF",
-        "Preserves full quality and selectable text",
-        "Simple comma-separated range syntax",
-        "Processed entirely in your browser"
+        "Click page pictures to select pages, or type page numbers",
+        "Select all, odd or even pages with one click",
+        "Page ranges such as 1-3, 5, 8-10, or 7- for page 7 to the end",
+        "Accepts numbers typed in your own language, such as Arabic, Hindi or Bengali digits",
+        "Pages keep their original quality and the text stays selectable",
+        "Private: runs in your browser, nothing is uploaded"
       ],
       "faq": [
         {
-          "question": "What's the difference between this and Delete PDF Pages?",
-          "answer": "This tool keeps only the pages you specify (everything else is discarded); Delete PDF Pages does the opposite — it removes the pages you specify and keeps the rest."
+          "question": "How do I choose the pages?",
+          "answer": "Click the pictures of the pages you want, or type them in the box, like 1-3, 5, 8-10. Write 7- for page 7 to the end of the document."
         },
         {
-          "question": "How do I specify which pages to keep?",
-          "answer": "Use commas to separate pages or ranges, like \"1-3, 5, 8-10\"."
+          "question": "Can I change the order of the pages?",
+          "answer": "No. The new PDF keeps the pages in their original order, even if you type them in another order. To change the order, extract the pages in separate rounds and join them with the Merge PDF tool."
         },
         {
-          "question": "Does extraction affect quality?",
-          "answer": "No, pages are copied structurally, preserving original quality and selectable text."
+          "question": "Does extracting reduce the quality?",
+          "answer": "No. Pages are copied as they are, not turned into pictures, so text, images and fonts stay the same."
         },
         {
-          "question": "Is my file uploaded anywhere?",
-          "answer": "No, extraction happens entirely in your browser."
+          "question": "Does it change my original file?",
+          "answer": "No. The tool makes a new file and leaves your original untouched."
+        },
+        {
+          "question": "Is my PDF uploaded to a server?",
+          "answer": "No. Extracting runs in your browser and your file never leaves your device. MugoX only records anonymous usage statistics, never your document."
+        },
+        {
+          "question": "Why does it say my PDF is password-protected?",
+          "answer": "The tool cannot open locked PDFs. Remove the password in the program that created the file, save a copy and use that copy."
+        },
+        {
+          "question": "What is the difference between this tool and Split PDF?",
+          "answer": "This tool makes one new PDF from the pages you pick, and you can pick them by clicking. The Split PDF tool can also make many files at once, for example one file for every chapter."
+        },
+        {
+          "question": "Why are the page pictures blank for a moment?",
+          "answer": "The pictures load one at a time as you scroll, so that long PDFs open quickly. They do not affect the result."
         }
-      ]
+      ],
+      "aboutTitle": "How does extracting PDF pages work?",
+      "about": [
+        "Extracting pages means making a new PDF that contains only the pages you choose. It is useful when you need to send just a few pages of a long document, or keep the part that matters.",
+        "You can click the page pictures to select them, or type page numbers such as 1-3, 5, 8-10. The two always match: click a page and the numbers update, type numbers and the pages light up. Quick buttons select all, odd or even pages.",
+        "The chosen pages are copied as they are, so text stays selectable and the quality does not change. Your original file is never changed. Everything runs in your browser and your PDF is never uploaded."
+      ],
+      "useCases": [
+        {
+          "title": "Send only what matters",
+          "text": "Take the few pages a colleague needs from a long report instead of sending the whole file."
+        },
+        {
+          "title": "Keep one chapter",
+          "text": "Save one chapter or section of a long document as its own file."
+        },
+        {
+          "title": "Pull out a form",
+          "text": "Extract the signature page or a form from a bigger document."
+        },
+        {
+          "title": "Make a shorter copy",
+          "text": "Create a short version of a long PDF for printing or for reading on a phone."
+        }
+      ],
+      "tips": [
+        "The pictures show the pages in the PDF file's own order, counting from 1. The number printed on a page may be different.",
+        "Pages always keep their original order. Typing 5, 1 gives page 1 first and page 5 second.",
+        "Use Odd or Even to take every other page, for example from a scan of a two-sided document.",
+        "If you want to remove some pages and keep the rest, use the Delete PDF Pages tool instead."
+      ],
+      "summaryExtract": "Pages selected: {count} of {total}",
+      "doneDetail": "Pages in the new file: {count}, size: {size}."
     },
     "images_to_pdf": {
       "title": "Images to PDF",

@@ -228,7 +228,13 @@
       "rangeInvalid": "“{part}” bukan halaman atau rentang yang valid. Gunakan angka, koma, dan tanda hubung, seperti 1-3, 5, 8-10.",
       "rangeRemovesAll": "Anda tidak dapat menghapus semua halaman. Setidaknya satu halaman harus tersisa.",
       "pdfPassword": "PDF ini dilindungi kata sandi. Hapus kata sandinya, lalu coba lagi.",
-      "pdfUnreadable": "File ini tidak dapat dibaca sebagai PDF. File mungkin rusak."
+      "pdfUnreadable": "File ini tidak dapat dibaca sebagai PDF. File mungkin rusak.",
+      "pickerSelectAll": "Pilih semua",
+      "pickerOdd": "Halaman ganjil",
+      "pickerEven": "Halaman genap",
+      "pickerClear": "Hapus pilihan",
+      "pickerHint": "Klik gambar halaman untuk memilih atau membatalkan pilihannya.",
+      "pickerPage": "Halaman {page}"
     },
     "index": {
       "title": "Alat online gratis",
@@ -1744,7 +1750,7 @@
     },
     "delete_pdf_pages": {
       "title": "Hapus Halaman PDF",
-      "description": "Hapus halaman tertentu dari PDF dengan memasukkan nomor halaman atau rentang yang akan dihapus.",
+      "description": "Hapus halaman dari PDF. Klik halaman yang ingin dihapus atau ketik nomornya — halaman yang dihapus benar-benar hilang dari file. Gratis, di browser.",
       "dropzoneTitle": "Letakkan PDF Anda di sini",
       "dropzoneHint": "Hanya PDF · hingga 50MB",
       "readFailed": "Tidak dapat membaca PDF ini — mungkin rusak atau dilindungi kata sandi.",
@@ -1756,39 +1762,90 @@
       "deleteButton": "Hapus halaman",
       "newFile": "File baru",
       "howTo": [
-        "Letakkan atau pilih PDF yang ingin Anda edit.",
-        "Masukkan nomor halaman atau rentang yang ingin dihapus, seperti \"1-3, 5, 8-10\".",
-        "Klik Hapus halaman untuk mengunduh PDF hasil edit.",
-        "Setidaknya satu halaman harus tersisa dalam dokumen."
+        "Tambahkan PDF Anda dengan menjatuhkannya ke kotak atau mengeklik untuk memilihnya (hingga 50 MB). Gambar kecil halamannya akan muncul.",
+        "Klik setiap halaman yang ingin dihapus, atau ketik nomornya, misalnya 2, 5-7. Halaman yang ditandai untuk dihapus menampilkan tanda silang merah.",
+        "Periksa baris di bawah kotak. Baris itu menunjukkan berapa halaman yang akan dihapus dan berapa yang tersisa. Anda tidak dapat menghapus semua halaman.",
+        "Klik Hapus halaman.",
+        "PDF baru Anda terunduh tanpa halaman-halaman itu."
       ],
       "features": [
-        "Hapus halaman individual atau rentang dalam satu langkah",
-        "Mempertahankan kualitas halaman yang tersisa",
-        "Sintaks rentang sederhana dipisahkan koma",
-        "Diproses sepenuhnya di browser Anda"
+        "Klik gambar halaman untuk menandai halaman yang dihapus, atau ketik nomornya",
+        "Menunjukkan berapa halaman yang akan dihapus dan berapa yang tersisa",
+        "Halaman ganjil atau genap dengan satu klik",
+        "Halaman yang dihapus tidak tersimpan tersembunyi di dalam file baru",
+        "Mencegah Anda menghapus semua halaman",
+        "Privat: berjalan di browser, tidak ada yang diunggah"
       ],
       "faq": [
         {
+          "question": "Bagaimana cara memilih halaman yang dihapus?",
+          "answer": "Klik gambar setiap halaman yang ingin dibuang, atau ketik nomornya di kotak, seperti 2, 5-7. Tulis 7- untuk halaman 7 sampai akhir dokumen."
+        },
+        {
+          "question": "Apakah halaman yang dihapus benar-benar hilang dari file?",
+          "answer": "Ya. File baru dibuat hanya dari halaman yang Anda pertahankan, sehingga halaman yang dihapus beserta teks dan gambarnya tidak tersimpan di dalamnya. Beberapa alat hanya menyembunyikan halaman, sehingga isinya masih bisa dipulihkan."
+        },
+        {
           "question": "Bisakah saya menghapus semua halaman?",
-          "answer": "Tidak — setidaknya satu halaman harus tersisa dalam dokumen hasil."
+          "answer": "Tidak. Setidaknya satu halaman harus tersisa. Jika Anda memilih semua halaman, alat ini akan memberi tahu."
         },
         {
-          "question": "Bagaimana cara menentukan halaman yang akan dihapus?",
-          "answer": "Gunakan koma untuk memisahkan halaman atau rentang, seperti \"1-3, 5, 8-10\" untuk menghapus halaman 1 sampai 3, halaman 5, dan halaman 8 sampai 10."
+          "question": "Apakah menghapus menurunkan kualitas halaman lainnya?",
+          "answer": "Tidak. Halaman yang Anda pertahankan disalin apa adanya, sehingga teks, gambar, dan font tetap sama."
         },
         {
-          "question": "Apakah ini memengaruhi kualitas halaman yang tersisa?",
-          "answer": "Tidak, halaman yang tersisa disalin tanpa rendering ulang, sehingga kualitas dan teks yang dapat dipilih tetap terjaga."
+          "question": "Apakah file asli saya berubah?",
+          "answer": "Tidak. Alat ini membuat file baru dan membiarkan file asli Anda tidak tersentuh."
         },
         {
           "question": "Apakah PDF saya diunggah ke server?",
-          "answer": "Tidak, semuanya terjadi secara lokal di browser Anda."
+          "answer": "Tidak. Penghapusan berjalan di browser Anda dan file tidak pernah keluar dari perangkat. MugoX hanya mencatat statistik penggunaan anonim, tidak pernah dokumen Anda."
+        },
+        {
+          "question": "Mengapa PDF saya disebut dilindungi kata sandi?",
+          "answer": "Alat ini tidak dapat membuka PDF yang terkunci. Hapus kata sandi di program tempat Anda membuat file, simpan salinannya, lalu gunakan salinan itu."
+        },
+        {
+          "question": "Bisakah saya membatalkan penghapusan?",
+          "answer": "File asli Anda tidak berubah, jadi cukup buka lagi dan pilih halaman lain. File baru tidak dapat mengembalikan halaman yang dihapus, dan itulah sebabnya halaman itu benar-benar hilang."
         }
-      ]
+      ],
+      "aboutTitle": "Bagaimana cara kerja menghapus halaman PDF?",
+      "about": [
+        "Menghapus halaman membuat PDF baru tanpa halaman yang Anda pilih. Gunakan untuk membuang halaman kosong, sampul lama, halaman berisi data pribadi, atau hal lain yang tidak Anda perlukan.",
+        "Klik gambar halaman untuk menandainya agar dihapus, atau ketik nomor halaman seperti 2, 5-7. Halaman yang ditandai menampilkan tanda silang merah. Tombol cepat memilih halaman ganjil atau genap, yang membantu saat pindaian punya sisi belakang kosong.",
+        "Halaman yang dihapus tidak sekadar disembunyikan. File baru dibuat dari halaman yang Anda pertahankan, sehingga halaman yang dihapus beserta isinya tidak tersimpan di dalamnya. File asli tidak pernah diubah, dan semuanya berjalan di browser Anda — tidak ada yang diunggah."
+      ],
+      "useCases": [
+        {
+          "title": "Membuang halaman kosong",
+          "text": "Keluarkan halaman kosong yang ditambahkan oleh pemindai atau printer."
+        },
+        {
+          "title": "Menghapus informasi pribadi",
+          "text": "Buang halaman berisi data pribadi sebelum membagikan dokumen."
+        },
+        {
+          "title": "Memotong sampul lama atau catatan",
+          "text": "Singkirkan lembar sampul, halaman usang, atau halaman catatan."
+        },
+        {
+          "title": "Memperpendek dokumen",
+          "text": "Simpan hanya halaman yang penting sebelum mengirim atau mencetaknya."
+        }
+      ],
+      "tips": [
+        "Lihat gambar sebelum mengeklik Hapus halaman. Halaman dengan tanda silang merah adalah yang akan dibuang.",
+        "Jika Anda memindai dokumen bolak-balik dan sisi belakangnya kosong, pilih Halaman genap lalu periksa satu per satu.",
+        "Alat ini tidak pernah mengubah file asli Anda, jadi Anda selalu bisa mulai lagi dari file itu.",
+        "Nomor halaman dihitung mulai dari 1 di file PDF. Nomor yang tercetak di halaman bisa berbeda."
+      ],
+      "summaryDelete": "Halaman yang dihapus: {count}. Halaman tersisa: {left}",
+      "doneDetail": "Halaman di file baru: {count}, ukuran: {size}."
     },
     "extract_pdf_pages": {
       "title": "Ekstrak Halaman PDF",
-      "description": "Ambil halaman tertentu dari PDF menjadi dokumen baru yang lebih kecil.",
+      "description": "Ambil halaman tertentu dari PDF ke file baru. Klik gambar halaman atau ketik halamannya — gratis, di browser, tanpa unggah.",
       "dropzoneTitle": "Letakkan PDF Anda di sini",
       "dropzoneHint": "Hanya PDF · hingga 50MB",
       "readFailed": "Tidak dapat membaca PDF ini — mungkin rusak atau dilindungi kata sandi.",
@@ -1800,35 +1857,86 @@
       "extractButton": "Ekstrak halaman",
       "newFile": "File baru",
       "howTo": [
-        "Letakkan atau pilih PDF yang ingin Anda ekstrak halamannya.",
-        "Masukkan nomor halaman atau rentang yang ingin dipertahankan, seperti \"1-3, 5, 8-10\".",
-        "Klik Ekstrak halaman untuk mengunduh PDF baru hanya dengan halaman tersebut.",
-        "File asli tidak akan diubah."
+        "Tambahkan PDF Anda dengan menjatuhkannya ke kotak atau mengeklik untuk memilihnya (hingga 50 MB). Gambar kecil halamannya akan muncul.",
+        "Klik halaman yang ingin dipertahankan, atau ketik, misalnya 1-3, 5. Tulis 7- untuk halaman 7 sampai akhir. Ganjil dan Genap memilih setiap halaman selang-seling.",
+        "Periksa baris di bawah kotak. Baris itu menunjukkan berapa halaman yang dipilih.",
+        "Klik Ekstrak halaman.",
+        "PDF baru Anda terunduh. Halamannya berurutan sama seperti di aslinya."
       ],
       "features": [
-        "Ekstrak halaman atau rentang tertentu ke PDF baru",
-        "Mempertahankan kualitas penuh dan teks yang dapat dipilih",
-        "Sintaks rentang sederhana dipisahkan koma",
-        "Diproses sepenuhnya di browser Anda"
+        "Klik gambar halaman untuk memilih, atau ketik nomor halaman",
+        "Pilih semua, halaman ganjil, atau genap dengan satu klik",
+        "Rentang halaman seperti 1-3, 5, 8-10, atau 7- untuk halaman 7 sampai akhir",
+        "Menerima angka yang diketik dalam bahasa Anda, seperti angka Arab, Hindi, atau Bengali",
+        "Halaman mempertahankan kualitas aslinya dan teks tetap bisa dipilih",
+        "Privat: berjalan di browser, tidak ada yang diunggah"
       ],
       "faq": [
         {
-          "question": "Apa bedanya dengan Hapus Halaman PDF?",
-          "answer": "Alat ini hanya mempertahankan halaman yang Anda tentukan (sisanya dibuang); Hapus Halaman PDF melakukan kebalikannya — menghapus halaman yang Anda tentukan dan mempertahankan sisanya."
+          "question": "Bagaimana cara memilih halaman?",
+          "answer": "Klik gambar halaman yang Anda inginkan, atau ketik di kotak, seperti 1-3, 5, 8-10. Tulis 7- untuk halaman 7 sampai akhir dokumen."
         },
         {
-          "question": "Bagaimana cara menentukan halaman yang akan dipertahankan?",
-          "answer": "Gunakan koma untuk memisahkan halaman atau rentang, seperti \"1-3, 5, 8-10\"."
+          "question": "Bisakah saya mengubah urutan halaman?",
+          "answer": "Tidak. PDF baru mempertahankan halaman dalam urutan aslinya, meskipun Anda mengetiknya dengan urutan lain. Untuk mengubah urutan, ekstrak halaman dalam putaran terpisah lalu gabungkan dengan alat Gabungkan PDF."
         },
         {
-          "question": "Apakah ekstraksi memengaruhi kualitas?",
-          "answer": "Tidak, halaman disalin secara struktural, mempertahankan kualitas asli dan teks yang dapat dipilih."
+          "question": "Apakah mengekstrak menurunkan kualitas?",
+          "answer": "Tidak. Halaman disalin apa adanya, tidak diubah menjadi gambar, sehingga teks, gambar, dan font tetap sama."
         },
         {
-          "question": "Apakah file saya diunggah ke suatu tempat?",
-          "answer": "Tidak, ekstraksi sepenuhnya terjadi di browser Anda."
+          "question": "Apakah file asli saya berubah?",
+          "answer": "Tidak. Alat ini membuat file baru dan membiarkan file asli Anda tidak tersentuh."
+        },
+        {
+          "question": "Apakah PDF saya diunggah ke server?",
+          "answer": "Tidak. Ekstraksi berjalan di browser Anda dan file tidak pernah keluar dari perangkat. MugoX hanya mencatat statistik penggunaan anonim, tidak pernah dokumen Anda."
+        },
+        {
+          "question": "Mengapa PDF saya disebut dilindungi kata sandi?",
+          "answer": "Alat ini tidak dapat membuka PDF yang terkunci. Hapus kata sandi di program tempat Anda membuat file, simpan salinannya, lalu gunakan salinan itu."
+        },
+        {
+          "question": "Apa bedanya dengan Pisahkan PDF?",
+          "answer": "Alat ini membuat satu PDF baru dari halaman yang Anda pilih, dan Anda bisa memilihnya dengan mengeklik. Alat Pisahkan PDF juga bisa membuat banyak file sekaligus, misalnya satu file untuk setiap bab."
+        },
+        {
+          "question": "Mengapa gambar halaman kosong sesaat?",
+          "answer": "Gambar dimuat satu per satu saat Anda menggulir, agar PDF panjang terbuka dengan cepat. Gambar itu tidak memengaruhi hasil."
         }
-      ]
+      ],
+      "aboutTitle": "Bagaimana cara kerja mengekstrak halaman PDF?",
+      "about": [
+        "Mengekstrak halaman berarti membuat PDF baru yang hanya berisi halaman yang Anda pilih. Ini berguna saat Anda hanya perlu mengirim beberapa halaman dari dokumen panjang, atau menyimpan bagian yang penting.",
+        "Anda bisa mengeklik gambar halaman untuk memilihnya, atau mengetik nomor halaman seperti 1-3, 5, 8-10. Keduanya selalu cocok: klik sebuah halaman dan nomornya ikut berubah, ketik nomor dan halamannya menyala. Tombol cepat memilih semua halaman, halaman ganjil, atau genap.",
+        "Halaman yang dipilih disalin apa adanya, sehingga teks tetap bisa dipilih dan kualitas tidak berubah. File asli Anda tidak pernah diubah. Semuanya berjalan di browser Anda dan PDF tidak pernah diunggah."
+      ],
+      "useCases": [
+        {
+          "title": "Kirim yang penting saja",
+          "text": "Ambil beberapa halaman yang dibutuhkan rekan kerja dari laporan panjang, bukan mengirim seluruh file."
+        },
+        {
+          "title": "Simpan satu bab",
+          "text": "Simpan satu bab atau bagian dari dokumen panjang sebagai file tersendiri."
+        },
+        {
+          "title": "Ambil sebuah formulir",
+          "text": "Ekstrak halaman tanda tangan atau formulir dari dokumen yang lebih besar."
+        },
+        {
+          "title": "Buat salinan lebih pendek",
+          "text": "Buat versi singkat PDF panjang untuk dicetak atau dibaca di ponsel."
+        }
+      ],
+      "tips": [
+        "Gambar menampilkan halaman menurut urutan file PDF itu sendiri, dihitung mulai dari 1. Nomor yang tercetak di halaman bisa berbeda.",
+        "Halaman selalu mempertahankan urutan aslinya. Jika Anda mengetik 5, 1, halaman 1 muncul lebih dulu, lalu halaman 5.",
+        "Gunakan Ganjil atau Genap untuk mengambil halaman selang-seling, misalnya dari pindaian dokumen bolak-balik.",
+        "Jika Anda ingin membuang beberapa halaman dan menyimpan sisanya, gunakan alat Hapus Halaman PDF."
+      ],
+      "summaryExtract": "Halaman terpilih: {count} dari {total}",
+      "doneDetail": "Halaman di file baru: {count}, ukuran: {size}."
     },
     "images_to_pdf": {
       "title": "Gambar ke PDF",
